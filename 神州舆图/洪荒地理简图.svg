@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="1640" viewBox="0 0 720 1640" role="img" aria-labelledby="title desc" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1420" height="1640" viewBox="-700 0 1420 1640" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">洪荒大地地理简图</title>
-  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。玄洲在西北，沧海岛在东，元洲偏南。章尾山在赤水之北。终北国北面为北冥，海底有岱舆、员峤遗迹。北荒草原以南为中土神州，昆仑以西是西方天地。黄河、长江东入东海，昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
+  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。玄洲在西北，沧海岛在东，元洲偏南。章尾山在赤水之北。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。黄河、长江东入东海，昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -32,8 +32,17 @@
     .ice { fill:#f9fcfa; stroke:#6996a0; stroke-width:1.25; stroke-linejoin:round }
     .subtitle { font-size:16px }
     .major { font-size:25px; font-weight:bold; letter-spacing:5px }
+    .gold { fill:#f5eac9 }
+    .ochre { fill:#835e26 }
+    .gilt { fill:#e2c37d; stroke:#906e36; stroke-width:1.5; stroke-linejoin:round }
+    .field { fill:none; stroke:#c7a764; stroke-width:1.3; stroke-linecap:round }
+    .river { stroke:#34778a; stroke-width:1.7; stroke-linejoin:round }
+    .crossing { paint-order:stroke; stroke:#e0eff0; stroke-width:5; stroke-linejoin:round }
     @media (prefers-color-scheme:dark) {
       text { fill:#e1e9e7 }
+      .gold { fill:#453d2f } .ochre { fill:#f3d18b }
+      .river { stroke:#8dc4d1 } .crossing { stroke:#263d45 }
+      .gilt { fill:#937038; stroke:#f3d18b } .field { stroke:#a48b58 }
       .abyss { fill:#14292f } .ice { fill:#61878f; stroke:#a7dcec }
       .coast { stroke:#aac4bf }
       path.deep { fill:#aac4bf }
@@ -45,7 +54,7 @@
     }
   </style>
   <defs>
-    <clipPath id="bounds"><rect x="26" y="86" width="668" height="1530" rx="6"/></clipPath>
+    <clipPath id="bounds"><rect x="-674" y="86" width="1368" height="1530" rx="6"/></clipPath>
     <g id="peak">
       <path class="rock" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0Z"/>
       <path class="line" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0 M-21 -19L-31 -5 M-5 -43L-1 -20L-8 -14L-3 -8 M14 -20L22 -10"/>
@@ -76,19 +85,43 @@
       <path class="earth coast" d="M-18 4L-6 -7L10 -6L17 -10L14 3L-7 11L-19 11Z"/>
     </g>
     <path id="grass" class="line" d="M-7 -6L0 0Q0 -8 -3 -11M0 0L8 -9"/>
+    <g id="hall">
+      <path class="rock coast" d="M-28 -23Q-14 -20 -9 -31H9Q14 -20 28 -23L23 -17H-23Z"/>
+      <path class="line" d="M-19 -17V-3H19V-17M-11 -17V-3M11 -17V-3M-4 -3V-13H4V-3M-24 0H24"/>
+    </g>
+    <g id="pavilion">
+      <use xlink:href="#hall"/>
+      <path class="earth coast" d="M-13 -28V-38H13V-28Z"/>
+      <path class="rock coast" d="M-21 -40Q-8 -39 0 -51Q8 -39 21 -40L17 -35H-17Z"/>
+      <path class="line" d="M0 -51V-56M-5 -35V-29M5 -35V-29"/>
+    </g>
+    <g id="jewel-tree">
+      <path class="gilt" d="M0 -53Q10 -48 11 -36Q26 -39 24 -24Q38 -12 18 -8Q7 -6 0 -13Q-7 -6 -18 -8Q-38 -12 -24 -24Q-26 -39 -11 -36Q-10 -48 0 -53Z"/>
+      <path class="line" d="M0 0V-39M-17 -24L0 -13L17 -24M-7 -1H7"/>
+      <path class="paper" d="M0 -46L4 -40L0 -34L-4 -40Z"/>
+    </g>
+    <g id="lotus">
+      <path class="paper coast" d="M0 0Q-17 0 -21 -14Q-10 -14 -6 -9Q-6 -16 0 -23Q6 -16 6 -9Q10 -14 21 -14Q17 0 0 0Z"/>
+      <path class="line" d="M-6 -9Q-5 -3 0 0Q5 -3 6 -9"/>
+      <path class="wave" d="M-21 1H21M-10 6H7"/>
+    </g>
   </defs>
-  <rect class="paper" width="720" height="1640" rx="9"/>
-  <rect x="26" y="20" width="32" height="32" rx="3" class="seal"/>
-  <text x="42" y="42" class="stamp">舆</text>
-  <text x="72" y="45" class="heading">洪荒大地地理简图</text>
+  <rect x="-700" class="paper" width="1420" height="1640" rx="9"/>
+  <rect x="-674" y="20" width="32" height="32" rx="3" class="seal"/>
+  <text x="-658" y="42" class="stamp">舆</text>
+  <text x="-628" y="45" class="heading">洪荒大地地理简图</text>
   <text x="692" y="43" class="legend">上北下南 · 相对方位</text>
-  <path d="M26 70H694" class="thin"/>
+  <path d="M-674 70H694" class="thin"/>
   <g clip-path="url(#bounds)">
-    <rect x="26" y="86" width="668" height="1530" class="sea"/>
+    <rect x="-674" y="86" width="1368" height="1530" class="sea"/>
     <g id="beiming">
       <title>《庄子·逍遥游》记鲲鹏。《列子·汤问》记岱舆、员峤漂至北极而沉，图中暂置于北冥。</title>
-      <path class="water" d="M26 90H694V300Q580 320 470 290T242 309T26 274Z"/>
-      <path class="abyss" d="M26 86H694V277C578 316 492 250 354 270S158 312 26 246Z"/>
+      <path class="water" d="M-674 90H694V300Q580 320 470 290T242 309T26 274C-107 252 -132 329 -284 287S-517 270 -674 306Z"/>
+      <path class="abyss" d="M-674 86H694V277C578 316 492 250 354 270S158 312 26 246C-114 208 -142 298 -286 258S-526 245 -674 270Z"/>
+      <path class="foam" opacity=".45" d="M-674 231C-571 217 -480 183 -363 207S-202 252 -92 213M-561 199Q-469 173 -393 190M-322 197Q-218 229 -157 211"/>
+      <use xlink:href="#waves" x="-577" y="153" class="foam"/>
+      <use xlink:href="#waves" x="-354" y="131" class="foam"/>
+      <use xlink:href="#waves" x="-117" y="166" class="foam"/>
       <text x="360" y="116" class="white subtitle">天地极北</text>
       <text x="362" y="161" class="major white">北冥</text>
       <text x="360" y="191" class="white">鲲鹏栖息之地</text>
@@ -102,7 +135,7 @@
     </g>
     <g id="zhangwei">
       <title>《山海经·大荒北经》记章尾山在西北海外、赤水之北。赤水河道与昆仑赤水是否相接未定。</title>
-      <path class="earth coast" d="M12 203L50 222L74 245L109 241L148 269L154 301L176 328L162 349L173 373L135 392L98 395L61 400L12 393Z"/>
+      <path class="earth coast" d="M12 203L50 222L74 245L109 241L148 269L154 301L176 328L162 349L173 373L135 392L98 395L61 400L12 393L-20 372L-9 340L-35 314L-14 277L-23 246Z"/>
       <use xlink:href="#peak" transform="translate(97 289) scale(.83)"/>
       <text x="97" y="316" class="name">章尾山</text>
       <text x="97" y="339" class="red">烛龙</text>
@@ -136,7 +169,27 @@
       <use xlink:href="#waves" x="591" y="346" class="wave"/>
       <use xlink:href="#waves" x="199" y="573" class="wave"/>
       <use xlink:href="#waves" x="524" y="601" class="wave"/>
-      <path class="water" d="M26 592L76 614L146 607L194 629L296 637L349 629L414 638L521 620L630 628L694 602V733H26Z"/>
+      <g id="compass" transform="translate(-404 433)">
+        <circle class="thin" r="62"/><circle class="thin" r="52"/>
+        <path class="thin" d="M-42 -42L42 42M-42 42L42 -42"/>
+        <path class="paper coast" d="M0 -74L12 -12L74 0L12 12L0 74L-12 12L-74 0L-12 -12Z"/>
+        <path class="deep" d="M0 0L12 -12L74 0ZM0 0L0 74L-12 12ZM0 0L-74 0L-12 -12Z"/>
+        <path class="seal" d="M0 -74L12 -12L0 0Z"/>
+        <circle class="paper coast" r="5"/>
+        <text y="-85" class="red">北</text><text x="96" y="7">东</text>
+        <text y="102">南</text><text x="-96" y="7">西</text>
+      </g>
+      <use xlink:href="#waves" x="-606" y="367" class="wave"/>
+      <use xlink:href="#waves" x="-557" y="533" class="wave"/>
+      <use xlink:href="#waves" x="-212" y="374" class="wave"/>
+      <use xlink:href="#waves" x="-98" y="485" class="wave"/>
+      <path class="foam" d="M-289 499Q-231 474 -171 492M-311 529Q-229 498 -137 525T20 503M-127 543Q-74 563 -15 539"/>
+      <path class="water" d="M-674 603L-604 615L-537 592L-458 608L-363 573L-302 594L-234 587L-177 605L-116 579L-38 602L26 592L76 614L146 607L194 629L296 637L349 629L414 638L521 620L630 628L694 602V733H-674Z"/>
+      <use xlink:href="#floes" transform="translate(-570 642) scale(-.82 .82)"/>
+      <use xlink:href="#floes" transform="translate(-326 623) scale(.93)"/>
+      <use xlink:href="#floes" transform="translate(-54 643) scale(.7)"/>
+      <path class="ice" d="M-474 675L-446 628L-432 649L-423 643L-403 675L-442 681Z M-235 654L-217 630L-210 634L-194 610L-162 650L-183 660Z"/>
+      <path class="thin" d="M-446 628L-445 654L-437 665M-194 610L-197 638L-205 646"/>
       <use xlink:href="#floes" transform="translate(90 638) scale(.83)"/>
       <use xlink:href="#floes" transform="translate(623 663) scale(-.9 .9)"/>
       <path class="ice" d="M145 675L162 657L173 659L189 638L207 660L219 674L183 682Z M478 675L504 640L522 655L535 652L547 674L512 680Z"/>
@@ -145,7 +198,8 @@
     </g>
     <g id="ice-field">
       <title>《淮南子·时则训》记北方之极北至令正之谷，颛顼、玄冥所司。治所位置为本图暂定。《神异经·北荒经》记层冰与石湖，石湖夏至前后解冻五六十日。</title>
-      <path class="paper coast" d="M16 692L74 706L123 693L175 705L247 687L290 702L352 695L392 701L460 689L503 702L531 692L597 710L653 685L701 703V1040H16Z"/>
+      <path class="paper coast" d="M-680 707L-623 684L-565 701L-508 688L-426 714L-382 691L-326 695L-280 680L-219 692L-166 678L-126 697L-47 681L16 692L74 706L123 693L175 705L247 687L290 702L352 695L392 701L460 689L503 702L531 692L597 710L653 685L701 703V1040H-680Z"/>
+      <path class="thin" d="M-672 745L-621 722L-566 739L-523 728M-391 757L-341 730L-305 736L-274 721M-159 728L-126 742L-54 716L-10 726"/>
       <text x="102" y="733" class="minor blue">北海南岸</text>
       <g>
         <use xlink:href="#peak" transform="translate(68 777) scale(.76)"/>
@@ -163,7 +217,8 @@
       <text x="360" y="845" class="blue">石湖</text>
     </g>
     <g id="north">
-      <path class="earth" d="M26 846Q93 868 159 847T305 877Q404 880 496 864T694 840V1026H26Z"/>
+      <path class="earth" d="M-674 802Q-540 842 -396 798T-147 822Q-67 811 26 846Q93 868 159 847T305 877Q404 880 496 864T694 840V1026H-674Z"/>
+      <use xlink:href="#grove" x="-154" y="868"/><use xlink:href="#grove" x="-63" y="874"/>
       <use xlink:href="#grove" x="81" y="886"/><use xlink:href="#grove" x="171" y="883"/>
       <use xlink:href="#grove" x="535" y="893"/><use xlink:href="#grove" x="620" y="884"/>
       <text x="360" y="904">寒带原始森林</text>
@@ -174,11 +229,89 @@
       <use xlink:href="#grass" x="484" y="922"/><use xlink:href="#grass" x="623" y="926"/>
     </g>
     <g id="mainland">
-      <path class="paper" d="M26 1000Q81 971 161 990T308 1003Q413 970 495 988T696 967V1550H26Z"/>
-      <path class="earth" d="M26 1330Q143 1352 227 1334T403 1342Q485 1351 532 1316L580 1547H26Z"/>
+      <path class="paper" d="M-674 948Q-511 921 -377 949T-175 970Q-112 956 -48 966T26 1000Q81 971 161 990T308 1003Q413 970 495 988T696 967V1550H-674Z"/>
+      <path class="earth" d="M-674 1426Q-486 1479 -313 1390T26 1330Q143 1352 227 1334T403 1342Q485 1351 532 1316L580 1547H-674Z"/>
+      <path class="sea" d="M-674 1510L-610 1495L-559 1514L-511 1509L-446 1535L-397 1518L-346 1521L-283 1499L-245 1511L-195 1500L-125 1517L-86 1506L-27 1528L23 1536V1616H-674Z"/>
+      <path class="line" d="M-674 1510L-610 1495L-559 1514L-511 1509L-446 1535L-397 1518L-346 1521L-283 1499L-245 1511L-195 1500L-125 1517L-86 1506L-27 1528L23 1536"/>
+      <use xlink:href="#waves" x="-528" y="1562" class="wave"/>
+      <use xlink:href="#waves" x="-268" y="1577" class="wave"/>
+      <use xlink:href="#waves" x="-37" y="1560" class="wave"/>
       <path class="water" d="M653 685L697 685V809H646L667 759L642 734Z"/>
       <path class="sea" d="M646 809H697V1622H23V1536L90 1513L137 1530L172 1509L205 1523L230 1515L274 1537L309 1512L352 1503L371 1461L421 1464L439 1420L478 1405L488 1362L509 1347L518 1312L552 1297L538 1267L564 1231L537 1202L551 1166L593 1143L570 1138L526 1147L505 1125L546 1108L576 1077L605 1083L632 1065L601 1036L618 995L665 947L654 923L673 889L653 853L662 830Z"/>
       <path class="line" d="M653 685L642 734L667 759L646 809L662 830L653 853L673 889L654 923L665 947L618 995L601 1036L632 1065L605 1083L576 1077L546 1108L505 1125L526 1147L570 1138L593 1143L551 1166L537 1202L564 1231L538 1267L552 1297L518 1312L509 1347L488 1362L478 1405L439 1420L421 1464L371 1461L352 1503L309 1512L274 1537L230 1515L205 1523L172 1509L137 1530L90 1513L23 1536"/>
+    </g>
+    <g id="west" transform="translate(-700 0)">
+      <title>自昆仑向西，穿过西天诸国，由玉真观旁的凌云渡登灵鹫山。山西为西方极乐世界。</title>
+      <g id="sukhavati">
+        <title>西方极乐世界无山无海，黄金平原上有宝树、莲池和佛国。</title>
+        <path class="gold" d="M26 831C104 852 185 797 269 837S277 995 253 1100S282 1250 258 1362S99 1427 26 1462Z"/>
+        <path class="field" d="M26 868Q71 882 136 859T240 866M164 869Q202 855 227 873M26 1414C94 1372 172 1435 227 1393M104 1420Q150 1433 194 1418"/>
+        <text x="138" y="935" class="major ochre">西方极乐世界</text>
+        <text x="136" y="971" class="ochre">黄金平原</text>
+        <text x="136" y="999" class="minor ochre">无山无海</text>
+        <use xlink:href="#jewel-tree" transform="translate(73 1101) scale(.69)"/>
+        <use xlink:href="#jewel-tree" x="110" y="1082"/>
+        <text x="93" y="1128">宝树</text>
+        <path class="water coast" d="M132 1154Q145 1135 165 1140Q199 1124 218 1149Q236 1168 201 1176Q176 1188 145 1177Q115 1176 132 1154Z"/>
+        <use xlink:href="#lotus" x="178" y="1163"/>
+        <text x="177" y="1210" class="blue">莲池</text>
+        <path class="field" d="M35 1190Q66 1173 103 1182M53 1197Q69 1189 89 1192M157 1066Q186 1052 214 1055"/>
+        <use xlink:href="#hall" transform="translate(81 1315) scale(.72)"/>
+        <use xlink:href="#hall" transform="translate(193 1315) scale(.72)"/>
+        <use xlink:href="#pavilion" transform="translate(137 1315) scale(1.18)"/>
+        <text x="137" y="1353" class="name ochre">佛国</text>
+      </g>
+      <g id="lingjiu">
+        <title>自渡口向西入仙林、过宝阁群，沿山路经天王殿、护法堂，抵达山顶大雷音寺。</title>
+        <path class="earth" d="M261 840C203 919 267 942 235 1031S268 1169 241 1269S239 1420 312 1447L446 1438Q507 1383 481 1313T496 1129Q461 1052 501 968L475 850Z"/>
+        <path class="thin" d="M269 895Q226 927 256 995T247 1116Q237 1160 260 1203M280 1159Q264 1112 281 1074M250 1283Q224 1355 276 1409M457 897Q438 927 471 971T465 1064M448 1070Q472 1030 447 994M456 1348Q491 1384 443 1427"/>
+        <path class="rock" d="M263 883L291 851L303 859L323 832L337 843L356 810L378 846L394 833L414 858L430 847L462 883Z"/>
+        <path class="line" d="M263 883L291 851L303 859L323 832L337 843L356 810L378 846L394 833L414 858L430 847L462 883M337 843L308 883M356 810L354 845L365 854L359 865M378 846L403 883M303 859L291 875M414 858L428 877"/>
+        <text x="363" y="921" class="major">灵鹫山</text>
+        <path class="branch" d="M497 1220C470 1223 463 1249 433 1249H369Q326 1249 307 1215Q296 1193 317 1181M389 1163Q453 1165 446 1129L438 1108M366 1073C258 1086 256 1019 294 995"/>
+        <use xlink:href="#pavilion" transform="translate(334 999) scale(1.1)"/>
+        <text x="334" y="1028" class="name red">大雷音寺</text>
+        <use xlink:href="#hall" x="404" y="1074"/>
+        <text x="404" y="1100">护法堂</text>
+        <use xlink:href="#hall" x="346" y="1152"/>
+        <text x="346" y="1178">天王殿</text>
+        <use xlink:href="#grove" transform="translate(428 1212) scale(.82)"/>
+        <text x="428" y="1237">仙林</text>
+        <use xlink:href="#pavilion" transform="translate(293 1321) scale(.7)"/>
+        <use xlink:href="#pavilion" x="337" y="1321"/>
+        <use xlink:href="#pavilion" transform="translate(380 1321) scale(.64)"/>
+        <text x="337" y="1351">宝阁群</text>
+        <use xlink:href="#grove" transform="translate(433 1377) scale(.75)"/>
+        <use xlink:href="#grove" transform="translate(369 1418) scale(.9)"/>
+        <use xlink:href="#grove" transform="translate(306 1404) scale(.72)"/>
+      </g>
+      <g id="lingyun">
+        <title>凌云渡分隔肉身与神魂。玉真观在东岸，渡河向西即为灵鹫山。</title>
+        <path class="water river" d="M523 921C575 992 485 1045 528 1126S538 1229 544 1288S592 1379 533 1451C554 1395 509 1351 507 1290S512 1215 492 1148S543 1004 523 921Z"/>
+        <path class="wave" d="M518 1023Q502 1051 504 1071M509 1109Q509 1122 518 1136M522 1251L521 1277M539 1334Q553 1368 549 1386"/>
+        <path class="paper coast" d="M493 1216Q527 1211 558 1216V1224Q524 1220 493 1224Z"/>
+        <path class="line" d="M499 1212V1228M552 1212V1228"/>
+        <text x="521" y="1192" class="name blue crossing">凌云渡</text>
+        <text x="586" y="1278" class="minor red">肉<tspan x="586" dy="20">身</tspan><tspan x="586" dy="20">与</tspan><tspan x="586" dy="20">神</tspan><tspan x="586" dy="20">魂</tspan><tspan x="586" dy="20">的</tspan><tspan x="586" dy="20">分</tspan><tspan x="586" dy="20">界</tspan></text>
+        <use xlink:href="#hall" x="606" y="1214"/>
+        <text x="606" y="1241" class="name">玉真观</text>
+      </g>
+      <g id="western-kingdoms">
+        <title>昆仑山以西是灵鹫山外围，天竺国为西天诸国之一。</title>
+        <path class="thin" d="M562 934Q606 909 658 933T726 924M585 942Q614 930 646 945M607 1373Q690 1328 777 1361M639 1383Q702 1357 730 1371"/>
+        <use xlink:href="#grass" x="580" y="916"/><use xlink:href="#grass" x="694" y="923"/>
+        <text x="652" y="994" class="minor">灵鹫山外围</text>
+        <text x="654" y="1040" class="major">西天诸国</text>
+        <use xlink:href="#hall" transform="translate(694 1145) scale(1.1)"/>
+        <path class="line" d="M664 1134H648V1145H664M724 1134H740V1145H724"/>
+        <text x="694" y="1175" class="name">天竺国</text>
+        <path class="branch" d="M800 1219Q764 1230 719 1208T642 1211"/>
+        <use xlink:href="#canopy" transform="translate(670 1315) scale(.8)"/>
+        <use xlink:href="#canopy" x="708" y="1309"/>
+        <use xlink:href="#grass" x="743" y="1327"/>
+        <use xlink:href="#jungle" x="647" y="1441"/>
+        <use xlink:href="#jungle" transform="translate(715 1471) scale(.7)"/>
+      </g>
     </g>
     <g id="central">
       <g id="fengdu">
@@ -201,8 +334,6 @@
         <use xlink:href="#peak" transform="translate(150 1253) scale(.75 1.09)"/>
         <use xlink:href="#peak" transform="translate(143 1293) scale(.66 1.15)"/>
         <text x="202" y="1177" class="name">昆<tspan x="202" dy="28">仑</tspan><tspan x="202" dy="28">山</tspan><tspan x="202" dy="28">脉</tspan></text>
-        <text x="66" y="1196">西方<tspan x="66" dy="26">天地</tspan></text>
-        <path class="line" d="M61 1244H96M69 1238L61 1244L69 1250"/>
       </g>
       <text x="377" y="1187" class="major">中土神州</text>
       <path class="wave" style="stroke-width:3" d="M175 1142C212 1119 254 1162 302 1131S323 1085 382 1084S424 1094 437 1120S479 1121 505 1125"/>
@@ -249,5 +380,5 @@
       <use xlink:href="#waves" x="541" y="1573" class="wave"/>
     </g>
   </g>
-  <rect x="26" y="86" width="668" height="1530" rx="6" class="thin"/>
+  <rect x="-674" y="86" width="1368" height="1530" rx="6" class="thin"/>
 </svg>
