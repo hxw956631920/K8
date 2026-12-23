@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="826" viewBox="0 -70 560 826" role="img" aria-labelledby="title desc">
+  <title id="title">洪荒大地地理简图</title>
+  <desc id="desc">北海极北的北冥终年不冻，终北国在其南缘。北海西北外，章尾山在赤水以北。自北向南依次为北荒、中土神州、南荒与南海。中土西北的不周山附近有酆都城，城中鬼门关通往幽冥。昆仑山脉以西为西方天地，黄河与长江向东入海，东南为海外群岛。赤水出昆仑东南隅，西南流入南海。两处赤水尚未确定是否相通。</desc>
+  <style>
+    text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+           font-size: 17px; text-anchor: middle; fill: #293f42; }
+    .region { font-size: 20px; font-weight: bold; }
+    .paper { fill: #faf9f4; }
+    .sea { fill: #e6f1f2; }
+    .frame { fill: none; stroke: #647d7c; stroke-width: 1.5; }
+    .water { fill: #196178; }
+    .river { fill: none; stroke: #337d94; stroke-width: 2; }
+    .gate { fill: #984637; font-size: 15px; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e1e9e7; }
+      .paper { fill: #22282b; }
+      .sea { fill: #25383e; }
+      .frame { stroke: #99aeac; }
+      .water { fill: #a7dcec; }
+      .river { stroke: #82bdcf; }
+      .gate { fill: #f8ad96; }
+    }
+  </style>
+  <rect class="paper" y="-70" width="560" height="826" rx="8"/>
+  <rect class="sea" x="106" y="-52" width="336" height="216"/>
+  <g class="frame">
+    <rect x="106" y="-52" width="336" height="758"/>
+    <path d="M106 164H442 M106 306H442 M106 558H442"/>
+  </g>
+  <g id="north-sea">
+    <text class="region water" x="274" y="-21">北 冥</text>
+    <text x="274" y="5">终年不冻</text>
+    <rect class="paper" x="223" y="22" width="102" height="38" rx="9"/>
+    <rect class="frame" x="223" y="22" width="102" height="38" rx="9"/>
+    <text x="274" y="47">终北国</text>
+    <text class="region water" x="274" y="105">北 海</text>
+    <text x="274" y="149">海冰、浮冰、冰山</text>
+  </g>
+  <g id="zhangwei">
+    <text x="53" y="16">章尾山</text>
+    <text class="water" x="53" y="54">赤水</text>
+    <path class="river" d="M15 67Q34 60 53 67T91 67"/>
+  </g>
+  <g id="north">
+    <text x="274" y="192">冰川、极北雪原</text>
+    <text x="274" y="224">寒带原始森林</text>
+    <text class="region" x="274" y="257">北 荒</text>
+    <text x="274" y="288">游牧草原</text>
+  </g>
+  <g id="central">
+    <text x="155" y="335">不周山</text>
+    <g id="fengdu">
+      <path class="frame" d="M187 329H210"/>
+      <text x="242" y="335">酆都城</text>
+      <text class="gate" x="332" y="334">（鬼门关通幽冥）</text>
+    </g>
+    <text x="185" y="368">大漠</text>
+    <text x="377" y="368">东北山林</text>
+    <text x="51" y="447">西方</text>
+    <text x="51" y="472">天地</text>
+    <path class="frame" d="M78 453H106"/>
+    <text x="132" y="405">昆<tspan x="132" dy="33">仑</tspan><tspan x="132" dy="33">山</tspan><tspan x="132" dy="33">脉</tspan></text>
+    <g id="chishui-kunlun">
+      <path class="river" d="M148 470Q166 449 162 479C150 508 154 519 141 548S147 608 136 638S134 691 125 721"/>
+      <path class="river" d="M122 711L125 721L133 714"/>
+      <text class="water" x="167" y="605">赤<tspan x="167" dy="25">水</tspan></text>
+    </g>
+    <text class="region" x="286" y="440">中土神州</text>
+    <text x="265" y="470">秦岭</text>
+    <path class="frame" d="M209 464H239 M291 464H321"/>
+    <text x="194" y="493">巴蜀</text>
+    <text x="352" y="543">江南</text>
+    <text class="water" x="212" y="403">黄河</text>
+    <text class="water" x="212" y="519">长江</text>
+    <path class="river" d="M237 397H364V417H473V513H237"/>
+    <text class="region water" x="507" y="451">东<tspan x="507" dy="40">海</tspan></text>
+  </g>
+  <g id="south">
+    <text x="274" y="589">十万大山</text>
+    <text class="region" x="274" y="632">南 荒</text>
+    <text x="274" y="676">原始雨林、大泽</text>
+    <g class="frame">
+      <circle cx="466" cy="560" r="4"/><circle cx="484" cy="582" r="4"/>
+      <circle cx="466" cy="604" r="4"/><circle cx="507" cy="604" r="4"/>
+      <circle cx="484" cy="626" r="4"/><circle cx="466" cy="648" r="4"/>
+      <circle cx="484" cy="670" r="4"/>
+    </g>
+    <text x="520" y="631">海外<tspan x="520" dy="25">群岛</tspan></text>
+    <text class="region water" x="274" y="738">南 海</text>
+  </g>
+</svg>

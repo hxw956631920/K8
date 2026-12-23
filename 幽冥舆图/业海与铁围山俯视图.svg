@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="742" viewBox="0 0 720 742" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">业海与铁围山俯视图</title>
+  <desc id="desc">三重业海由外向内围绕铁围山，山环内为地狱入口。海域的同心环状布局为本设定。</desc>
+  <style>
+    text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
+    .heading { text-anchor:start; font-size:25px; font-weight:bold }
+    .legend { text-anchor:end; font-size:16px; fill:#516b6a }
+    .name { font-size:21px; font-weight:bold }
+    .minor { font-size:16px; fill:#476260 }
+    .blue { fill:#196178 }
+    .red { fill:#984637 }
+    .white { fill:#fffdf2 }
+    .stamp { font-size:18px; fill:#fffdf2; font-family:"SimSun",serif; font-weight:bold }
+    .paper { fill:#faf9f4 }
+    .earth { fill:#e7ede5 }
+    .rock { fill:#c4d2c8 }
+    .shade { fill:#9badab }
+    .deep { fill:#344e51 }
+    .seal { fill:#9b483b }
+    .sea { fill:#e0eff0 }
+    .water { fill:#b9dbe0 }
+    .tide { fill:#87bdc8 }
+    .line,.thin,.wave,.branch,.accent { fill:none; stroke-linejoin:round; stroke-linecap:round }
+    .line { stroke:#547371; stroke-width:1.8 }
+    .thin { stroke:#829995; stroke-width:1.1 }
+    .wave { stroke:#34778a; stroke-width:1.7 }
+    .branch { stroke:#547371; stroke-width:1.7; stroke-dasharray:5 6 }
+    .accent { stroke:#9b483b; stroke-width:2 }
+    @media (prefers-color-scheme:dark) {
+      text { fill:#e1e9e7 }
+      .paper { fill:#22282b } .earth { fill:#303e3e } .rock { fill:#425654 }
+      .shade { fill:#58706d } .deep { fill:#162125 }
+      .minor,.legend { fill:#bdceca } .blue { fill:#a7dcec } .red { fill:#f8ad96 }
+      .sea { fill:#263d45 } .water { fill:#2c505c } .tide { fill:#356a78 }
+      .line,.branch { stroke:#aac4bf } .thin { stroke:#809a97 } .wave { stroke:#8dc4d1 } .accent { stroke:#f4a18b }
+    }
+  </style>
+  <rect class="paper" width="720" height="742" rx="9"/>
+  <g id="heading">
+    <rect x="26" y="20" width="32" height="32" class="seal" rx="3"/>
+    <text x="42" y="42" class="stamp">叁</text>
+    <text x="72" y="45" class="heading">业海与铁围山俯视图</text>
+    <text x="692" y="43" class="legend">由外向内，共三重海</text>
+    <path class="thin" d="M26 70H694"/>
+  </g>
+  <g id="seas">
+    <circle cx="360" cy="394" r="302" class="sea"/>
+    <circle cx="360" cy="394" r="239" class="water"/>
+    <circle cx="360" cy="394" r="176" class="tide"/>
+    <circle cx="360" cy="394" r="302" class="wave"/>
+    <circle cx="360" cy="394" r="296" class="thin"/>
+    <circle cx="360" cy="394" r="239" class="wave"/>
+    <circle cx="360" cy="394" r="233" class="thin"/>
+    <circle cx="360" cy="394" r="176" class="wave"/>
+    <circle cx="360" cy="394" r="170" class="thin"/>
+    <text x="360" y="132" class="name blue">第一重业海</text>
+    <text x="360" y="195" class="name blue">第二重业海</text>
+    <text x="360" y="259" class="name blue">第三重业海</text>
+    <path transform="translate(628 394) scale(0.77)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(587 536) scale(0.77)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(465 641) scale(0.77)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(277 649) scale(0.77)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(138 544) scale(0.77)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(92 394) scale(0.77)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(138 244) scale(0.77)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(592 260) scale(0.77)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(565 401) scale(0.675)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(530 509) scale(0.675)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(433 585) scale(0.675)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(290 587) scale(0.675)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(186 503) scale(0.675)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(155 387) scale(0.675)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(194 274) scale(0.675)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(541 298) scale(0.675)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(505 404) scale(0.5800000000000001)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(477 479) scale(0.5800000000000001)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(407 531) scale(0.5800000000000001)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(306 528) scale(0.5800000000000001)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(234 467) scale(0.5800000000000001)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(215 384) scale(0.5800000000000001)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(246 305) scale(0.5800000000000001)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(490 330) scale(0.5800000000000001)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+  </g>
+  <g id="iron-range">
+    <path class="rock" d="M463 394L472 414L456 429L463 454L434 456L431 478L413 485L400 505L378 493L360 497L340 506L325 490L301 497L298 468L276 465L269 447L249 434L261 412L257 394L248 374L264 359L257 335L286 332L289 310L307 303L320 283L342 295L360 291L380 282L395 298L419 291L422 320L444 323L451 342L471 354L459 376Z"/>
+    <path class="line" d="M463 394L472 414L456 429L463 454L434 456L431 478L413 485L400 505L378 493L360 497L340 506L325 490L301 497L298 468L276 465L269 447L249 434L261 412L257 394L248 374L264 359L257 335L286 332L289 310L307 303L320 283L342 295L360 291L380 282L395 298L419 291L422 320L444 323L451 342L471 354L459 376Z"/>
+    <path class="line" d="M441 398l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M429 444l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M396 477l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M350 489l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M305 477l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M271 444l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M259 398l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M271 353l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M304 319l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M350 307l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M396 319l8 -10 5 7 4 -4 6 7"/>
+    <path class="line" d="M429 352l8 -10 5 7 4 -4 6 7"/>
+    <circle cx="360" cy="394" r="76" class="paper"/>
+    <circle cx="360" cy="394" r="76" class="line"/>
+    <text x="360" y="380" class="name">铁围山</text>
+    <rect x="309" y="395" width="102" height="37" rx="18" class="deep"/>
+    <text x="360" y="420" class="white">地狱口</text>
+  </g>
+  <g id="coastmarks">
+    <text x="33" y="401" class="minor">西</text>
+    <text x="687" y="401" class="minor">东</text>
+    <text x="360" y="725" class="minor">自山口下行，通往十八层地狱</text>
+  </g>
+</svg>

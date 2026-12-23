@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="924" viewBox="0 0 720 924" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">幽冥世界简图</title>
+  <desc id="desc">人间酆都城与幽冥隔鬼门关相接。罗酆山居北，森罗殿与十殿居中。地府一侧临奈河，另一侧隔背阴山与三重业海、铁围山相望。</desc>
+  <style>
+    text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
+    .heading { text-anchor:start; font-size:25px; font-weight:bold }
+    .legend { text-anchor:end; font-size:16px; fill:#516b6a }
+    .name { font-size:21px; font-weight:bold }
+    .minor { font-size:16px; fill:#476260 }
+    .blue { fill:#196178 }
+    .red { fill:#984637 }
+    .white { fill:#fffdf2 }
+    .stamp { font-size:18px; fill:#fffdf2; font-family:"SimSun",serif; font-weight:bold }
+    .paper { fill:#faf9f4 }
+    .earth { fill:#e7ede5 }
+    .rock { fill:#c4d2c8 }
+    .shade { fill:#9badab }
+    .deep { fill:#344e51 }
+    .seal { fill:#9b483b }
+    .sea { fill:#e0eff0 }
+    .water { fill:#b9dbe0 }
+    .tide { fill:#87bdc8 }
+    .line,.thin,.wave,.branch,.accent { fill:none; stroke-linejoin:round; stroke-linecap:round }
+    .line { stroke:#547371; stroke-width:1.8 }
+    .thin { stroke:#829995; stroke-width:1.1 }
+    .wave { stroke:#34778a; stroke-width:1.7 }
+    .branch { stroke:#547371; stroke-width:1.7; stroke-dasharray:5 6 }
+    .accent { stroke:#9b483b; stroke-width:2 }
+    @media (prefers-color-scheme:dark) {
+      text { fill:#e1e9e7 }
+      path.deep { fill:#aac4bf }
+      .paper { fill:#22282b } .earth { fill:#303e3e } .rock { fill:#425654 }
+      .shade { fill:#58706d } .deep { fill:#162125 }
+      .minor,.legend { fill:#bdceca } .blue { fill:#a7dcec } .red { fill:#f8ad96 }
+      .sea { fill:#263d45 } .water { fill:#2c505c } .tide { fill:#356a78 }
+      .line,.branch { stroke:#aac4bf } .thin { stroke:#809a97 } .wave { stroke:#8dc4d1 } .accent { stroke:#f4a18b }
+    }
+  </style>
+  <rect class="paper" width="720" height="924" rx="9"/>
+  <g id="heading">
+    <rect x="26" y="20" width="32" height="32" class="seal" rx="3"/>
+    <text x="42" y="42" class="stamp">壹</text>
+    <text x="72" y="45" class="heading">幽冥世界简图</text>
+    <text x="692" y="43" class="legend">连线表示各地相通</text>
+    <path class="thin" d="M26 70H694"/>
+  </g>
+  <g id="mortal-world">
+    <text x="56" y="114" class="name">人间</text>
+    <g transform="translate(176 120) scale(0.78)">
+      <path class="rock" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0Z"/>
+      <path class="line" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0 M-21 -19L-31 -5 M-5 -43L-1 -20L-8 -14L-3 -8 M14 -20L22 -10"/>
+    </g>
+    <text x="176" y="147">不周山</text>
+    <g transform="translate(360 119) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="360" y="146" class="name">酆都城</text>
+    <path transform="translate(555 111) scale(1)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <text x="555" y="146" class="blue">黑水</text>
+    <path class="line" d="M226 132H312 M407 132H512 M360 153V173 M28 187H237 M483 187H692"/>
+    <rect x="237" y="166" width="246" height="42" rx="3" class="paper"/>
+    <rect x="237" y="166" width="246" height="42" rx="3" class="accent"/>
+    <text x="360" y="194" class="name red">鬼门关（幽都之门）</text>
+    <text x="56" y="238" class="name">幽冥</text>
+    <path class="line" d="M360 208V225 M360 257V280"/>
+    <text x="360" y="248">黄泉路</text>
+  </g>
+  <g id="court">
+    <rect x="243" y="280" width="234" height="134" rx="4" class="earth"/>
+    <rect x="243" y="280" width="234" height="134" rx="4" class="line"/>
+    <text x="360" y="311" class="name">地 府</text>
+    <path class="thin" d="M264 326H456"/>
+    <text x="360" y="356" class="name">森罗殿</text>
+    <text x="360" y="392">十殿阎罗</text>
+    <path class="line" d="M194 348H243 M477 348H548 M286 414V436H122V468 M360 414V470 M435 414V436H581V454 M122 498V518"/>
+    <g transform="translate(122 314) scale(1.22)">
+      <path class="rock" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0Z"/>
+      <path class="line" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0 M-21 -19L-31 -5 M-5 -43L-1 -20L-8 -14L-3 -8 M14 -20L22 -10"/>
+    </g>
+    <text x="122" y="352" class="name">罗酆山</text>
+    <text x="122" y="382" class="minor">山上六宫 · 洞中六宫</text>
+    <text x="588" y="355" class="name">蒿里</text>
+    <text x="122" y="490">枉死城</text>
+    <text x="122" y="543" class="blue">血污池</text>
+    <text x="360" y="490">望乡台</text>
+    <text x="360" y="542">翠云宫</text>
+    <text x="360" y="568" class="minor">地藏道场</text>
+    <g transform="translate(581 485) scale(0.7)">
+      <path class="rock" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0Z"/>
+      <path class="line" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0 M-21 -19L-31 -5 M-5 -43L-1 -20L-8 -14L-3 -8 M14 -20L22 -10"/>
+    </g>
+    <text x="581" y="513" class="name">背阴山</text>
+  </g>
+  <g id="eastern-seas">
+    <path class="branch" d="M581 522V555 M404 535L482 592"/>
+    <circle cx="581" cy="674" r="119" class="sea"/>
+    <circle cx="581" cy="674" r="119" class="wave"/>
+    <circle cx="581" cy="674" r="87" class="water"/>
+    <circle cx="581" cy="674" r="87" class="wave"/>
+    <circle cx="581" cy="674" r="58" class="tide"/>
+    <circle cx="581" cy="674" r="58" class="wave"/>
+    <text x="581" y="581" class="blue">三重业海</text>
+    <g transform="translate(581 674) scale(0.78)">
+      <path class="rock" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0Z"/>
+      <path class="line" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0 M-21 -19L-31 -5 M-5 -43L-1 -20L-8 -14L-3 -8 M14 -20L22 -10"/>
+    </g>
+    <text x="581" y="702" class="name">铁围山</text>
+    <path class="accent" d="M581 719V815 M574 807L581 815L588 807"/>
+    <text x="581" y="845" class="name red">十八层地狱</text>
+    <text x="581" y="876" class="minor">深处为阿鼻地狱</text>
+  </g>
+  <g id="river-and-rebirth">
+    <path class="branch" d="M283 436V507L228 541V557"/>
+    <text x="228" y="582" class="name blue">奈 河</text>
+    <rect x="27" y="600" width="402" height="46" rx="0" class="sea"/>
+    <path class="wave" d="M27 600H429 M27 646H429"/>
+    <rect x="90" y="590" width="16" height="65" rx="0" class="paper"/>
+    <path class="line" d="M90 590v65M106 590v65"/>
+    <text x="98" y="680">金桥</text>
+    <rect x="220" y="590" width="16" height="65" rx="0" class="paper"/>
+    <path class="line" d="M220 590v65M236 590v65"/>
+    <text x="228" y="680">奈何桥</text>
+    <rect x="350" y="590" width="16" height="65" rx="0" class="paper"/>
+    <path class="line" d="M350 590v65M366 590v65"/>
+    <text x="358" y="680">银桥</text>
+    <path transform="translate(160 621) scale(0.7)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(294 621) scale(0.7)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path class="line" d="M98 691V705H358V691 M228 691V720 M228 755V776 M146 776H310 M146 776V793 M310 776V793 M146 828V843H310V828 M228 843V859"/>
+    <text x="228" y="746" class="name">转轮殿</text>
+    <text x="146" y="818">转劫所</text>
+    <text x="310" y="818">醧忘台</text>
+    <text x="228" y="888" class="name red">六道轮回</text>
+  </g>
+</svg>

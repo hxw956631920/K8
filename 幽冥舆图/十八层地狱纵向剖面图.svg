@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="912" viewBox="0 0 720 912" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">十八层地狱纵向剖面图</title>
+  <desc id="desc">铁围山内的地狱口向下延伸十八层，分上中下三段。第十八层为阿鼻地狱。</desc>
+  <style>
+    text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
+    .heading { text-anchor:start; font-size:25px; font-weight:bold }
+    .legend { text-anchor:end; font-size:16px; fill:#516b6a }
+    .name { font-size:21px; font-weight:bold }
+    .minor { font-size:16px; fill:#476260 }
+    .blue { fill:#196178 }
+    .red { fill:#984637 }
+    .white { fill:#fffdf2 }
+    .stamp { font-size:18px; fill:#fffdf2; font-family:"SimSun",serif; font-weight:bold }
+    .paper { fill:#faf9f4 }
+    .earth { fill:#e7ede5 }
+    .rock { fill:#c4d2c8 }
+    .shade { fill:#9badab }
+    .deep { fill:#344e51 }
+    .seal { fill:#9b483b }
+    .sea { fill:#e0eff0 }
+    .water { fill:#b9dbe0 }
+    .tide { fill:#87bdc8 }
+    .line,.thin,.wave,.branch,.accent { fill:none; stroke-linejoin:round; stroke-linecap:round }
+    .line { stroke:#547371; stroke-width:1.8 }
+    .thin { stroke:#829995; stroke-width:1.1 }
+    .wave { stroke:#34778a; stroke-width:1.7 }
+    .branch { stroke:#547371; stroke-width:1.7; stroke-dasharray:5 6 }
+    .accent { stroke:#9b483b; stroke-width:2 }
+    @media (prefers-color-scheme:dark) {
+      text { fill:#e1e9e7 }
+      .paper { fill:#22282b } .earth { fill:#303e3e } .rock { fill:#425654 }
+      .shade { fill:#58706d } .deep { fill:#162125 }
+      .minor,.legend { fill:#bdceca } .blue { fill:#a7dcec } .red { fill:#f8ad96 }
+      .sea { fill:#263d45 } .water { fill:#2c505c } .tide { fill:#356a78 }
+      .line,.branch { stroke:#aac4bf } .thin { stroke:#809a97 } .wave { stroke:#8dc4d1 } .accent { stroke:#f4a18b }
+    }
+  </style>
+  <rect class="paper" width="720" height="912" rx="9"/>
+  <g id="heading">
+    <rect x="26" y="20" width="32" height="32" class="seal" rx="3"/>
+    <text x="42" y="42" class="stamp">肆</text>
+    <text x="72" y="45" class="heading">十八层地狱纵向剖面图</text>
+    <text x="692" y="43" class="legend">上浅下深，不按比例</text>
+    <path class="thin" d="M26 70H694"/>
+  </g>
+  <g id="rim">
+    <rect x="25" y="166" width="670" height="50" rx="0" class="sea"/>
+    <path class="wave" d="M25 166H695"/>
+    <text x="79" y="153" class="minor blue">第三重业海</text>
+    <text x="641" y="153" class="minor blue">第三重业海</text>
+    <path transform="translate(74 188) scale(0.85)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path transform="translate(646 188) scale(0.85)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <path class="rock" d="M114 216L140 164L163 138L179 146L215 92L247 163L278 168L300 216Z M420 216L442 168L473 163L505 92L541 146L557 138L580 164L606 216Z"/>
+    <path class="line" d="M114 216L140 164L163 138L179 146L215 92L247 163L278 168L300 216 M420 216L442 168L473 163L505 92L541 146L557 138L580 164L606 216 M215 92L206 143L190 162 M505 92L514 143L530 162"/>
+    <text x="207" y="194">铁围山</text>
+    <text x="513" y="194">铁围山</text>
+    <rect x="300" y="154" width="120" height="62" rx="0" class="paper"/>
+    <text x="360" y="141" class="name red">地狱口</text>
+    <path class="accent" d="M360 158V201M351 191L360 201L369 191"/>
+    <path class="line" d="M25 216H695"/>
+  </g>
+  <g id="level-1">
+    <rect x="139" y="216" width="442" height="36" rx="0" class="earth"/>
+    <path class="thin" d="M133 216h6v36h442v-36h6"/>
+    <text x="360" y="241">第一层</text>
+  </g>
+  <g id="level-2">
+    <rect x="145" y="252" width="430" height="36" rx="0" class="earth"/>
+    <path class="thin" d="M139 252h6v36h430v-36h6"/>
+    <text x="360" y="277">第二层</text>
+  </g>
+  <g id="level-3">
+    <rect x="151" y="288" width="418" height="36" rx="0" class="earth"/>
+    <path class="thin" d="M145 288h6v36h418v-36h6"/>
+    <text x="360" y="313">第三层</text>
+  </g>
+  <g id="level-4">
+    <rect x="157" y="324" width="406" height="36" rx="0" class="earth"/>
+    <path class="thin" d="M151 324h6v36h406v-36h6"/>
+    <text x="360" y="349">第四层</text>
+  </g>
+  <g id="level-5">
+    <rect x="163" y="360" width="394" height="36" rx="0" class="earth"/>
+    <path class="thin" d="M157 360h6v36h394v-36h6"/>
+    <text x="360" y="385">第五层</text>
+  </g>
+  <g id="level-6">
+    <rect x="169" y="396" width="382" height="36" rx="0" class="earth"/>
+    <path class="thin" d="M163 396h6v36h382v-36h6"/>
+    <text x="360" y="421">第六层</text>
+  </g>
+  <g id="level-7">
+    <rect x="175" y="432" width="370" height="36" rx="0" class="rock"/>
+    <path class="thin" d="M169 432h6v36h370v-36h6"/>
+    <text x="360" y="457">第七层</text>
+  </g>
+  <g id="level-8">
+    <rect x="181" y="468" width="358" height="36" rx="0" class="rock"/>
+    <path class="thin" d="M175 468h6v36h358v-36h6"/>
+    <text x="360" y="493">第八层</text>
+  </g>
+  <g id="level-9">
+    <rect x="187" y="504" width="346" height="36" rx="0" class="rock"/>
+    <path class="thin" d="M181 504h6v36h346v-36h6"/>
+    <text x="360" y="529">第九层</text>
+  </g>
+  <g id="level-10">
+    <rect x="193" y="540" width="334" height="36" rx="0" class="rock"/>
+    <path class="thin" d="M187 540h6v36h334v-36h6"/>
+    <text x="360" y="565">第十层</text>
+  </g>
+  <g id="level-11">
+    <rect x="199" y="576" width="322" height="36" rx="0" class="rock"/>
+    <path class="thin" d="M193 576h6v36h322v-36h6"/>
+    <text x="360" y="601">第十一层</text>
+  </g>
+  <g id="level-12">
+    <rect x="205" y="612" width="310" height="36" rx="0" class="rock"/>
+    <path class="thin" d="M199 612h6v36h310v-36h6"/>
+    <text x="360" y="637">第十二层</text>
+  </g>
+  <g id="level-13">
+    <rect x="211" y="648" width="298" height="36" rx="0" class="deep"/>
+    <path class="thin" d="M205 648h6v36h298v-36h6"/>
+    <text x="360" y="673" class="white">第十三层</text>
+  </g>
+  <g id="level-14">
+    <rect x="217" y="684" width="286" height="36" rx="0" class="deep"/>
+    <path class="thin" d="M211 684h6v36h286v-36h6"/>
+    <text x="360" y="709" class="white">第十四层</text>
+  </g>
+  <g id="level-15">
+    <rect x="223" y="720" width="274" height="36" rx="0" class="deep"/>
+    <path class="thin" d="M217 720h6v36h274v-36h6"/>
+    <text x="360" y="745" class="white">第十五层</text>
+  </g>
+  <g id="level-16">
+    <rect x="229" y="756" width="262" height="36" rx="0" class="deep"/>
+    <path class="thin" d="M223 756h6v36h262v-36h6"/>
+    <text x="360" y="781" class="white">第十六层</text>
+  </g>
+  <g id="level-17">
+    <rect x="235" y="792" width="250" height="36" rx="0" class="deep"/>
+    <path class="thin" d="M229 792h6v36h250v-36h6"/>
+    <text x="360" y="817" class="white">第十七层</text>
+  </g>
+  <g id="level-18">
+    <rect x="241" y="828" width="238" height="36" rx="0" class="seal"/>
+    <path class="accent" d="M235 828h6v36h238v-36h6"/>
+    <text x="360" y="853" class="white">第十八层 · 阿鼻地狱</text>
+  </g>
+  <g id="depths">
+    <path class="thin" d="M105 224h-10v200h10M615 224h10v200h-10"/>
+    <text x="60" y="330" class="minor">上部</text>
+    <text x="661" y="330" class="minor">1—6</text>
+    <path class="thin" d="M105 440h-10v200h10M615 440h10v200h-10"/>
+    <text x="60" y="546" class="minor">中部</text>
+    <text x="661" y="546" class="minor">7—12</text>
+    <path class="thin" d="M105 656h-10v200h10M615 656h10v200h-10"/>
+    <text x="60" y="762" class="minor">深处</text>
+    <text x="661" y="762" class="minor">13—18</text>
+    <text x="360" y="895" class="minor">两侧标示层次，台阶宽度不代表各层疆域大小</text>
+  </g>
+</svg>

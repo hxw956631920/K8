@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="682" viewBox="0 0 720 682" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">罗酆山剖面图</title>
+  <desc id="desc">罗酆山山上有外六宫，山下洞天中设同名内六宫，两组六宫从西往东一一相对。</desc>
+  <style>
+    text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
+    .heading { text-anchor:start; font-size:25px; font-weight:bold }
+    .legend { text-anchor:end; font-size:16px; fill:#516b6a }
+    .name { font-size:21px; font-weight:bold }
+    .minor { font-size:16px; fill:#476260 }
+    .blue { fill:#196178 }
+    .red { fill:#984637 }
+    .white { fill:#fffdf2 }
+    .stamp { font-size:18px; fill:#fffdf2; font-family:"SimSun",serif; font-weight:bold }
+    .paper { fill:#faf9f4 }
+    .earth { fill:#e7ede5 }
+    .rock { fill:#c4d2c8 }
+    .shade { fill:#9badab }
+    .deep { fill:#344e51 }
+    .seal { fill:#9b483b }
+    .sea { fill:#e0eff0 }
+    .water { fill:#b9dbe0 }
+    .tide { fill:#87bdc8 }
+    .line,.thin,.wave,.branch,.accent { fill:none; stroke-linejoin:round; stroke-linecap:round }
+    .line { stroke:#547371; stroke-width:1.8 }
+    .thin { stroke:#829995; stroke-width:1.1 }
+    .wave { stroke:#34778a; stroke-width:1.7 }
+    .branch { stroke:#547371; stroke-width:1.7; stroke-dasharray:5 6 }
+    .accent { stroke:#9b483b; stroke-width:2 }
+    @media (prefers-color-scheme:dark) {
+      text { fill:#e1e9e7 }
+      path.deep { fill:#aac4bf }
+      .paper { fill:#22282b } .earth { fill:#303e3e } .rock { fill:#425654 }
+      .shade { fill:#58706d } .deep { fill:#162125 }
+      .minor,.legend { fill:#bdceca } .blue { fill:#a7dcec } .red { fill:#f8ad96 }
+      .sea { fill:#263d45 } .water { fill:#2c505c } .tide { fill:#356a78 }
+      .line,.branch { stroke:#aac4bf } .thin { stroke:#809a97 } .wave { stroke:#8dc4d1 } .accent { stroke:#f4a18b }
+    }
+  </style>
+  <rect class="paper" width="720" height="682" rx="9"/>
+  <g id="heading">
+    <rect x="26" y="20" width="32" height="32" class="seal" rx="3"/>
+    <text x="42" y="42" class="stamp">贰</text>
+    <text x="72" y="45" class="heading">罗酆山剖面图</text>
+    <text x="692" y="43" class="legend">西侧在左，东侧在右</text>
+    <path class="thin" d="M26 70H694"/>
+  </g>
+  <g id="peaks">
+    <path class="earth" d="M27 323L68 228L100 199L143 135L169 156L211 94L253 152L284 141L298 166H421L459 119L500 149L541 102L595 171L622 166L666 259L693 323Z"/>
+    <path class="thin" d="M27 323L68 228L100 199L143 135L169 156L211 94L253 152L284 141L298 166 M421 166L459 119L500 149L541 102L595 171L622 166L666 259L693 323"/>
+    <path class="thin" d="M143 135L131 177L118 195 M169 156L158 180 M211 94L203 145L220 160L208 199 M253 152L264 173 M541 102L532 154L514 170L508 198 M459 119L470 170 M595 171L604 202"/>
+    <text x="360" y="119" class="name">罗酆山</text>
+    <text x="360" y="147" class="minor">山高二千六百里</text>
+    <text x="360" y="192" class="name">山上六宫 · 外宫</text>
+    <g transform="translate(123 246) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="123" y="270" class="minor">一</text>
+    <g transform="translate(218 246) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="218" y="270" class="minor">二</text>
+    <g transform="translate(313 246) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="313" y="270" class="minor">三</text>
+    <g transform="translate(408 246) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="408" y="270" class="minor">四</text>
+    <g transform="translate(503 246) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="503" y="270" class="minor">五</text>
+    <g transform="translate(598 246) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="598" y="270" class="minor">六</text>
+  </g>
+  <g id="cavern">
+    <path class="rock" d="M26 325L60 277H660L694 325V478H26Z"/>
+    <path class="line" d="M26 325L60 277H660L694 325"/>
+    <path class="paper" d="M64 461V370Q73 326 117 322L199 315L257 325Q360 279 463 325L528 310L603 322Q651 331 656 370V461Z"/>
+    <path class="line" d="M64 461V370Q73 326 117 322L199 315L257 325Q360 279 463 325L528 310L603 322Q651 331 656 370V461Z"/>
+    <text x="360" y="345" class="name">山下洞天</text>
+    <text x="360" y="371" class="minor">周回一万五千里</text>
+    <g transform="translate(123 418) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="123" y="442" class="minor">一</text>
+    <g transform="translate(218 418) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="218" y="442" class="minor">二</text>
+    <g transform="translate(313 418) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="313" y="442" class="minor">三</text>
+    <g transform="translate(408 418) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="408" y="442" class="minor">四</text>
+    <g transform="translate(503 418) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="503" y="442" class="minor">五</text>
+    <g transform="translate(598 418) scale(1)">
+      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
+      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
+    </g>
+    <text x="598" y="442" class="minor">六</text>
+    <text x="360" y="509" class="name">洞中六宫 · 内宫</text>
+  </g>
+  <g id="six-palaces">
+    <path class="thin" d="M27 531H693 M360 546V656"/>
+    <text x="62" y="566" class="red">一</text>
+    <text x="195" y="566">纣绝阴天宫</text>
+    <text x="62" y="606" class="red">二</text>
+    <text x="195" y="606">泰煞谅事宗天宫</text>
+    <text x="62" y="646" class="red">三</text>
+    <text x="195" y="646">明晨耐犯武城天宫</text>
+    <text x="397" y="566" class="red">四</text>
+    <text x="530" y="566">恬昭罪气天宫</text>
+    <text x="397" y="606" class="red">五</text>
+    <text x="530" y="606">宗灵七非天宫</text>
+    <text x="397" y="646" class="red">六</text>
+    <text x="530" y="646">敢司连宛屡天宫</text>
+  </g>
+</svg>
