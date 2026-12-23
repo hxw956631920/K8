@@ -1,91 +1,253 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="826" viewBox="0 -70 560 826" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="1640" viewBox="0 0 720 1640" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">洪荒大地地理简图</title>
-  <desc id="desc">北海极北的北冥终年不冻，终北国在其南缘。北海西北外，章尾山在赤水以北。自北向南依次为北荒、中土神州、南荒与南海。中土西北的不周山附近有酆都城，城中鬼门关通往幽冥。昆仑山脉以西为西方天地，黄河与长江向东入海，东南为海外群岛。赤水出昆仑东南隅，西南流入南海。两处赤水尚未确定是否相通。</desc>
+  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。玄洲在西北，沧海岛在东，元洲偏南。章尾山在赤水之北。终北国北面为北冥，海底有岱舆、员峤遗迹。北荒草原以南为中土神州，昆仑以西是西方天地。黄河、长江东入东海，昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
   <style>
-    text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
-           font-size: 17px; text-anchor: middle; fill: #293f42; }
-    .region { font-size: 20px; font-weight: bold; }
-    .paper { fill: #faf9f4; }
-    .sea { fill: #e6f1f2; }
-    .frame { fill: none; stroke: #647d7c; stroke-width: 1.5; }
-    .water { fill: #196178; }
-    .river { fill: none; stroke: #337d94; stroke-width: 2; }
-    .gate { fill: #984637; font-size: 15px; }
-    @media (prefers-color-scheme: dark) {
-      text { fill: #e1e9e7; }
-      .paper { fill: #22282b; }
-      .sea { fill: #25383e; }
-      .frame { stroke: #99aeac; }
-      .water { fill: #a7dcec; }
-      .river { stroke: #82bdcf; }
-      .gate { fill: #f8ad96; }
+    text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
+    .heading { text-anchor:start; font-size:25px; font-weight:bold }
+    .legend { text-anchor:end; font-size:16px; fill:#516b6a }
+    .name { font-size:21px; font-weight:bold }
+    .minor { font-size:16px; fill:#476260 }
+    .blue { fill:#196178 }
+    .red { fill:#984637 }
+    .white { fill:#fffdf2 }
+    .stamp { font-size:18px; fill:#fffdf2; font-family:"SimSun",serif; font-weight:bold }
+    .paper { fill:#faf9f4 }
+    .earth { fill:#e7ede5 }
+    .rock { fill:#c4d2c8 }
+    .shade { fill:#9badab }
+    .deep { fill:#344e51 }
+    .seal { fill:#9b483b }
+    .sea { fill:#e0eff0 }
+    .water { fill:#b9dbe0 }
+    .tide { fill:#87bdc8 }
+    .line,.thin,.wave,.branch,.accent { fill:none; stroke-linejoin:round; stroke-linecap:round }
+    .line { stroke:#547371; stroke-width:1.8 }
+    .thin { stroke:#829995; stroke-width:1.1 }
+    .wave { stroke:#34778a; stroke-width:1.7 }
+    .branch { stroke:#547371; stroke-width:1.7; stroke-dasharray:5 6 }
+    .accent { stroke:#9b483b; stroke-width:2 }
+    .abyss { fill:#284955 }
+    .foam { fill:none; stroke:#a5cbd0; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round }
+    .coast { stroke:#547371; stroke-width:1.6; stroke-linejoin:round }
+    .ice { fill:#f9fcfa; stroke:#6996a0; stroke-width:1.25; stroke-linejoin:round }
+    .subtitle { font-size:16px }
+    .major { font-size:25px; font-weight:bold; letter-spacing:5px }
+    @media (prefers-color-scheme:dark) {
+      text { fill:#e1e9e7 }
+      .abyss { fill:#14292f } .ice { fill:#61878f; stroke:#a7dcec }
+      .coast { stroke:#aac4bf }
+      path.deep { fill:#aac4bf }
+      .paper { fill:#22282b } .earth { fill:#303e3e } .rock { fill:#425654 }
+      .shade { fill:#58706d } .deep { fill:#162125 }
+      .minor,.legend { fill:#bdceca } .blue { fill:#a7dcec } .red { fill:#f8ad96 }
+      .sea { fill:#263d45 } .water { fill:#2c505c } .tide { fill:#356a78 }
+      .line,.branch { stroke:#aac4bf } .thin { stroke:#809a97 } .wave { stroke:#8dc4d1 } .accent { stroke:#f4a18b }
     }
   </style>
-  <rect class="paper" y="-70" width="560" height="826" rx="8"/>
-  <rect class="sea" x="106" y="-52" width="336" height="216"/>
-  <g class="frame">
-    <rect x="106" y="-52" width="336" height="758"/>
-    <path d="M106 164H442 M106 306H442 M106 558H442"/>
-  </g>
-  <g id="north-sea">
-    <text class="region water" x="274" y="-21">北 冥</text>
-    <text x="274" y="5">终年不冻</text>
-    <rect class="paper" x="223" y="22" width="102" height="38" rx="9"/>
-    <rect class="frame" x="223" y="22" width="102" height="38" rx="9"/>
-    <text x="274" y="47">终北国</text>
-    <text class="region water" x="274" y="105">北 海</text>
-    <text x="274" y="149">海冰、浮冰、冰山</text>
-  </g>
-  <g id="zhangwei">
-    <text x="53" y="16">章尾山</text>
-    <text class="water" x="53" y="54">赤水</text>
-    <path class="river" d="M15 67Q34 60 53 67T91 67"/>
-  </g>
-  <g id="north">
-    <text x="274" y="192">冰川、极北雪原</text>
-    <text x="274" y="224">寒带原始森林</text>
-    <text class="region" x="274" y="257">北 荒</text>
-    <text x="274" y="288">游牧草原</text>
-  </g>
-  <g id="central">
-    <text x="155" y="335">不周山</text>
-    <g id="fengdu">
-      <path class="frame" d="M187 329H210"/>
-      <text x="242" y="335">酆都城</text>
-      <text class="gate" x="332" y="334">（鬼门关通幽冥）</text>
+  <defs>
+    <clipPath id="bounds"><rect x="26" y="86" width="668" height="1530" rx="6"/></clipPath>
+    <g id="peak">
+      <path class="rock" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0Z"/>
+      <path class="line" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0 M-21 -19L-31 -5 M-5 -43L-1 -20L-8 -14L-3 -8 M14 -20L22 -10"/>
     </g>
-    <text x="185" y="368">大漠</text>
-    <text x="377" y="368">东北山林</text>
-    <text x="51" y="447">西方</text>
-    <text x="51" y="472">天地</text>
-    <path class="frame" d="M78 453H106"/>
-    <text x="132" y="405">昆<tspan x="132" dy="33">仑</tspan><tspan x="132" dy="33">山</tspan><tspan x="132" dy="33">脉</tspan></text>
-    <g id="chishui-kunlun">
-      <path class="river" d="M148 470Q166 449 162 479C150 508 154 519 141 548S147 608 136 638S134 691 125 721"/>
-      <path class="river" d="M122 711L125 721L133 714"/>
-      <text class="water" x="167" y="605">赤<tspan x="167" dy="25">水</tspan></text>
+    <path id="waves" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <g id="ruin" class="foam">
+      <path stroke-dasharray="4 4" d="M-44 -1Q-49 -12 -21 -16L-7 -34L4 -24L12 -29L25 -15Q47 -12 43 -2"/>
+      <path d="M-48 0q8 -6 16 0t16 0t16 0t16 0t16 0t16 0M-30 8h15m10 0h22m7 0h5"/>
     </g>
-    <text class="region" x="286" y="440">中土神州</text>
-    <text x="265" y="470">秦岭</text>
-    <path class="frame" d="M209 464H239 M291 464H321"/>
-    <text x="194" y="493">巴蜀</text>
-    <text x="352" y="543">江南</text>
-    <text class="water" x="212" y="403">黄河</text>
-    <text class="water" x="212" y="519">长江</text>
-    <path class="river" d="M237 397H364V417H473V513H237"/>
-    <text class="region water" x="507" y="451">东<tspan x="507" dy="40">海</tspan></text>
-  </g>
-  <g id="south">
-    <text x="274" y="589">十万大山</text>
-    <text class="region" x="274" y="632">南 荒</text>
-    <text x="274" y="676">原始雨林、大泽</text>
-    <g class="frame">
-      <circle cx="466" cy="560" r="4"/><circle cx="484" cy="582" r="4"/>
-      <circle cx="466" cy="604" r="4"/><circle cx="507" cy="604" r="4"/>
-      <circle cx="484" cy="626" r="4"/><circle cx="466" cy="648" r="4"/>
-      <circle cx="484" cy="670" r="4"/>
+    <g id="floes" class="ice">
+      <path d="M-54 0L-40 -8L-21 -7L-15 1L-29 7L-48 5Z M-6 -8L3 -20L18 -16L27 -6L11 -1Z M19 8L37 0L54 4L44 12L25 13Z"/>
     </g>
-    <text x="520" y="631">海外<tspan x="520" dy="25">群岛</tspan></text>
-    <text class="region water" x="274" y="738">南 海</text>
+    <g id="fir"><path class="rock coast" d="M0 -35L-8 -20H-4L-13 -5H13L4 -20H8Z"/><path class="line" d="M0 -13V0"/></g>
+    <g id="grove">
+      <use xlink:href="#fir" transform="translate(-33 -3) scale(.82)"/><use xlink:href="#fir" transform="translate(-11 -8) scale(1.15)"/>
+      <use xlink:href="#fir" transform="translate(16)"/><use xlink:href="#fir" transform="translate(36 -5) scale(.7)"/>
+    </g>
+    <g id="canopy">
+      <path class="rock coast" d="M-13 -5C-27 -7 -23 -23 -14 -24Q-13 -37 -2 -34C10 -45 20 -33 18 -24C33 -15 20 -2 11 -5Z"/>
+      <path class="line" d="M0 2V-19M0 -8L10 -17M0 -12L-8 -19"/>
+    </g>
+    <g id="jungle">
+      <use xlink:href="#canopy" transform="translate(-27 0) scale(.78)"/>
+      <use xlink:href="#canopy" transform="translate(7 -6) scale(1.16)"/>
+      <use xlink:href="#canopy" transform="translate(38 0) scale(.63)"/>
+    </g>
+    <g id="isle">
+      <path class="earth coast" d="M-18 4L-6 -7L10 -6L17 -10L14 3L-7 11L-19 11Z"/>
+    </g>
+    <path id="grass" class="line" d="M-7 -6L0 0Q0 -8 -3 -11M0 0L8 -9"/>
+  </defs>
+  <rect class="paper" width="720" height="1640" rx="9"/>
+  <rect x="26" y="20" width="32" height="32" rx="3" class="seal"/>
+  <text x="42" y="42" class="stamp">舆</text>
+  <text x="72" y="45" class="heading">洪荒大地地理简图</text>
+  <text x="692" y="43" class="legend">上北下南 · 相对方位</text>
+  <path d="M26 70H694" class="thin"/>
+  <g clip-path="url(#bounds)">
+    <rect x="26" y="86" width="668" height="1530" class="sea"/>
+    <g id="beiming">
+      <title>《庄子·逍遥游》记鲲鹏。《列子·汤问》记岱舆、员峤漂至北极而沉，图中暂置于北冥。</title>
+      <path class="water" d="M26 90H694V300Q580 320 470 290T242 309T26 274Z"/>
+      <path class="abyss" d="M26 86H694V277C578 316 492 250 354 270S158 312 26 246Z"/>
+      <text x="360" y="116" class="white subtitle">天地极北</text>
+      <text x="362" y="161" class="major white">北冥</text>
+      <text x="360" y="191" class="white">鲲鹏栖息之地</text>
+      <text x="360" y="220" class="white subtitle">极寒 · 终年不冻</text>
+      <use xlink:href="#ruin" transform="translate(208 207)"/>
+      <use xlink:href="#ruin" transform="translate(512 207)"/>
+      <text x="208" y="242" class="white">岱舆遗迹</text>
+      <text x="512" y="242" class="white">员峤遗迹</text>
+      <use xlink:href="#waves" x="99" y="149" class="foam"/>
+      <use xlink:href="#waves" x="620" y="149" class="foam"/>
+    </g>
+    <g id="zhangwei">
+      <title>《山海经·大荒北经》记章尾山在西北海外、赤水之北。赤水河道与昆仑赤水是否相接未定。</title>
+      <path class="earth coast" d="M12 203L50 222L74 245L109 241L148 269L154 301L176 328L162 349L173 373L135 392L98 395L61 400L12 393Z"/>
+      <use xlink:href="#peak" transform="translate(97 289) scale(.83)"/>
+      <text x="97" y="316" class="name">章尾山</text>
+      <text x="97" y="339" class="red">烛龙</text>
+      <path class="accent" d="M27 360C46 350 55 372 80 358S119 364 147 353"/>
+      <text x="85" y="381" class="red subtitle">赤水</text>
+    </g>
+    <g id="zhongbei">
+      <title>《列子·汤问》记终北国四周高山，壶领山顶滋穴涌出神瀵，分四道流遍全境。</title>
+      <path class="earth coast" d="M237 313L257 284L289 280L321 261L360 266L405 256L445 275L468 279L486 308L476 342L479 365L445 381L405 379L365 395L333 384L286 389L253 365L258 343Z"/>
+      <use xlink:href="#peak" transform="translate(279 323) scale(.47)"/>
+      <use xlink:href="#peak" transform="translate(441 323) scale(.47)"/>
+      <text x="360" y="299" class="name">终北国</text>
+      <text x="360" y="329">壶领山</text>
+      <text x="360" y="359" class="blue">神瀵</text>
+      <path class="wave" d="M329 348Q307 351 298 337T273 337 M329 355Q318 350 309 365T280 364 M391 348Q413 351 422 337T447 337 M391 355Q402 350 411 365T440 364"/>
+    </g>
+    <g id="north-sea">
+      <title>《海内十洲记》记玄洲在西北，距南岸三十六万里。元洲距南岸十万里。沧海岛距岸二十一万里，未明哪一岸，暂居东侧。</title>
+      <text x="362" y="456" class="major blue">北海</text>
+      <use xlink:href="#waves" class="wave" x="360" y="478"/>
+      <path class="earth coast" d="M76 453L103 441L119 408L151 426L180 412L210 432L232 472L208 497L171 499L148 516L101 505L84 484Z"/>
+      <text x="155" y="460" class="name">玄洲</text>
+      <text x="155" y="485" class="minor">太玄都</text>
+      <path class="water" d="M479 448Q507 391 574 406T670 475Q687 546 614 561T492 540Q455 503 479 448Z"/>
+      <path class="earth coast" d="M494 462L517 443L548 446L579 425L598 440L627 446L641 472L627 509L598 513L583 540L550 525L518 528L496 508Z"/>
+      <text x="566" y="477" class="name">沧海岛</text>
+      <text x="566" y="504" class="minor">九老仙都</text>
+      <path class="earth coast" d="M271 557L298 523L340 530L366 512L403 530L432 534L449 574L429 603L393 597L354 612L310 600L282 586Z"/>
+      <text x="360" y="558" class="name">元洲</text>
+      <text x="360" y="585" class="minor blue">五芝玄涧</text>
+      <use xlink:href="#waves" x="591" y="346" class="wave"/>
+      <use xlink:href="#waves" x="199" y="573" class="wave"/>
+      <use xlink:href="#waves" x="524" y="601" class="wave"/>
+      <path class="water" d="M26 592L76 614L146 607L194 629L296 637L349 629L414 638L521 620L630 628L694 602V733H26Z"/>
+      <use xlink:href="#floes" transform="translate(90 638) scale(.83)"/>
+      <use xlink:href="#floes" transform="translate(623 663) scale(-.9 .9)"/>
+      <path class="ice" d="M145 675L162 657L173 659L189 638L207 660L219 674L183 682Z M478 675L504 640L522 655L535 652L547 674L512 680Z"/>
+      <path class="thin" d="M189 638L187 660L178 671M504 640L505 662L512 669"/>
+      <text x="360" y="669" class="blue">浮冰、冰山、群岛</text>
+    </g>
+    <g id="ice-field">
+      <title>《淮南子·时则训》记北方之极北至令正之谷，颛顼、玄冥所司。治所位置为本图暂定。《神异经·北荒经》记层冰与石湖，石湖夏至前后解冻五六十日。</title>
+      <path class="paper coast" d="M16 692L74 706L123 693L175 705L247 687L290 702L352 695L392 701L460 689L503 702L531 692L597 710L653 685L701 703V1040H16Z"/>
+      <text x="102" y="733" class="minor blue">北海南岸</text>
+      <g>
+        <use xlink:href="#peak" transform="translate(68 777) scale(.76)"/>
+        <use xlink:href="#peak" transform="translate(155 775) scale(.97)"/>
+        <use xlink:href="#peak" transform="translate(238 764) scale(.81)"/>
+        <use xlink:href="#peak" transform="translate(482 764) scale(.81)"/>
+        <use xlink:href="#peak" transform="translate(574 775) scale(1.1)"/>
+        <use xlink:href="#peak" transform="translate(637 777) scale(.49)"/>
+      </g>
+      <text x="360" y="736" class="name">令正之谷</text>
+      <text x="360" y="761" class="red subtitle">颛顼、玄冥</text>
+      <text x="360" y="804">极北冰原、万里层冰</text>
+      <text x="132" y="820" class="minor">冰川、雪原</text>
+      <path class="water coast" d="M287 838Q304 815 341 823L383 818L427 832L421 848Q388 862 343 854L300 859Z"/>
+      <text x="360" y="845" class="blue">石湖</text>
+    </g>
+    <g id="north">
+      <path class="earth" d="M26 846Q93 868 159 847T305 877Q404 880 496 864T694 840V1026H26Z"/>
+      <use xlink:href="#grove" x="81" y="886"/><use xlink:href="#grove" x="171" y="883"/>
+      <use xlink:href="#grove" x="535" y="893"/><use xlink:href="#grove" x="620" y="884"/>
+      <text x="360" y="904">寒带原始森林</text>
+      <text x="360" y="942" class="name">北荒</text>
+      <text x="360" y="969" class="minor">游牧草原</text>
+      <path class="thin" d="M26 952Q107 918 166 944T281 947M26 924Q108 901 182 932M439 947Q529 909 604 937T694 928M516 961Q584 937 694 960"/>
+      <use xlink:href="#grass" x="85" y="964"/><use xlink:href="#grass" x="218" y="930"/>
+      <use xlink:href="#grass" x="484" y="922"/><use xlink:href="#grass" x="623" y="926"/>
+    </g>
+    <g id="mainland">
+      <path class="paper" d="M26 1000Q81 971 161 990T308 1003Q413 970 495 988T696 967V1550H26Z"/>
+      <path class="earth" d="M26 1330Q143 1352 227 1334T403 1342Q485 1351 532 1316L580 1547H26Z"/>
+      <path class="water" d="M653 685L697 685V809H646L667 759L642 734Z"/>
+      <path class="sea" d="M646 809H697V1622H23V1536L90 1513L137 1530L172 1509L205 1523L230 1515L274 1537L309 1512L352 1503L371 1461L421 1464L439 1420L478 1405L488 1362L509 1347L518 1312L552 1297L538 1267L564 1231L537 1202L551 1166L593 1143L570 1138L526 1147L505 1125L546 1108L576 1077L605 1083L632 1065L601 1036L618 995L665 947L654 923L673 889L653 853L662 830Z"/>
+      <path class="line" d="M653 685L642 734L667 759L646 809L662 830L653 853L673 889L654 923L665 947L618 995L601 1036L632 1065L605 1083L576 1077L546 1108L505 1125L526 1147L570 1138L593 1143L551 1166L537 1202L564 1231L538 1267L552 1297L518 1312L509 1347L488 1362L478 1405L439 1420L421 1464L371 1461L352 1503L309 1512L274 1537L230 1515L205 1523L172 1509L137 1530L90 1513L23 1536"/>
+    </g>
+    <g id="central">
+      <g id="fengdu">
+        <use xlink:href="#peak" transform="translate(104 1038) scale(.84)"/>
+        <text x="104" y="1065">不周山</text>
+        <path class="line" d="M156 1032H196"/>
+        <path class="rock coast" d="M210 1027H260L254 1019L235 1011L216 1019Z"/>
+        <path class="line" d="M217 1027V1040H253V1027M230 1040V1031H240V1040M210 1041H260"/>
+        <text x="235" y="1065" class="name">酆都城</text>
+        <path class="branch" d="M271 1032H305"/>
+        <text x="377" y="1038" class="red subtitle">鬼门关通幽冥</text>
+      </g>
+      <use xlink:href="#grove" x="538" y="1033"/>
+      <text x="538" y="1061">东北山林</text>
+      <text x="196" y="1104">大漠</text>
+      <path class="thin" d="M55 1110Q86 1081 114 1099T157 1110M69 1118Q93 1104 115 1116M221 1117Q242 1108 265 1115M238 1104Q267 1081 297 1100"/>
+      <g id="kunlun">
+        <use xlink:href="#peak" transform="translate(147 1173) scale(.72 1)"/>
+        <use xlink:href="#peak" transform="translate(146 1214) scale(.66 1.18)"/>
+        <use xlink:href="#peak" transform="translate(150 1253) scale(.75 1.09)"/>
+        <use xlink:href="#peak" transform="translate(143 1293) scale(.66 1.15)"/>
+        <text x="202" y="1177" class="name">昆<tspan x="202" dy="28">仑</tspan><tspan x="202" dy="28">山</tspan><tspan x="202" dy="28">脉</tspan></text>
+        <text x="66" y="1196">西方<tspan x="66" dy="26">天地</tspan></text>
+        <path class="line" d="M61 1244H96M69 1238L61 1244L69 1250"/>
+      </g>
+      <text x="377" y="1187" class="major">中土神州</text>
+      <path class="wave" style="stroke-width:3" d="M175 1142C212 1119 254 1162 302 1131S323 1085 382 1084S424 1094 437 1120S479 1121 505 1125"/>
+      <text x="383" y="1121" class="blue">黄河</text>
+      <text x="377" y="1230">秦岭</text>
+      <use xlink:href="#peak" transform="translate(298 1233) scale(.76 .5)"/>
+      <use xlink:href="#peak" transform="translate(454 1233) scale(.76 .5)"/>
+      <path class="wave" style="stroke-width:3" d="M170 1277C213 1267 222 1329 284 1302S330 1262 372 1280S419 1302 463 1277Q502 1257 538 1267"/>
+      <text x="271" y="1278">巴蜀</text>
+      <text x="365" y="1313" class="blue">长江</text>
+      <text x="465" y="1311">江南</text>
+      <text x="621" y="1203" class="major blue">东海</text>
+      <use xlink:href="#waves" x="618" y="1227" class="wave"/>
+      <use xlink:href="#waves" x="649" y="1103" class="wave"/>
+    </g>
+    <g id="south">
+      <use xlink:href="#peak" transform="translate(208 1375) scale(.73 .72)"/>
+      <use xlink:href="#peak" transform="translate(422 1375) scale(.78 .78)"/>
+      <text x="315" y="1369" class="name">十万大山</text>
+      <use xlink:href="#jungle" x="206" y="1437"/>
+      <use xlink:href="#jungle" transform="translate(393 1430) scale(.74)"/>
+      <use xlink:href="#jungle" transform="translate(61 1400) scale(.72)"/>
+      <text x="311" y="1425" class="major">南荒</text>
+      <text x="290" y="1466">原始雨林、大泽</text>
+      <path class="water coast" d="M162 1482Q186 1470 196 1481T227 1481Q218 1497 200 1494T162 1482Z"/>
+      <g id="chishui-kunlun">
+        <title>昆仑东南的赤水向西南流入南海，与章尾山以南的赤水是否相通未定。</title>
+        <path class="accent" style="stroke-width:2.7" d="M152 1295Q191 1276 171 1307C131 1333 157 1356 123 1383S164 1433 123 1460Q92 1485 90 1513"/>
+        <text class="red" x="91" y="1425">赤水</text>
+      </g>
+      <g id="archipelago">
+        <use xlink:href="#isle" transform="translate(591 1311) rotate(-16) scale(.64)"/>
+        <use xlink:href="#isle" transform="translate(568 1343) rotate(-18)"/>
+        <use xlink:href="#isle" transform="translate(543 1379) rotate(-49) scale(.7)"/>
+        <use xlink:href="#isle" transform="translate(537 1416) rotate(-24) scale(.9)"/>
+        <use xlink:href="#isle" transform="translate(493 1450) scale(.76)"/>
+        <use xlink:href="#isle" transform="translate(558 1459) rotate(-34) scale(.7)"/>
+        <use xlink:href="#isle" transform="translate(527 1490) rotate(-15) scale(1.08)"/>
+        <use xlink:href="#isle" transform="translate(466 1513) scale(.57)"/>
+        <text x="616" y="1401" class="blue">海外群岛</text>
+      </g>
+      <text x="361" y="1583" class="major blue">南海</text>
+      <use xlink:href="#waves" x="187" y="1573" class="wave"/>
+      <use xlink:href="#waves" x="541" y="1573" class="wave"/>
+    </g>
   </g>
+  <rect x="26" y="86" width="668" height="1530" rx="6" class="thin"/>
 </svg>
