@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1420" height="1640" viewBox="-700 0 1420 1640" role="img" aria-labelledby="title desc" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1420" height="1860" viewBox="-700 -220 1420 1860" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">洪荒大地地理简图</title>
-  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。玄洲在西北，沧海岛在东，元洲偏南。章尾山在赤水之北。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。黄河、长江东入东海，昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
+  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。昆仑山脉北支潜入北海，在赤水以北隆起为章尾山（钟山）与四面群山。天庭坐落在钟山之巅的高盆地内，北为蛟龙山、西为劲草山、南为平邪山、东为束木山。西北天门正对玄洲风山，平邪山东南的入山洞口经山腹通南天门。建木根植于昆仑北支，树冠越过山脊伸入天庭。烛龙居钟山下。北海西北有玄洲，东有沧海岛，南有元洲。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。黄河、长江东入东海，昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -38,7 +38,18 @@
     .field { fill:none; stroke:#c7a764; stroke-width:1.3; stroke-linecap:round }
     .river { stroke:#34778a; stroke-width:1.7; stroke-linejoin:round }
     .crossing { paint-order:stroke; stroke:#e0eff0; stroke-width:5; stroke-linejoin:round }
+    .summit { fill:#faf5df; stroke:#b39b69; stroke-width:1.4; stroke-linejoin:round }
+    .ridge { fill:#d6dfd5; stroke:#8ba39e; stroke-width:1.2; stroke-linejoin:round }
+    .snow { fill:#f9fcfa }
+    .pass { fill:none; stroke:#9b483b; stroke-width:2.1; stroke-dasharray:5 5; stroke-linecap:round }
+    .undersea { fill:none; stroke:#4f8d9a; stroke-width:1.6; stroke-dasharray:6 6; stroke-linecap:round; stroke-linejoin:round }
+    .halo { paint-order:stroke; stroke:#e7ede5; stroke-width:5px; stroke-linejoin:round }
+    .on-sea { paint-order:stroke; stroke:#e0eff0; stroke-width:5px; stroke-linejoin:round }
+    .on-rock { paint-order:stroke; stroke:#d6dfd5; stroke-width:5px; stroke-linejoin:round }
     @media (prefers-color-scheme:dark) {
+      .summit { fill:#443e31; stroke:#c4a568 } .ridge { fill:#394f4e; stroke:#77968e }
+      .snow { fill:#a3bfbe } .pass { stroke:#f4a18b } .undersea { stroke:#8dc4d1 }
+      .halo { stroke:#303e3e } .on-sea { stroke:#263d45 } .on-rock { stroke:#394f4e }
       text { fill:#e1e9e7 }
       .gold { fill:#453d2f } .ochre { fill:#f3d18b }
       .river { stroke:#8dc4d1 } .crossing { stroke:#263d45 }
@@ -54,12 +65,23 @@
     }
   </style>
   <defs>
-    <clipPath id="bounds"><rect x="-674" y="86" width="1368" height="1530" rx="6"/></clipPath>
+    <clipPath id="bounds"><rect x="-674" y="-134" width="1368" height="1750" rx="6"/></clipPath>
     <g id="peak">
       <path class="rock" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0Z"/>
       <path class="line" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0 M-21 -19L-31 -5 M-5 -43L-1 -20L-8 -14L-3 -8 M14 -20L22 -10"/>
     </g>
     <path id="waves" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
+    <g id="crag">
+      <path class="rock" d="M-61 0L-33 -36L-23 -26L-5 -60L13 -30L26 -42L56 0Z"/>
+      <path class="shade" d="M-5 -60L-2 -31L-10 -20L-5 -12L-19 0H-39L-23 -26ZM26 -42L22 -17L13 -30Z"/>
+      <path class="snow" d="M-16 -39L-5 -60L7 -40L1 -42L-3 -36L-7 -43ZM-41 -26L-33 -36L-23 -26L-33 -29ZM17 -33L26 -42L34 -31L25 -35Z"/>
+      <path class="line" d="M-61 0L-33 -36L-23 -26L-5 -60L13 -30L26 -42L56 0M-23 -26L-36 -6M13 -30L25 -10M-4 -37L-2 -31L-10 -20L-5 -12L-12 -5M26 -30L30 -22"/>
+    </g>
+    <g id="heaven-gate">
+      <path class="gold coast" d="M-19 0V-20H19V0H8V-6A8 8 0 0 0 -8 -6V0Z"/>
+      <path class="gilt" d="M-28 -26Q-13 -22 -8 -32H8Q13 -22 28 -26L22 -19H-22Z"/>
+      <path class="accent" d="M-24 0H-8M8 0H24M-14 -18V-4M14 -18V-4"/>
+    </g>
     <g id="ruin" class="foam">
       <path stroke-dasharray="4 4" d="M-44 -1Q-49 -12 -21 -16L-7 -34L4 -24L12 -29L25 -15Q47 -12 43 -2"/>
       <path d="M-48 0q8 -6 16 0t16 0t16 0t16 0t16 0t16 0M-30 8h15m10 0h22m7 0h5"/>
@@ -106,41 +128,119 @@
       <path class="wave" d="M-21 1H21M-10 6H7"/>
     </g>
   </defs>
-  <rect x="-700" class="paper" width="1420" height="1640" rx="9"/>
-  <rect x="-674" y="20" width="32" height="32" rx="3" class="seal"/>
-  <text x="-658" y="42" class="stamp">舆</text>
-  <text x="-628" y="45" class="heading">洪荒大地地理简图</text>
-  <text x="692" y="43" class="legend">上北下南 · 相对方位</text>
-  <path d="M-674 70H694" class="thin"/>
+  <rect x="-700" y="-220" class="paper" width="1420" height="1860" rx="9"/>
+  <g transform="translate(0 -220)">
+    <rect x="-674" y="20" width="32" height="32" rx="3" class="seal"/>
+    <text x="-658" y="42" class="stamp">舆</text>
+    <text x="-628" y="45" class="heading">洪荒大地地理简图</text>
+    <text x="692" y="43" class="legend">上北下南 · 相对方位</text>
+    <path d="M-674 70H694" class="thin"/>
+  </g>
   <g clip-path="url(#bounds)">
-    <rect x="-674" y="86" width="1368" height="1530" class="sea"/>
-    <g id="beiming">
+    <rect x="-674" y="-134" width="1368" height="1750" class="sea"/>
+    <g id="beiming" transform="translate(0 -220)">
       <title>《庄子·逍遥游》记鲲鹏。《列子·汤问》记岱舆、员峤漂至北极而沉，图中暂置于北冥。</title>
-      <path class="water" d="M-674 90H694V300Q580 320 470 290T242 309T26 274C-107 252 -132 329 -284 287S-517 270 -674 306Z"/>
-      <path class="abyss" d="M-674 86H694V277C578 316 492 250 354 270S158 312 26 246C-114 208 -142 298 -286 258S-526 245 -674 270Z"/>
-      <path class="foam" opacity=".45" d="M-674 231C-571 217 -480 183 -363 207S-202 252 -92 213M-561 199Q-469 173 -393 190M-322 197Q-218 229 -157 211"/>
-      <use xlink:href="#waves" x="-577" y="153" class="foam"/>
-      <use xlink:href="#waves" x="-354" y="131" class="foam"/>
-      <use xlink:href="#waves" x="-117" y="166" class="foam"/>
-      <text x="360" y="116" class="white subtitle">天地极北</text>
-      <text x="362" y="161" class="major white">北冥</text>
-      <text x="360" y="191" class="white">鲲鹏栖息之地</text>
-      <text x="360" y="220" class="white subtitle">极寒 · 终年不冻</text>
-      <use xlink:href="#ruin" transform="translate(208 207)"/>
-      <use xlink:href="#ruin" transform="translate(512 207)"/>
-      <text x="208" y="242" class="white">岱舆遗迹</text>
-      <text x="512" y="242" class="white">员峤遗迹</text>
-      <use xlink:href="#waves" x="99" y="149" class="foam"/>
-      <use xlink:href="#waves" x="620" y="149" class="foam"/>
+      <path class="water" d="M-674 86H694V491C579 504 526 467 428 485S219 543 157 436C105 346 47 259 -87 273S-274 246 -378 268S-567 249 -674 276Z"/>
+      <path class="abyss" d="M-674 86H694V454C578 481 492 425 354 460S219 480 151 366C69 229 7 233 -97 242S-265 217 -386 238S-559 217 -674 246Z"/>
+      <path class="foam" opacity=".5" d="M-654 215Q-604 204 -535 214T-423 218M-307 201Q-239 191 -174 205T-45 210M78 248Q130 279 159 339M528 416Q584 405 652 423"/>
+      <use xlink:href="#waves" x="-562" y="145" class="foam"/>
+      <use xlink:href="#waves" x="-331" y="164" class="foam"/>
+      <use xlink:href="#waves" x="-87" y="135" class="foam"/>
+      <use xlink:href="#waves" x="111" y="184" class="foam"/>
+      <use xlink:href="#waves" x="569" y="158" class="foam"/>
+      <use xlink:href="#waves" x="636" y="306" class="foam"/>
+      <text x="360" y="157" class="white subtitle">天地极北</text>
+      <text x="362" y="208" class="major white">北冥</text>
+      <text x="360" y="243" class="white">鲲鹏栖息之地</text>
+      <text x="360" y="272" class="white subtitle">极寒 · 终年不冻</text>
+      <use xlink:href="#ruin" transform="translate(251 365)"/>
+      <use xlink:href="#ruin" transform="translate(469 365)"/>
+      <text x="251" y="400" class="white">岱舆遗迹</text>
+      <text x="469" y="400" class="white">员峤遗迹</text>
     </g>
-    <g id="zhangwei">
-      <title>《山海经·大荒北经》记章尾山在西北海外、赤水之北。赤水河道与昆仑赤水是否相接未定。</title>
-      <path class="earth coast" d="M12 203L50 222L74 245L109 241L148 269L154 301L176 328L162 349L173 373L135 392L98 395L61 400L12 393L-20 372L-9 340L-35 314L-14 277L-23 246Z"/>
-      <use xlink:href="#peak" transform="translate(97 289) scale(.83)"/>
-      <text x="97" y="316" class="name">章尾山</text>
-      <text x="97" y="339" class="red">烛龙</text>
-      <path class="accent" d="M27 360C46 350 55 372 80 358S119 364 147 353"/>
-      <text x="85" y="381" class="red subtitle">赤水</text>
+    <use xlink:href="#waves" x="-399" y="111" class="wave"/>
+    <use xlink:href="#waves" x="20" y="101" class="wave"/>
+    <g id="xuanzhou" transform="translate(-571 167)">
+      <title>玄洲在北海西北，风山上对西北天门，洲上设太玄都。</title>
+      <path class="earth coast" d="M-85 -13L-70 -35L-40 -43L-24 -62L6 -54L27 -61L55 -41L74 -37L87 -13L77 6L83 25L53 40L31 62L4 57L-16 68L-53 55L-70 31L-89 18Z"/>
+      <use xlink:href="#hall" transform="translate(-34 -10) scale(.82)"/>
+      <use xlink:href="#peak" transform="translate(38 -6) scale(.65 .81)"/>
+      <text x="-34" y="12" class="minor">太玄都</text>
+      <text x="38" y="14" class="minor">风山</text>
+      <text x="0" y="45" class="name">玄洲</text>
+    </g>
+    <g id="zhangwei" transform="translate(-175 319)">
+      <title>章尾山即钟山，烛龙居山下。钟山顶为高原盆地，四周山脊高出三万里，从山外看不见天庭。</title>
+      <path class="earth coast" d="M-273 11L-263 -33L-245 -47L-247 -76L-220 -89L-206 -111L-172 -123L-155 -155L-124 -162L-90 -188L-51 -184L-21 -209L17 -202L54 -210L79 -184L123 -177L139 -155L173 -149L183 -129L212 -117L224 -86L251 -73L249 -35L273 -13L263 11L276 34L255 64L259 95L229 118L212 159L183 170L156 198L125 192L101 211L52 216L23 227L-15 217L-47 230L-92 215L-139 212L-171 193L-193 195L-221 164L-242 154L-241 126L-263 106L-256 68L-276 48Z"/>
+      <path class="ridge" d="M-244 -12L-222 -63L-187 -90L-149 -133L-84 -163L-30 -177L35 -171L86 -175L145 -137L196 -103L238 -53L242 20L214 85L167 125L125 136L72 163L22 156L-42 173L-105 151L-163 126L-217 87L-235 48Z"/>
+      <g id="jiaolong">
+        <use xlink:href="#crag" transform="translate(-94 -106) scale(1.03 1.08)"/>
+        <use xlink:href="#crag" transform="translate(87 -113) scale(1.08 .97)"/>
+        <use xlink:href="#crag" transform="translate(2 -123) scale(1.4 1.28)"/>
+        <text x="0" y="-114" class="name on-rock">蛟龙山</text>
+      </g>
+      <g id="jingcao">
+        <use xlink:href="#crag" transform="translate(-202 -14) scale(.91 .91)"/>
+        <use xlink:href="#crag" transform="translate(-213 37) scale(.97 1.13)"/>
+        <use xlink:href="#crag" transform="translate(-196 85) scale(.83 .85)"/>
+        <use xlink:href="#peak" transform="translate(-156 113) scale(.81)"/>
+        <text x="-216" y="-7" class="name on-rock">劲草山</text>
+      </g>
+      <g id="shumu">
+        <use xlink:href="#peak" transform="translate(151 -85) scale(.9)"/>
+        <use xlink:href="#crag" transform="translate(194 -34) scale(.93 1.05)"/>
+        <use xlink:href="#crag" transform="translate(211 22) scale(.98 1.2)"/>
+        <use xlink:href="#crag" transform="translate(203 76) scale(.88 .94)"/>
+        <use xlink:href="#peak" transform="translate(177 106) scale(.84)"/>
+        <text x="215" y="-3" class="name on-rock">束木山</text>
+      </g>
+      <g id="heavenly-court">
+        <title>天庭在钟山之巅。紫微、太微、天市三垣与天河在总图中仅示相对布局。</title>
+        <path class="summit" d="M-161 -24Q-145 -62 -110 -68L-78 -91L-39 -88Q-6 -107 39 -92L75 -94L117 -73L123 -58Q166 -38 159 1L169 22L139 53L128 72L85 82L56 100L10 94L-42 103L-77 88L-119 84L-148 58L-167 18Z"/>
+        <path class="water river" d="M-146 -46Q-119 -41 -97 -22C-72 0 -81 12 -41 22S15 9 48 19S100 47 144 42L135 50C88 55 72 32 45 27S-13 39 -44 30S-79 3 -102 -15Q-123 -35 -151 -39Z"/>
+        <text x="-113" y="12" class="minor blue">天河</text>
+        <use xlink:href="#pavilion" transform="translate(-29 -25) scale(.85)"/>
+        <text x="30" y="-43" class="ochre">紫微垣</text>
+        <text x="0" y="7" class="major red">天庭</text>
+        <use xlink:href="#hall" transform="translate(110 0) scale(.67)"/>
+        <text x="109" y="21" class="ochre">太微垣</text>
+        <use xlink:href="#hall" transform="translate(-111 54) scale(.65)"/>
+        <text x="-56" y="53" class="ochre">天市垣</text>
+        <text x="9" y="81" class="name">章尾山（钟山）</text>
+      </g>
+      <g id="northwest-gate">
+        <title>蛟龙山与劲草山相接处为西北天门，出关向西北正对玄洲风山。</title>
+        <path class="pass" d="M-312 -146L-207 -110"/>
+        <path class="pass" d="M-180 -95L-136 -66L-129 -57"/>
+        <use xlink:href="#heaven-gate" transform="translate(-185 -94)"/>
+        <text x="-186" y="-71" class="red name halo">西北天门</text>
+      </g>
+      <g id="pingxie">
+        <title>平邪山东南的入山洞口即南天门入口，沿洞道穿过山腹，便抵天庭南关。</title>
+        <use xlink:href="#crag" transform="translate(-111 137) scale(.82 .78)"/>
+        <use xlink:href="#crag" transform="translate(-51 154) scale(1.04 .95)"/>
+        <use xlink:href="#crag" transform="translate(87 144) scale(.86 .86)"/>
+        <text x="-55" y="166" class="name halo">平邪山</text>
+        <path class="pass" d="M28 93L28 134Q30 159 57 177"/>
+        <use xlink:href="#heaven-gate" transform="translate(28 134)"/>
+        <path class="rock coast" d="M31 187L40 168L51 158L72 163L84 187Z"/>
+        <path class="abyss" d="M43 187V180A14 14 0 0 1 71 180V187Z"/>
+        <text x="57" y="209" class="name red halo">南天门</text>
+        <text x="119" y="178" class="minor halo">入山洞口</text>
+      </g>
+      <g id="zhulong">
+        <title>烛龙栖身钟山下，赤水自南麓流过。</title>
+        <path class="accent" d="M-253 112Q-211 100 -185 134T-133 166Q-95 171 -107 190T-40 202L0 211"/>
+        <text x="-172" y="126" class="red halo">烛龙</text>
+        <text x="-137" y="193" class="red subtitle">赤水</text>
+      </g>
+      <g id="jianmu" transform="translate(167 173)">
+        <title>建木扎根于昆仑北支出海处，沿平邪山东麓生长，树冠越过山脊伸入天庭。</title>
+        <path class="rock coast" d="M-50 -76C-77 -76 -78 -105 -57 -110C-64 -124 -39 -137 -27 -123C-7 -143 16 -118 9 -105C34 -103 33 -81 17 -78Q-10 -67 -21 -76Z"/>
+        <path class="earth coast" d="M-11 0Q-1 -8 -14 -51L-30 -78L-51 -93L-33 -85L-40 -111L-21 -86L-9 -111L-15 -79L0 -91L-12 -68L-3 -49L9 -76L3 -42Q12 -8 17 0L2 -6Z"/>
+        <path class="thin" d="M1 -11L-6 -49L-22 -78M-65 -96Q-58 -105 -45 -102M-29 -115Q-20 -123 -13 -118"/>
+        <text x="36" y="-47" class="name halo">建木</text>
+      </g>
     </g>
     <g id="zhongbei">
       <title>《列子·汤问》记终北国四周高山，壶领山顶滋穴涌出神瀵，分四道流遍全境。</title>
@@ -156,9 +256,7 @@
       <title>《海内十洲记》记玄洲在西北，距南岸三十六万里。元洲距南岸十万里。沧海岛距岸二十一万里，未明哪一岸，暂居东侧。</title>
       <text x="362" y="456" class="major blue">北海</text>
       <use xlink:href="#waves" class="wave" x="360" y="478"/>
-      <path class="earth coast" d="M76 453L103 441L119 408L151 426L180 412L210 432L232 472L208 497L171 499L148 516L101 505L84 484Z"/>
-      <text x="155" y="460" class="name">玄洲</text>
-      <text x="155" y="485" class="minor">太玄都</text>
+      <use xlink:href="#waves" x="164" y="463" class="wave"/>
       <path class="water" d="M479 448Q507 391 574 406T670 475Q687 546 614 561T492 540Q455 503 479 448Z"/>
       <path class="earth coast" d="M494 462L517 443L548 446L579 425L598 440L627 446L641 472L627 509L598 513L583 540L550 525L518 528L496 508Z"/>
       <text x="566" y="477" class="name">沧海岛</text>
@@ -169,7 +267,7 @@
       <use xlink:href="#waves" x="591" y="346" class="wave"/>
       <use xlink:href="#waves" x="199" y="573" class="wave"/>
       <use xlink:href="#waves" x="524" y="601" class="wave"/>
-      <g id="compass" transform="translate(-404 433)">
+      <g id="compass" transform="translate(-565 427)">
         <circle class="thin" r="62"/><circle class="thin" r="52"/>
         <path class="thin" d="M-42 -42L42 42M-42 42L42 -42"/>
         <path class="paper coast" d="M0 -74L12 -12L74 0L12 12L0 74L-12 12L-74 0L-12 -12Z"/>
@@ -179,15 +277,18 @@
         <text y="-85" class="red">北</text><text x="96" y="7">东</text>
         <text y="102">南</text><text x="-96" y="7">西</text>
       </g>
-      <use xlink:href="#waves" x="-606" y="367" class="wave"/>
-      <use xlink:href="#waves" x="-557" y="533" class="wave"/>
-      <use xlink:href="#waves" x="-212" y="374" class="wave"/>
-      <use xlink:href="#waves" x="-98" y="485" class="wave"/>
-      <path class="foam" d="M-289 499Q-231 474 -171 492M-311 529Q-229 498 -137 525T20 503M-127 543Q-74 563 -15 539"/>
-      <path class="water" d="M-674 603L-604 615L-537 592L-458 608L-363 573L-302 594L-234 587L-177 605L-116 579L-38 602L26 592L76 614L146 607L194 629L296 637L349 629L414 638L521 620L630 628L694 602V733H-674Z"/>
+      <use xlink:href="#waves" x="-619" y="549" class="wave"/>
+      <use xlink:href="#waves" x="-396" y="557" class="wave"/>
+      <path class="thin" d="M-316 565Q-256 545 -195 563M-281 576Q-233 564 -200 575M39 560Q105 537 169 548M93 563Q119 556 145 559"/>
       <use xlink:href="#floes" transform="translate(-570 642) scale(-.82 .82)"/>
       <use xlink:href="#floes" transform="translate(-326 623) scale(.93)"/>
-      <use xlink:href="#floes" transform="translate(-54 643) scale(.7)"/>
+      <g id="submerged-kunlun">
+        <title>昆仑北支没入北海，虚线为海底山脊，向北接钟山与建木根部。</title>
+        <path class="water" opacity=".82" d="M-41 521L-19 517L8 489L28 483L-4 551L0 580L-36 614L-35 650L-58 700L-155 703L-115 646L-112 599L-64 553Z"/>
+        <path class="undersea" d="M-40 521L-66 552L-111 597L-116 643L-155 703M27 483L5 535L0 580L-36 615L-35 650L-58 700"/>
+        <path class="wave" stroke-dasharray="4 4" d="M-51 558L-27 534L-21 542L-11 529L-3 541M-92 587L-65 557L-54 566L-44 552L-19 580M-103 626L-80 599L-70 609L-58 594L-42 611M-118 668L-93 643L-86 650L-72 631L-50 654"/>
+        <text x="64" y="603" class="blue subtitle on-sea">海底山脉</text>
+      </g>
       <path class="ice" d="M-474 675L-446 628L-432 649L-423 643L-403 675L-442 681Z M-235 654L-217 630L-210 634L-194 610L-162 650L-183 660Z"/>
       <path class="thin" d="M-446 628L-445 654L-437 665M-194 610L-197 638L-205 646"/>
       <use xlink:href="#floes" transform="translate(90 638) scale(.83)"/>
@@ -218,7 +319,7 @@
     </g>
     <g id="north">
       <path class="earth" d="M-674 802Q-540 842 -396 798T-147 822Q-67 811 26 846Q93 868 159 847T305 877Q404 880 496 864T694 840V1026H-674Z"/>
-      <use xlink:href="#grove" x="-154" y="868"/><use xlink:href="#grove" x="-63" y="874"/>
+      <use xlink:href="#grove" x="-190" y="846"/>
       <use xlink:href="#grove" x="81" y="886"/><use xlink:href="#grove" x="171" y="883"/>
       <use xlink:href="#grove" x="535" y="893"/><use xlink:href="#grove" x="620" y="884"/>
       <text x="360" y="904">寒带原始森林</text>
@@ -299,8 +400,8 @@
       <g id="western-kingdoms">
         <title>昆仑山以西是灵鹫山外围，天竺国为西天诸国之一。</title>
         <path class="thin" d="M562 934Q606 909 658 933T726 924M585 942Q614 930 646 945M607 1373Q690 1328 777 1361M639 1383Q702 1357 730 1371"/>
-        <use xlink:href="#grass" x="580" y="916"/><use xlink:href="#grass" x="694" y="923"/>
-        <text x="652" y="994" class="minor">灵鹫山外围</text>
+        <use xlink:href="#grass" x="580" y="916"/>
+        <text x="636" y="994" class="minor">灵鹫山外围</text>
         <text x="654" y="1040" class="major">西天诸国</text>
         <use xlink:href="#hall" transform="translate(694 1145) scale(1.1)"/>
         <path class="line" d="M664 1134H648V1145H664M724 1134H740V1145H724"/>
@@ -313,10 +414,40 @@
         <use xlink:href="#jungle" transform="translate(715 1471) scale(.7)"/>
       </g>
     </g>
+    <g id="kunlun-north">
+      <title>昆仑北支从不周山一带向西北延伸，穿过北荒森林、冰原，在北海南岸入海。</title>
+      <path class="ridge" d="M-159 681L-126 697L-64 684L-36 737L-43 775L-7 793L3 845L47 882L41 908L86 951L106 979L129 1000L157 1041L141 1065L174 1109L162 1124L205 1151L191 1174L217 1210L198 1231L213 1269L177 1290L149 1338L95 1355L104 1320L73 1296L90 1259L73 1225L91 1195L68 1150L81 1120L45 1078L61 1045L31 1001L-9 993L-47 949L-81 944L-94 898L-143 866L-136 829L-170 784L-151 749Z"/>
+      <path class="thin" d="M-183 754L-188 790L-157 829M-24 750L-29 768L10 785L20 834M-162 865L-120 899L-109 925M70 897L68 913L109 955"/>
+      <use xlink:href="#crag" transform="translate(-99 748) scale(.91 .84)"/>
+      <use xlink:href="#crag" transform="translate(-113 787) scale(.94 .98)"/>
+      <use xlink:href="#crag" transform="translate(-77 826) scale(1.08 .99)"/>
+      <use xlink:href="#peak" transform="translate(-39 858) scale(.85)"/>
+      <use xlink:href="#crag" transform="translate(-69 885) scale(.97 .99)"/>
+      <use xlink:href="#crag" transform="translate(-9 918) scale(1.01 1.12)"/>
+      <use xlink:href="#peak" transform="translate(-39 940) scale(.8 .88)"/>
+      <use xlink:href="#crag" transform="translate(21 964) scale(1.01 1.14)"/>
+      <use xlink:href="#crag" transform="translate(64 991) scale(.84 .9)"/>
+      <text x="-23" y="805" class="name on-rock" transform="rotate(55 -23 805)">昆仑北支</text>
+    </g>
     <g id="central">
+      <g id="kunlun">
+        <title>昆仑山脉绵亘于中土与西天诸国之间，昆仑之丘为主峰所在，北支延至钟山。</title>
+        <path class="thin" d="M27 1059L33 1091L61 1124L51 1152M72 1179L55 1226L68 1256M62 1274L54 1300L82 1326"/>
+        <use xlink:href="#crag" transform="translate(103 1036) scale(.94 .87)"/>
+        <use xlink:href="#peak" transform="translate(86 1097) scale(.83 .68)"/>
+        <use xlink:href="#crag" transform="translate(119 1128) scale(.96 .89)"/>
+        <use xlink:href="#crag" transform="translate(108 1167) scale(.77 .91)"/>
+        <use xlink:href="#crag" transform="translate(158 1180) scale(.92 1.13)"/>
+        <use xlink:href="#crag" transform="translate(139 1212) scale(1.18 1.22)"/>
+        <text x="139" y="1228" class="minor on-rock">昆仑之丘</text>
+        <use xlink:href="#peak" transform="translate(111 1268) scale(.76 .81)"/>
+        <use xlink:href="#crag" transform="translate(157 1289) scale(.94 .99)"/>
+        <use xlink:href="#crag" transform="translate(119 1313) scale(.8 .95)"/>
+        <use xlink:href="#peak" transform="translate(123 1340) scale(.65 .66)"/>
+        <text x="231" y="1176" class="name">昆<tspan x="231" dy="27">仑</tspan><tspan x="231" dy="27">山</tspan><tspan x="231" dy="27">脉</tspan></text>
+      </g>
       <g id="fengdu">
-        <use xlink:href="#peak" transform="translate(104 1038) scale(.84)"/>
-        <text x="104" y="1065">不周山</text>
+        <text x="104" y="1063" class="on-rock">不周山</text>
         <path class="line" d="M156 1032H196"/>
         <path class="rock coast" d="M210 1027H260L254 1019L235 1011L216 1019Z"/>
         <path class="line" d="M217 1027V1040H253V1027M230 1040V1031H240V1040M210 1041H260"/>
@@ -326,15 +457,8 @@
       </g>
       <use xlink:href="#grove" x="538" y="1033"/>
       <text x="538" y="1061">东北山林</text>
-      <text x="196" y="1104">大漠</text>
-      <path class="thin" d="M55 1110Q86 1081 114 1099T157 1110M69 1118Q93 1104 115 1116M221 1117Q242 1108 265 1115M238 1104Q267 1081 297 1100"/>
-      <g id="kunlun">
-        <use xlink:href="#peak" transform="translate(147 1173) scale(.72 1)"/>
-        <use xlink:href="#peak" transform="translate(146 1214) scale(.66 1.18)"/>
-        <use xlink:href="#peak" transform="translate(150 1253) scale(.75 1.09)"/>
-        <use xlink:href="#peak" transform="translate(143 1293) scale(.66 1.15)"/>
-        <text x="202" y="1177" class="name">昆<tspan x="202" dy="28">仑</tspan><tspan x="202" dy="28">山</tspan><tspan x="202" dy="28">脉</tspan></text>
-      </g>
+      <text x="234" y="1104">大漠</text>
+      <path class="thin" d="M187 1115Q216 1105 235 1117M243 1118Q269 1099 295 1110M268 1094Q287 1081 304 1096"/>
       <text x="377" y="1187" class="major">中土神州</text>
       <path class="wave" style="stroke-width:3" d="M175 1142C212 1119 254 1162 302 1131S323 1085 382 1084S424 1094 437 1120S479 1121 505 1125"/>
       <text x="383" y="1121" class="blue">黄河</text>
@@ -380,5 +504,5 @@
       <use xlink:href="#waves" x="541" y="1573" class="wave"/>
     </g>
   </g>
-  <rect x="-674" y="86" width="1368" height="1530" rx="6" class="thin"/>
+  <rect x="-674" y="-134" width="1368" height="1750" rx="6" class="thin"/>
 </svg>
