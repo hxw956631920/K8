@@ -162,10 +162,10 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="rock" d="M514 265L539 257L586 266L567 290L594 323L585 345L533 327L477 342L495 304Z"/>
 <path class="thin" d="M506 307L538 270L560 290M573 276L565 294L583 315"/>
 <use xlink:href="#peak" transform="translate(534 320) scale(.62)"/>
-<path d="M302 527C344 514 373 515 408 438L427 407Q452 401 491 416M574 422Q611 415 636 425C687 443 689 483 685 527S674 606 699 677" fill="none" stroke="#34778a" stroke-width="10"/>
-<path d="M295 530C344 514 373 515 408 438L427 407Q452 401 491 416M574 422Q611 415 636 425C687 443 689 483 685 527S674 606 699 681" fill="none" stroke="#bedfe4" stroke-width="7"/>
+<path d="M302 527C344 514 373 515 408 438L427 407Q452 401 491 416M574 422Q611 415 636 425C687 443 689 483 685 527C678 592 618 571 618 656" fill="none" stroke="#34778a" stroke-width="10"/>
+<path d="M295 530C344 514 373 515 408 438L427 407Q452 401 491 416M574 422Q611 415 636 425C687 443 689 483 685 527C678 592 618 571 618 660" fill="none" stroke="#bedfe4" stroke-width="7"/>
 <path class="water" d="M467 419Q476 400 504 407Q532 414 554 407Q590 401 604 420Q592 449 553 440Q513 433 493 439Q469 437 467 419Z"/>
-<path class="wave" d="M335 512l12 1 -7 10M677 475l8 10 5 -11M677 594l8 9 5 -11"/>
+<path class="wave" d="M335 512l12 1 -7 10M677 475l8 10 5 -11"/>
 </g>
 <g id="entrances"><title>两关入山，建木树冠伸至东南岸</title>
 <path class="accent" d="M160 204L179 229M235 284L269 318L342 394L369 463"/>
@@ -184,8 +184,8 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="911" y="905" class="name">建木</text>
 </g>
 <g id="routes"><title>南关分三路。三台道接文昌与太微西北，阁道上通阊阖门。</title>
-<path class="edge" d="M604 920V881L552 780V705 M604 881L501 876L429 893L348 878 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L708 511"/>
-<path class="road" d="M604 920V881L552 780V705 M604 881L501 876L429 893L348 878 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L708 511"/>
+<path class="edge" d="M604 920V881L552 780V705 M604 881L501 876L429 893L348 878 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L696 511L702 478L742 437H795V456"/>
+<path class="road" d="M604 920V881L552 780V705 M604 881L501 876L429 893L348 878 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L696 511L702 478L742 437H795V456"/>
 <path class="branch" d="M274 323L275 405L246 455M285 490L263 562L266 661L257 722M267 662L321 685L350 688M519 878L552 780M794 781L816 846"/>
 <path class="accent" d="M243 451L289 498"/>
 <text x="230" y="540" class="blue">西渡</text>
@@ -214,7 +214,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="thin" d="M784 746h22"/>
 <text x="512" y="726" class="name blue">天津</text>
 <text x="856" y="701" class="blue">朝天桥</text>
-<text x="596" y="625" class="ochre">阁道</text>
+<text x="585" y="625" class="ochre">阁道</text>
 <text x="687" y="864" class="minor">朝天道</text>
 <text x="510" y="807" class="minor">津路</text>
 <text x="440" y="913" class="minor">市道</text>
@@ -276,11 +276,23 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <circle cx="890" cy="545" r="5" class="star"/>
 <circle cx="875" cy="491" r="5" class="star"/>
 <circle cx="831" cy="455" r="5" class="star"/>
+<path class="line" d="M759 455H831M766 631H824"/>
+<use xlink:href="#gate" transform="translate(795 456) scale(.55)"/>
+<text x="829" y="436" class="minor red">北门</text>
 <use xlink:href="#hall" transform="translate(795 525) scale(1.12)"/>
 <text x="795" y="559" class="major red">太微垣</text>
 <text x="795" y="588" class="ochre">凌霄殿</text>
 <use xlink:href="#gate" transform="translate(795 636) scale(0.78)"/>
 <text x="836" y="658" class="minor red">端门</text>
+<g id="rites"><title>朝天桥北岸西行可至明堂、灵台</title>
+<path class="branch" d="M795 660H735L712 649H663"/>
+<g transform="translate(-5 6)"><path class="yard" d="M652 614L657 604H679L684 614Z"/>
+<path class="line" d="M651 614H685M654 604H682M655 604L663 593H674L680 604M650 592H675M650 595H675M651 592V584M662 592V584M673 592V584M651 586H673M653 595L661 600"/>
+<text x="668" y="633" class="minor">灵台</text></g>
+<g transform="translate(-17 6)"><path class="seal" d="M708 608Q720 604 724 594Q728 604 740 608L738 611H710Z"/>
+<path class="line" d="M713 612V620H735V612M721 619V614H727V619M708 620H740"/>
+<text x="724" y="635" class="minor red">明堂</text></g>
+</g>
 <path class="line" d="M310 873L282 863L259 849L241 830L229 808L224 785L227 762L237 740L253 720L275 704L302 693"/>
 <circle cx="310" cy="873" r="5" class="star"/>
 <circle cx="282" cy="863" r="5" class="star"/>

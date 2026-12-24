@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="482" viewBox="0 0 1120 482" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">三台地势剖面图</title>
-<desc id="desc">沿三台道由西向东看，文昌在上台西端，中台与阁道相交，下台东坡降至紫微宫内湖出水处。过桥进入太微平原，抵达西太阴门。三台均为天然台地。</desc>
+<desc id="desc">沿三台道由西向东看，文昌在上台西端，中台与阁道相交，下台东坡降至紫微宫内湖出水处。过桥进入太微平原，经虎贲绕到太微北门。三台均为天然台地。</desc>
 <style>
 text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#293f42;text-anchor:middle}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.stamp{fill:#fffdf2;font-weight:bold}
@@ -80,7 +80,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fil
   <title>太微宫坐落在三台东面的平原上</title>
   <path class="seal" d="M1009 377V350H1067V377H1047V368A9 9 0 0 0 1029 368V377Z"/>
   <path class="ink" d="M999 344Q1021 346 1026 335H1050Q1055 346 1077 344L1071 351H1005Z"/>
-  <text x="1038" y="315" class="red">西太阴门</text>
+  <text x="1038" y="315" class="red">太微北门</text>
   <text x="1038" y="407" class="minor">太微平原</text>
 </g>
 <path class="thin" d="M26 435H1094"/>
