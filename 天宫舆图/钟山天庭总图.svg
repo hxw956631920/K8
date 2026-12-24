@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="1230" viewBox="0 0 1120 1230" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">钟山天庭总图</title>
-<desc id="desc">钟山顶的三垣与天河。紫微垣在北，太微垣居东，天市垣居西南。天河上有西渡、天津和朝天桥。外圈为四山二十八宿的分界。</desc>
+<desc id="desc">蛟龙山支脉从北面伸入紫微宫。天河干流绕城而过，分出一支从西垣入城成湖，东垣出水，在天津下游汇回。太微垣居东，天市垣居西南。外圈为四山二十八宿的分界。</desc>
 <style>
 text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
@@ -152,10 +152,19 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 </g>
 <g id="river"><title>天河自西北流向东南，至束木山麓潜入山下</title>
 <path class="water" d="M203 431C328 455 306 596 447 646S645 613 766 678S872 743 930 753L917 786C805 779 791 730 727 703S568 743 429 686S305 507 193 465Z"/>
-<path class="wave" d="M233 462Q272 483 296 532M408 664q27 13 88 18M666 676q23 -2 39 4M841 747q33 17 57 17"/>
+<path class="wave" d="M233 462Q272 483 296 532M408 664q27 13 88 18M666 676q10 -1 18 0M841 747q33 17 57 17"/>
 <text x="638" y="688" class="blue">天 河</text>
 <path class="ink" d="M912 781q0 -29 22 -31l-4 31Z"/>
 <text x="909" y="811" class="minor blue">伏流</text>
+</g>
+<g id="ziwei-terrain"><title>蛟龙山支脉与紫微宫水系，内湖西进东出</title>
+<path class="rock" d="M514 265L539 257L586 266L567 290L594 323L585 345L533 327L477 342L495 304Z"/>
+<path class="thin" d="M506 307L538 270L560 290M573 276L565 294L583 315"/>
+<use xlink:href="#peak" transform="translate(534 320) scale(.62)"/>
+<path d="M302 527C344 514 373 515 408 438L427 407Q452 401 491 416M574 422Q611 415 636 425C687 443 689 483 685 527S674 606 699 677" fill="none" stroke="#34778a" stroke-width="10"/>
+<path d="M295 530C344 514 373 515 408 438L427 407Q452 401 491 416M574 422Q611 415 636 425C687 443 689 483 685 527S674 606 699 681" fill="none" stroke="#bedfe4" stroke-width="7"/>
+<path class="water" d="M467 419Q476 400 504 407Q532 414 554 407Q590 401 604 420Q592 449 553 440Q513 433 493 439Q469 437 467 419Z"/>
+<path class="wave" d="M335 512l12 1 -7 10M677 475l8 10 5 -11M677 594l8 9 5 -11"/>
 </g>
 <g id="entrances"><title>两关入山，建木树冠伸至东南岸</title>
 <path class="accent" d="M160 204L179 229M235 284L269 318L342 394L369 463"/>
@@ -220,7 +229,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="386" y="396" class="minor">传舍</text>
 <use xlink:href="#hall" transform="translate(340 372) scale(0.65)"/>
 <use xlink:href="#hall" transform="translate(359 446) scale(0.66)"/>
-<text x="359" y="472" class="minor">文昌</text>
+<text x="341" y="472" class="minor">文昌</text>
 </g>
 <g id="north-dipper"><title>北斗七座授时台，斗魁围出校场，斗柄沿山脊向东</title>
 <path class="goldline" d="M661 336L668 390L717 397L731 352L661 336"/>
@@ -254,9 +263,10 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <circle cx="632" cy="344" r="5" class="star"/>
 <circle cx="608" cy="318" r="5" class="star"/>
 <circle cx="576" cy="300" r="5" class="star"/>
-<use xlink:href="#hall" transform="translate(534 372) scale(1.12)"/>
-<text x="534" y="406" class="major red">紫微垣</text>
-<text x="534" y="435" class="ochre">北极宫</text>
+<path class="line" d="M492 300Q534 281 576 300M500 480H568"/>
+<use xlink:href="#hall" transform="translate(534 359) scale(1.06)"/>
+<text x="534" y="391" class="major red">紫微宫</text>
+<text x="534" y="430" class="minor blue">内湖</text>
 <use xlink:href="#gate" transform="translate(534 485) scale(0.78)"/>
 <text x="477" y="507" class="minor red">阊阖门</text>
 <path class="line" d="M766 631L719 599L700 545L715 491L759 455"/>
