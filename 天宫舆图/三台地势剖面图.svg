@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="482" viewBox="0 0 1120 482" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">三台地势剖面图</title>
+<desc id="desc">沿三台道由西向东看，文昌在上台西端，中台与阁道相交，下台东坡降至紫微宫内湖出水处。过桥进入太微平原，抵达西太阴门。三台均为天然台地。</desc>
+<style>
+text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#293f42;text-anchor:middle}
+.heading{font-size:27px;font-weight:bold;text-anchor:start}.stamp{fill:#fffdf2;font-weight:bold}
+.minor,.note{font-size:17px;fill:#476260}.note{text-anchor:end}
+.name{font-size:25px;font-weight:bold;letter-spacing:3px}.red{fill:#984637}.blue{fill:#196178}
+.line,.thin,.contour,.slope,.trail{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.line{stroke:#496765;stroke-width:2.3}.thin{stroke:#829995;stroke-width:1.2}
+.slope{stroke:#88a393;stroke-width:1.5}.contour{stroke:#b2c7ba;stroke-width:1.3}
+.trail{stroke:#987339;stroke-width:2;stroke-dasharray:4 6}
+.ink{fill:#344e51}.seal{fill:#9b483b}.court{fill:#faf5df;stroke:#b39b69;stroke-width:1.5}
+</style>
+<defs>
+  <g id="pine">
+    <path class="line" d="M0 0V-18"/>
+    <path d="M0 -39L-8 -24L-4 -25L-12 -14L-7 -15L-16 -5Q0 -2 16 -5L7 -15L12 -14L4 -25L8 -24Z" fill="#789989" stroke="#54756a" stroke-width="1.2"/>
+    <path d="M0 -35L-5 -25L0 -26L-8 -16L0 -18L-11 -7L0 -9Z" fill="#c3d4bd"/>
+  </g>
+  <g id="pines">
+    <use xlink:href="#pine" transform="translate(-19 0) scale(.72)"/>
+    <use xlink:href="#pine" transform="translate(-3 1) scale(1.14)"/>
+    <use xlink:href="#pine" transform="translate(17 2) scale(.83)"/>
+  </g>
+  <g id="grass"><path class="slope" d="M-6 0L-11 -5M-2 -1L-4 -9M3 -1L8 -6M9 0L12 -3"/></g>
+  <g id="hall">
+    <path class="court" d="M-25 -21H25V-3H-25Z"/>
+    <path class="ink" d="M-39 -27Q-21 -25 -12 -38H12Q21 -25 39 -27L33 -20H-33Z"/>
+    <path class="line" d="M-28 -19H28M-18 -19V-4M18 -19V-4M-7 -3V-15H7V-3M-30 -3H30M-34 0H34"/>
+  </g>
+</defs>
+<rect width="1120" height="482" rx="9" fill="#faf9f4"/>
+<rect x="26" y="20" width="34" height="34" rx="4" class="seal"/>
+<text x="43" y="44" class="stamp">陆</text>
+<text x="74" y="46" class="heading">三台地势剖面图</text>
+<text x="1092" y="45" class="note">沿三台道展开　·　西起文昌，东至太微宫</text>
+<path class="thin" d="M26 72H1094"/>
+<g id="ground">
+  <title>三段平缓的台面由山坡相接，东端过水进入平原</title>
+  <path fill="#e7ede5" d="M28 186Q109 201 181 195T285 198L312 209L329 228L351 237L371 258Q401 268 445 264T584 268L613 277L632 298L655 304L675 323Q693 330 748 328T831 335L855 347L872 367L895 378L915 379L932 397H954L967 380Q1022 375 1092 380V416H28Z"/>
+  <path fill="#bfd5c1" d="M28 186Q109 201 181 195T285 198L312 209L329 228L351 237L371 258L390 284Q321 265 248 258T117 259L28 248Z"/>
+  <path fill="#d9e5d5" d="M371 258Q401 268 445 264T584 268L613 277L632 298L655 304L675 323L689 355Q631 341 546 336T390 331L330 304L317 276L390 284Z"/>
+  <path fill="#edf0dc" d="M675 323Q693 330 748 328T831 335L855 347L872 367L895 378L909 403Q821 391 693 394L661 368L638 346L689 355Z"/>
+  <path class="contour" d="M28 272Q95 286 157 279T296 291L320 320Q390 357 471 353T620 364L651 390L696 416M28 289Q107 303 172 294T283 308L312 336Q359 369 451 368T607 379L649 416M28 345Q176 332 245 351T390 404L463 416"/>
+  <path class="slope" d="M28 244Q125 256 184 247T301 259L336 266M401 320Q469 315 517 320T629 332M694 382Q753 376 860 388"/>
+  <path class="line" d="M28 186Q109 201 181 195T285 198L312 209L329 228L351 237L371 258Q401 268 445 264T584 268L613 277L632 298L655 304L675 323Q693 330 748 328T831 335L855 347L872 367L895 378L915 379L932 397H954L967 380Q1022 375 1092 380"/>
+  <path class="slope" d="M304 217l16 21 18 6 19 17M300 231l11 13 15 5M602 282l20 23 19 7 13 15M599 296l14 15 11 4M842 350l19 22 16 9M839 361l13 15"/>
+</g>
+<g id="upper">
+  <title>上台紧邻文昌</title>
+  <use xlink:href="#hall" transform="translate(97 193) scale(1.13)"/>
+  <use xlink:href="#grass" x="163" y="196"/>
+  <use xlink:href="#pines" x="245" y="191"/>
+  <text x="97" y="127" class="red">文昌六府</text>
+  <text x="170" y="232" class="name">上台</text>
+</g>
+<g id="middle">
+  <title>中台交会阁道，向北上紫微宫，向南下天津</title>
+  <use xlink:href="#pine" transform="translate(392 262) scale(.82)"/>
+  <use xlink:href="#grass" x="426" y="265"/>
+  <use xlink:href="#pines" x="560" y="265"/>
+  <path class="trail" d="M480 211V259"/>
+  <circle cx="480" cy="263" r="5" class="court"/>
+  <text x="480" y="167">阁道交会处</text>
+  <text x="480" y="197" class="minor">北上阊阖门　南下天津</text>
+  <text x="488" y="302" class="name">中台</text>
+</g>
+<g id="lower">
+  <title>下台东坡接内湖出水道</title>
+  <use xlink:href="#pines" transform="translate(724 328) scale(.87)"/>
+  <use xlink:href="#grass" x="776" y="328"/>
+  <use xlink:href="#pine" transform="translate(805 331) scale(.72)"/>
+  <text x="761" y="366" class="name">下台</text>
+  <path d="M922 387H961L954 397H932Z" fill="#9cced8" stroke="#34778a" stroke-width="1.6"/>
+  <path class="court" d="M899 374Q940 353 982 374L980 380Q940 365 901 380Z"/>
+  <text x="916" y="337" class="minor blue">内湖出水道</text>
+</g>
+<g id="plain">
+  <title>太微宫坐落在三台东面的平原上</title>
+  <path class="seal" d="M1009 377V350H1067V377H1047V368A9 9 0 0 0 1029 368V377Z"/>
+  <path class="ink" d="M999 344Q1021 346 1026 335H1050Q1055 346 1077 344L1071 351H1005Z"/>
+  <text x="1038" y="315" class="red">西太阴门</text>
+  <text x="1038" y="407" class="minor">太微平原</text>
+</g>
+<path class="thin" d="M26 435H1094"/>
+<text x="560" y="465" class="minor">三台是山麓自然形成的三层台地，沿途由西向东逐级降低。图中仅示相对高低。</text>
+</svg>

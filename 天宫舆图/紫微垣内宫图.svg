@@ -112,6 +112,12 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <use xlink:href="#grove" transform="translate(300 738) scale(0.73)"/>
 <use xlink:href="#grove" transform="translate(847 714) scale(0.62)"/>
 </g>
+<g id="terraces"><title>紫微宫南麓的三层天然台地，西起文昌，经阊阖门外中台，东至出城水道西岸的下台</title>
+<path d="M621 907Q746 899 803 836Q862 802 919 799L999 838L976 961Q932 989 832 988L665 992Z" fill="#edf0dc" stroke="#93a58d" stroke-width="1.6"/>
+<path d="M325 813L477 878H645L732 855Q695 895 710 919T722 983Q683 998 590 996L427 993L356 972Z" fill="#d9e5d5" stroke="#809984" stroke-width="1.6"/>
+<path d="M103 688L188 705Q231 761 298 816L366 859Q400 899 379 922T403 991L318 998L207 929L124 775Z" fill="#bfd5c1" stroke="#668874" stroke-width="1.6"/>
+<path class="thin" d="M382 866Q411 898 389 926T418 990M395 873Q420 904 400 927T431 987M734 867Q707 890 723 912T735 982M747 870Q721 888 736 914T748 976M939 827Q904 848 894 902T857 974M952 831Q916 858 908 898T870 979"/>
+</g>
 <g id="outside-river"><title>主河道绕行皇城西南。西岸上游分水，东侧在天津下游汇回。</title>
 <path class="water" d="M36 415C122 486 72 664 132 763S258 993 438 1008Q552 1015 679 1005C835 991 922 1022 1082 1008L1082 1064C943 1076 849 1048 689 1061S380 1081 273 1027C159 970 101 884 68 781S51 533 36 487Z"/>
 <path class="wave" d="M60 498Q71 536 67 602M93 746Q108 794 148 849M197 924Q220 951 255 969M368 1024Q439 1042 473 1033M717 1041Q784 1032 835 1041M987 1044Q1028 1048 1051 1040"/>
@@ -144,7 +150,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="965" y="596" class="minor blue">出城水道</text>
 <text x="834" y="1076" class="minor blue">往朝天桥</text>
 </g>
-<g id="ways"><title>阊阖门向北穿过官署，过湖桥，沿御阶抵山脊。三台横过南门外，阁道向南接天津。</title>
+<g id="ways"><title>阊阖门向北穿过官署，过湖桥，沿御阶抵山脊。门外的阁道在中台与三台道相交，向南接天津。</title>
 <path class="edge" d="M560 1090V431M560 370V315M158 784L234 868L321 946H1026M389 790H711M560 510L460 510L383 469M560 510L662 510L751 475"/>
 <path class="road" d="M560 1090V431M560 370V315M158 784L234 868L321 946H1026M389 790H711M560 510L460 510L383 469M560 510L662 510L751 475"/>
 <path class="branch" d="M314 599Q300 530 335 526L397 533L448 550L519 540L560 510M746 591Q721 566 673 559L614 564L560 510M341 670L365 699L444 715L553 711M567 711L712 707L782 678"/>
@@ -317,10 +323,10 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="158" y="766" class="minor">文昌</text>
 <use xlink:href="#hall" transform="translate(435 908) scale(0.6)"/>
 <text x="435" y="930" class="minor">天床</text>
-<use xlink:href="#tower" transform="translate(294 928) scale(1.04)"/>
-<use xlink:href="#tower" transform="translate(336 928) scale(1.04)"/>
-<text x="356" y="970" class="minor ochre">上台</text>
-<text x="839" y="929" class="minor">经中台、下台往太微垣</text>
+<text x="321" y="899" class="name">上台</text>
+<text x="499" y="980" class="name">中台</text>
+<text x="809" y="917" class="name">下台</text>
+<text x="1024" y="980" class="minor">往太微平原</text>
 </g>
 <path class="thin" d="M26 1144H1094"/>
 <text x="35" y="1182" class="heading">南北地势</text>

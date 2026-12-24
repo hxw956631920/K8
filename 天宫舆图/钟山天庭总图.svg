@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="1230" viewBox="0 0 1120 1230" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">钟山天庭总图</title>
-<desc id="desc">蛟龙山支脉从北面伸入紫微宫。天河干流绕城而过，分出一支从西垣入城成湖，东垣出水，在天津下游汇回。太微垣居东，天市垣居西南。外圈为四山二十八宿的分界。</desc>
+<desc id="desc">蛟龙山支脉从北面伸入紫微宫。文昌至太微宫之间有三层天然台地，由西向东逐级降低。天河干流绕城而过，分出一支从西垣入城成湖，东垣出水，在天津下游汇回。太微垣居东，天市垣居西南。外圈为四山二十八宿的分界。</desc>
 <style>
 text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
@@ -30,11 +30,6 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="rock" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0Z"/>
 <path class="snow" d="M-21 -30L-6 -56L10 -36L2 -38L-3 -32L-10 -39Z"/>
 <path class="line" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0M-24 -25L-38 -5M-6 -56L-9 -41L-4 -30L-12 -12M16 -29L36 -7"/>
-</g>
-<g id="tower">
-<path class="yard" d="M-15 0L-10 -15H10L15 0Z"/>
-<path class="ink" d="M-17 -18Q-5 -18 0 -25Q5 -18 17 -18L14 -14H-14Z"/>
-<path class="thin" d="M-5 -10H5M-6 -6H6M-7 -2H7"/>
 </g>
 </defs>
 <rect x="0" y="0" width="1120" height="1230" rx="9" class="paper"/>
@@ -157,6 +152,12 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="ink" d="M912 781q0 -29 22 -31l-4 31Z"/>
 <text x="909" y="811" class="minor blue">伏流</text>
 </g>
+<g id="terraces"><title>三台由西向东逐级降低，上台接文昌，中台与阁道相交，下台东边过水到太微平原</title>
+<path d="M559 516Q586 482 623 479L668 471Q691 484 676 520L674 559Q672 589 607 590L574 574Z" fill="#edf0dc" stroke="#93a58d" stroke-width="1.5"/>
+<path d="M448 499Q498 489 540 495T593 491Q608 507 594 534T601 582L586 599Q548 611 508 601L453 580Z" fill="#d9e5d5" stroke="#809984" stroke-width="1.5"/>
+<path d="M352 451Q378 425 404 441L448 472Q482 492 468 525T479 581Q462 595 433 579L393 565L367 518Z" fill="#bfd5c1" stroke="#668874" stroke-width="1.5"/>
+<path class="thin" d="M473 518Q475 526 471 536T489 581M480 518Q485 527 480 536T497 579M601 491Q619 504 603 535T611 580M609 490Q626 503 611 534T619 581"/>
+</g>
 <g id="ziwei-terrain"><title>蛟龙山支脉与紫微宫水系，内湖西进东出</title>
 <path class="rock" d="M514 265L539 257L586 266L567 290L594 323L585 345L533 327L477 342L495 304Z"/>
 <path class="thin" d="M506 307L538 270L560 290M573 276L565 294L583 315"/>
@@ -213,19 +214,13 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="thin" d="M784 746h22"/>
 <text x="512" y="726" class="name blue">天津</text>
 <text x="856" y="701" class="blue">朝天桥</text>
-<text x="595" y="611" class="ochre">阁道</text>
+<text x="596" y="625" class="ochre">阁道</text>
 <text x="687" y="864" class="minor">朝天道</text>
 <text x="510" y="807" class="minor">津路</text>
 <text x="440" y="913" class="minor">市道</text>
-<use xlink:href="#tower" transform="translate(405 521) scale(0.8)"/>
-<use xlink:href="#tower" transform="translate(439 521) scale(0.8)"/>
-<text x="422" y="561" class="minor">上台</text>
-<use xlink:href="#tower" transform="translate(535 543) scale(0.8)"/>
-<use xlink:href="#tower" transform="translate(569 543) scale(0.8)"/>
-<text x="520" y="583" class="minor">中台</text>
-<use xlink:href="#tower" transform="translate(631 523) scale(0.8)"/>
-<use xlink:href="#tower" transform="translate(665 523) scale(0.8)"/>
-<text x="648" y="563" class="minor">下台</text>
+<text x="430" y="561" class="name">上台</text>
+<text x="522" y="581" class="name">中台</text>
+<text x="644" y="562" class="name">下台</text>
 <text x="386" y="396" class="minor">传舍</text>
 <use xlink:href="#hall" transform="translate(340 372) scale(0.65)"/>
 <use xlink:href="#hall" transform="translate(359 446) scale(0.66)"/>
@@ -268,7 +263,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="534" y="391" class="major red">紫微宫</text>
 <text x="534" y="430" class="minor blue">内湖</text>
 <use xlink:href="#gate" transform="translate(534 485) scale(0.78)"/>
-<text x="477" y="507" class="minor red">阊阖门</text>
+<text x="510" y="522" class="minor red">阊阖门</text>
 <path class="line" d="M766 631L719 599L700 545L715 491L759 455"/>
 <circle cx="766" cy="631" r="5" class="star"/>
 <circle cx="719" cy="599" r="5" class="star"/>

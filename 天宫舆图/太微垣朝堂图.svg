@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="930" viewBox="0 0 940 930" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">太微垣朝堂图</title>
-<desc id="desc">南面三门，东西各三门。端门内偏西设内屏，偏东设谒者馆。五帝座居凌霄殿中，三公、九卿居东，常陈在北。</desc>
+<desc id="desc">西北侧的下台是三台最低一级天然台地。自下台顺坡过水，抵达太微平原的西太阴门。朝堂南面三门，东西各三门。五帝座居凌霄殿中，常陈在北。</desc>
 <style>
 text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
@@ -31,11 +31,6 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="snow" d="M-21 -30L-6 -56L10 -36L2 -38L-3 -32L-10 -39Z"/>
 <path class="line" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0M-24 -25L-38 -5M-6 -56L-9 -41L-4 -30L-12 -12M16 -29L36 -7"/>
 </g>
-<g id="tower">
-<path class="yard" d="M-15 0L-10 -15H10L15 0Z"/>
-<path class="ink" d="M-17 -18Q-5 -18 0 -25Q5 -18 17 -18L14 -14H-14Z"/>
-<path class="thin" d="M-5 -10H5M-6 -6H6M-7 -2H7"/>
-</g>
 </defs>
 <rect x="0" y="0" width="940" height="930" rx="9" class="paper"/>
 <rect x="26" y="20" width="34" height="34" rx="4" class="seal"/>
@@ -43,16 +38,24 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="74" y="46" class="heading">太微垣朝堂图</text>
 <text x="912" y="45" class="note">南面三门　·　东西各三门</text>
 <path class="thin" d="M26 72H914"/>
-<g id="courtyard"><title>北靠北斗，西北经三台通文昌</title>
 <path class="earth" d="M156 216L358 122H595L788 215L821 553L714 758H220L119 557Z"/>
+<g id="terrace-foot"><title>下台东缘的缓坡与紫微宫出城水道，桥东接太微平原</title>
+<path d="M28 95Q88 88 148 100L194 117Q174 142 152 168T117 225Q86 249 28 253Z" fill="#edf0dc" stroke="#93a58d" stroke-width="1.6"/>
+<path class="thin" d="M196 129Q162 166 149 197T94 250M203 136Q175 165 158 202T105 253"/>
+<path class="water" d="M230 91Q210 164 164 219T28 283V297Q119 287 173 228T244 91Z"/>
+<text x="86" y="118" class="minor">往中台</text>
+<text x="76" y="206" class="name">下台</text>
+<text x="300" y="113" class="minor blue">内湖来水</text>
+</g>
+<g id="courtyard"><title>太微平原北靠北斗，西北经三台通文昌</title>
 <text x="470" y="114" class="minor">北斗校场</text>
 <path class="branch" d="M470 126V134"/>
-<path class="edge" d="M73 155L138 253L199 307H741M470 831V662H371V533H470V451M371 533H538V662H470M156 467H331V520H613V467H784M182 621H301V690M756 621H640V690"/>
-<path class="road" d="M73 155L138 253L199 307H741M470 831V662H371V533H470V451M371 533H538V662H470M156 467H331V520H613V467H784M182 621H301V690M756 621H640V690"/>
-<use xlink:href="#tower" transform="translate(76 145) scale(1)"/>
-<use xlink:href="#tower" transform="translate(127 179) scale(1)"/>
-<text x="112" y="113" class="ochre">下台</text>
-<text x="55" y="234" class="minor">往中台</text>
+<path class="edge" d="M29 133Q105 144 119 200L140 255L199 307H741M470 831V662H371V533H470V451M371 533H538V662H470M156 467H331V520H613V467H784M182 621H301V690M756 621H640V690"/>
+<path class="road" d="M29 133Q105 144 119 200L140 255L199 307H741M470 831V662H371V533H470V451M371 533H538V662H470M156 467H331V520H613V467H784M182 621H301V690M756 621H640V690"/>
+<g transform="translate(136 244) rotate(-21)">
+<rect x="-11" y="-21" width="22" height="42" class="court"/>
+<path class="thin" d="M-10 -14H10M-10 -7H10M-10 0H10M-10 7H10M-10 14H10"/>
+</g>
 </g>
 <g id="walls"><title>南面两执法之间为端门，外侧各留掖门，东西垣相将次序相反</title>
 <path class="wall" d="M226 247L206.8 291.16"/>
@@ -191,5 +194,5 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="385" y="834" class="blue">天河</text>
 <text x="560" y="834" class="blue">朝天桥</text>
 <path class="thin" d="M26 878H914"/>
-<text x="470" y="910" class="minor">由南天门过朝天桥，正对端门。由紫微垣沿三台东行，入西太阴门。</text>
+<text x="470" y="910" class="minor">从文昌沿三层天然台地逐级东下，过桥进入太微平原，前方便是西太阴门。</text>
 </svg>
