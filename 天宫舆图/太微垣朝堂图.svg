@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="930" viewBox="0 0 940 930" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">太微垣朝堂图</title>
+<desc id="desc">南面三门，东西各三门。端门内偏西设内屏，偏东设谒者馆。五帝座居凌霄殿中，三公、九卿居东，常陈在北。</desc>
+<style>
+text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
+.heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
+.name{font-size:21px;font-weight:bold}.minor,.note{font-size:17px;fill:#476260}.note{text-anchor:end}
+.red{fill:#984637}.blue{fill:#196178}.ochre{fill:#835e26}.stamp{fill:#fffdf2;font-weight:bold}
+.paper{fill:#faf9f4}.earth{fill:#e7ede5}.rock{fill:#c4d2c8}.seal{fill:#9b483b}.ink{fill:#344e51}
+.line,.thin,.wave,.branch,.accent,.wall,.crest,.goldline,.road,.edge{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.line{stroke:#547371;stroke-width:2}.thin{stroke:#829995;stroke-width:1.2}.branch{stroke:#547371;stroke-width:2;stroke-dasharray:5 6}
+.wave{stroke:#34778a;stroke-width:2}.accent{stroke:#9b483b;stroke-width:2.5;stroke-dasharray:6 6}
+.wall{stroke:#496765;stroke-width:10}.crest{stroke:#b3c4b8;stroke-width:4}
+.goldline{stroke:#a18043;stroke-width:2}.star{fill:#ffe7aa;stroke:#885f2e;stroke-width:2}
+.edge{stroke:#b89d6e;stroke-width:13}.road{stroke:#fff8df;stroke-width:10}
+.court{fill:#faf5df;stroke:#b39b69;stroke-width:1.6}.yard{fill:#e7ede5;stroke:#829995;stroke-width:1.5}
+.water{fill:#bedfe4;stroke:#34778a;stroke-width:1.8}.snow{fill:#faf9f4}
+</style>
+<defs>
+<g id="hall">
+<path class="court" d="M-24 -19H24V-2H-24Z"/>
+<path class="ink" d="M-36 -24Q-20 -23 -12 -34H12Q20 -23 36 -24L30 -18H-30Z"/>
+<path class="line" d="M-29 -17H29M-18 -17V-3M18 -17V-3M-7 -2V-14H7V-2M-30 -2H30M-34 2H34"/>
+</g>
+<g id="gate">
+<path class="ink" d="M-30 -19Q-15 -18 -9 -25H9Q15 -18 30 -19L26 -14H-26Z"/>
+<path class="seal" d="M-22 -13H22V6H7V-1A7 7 0 0 0 -7 -1V6H-22Z"/>
+</g>
+<g id="peak">
+<path class="rock" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0Z"/>
+<path class="snow" d="M-21 -30L-6 -56L10 -36L2 -38L-3 -32L-10 -39Z"/>
+<path class="line" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0M-24 -25L-38 -5M-6 -56L-9 -41L-4 -30L-12 -12M16 -29L36 -7"/>
+</g>
+<g id="tower">
+<path class="yard" d="M-15 0L-10 -15H10L15 0Z"/>
+<path class="ink" d="M-17 -18Q-5 -18 0 -25Q5 -18 17 -18L14 -14H-14Z"/>
+<path class="thin" d="M-5 -10H5M-6 -6H6M-7 -2H7"/>
+</g>
+</defs>
+<rect x="0" y="0" width="940" height="930" rx="9" class="paper"/>
+<rect x="26" y="20" width="34" height="34" rx="4" class="seal"/>
+<text x="43" y="44" class="stamp">叁</text>
+<text x="74" y="46" class="heading">太微垣朝堂图</text>
+<text x="912" y="45" class="note">南面三门　·　东西各三门</text>
+<path class="thin" d="M26 72H914"/>
+<g id="courtyard"><title>北靠北斗，西北经三台通文昌</title>
+<path class="earth" d="M156 216L358 122H595L788 215L821 553L714 758H220L119 557Z"/>
+<text x="470" y="114" class="minor">北斗校场</text>
+<path class="branch" d="M470 126V134"/>
+<path class="edge" d="M73 155L138 253L199 307H741M470 831V662H371V533H470V451M371 533H538V662H470M156 467H331V520H613V467H784M182 621H301V690M756 621H640V690"/>
+<path class="road" d="M73 155L138 253L199 307H741M470 831V662H371V533H470V451M371 533H538V662H470M156 467H331V520H613V467H784M182 621H301V690M756 621H640V690"/>
+<use xlink:href="#tower" transform="translate(76 145) scale(1)"/>
+<use xlink:href="#tower" transform="translate(127 179) scale(1)"/>
+<text x="112" y="113" class="ochre">下台</text>
+<text x="55" y="234" class="minor">往中台</text>
+</g>
+<g id="walls"><title>南面两执法之间为端门，外侧各留掖门，东西垣相将次序相反</title>
+<path class="wall" d="M226 247L206.8 291.16"/>
+<path class="wall" d="M185.2 340.84000000000003L166 385"/>
+<path class="crest" d="M226 247L206.8 291.16"/>
+<path class="crest" d="M185.2 340.84000000000003L166 385"/>
+<use xlink:href="#gate" transform="translate(196 319) scale(0.8)"/>
+<text x="117" y="322" class="minor red">西太阴门</text>
+<path class="wall" d="M166 385L162.8 437.48"/>
+<path class="wall" d="M159.2 496.52L156 549"/>
+<path class="crest" d="M166 385L162.8 437.48"/>
+<path class="crest" d="M159.2 496.52L156 549"/>
+<use xlink:href="#gate" transform="translate(161 470) scale(0.8)"/>
+<text x="82" y="473" class="minor red">中华西门</text>
+<path class="wall" d="M156 549L173.92000000000002 594.76"/>
+<path class="wall" d="M194.08 646.24L212 692"/>
+<path class="crest" d="M156 549L173.92000000000002 594.76"/>
+<path class="crest" d="M194.08 646.24L212 692"/>
+<use xlink:href="#gate" transform="translate(184 623.5) scale(0.8)"/>
+<text x="105" y="626.5" class="minor red">西太阳门</text>
+<circle cx="226" cy="247" r="8" class="star"/>
+<text x="185" y="253" class="minor">上相</text>
+<circle cx="166" cy="385" r="8" class="star"/>
+<text x="125" y="391" class="minor">次相</text>
+<circle cx="156" cy="549" r="8" class="star"/>
+<text x="115" y="555" class="minor">次将</text>
+<circle cx="212" cy="692" r="8" class="star"/>
+<text x="171" y="698" class="minor">上将</text>
+<path class="wall" d="M714 247L733.2 291.16"/>
+<path class="wall" d="M754.8 340.84000000000003L774 385"/>
+<path class="crest" d="M714 247L733.2 291.16"/>
+<path class="crest" d="M754.8 340.84000000000003L774 385"/>
+<use xlink:href="#gate" transform="translate(744 319) scale(0.8)"/>
+<text x="823" y="322" class="minor red">东太阴门</text>
+<path class="wall" d="M774 385L777.2 437.48"/>
+<path class="wall" d="M780.8 496.52L784 549"/>
+<path class="crest" d="M774 385L777.2 437.48"/>
+<path class="crest" d="M780.8 496.52L784 549"/>
+<use xlink:href="#gate" transform="translate(779 470) scale(0.8)"/>
+<text x="858" y="473" class="minor red">中华东门</text>
+<path class="wall" d="M784 549L766.08 594.76"/>
+<path class="wall" d="M745.92 646.24L728 692"/>
+<path class="crest" d="M784 549L766.08 594.76"/>
+<path class="crest" d="M745.92 646.24L728 692"/>
+<use xlink:href="#gate" transform="translate(756 623.5) scale(0.8)"/>
+<text x="835" y="626.5" class="minor red">东太阳门</text>
+<circle cx="714" cy="247" r="8" class="star"/>
+<text x="755" y="253" class="minor">上将</text>
+<circle cx="774" cy="385" r="8" class="star"/>
+<text x="815" y="391" class="minor">次将</text>
+<circle cx="784" cy="549" r="8" class="star"/>
+<text x="825" y="555" class="minor">次相</text>
+<circle cx="728" cy="692" r="8" class="star"/>
+<text x="769" y="698" class="minor">上相</text>
+<path class="wall" d="M212 692H272"/>
+<path class="crest" d="M212 692H272"/>
+<path class="wall" d="M330 692H430"/>
+<path class="crest" d="M330 692H430"/>
+<path class="wall" d="M510 692H610"/>
+<path class="crest" d="M510 692H610"/>
+<path class="wall" d="M668 692H728"/>
+<path class="crest" d="M668 692H728"/>
+<use xlink:href="#gate" transform="translate(301 694) scale(0.9)"/>
+<text x="301" y="732" class="name red">右掖门</text>
+<use xlink:href="#gate" transform="translate(470 694) scale(1.2)"/>
+<text x="517" y="732" class="name red">端门</text>
+<use xlink:href="#gate" transform="translate(639 694) scale(0.9)"/>
+<text x="639" y="732" class="name red">左掖门</text>
+<circle cx="393" cy="692" r="8" class="star"/>
+<text x="412" y="649" class="minor">右执法</text>
+<circle cx="547" cy="692" r="8" class="star"/>
+<text x="496" y="649" class="minor">左执法</text>
+</g>
+<g id="offices"><title>朝堂与宿卫、候朝处</title>
+<path class="goldline" d="M340 175L381 191L428 202L470 206L512 202L559 191L600 175"/>
+<circle cx="340" cy="175" r="5" class="star"/>
+<circle cx="381" cy="191" r="5" class="star"/>
+<circle cx="428" cy="202" r="5" class="star"/>
+<circle cx="470" cy="206" r="5" class="star"/>
+<circle cx="512" cy="202" r="5" class="star"/>
+<circle cx="559" cy="191" r="5" class="star"/>
+<circle cx="600" cy="175" r="5" class="star"/>
+<text x="470" y="162" class="name">常陈七营</text>
+<use xlink:href="#hall" transform="translate(470 262) scale(0.78)"/>
+<text x="470" y="288" class="name">太子院</text>
+<use xlink:href="#hall" transform="translate(623 253) scale(0.68)"/>
+<text x="623" y="279" class="minor">郎将</text>
+<rect x="604" y="325" width="119" height="115" rx="4" class="court"/>
+<circle cx="625" cy="341" r="4" class="star"/>
+<circle cx="625" cy="356" r="4" class="star"/>
+<circle cx="625" cy="371" r="4" class="star"/>
+<circle cx="625" cy="386" r="4" class="star"/>
+<circle cx="625" cy="401" r="4" class="star"/>
+<circle cx="663" cy="341" r="4" class="star"/>
+<circle cx="663" cy="356" r="4" class="star"/>
+<circle cx="663" cy="371" r="4" class="star"/>
+<circle cx="663" cy="386" r="4" class="star"/>
+<circle cx="663" cy="401" r="4" class="star"/>
+<circle cx="701" cy="341" r="4" class="star"/>
+<circle cx="701" cy="356" r="4" class="star"/>
+<circle cx="701" cy="371" r="4" class="star"/>
+<circle cx="701" cy="386" r="4" class="star"/>
+<circle cx="701" cy="401" r="4" class="star"/>
+<text x="664" y="435" class="minor">郎位十五庐</text>
+<rect x="347" y="322" width="246" height="188" rx="4" class="court"/>
+<use xlink:href="#hall" transform="translate(470 378) scale(1.22)"/>
+<text x="470" y="407" class="major red">凌霄殿</text>
+<circle cx="470" cy="432" r="7" class="star"/>
+<circle cx="470" cy="487" r="7" class="star"/>
+<circle cx="439" cy="461" r="7" class="star"/>
+<circle cx="470" cy="461" r="7" class="star"/>
+<circle cx="501" cy="461" r="7" class="star"/>
+<text x="548" y="467" class="minor ochre">五帝座</text>
+<rect x="218" y="342" width="100" height="90" rx="4" class="yard"/>
+<text x="268" y="380">通明殿</text>
+<text x="268" y="409" class="minor">候朝</text>
+<use xlink:href="#hall" transform="translate(690 517) scale(0.75)"/>
+<text x="690" y="543" class="name">九卿院</text>
+<use xlink:href="#hall" transform="translate(624 566) scale(0.72)"/>
+<text x="624" y="592" class="name">三公堂</text>
+<use xlink:href="#hall" transform="translate(591 621) scale(0.68)"/>
+<text x="591" y="647" class="minor">谒者馆</text>
+<use xlink:href="#hall" transform="translate(270 539) scale(0.76)"/>
+<text x="270" y="565" class="name">御史院</text>
+<path class="line" d="M402 607H522"/>
+<circle cx="402" cy="607" r="5" class="star"/>
+<circle cx="442" cy="607" r="5" class="star"/>
+<circle cx="482" cy="607" r="5" class="star"/>
+<circle cx="522" cy="607" r="5" class="star"/>
+<text x="462" y="589" class="ochre">内屏</text>
+<text x="301" y="774" class="minor">纠察与案卷</text>
+<text x="639" y="774" class="minor">来使候见</text>
+</g>
+<path class="water" d="M53 812H887V841H53Z"/>
+<rect x="448" y="797" width="44" height="59" rx="0" class="court"/>
+<text x="385" y="834" class="blue">天河</text>
+<text x="560" y="834" class="blue">朝天桥</text>
+<path class="thin" d="M26 878H914"/>
+<text x="470" y="910" class="minor">由南天门过朝天桥，正对端门。由紫微垣沿三台东行，入西太阴门。</text>
+</svg>

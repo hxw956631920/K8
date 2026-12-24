@@ -1,0 +1,324 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="1230" viewBox="0 0 1120 1230" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">钟山天庭总图</title>
+<desc id="desc">钟山顶的三垣与天河。紫微垣在北，太微垣居东，天市垣居西南。天河上有西渡、天津和朝天桥。外圈为四山二十八宿的分界。</desc>
+<style>
+text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
+.heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
+.name{font-size:21px;font-weight:bold}.minor,.note{font-size:17px;fill:#476260}.note{text-anchor:end}
+.red{fill:#984637}.blue{fill:#196178}.ochre{fill:#835e26}.stamp{fill:#fffdf2;font-weight:bold}
+.paper{fill:#faf9f4}.earth{fill:#e7ede5}.rock{fill:#c4d2c8}.seal{fill:#9b483b}.ink{fill:#344e51}
+.line,.thin,.wave,.branch,.accent,.wall,.crest,.goldline,.road,.edge{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.line{stroke:#547371;stroke-width:2}.thin{stroke:#829995;stroke-width:1.2}.branch{stroke:#547371;stroke-width:2;stroke-dasharray:5 6}
+.wave{stroke:#34778a;stroke-width:2}.accent{stroke:#9b483b;stroke-width:2.5;stroke-dasharray:6 6}
+.wall{stroke:#496765;stroke-width:10}.crest{stroke:#b3c4b8;stroke-width:4}
+.goldline{stroke:#a18043;stroke-width:2}.star{fill:#ffe7aa;stroke:#885f2e;stroke-width:2}
+.edge{stroke:#b89d6e;stroke-width:13}.road{stroke:#fff8df;stroke-width:10}
+.court{fill:#faf5df;stroke:#b39b69;stroke-width:1.6}.yard{fill:#e7ede5;stroke:#829995;stroke-width:1.5}
+.water{fill:#bedfe4;stroke:#34778a;stroke-width:1.8}.snow{fill:#faf9f4}
+</style>
+<defs>
+<g id="hall">
+<path class="court" d="M-24 -19H24V-2H-24Z"/>
+<path class="ink" d="M-36 -24Q-20 -23 -12 -34H12Q20 -23 36 -24L30 -18H-30Z"/>
+<path class="line" d="M-29 -17H29M-18 -17V-3M18 -17V-3M-7 -2V-14H7V-2M-30 -2H30M-34 2H34"/>
+</g>
+<g id="gate">
+<path class="ink" d="M-30 -19Q-15 -18 -9 -25H9Q15 -18 30 -19L26 -14H-26Z"/>
+<path class="seal" d="M-22 -13H22V6H7V-1A7 7 0 0 0 -7 -1V6H-22Z"/>
+</g>
+<g id="peak">
+<path class="rock" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0Z"/>
+<path class="snow" d="M-21 -30L-6 -56L10 -36L2 -38L-3 -32L-10 -39Z"/>
+<path class="line" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0M-24 -25L-38 -5M-6 -56L-9 -41L-4 -30L-12 -12M16 -29L36 -7"/>
+</g>
+<g id="tower">
+<path class="yard" d="M-15 0L-10 -15H10L15 0Z"/>
+<path class="ink" d="M-17 -18Q-5 -18 0 -25Q5 -18 17 -18L14 -14H-14Z"/>
+<path class="thin" d="M-5 -10H5M-6 -6H6M-7 -2H7"/>
+</g>
+</defs>
+<rect x="0" y="0" width="1120" height="1230" rx="9" class="paper"/>
+<rect x="26" y="20" width="34" height="34" rx="4" class="seal"/>
+<text x="43" y="44" class="stamp">壹</text>
+<text x="74" y="46" class="heading">钟山天庭总图</text>
+<text x="1092" y="45" class="note">上北下南　·　外圈按四方分宿</text>
+<path class="thin" d="M26 72H1094"/>
+<circle cx="560" cy="620" r="529" class="line"/>
+<circle cx="560" cy="620" r="523" class="court"/>
+<circle cx="560" cy="620" r="478" class="earth"/>
+<circle cx="560" cy="620" r="478" class="line"/>
+<g id="quadrant-0"><title>东方苍龙</title>
+<path class="line" d="M898 958L930 990"/>
+<text x="956" y="934" class="name ochre">角</text>
+<path class="thin" d="M971 863L1010 886"/>
+<text x="1013" y="840" class="name ochre">亢</text>
+<path class="thin" d="M1010 782L1052 797"/>
+<text x="1052" y="721" class="name ochre">氐</text>
+<path class="thin" d="M1038 635L1083 636"/>
+<text x="1061" y="617" class="name ochre">房</text>
+<path class="thin" d="M1037 585L1082 582"/>
+<text x="1057" y="564" class="name ochre">心</text>
+<path class="thin" d="M1030 535L1075 527"/>
+<text x="1028" y="447" class="name ochre">尾</text>
+<path class="thin" d="M966 368L1004 344"/>
+<text x="953" y="316" class="name ochre">箕</text>
+</g>
+<g id="quadrant-1"><title>北方玄武</title>
+<path class="line" d="M898 282L930 250"/>
+<text x="833" y="207" class="name ochre">斗</text>
+<path class="thin" d="M732 174L748 132"/>
+<text x="710" y="149" class="name ochre">牛</text>
+<path class="thin" d="M674 156L685 112"/>
+<text x="632" y="131" class="name ochre">女</text>
+<path class="thin" d="M583 143L585 98"/>
+<text x="544" y="126" class="name ochre">虚</text>
+<path class="thin" d="M506 145L501 100"/>
+<text x="437" y="141" class="name ochre">危</text>
+<path class="thin" d="M381 177L364 135"/>
+<text x="314" y="190" class="name ochre">室</text>
+<path class="thin" d="M274 237L247 201"/>
+<text x="232" y="248" class="name ochre">壁</text>
+</g>
+<g id="quadrant-2"><title>西方白虎</title>
+<path class="line" d="M222 282L190 250"/>
+<text x="155" y="333" class="name ochre">奎</text>
+<path class="thin" d="M134 403L94 383"/>
+<text x="90" y="454" class="name ochre">娄</text>
+<path class="thin" d="M95 508L51 498"/>
+<text x="61" y="578" class="name ochre">胃</text>
+<path class="thin" d="M82 639L37 641"/>
+<text x="64" y="701" class="name ochre">昴</text>
+<path class="thin" d="M97 741L54 752"/>
+<text x="101" y="828" class="name ochre">毕</text>
+<path class="thin" d="M157 878L120 902"/>
+<text x="143" y="905" class="minor ochre">觜</text>
+<path class="thin" d="M168 893L131 919"/>
+<text x="176" y="949" class="name ochre">参</text>
+</g>
+<g id="quadrant-3"><title>南方朱雀</title>
+<path class="line" d="M222 958L190 990"/>
+<text x="296" y="1053" class="name ochre">井</text>
+<path class="thin" d="M408 1073L394 1116"/>
+<text x="415" y="1106" class="name ochre">鬼</text>
+<path class="thin" d="M434 1081L422 1125"/>
+<text x="480" y="1121" class="name ochre">柳</text>
+<path class="thin" d="M533 1097L531 1142"/>
+<text x="556" y="1128" class="name ochre">星</text>
+<path class="thin" d="M580 1098L582 1143"/>
+<text x="644" y="1121" class="name ochre">张</text>
+<path class="thin" d="M699 1077L712 1120"/>
+<text x="765" y="1084" class="name ochre">翼</text>
+<path class="thin" d="M809 1028L832 1067"/>
+<text x="870" y="1021" class="name ochre">轸</text>
+</g>
+<g id="ridges"><title>四面山脊与山内盆地</title>
+<path class="court" d="M211 414Q264 367 322 356L398 301Q463 259 578 267L727 303Q806 324 887 446L924 570L943 656L913 789L813 842L731 869L642 929L517 911L421 925L303 875L218 810L188 718L207 603L182 540Z"/>
+<use xlink:href="#peak" transform="translate(420 248) scale(0.84)"/>
+<use xlink:href="#peak" transform="translate(564 225) scale(0.72)"/>
+<use xlink:href="#peak" transform="translate(678 252) scale(0.82)"/>
+<use xlink:href="#peak" transform="translate(762 302) scale(0.76)"/>
+<use xlink:href="#peak" transform="translate(231 367) scale(0.68)"/>
+<use xlink:href="#peak" transform="translate(188 504) scale(0.85)"/>
+<use xlink:href="#peak" transform="translate(175 577) scale(0.86)"/>
+<use xlink:href="#peak" transform="translate(164 750) scale(0.75)"/>
+<use xlink:href="#peak" transform="translate(220 873) scale(0.52)"/>
+<use xlink:href="#peak" transform="translate(852 390) scale(0.78)"/>
+<use xlink:href="#peak" transform="translate(927 466) scale(0.9)"/>
+<use xlink:href="#peak" transform="translate(953 567) scale(0.75)"/>
+<use xlink:href="#peak" transform="translate(951 744) scale(0.69)"/>
+<use xlink:href="#peak" transform="translate(310 948) scale(0.72)"/>
+<use xlink:href="#peak" transform="translate(398 982) scale(1)"/>
+<use xlink:href="#peak" transform="translate(512 1036) scale(1)"/>
+<use xlink:href="#peak" transform="translate(733 966) scale(0.84)"/>
+<use xlink:href="#peak" transform="translate(806 920) scale(0.7)"/>
+<text x="560" y="255" class="name">蛟龙山</text>
+<text x="560" y="171" class="minor">北方玄武</text>
+<text x="148" y="611" class="name">劲</text>
+<text x="148" y="639" class="name">草</text>
+<text x="148" y="667" class="name">山</text>
+<text x="965" y="606" class="name">束</text>
+<text x="965" y="634" class="name">木</text>
+<text x="965" y="662" class="name">山</text>
+<text x="397" y="1010" class="name">平邪山</text>
+<text x="560" y="1073" class="minor">南方朱雀</text>
+<text x="108" y="589" class="minor">西</text>
+<text x="108" y="613" class="minor">方</text>
+<text x="108" y="637" class="minor">白</text>
+<text x="108" y="661" class="minor">虎</text>
+<text x="1012" y="589" class="minor">东</text>
+<text x="1012" y="613" class="minor">方</text>
+<text x="1012" y="637" class="minor">苍</text>
+<text x="1012" y="661" class="minor">龙</text>
+</g>
+<g id="river"><title>天河自西北流向东南，至束木山麓潜入山下</title>
+<path class="water" d="M203 431C328 455 306 596 447 646S645 613 766 678S872 743 930 753L917 786C805 779 791 730 727 703S568 743 429 686S305 507 193 465Z"/>
+<path class="wave" d="M233 462Q272 483 296 532M408 664q27 13 88 18M666 676q23 -2 39 4M841 747q33 17 57 17"/>
+<text x="638" y="688" class="blue">天 河</text>
+<path class="ink" d="M912 781q0 -29 22 -31l-4 31Z"/>
+<text x="909" y="811" class="minor blue">伏流</text>
+</g>
+<g id="entrances"><title>两关入山，建木树冠伸至东南岸</title>
+<path class="accent" d="M160 204L179 229M235 284L269 318L342 394L369 463"/>
+<use xlink:href="#gate" transform="translate(265 319) scale(1)"/>
+<text x="92" y="273" class="name red">西北天门</text>
+<text x="130" y="189" class="minor">往玄洲风山</text>
+<path class="accent" d="M696 1038Q604 999 604 924V877"/>
+<use xlink:href="#gate" transform="translate(604 963) scale(1)"/>
+<text x="539" y="976" class="name red">南天门</text>
+<path class="rock" d="M670 1044L680 1021L703 1012L725 1044Z"/>
+<path class="ink" d="M685 1044a12 16 0 0 1 24 0Z"/>
+<text x="840" y="1127" class="minor">东南入山洞口</text>
+<path class="yard" d="M803 862C760 853 776 821 800 824C810 798 840 815 844 824C868 803 894 834 878 850C909 868 879 892 855 879L813 880Z"/>
+<path class="rock" d="M861 930L849 881L821 841L841 856L844 832L850 857L870 840L859 866L875 905Z"/>
+<path class="line" d="M861 930L849 881L821 841M849 881L870 840"/>
+<text x="911" y="905" class="name">建木</text>
+</g>
+<g id="routes"><title>南关分三路。三台道接文昌与太微西北，阁道上通阊阖门。</title>
+<path class="edge" d="M604 920V881L552 780V705 M604 881L501 876L429 893L348 878 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L708 511"/>
+<path class="road" d="M604 920V881L552 780V705 M604 881L501 876L429 893L348 878 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L708 511"/>
+<path class="branch" d="M274 323L275 405L246 455M285 490L263 562L266 661L257 722M267 662L321 685L350 688M519 878L552 780M794 781L816 846"/>
+<path class="accent" d="M243 451L289 498"/>
+<text x="230" y="540" class="blue">西渡</text>
+<path class="water" d="M278 402Q284 379 304 382Q326 387 319 409Q297 423 278 402Z"/>
+<text x="237" y="427" class="minor blue">瑶池</text>
+<path class="branch" d="M320 399L348 422"/>
+<rect x="540" y="650" width="24" height="76" rx="0" class="court"/>
+<path class="thin" d="M541 652h22"/>
+<path class="thin" d="M541 661h22"/>
+<path class="thin" d="M541 670h22"/>
+<path class="thin" d="M541 679h22"/>
+<path class="thin" d="M541 688h22"/>
+<path class="thin" d="M541 697h22"/>
+<path class="thin" d="M541 706h22"/>
+<path class="thin" d="M541 715h22"/>
+<path class="thin" d="M541 724h22"/>
+<rect x="783" y="672" width="24" height="76" rx="0" class="court"/>
+<path class="thin" d="M784 674h22"/>
+<path class="thin" d="M784 683h22"/>
+<path class="thin" d="M784 692h22"/>
+<path class="thin" d="M784 701h22"/>
+<path class="thin" d="M784 710h22"/>
+<path class="thin" d="M784 719h22"/>
+<path class="thin" d="M784 728h22"/>
+<path class="thin" d="M784 737h22"/>
+<path class="thin" d="M784 746h22"/>
+<text x="512" y="726" class="name blue">天津</text>
+<text x="856" y="701" class="blue">朝天桥</text>
+<text x="595" y="611" class="ochre">阁道</text>
+<text x="687" y="864" class="minor">朝天道</text>
+<text x="510" y="807" class="minor">津路</text>
+<text x="440" y="913" class="minor">市道</text>
+<use xlink:href="#tower" transform="translate(405 521) scale(0.8)"/>
+<use xlink:href="#tower" transform="translate(439 521) scale(0.8)"/>
+<text x="422" y="561" class="minor">上台</text>
+<use xlink:href="#tower" transform="translate(535 543) scale(0.8)"/>
+<use xlink:href="#tower" transform="translate(569 543) scale(0.8)"/>
+<text x="520" y="583" class="minor">中台</text>
+<use xlink:href="#tower" transform="translate(631 523) scale(0.8)"/>
+<use xlink:href="#tower" transform="translate(665 523) scale(0.8)"/>
+<text x="648" y="563" class="minor">下台</text>
+<text x="386" y="396" class="minor">传舍</text>
+<use xlink:href="#hall" transform="translate(340 372) scale(0.65)"/>
+<use xlink:href="#hall" transform="translate(359 446) scale(0.66)"/>
+<text x="359" y="472" class="minor">文昌</text>
+</g>
+<g id="north-dipper"><title>北斗七座授时台，斗魁围出校场，斗柄沿山脊向东</title>
+<path class="goldline" d="M661 336L668 390L717 397L731 352L661 336"/>
+<circle cx="661" cy="336" r="6" class="star"/>
+<circle cx="668" cy="390" r="6" class="star"/>
+<circle cx="717" cy="397" r="6" class="star"/>
+<circle cx="731" cy="352" r="6" class="star"/>
+<circle cx="661" cy="336" r="6" class="star"/>
+<path class="goldline" d="M731 352L767 340L793 356L824 357"/>
+<circle cx="731" cy="352" r="6" class="star"/>
+<circle cx="767" cy="340" r="6" class="star"/>
+<circle cx="793" cy="356" r="6" class="star"/>
+<circle cx="824" cy="357" r="6" class="star"/>
+<text x="757" y="425" class="ochre">北斗七台</text>
+</g>
+<g id="enclosures"><title>三垣各据一方，金点标出垣星</title>
+<path class="line" d="M500 480L461 461L434 430L423 392L431 354L455 322L492 300"/>
+<circle cx="500" cy="480" r="5" class="star"/>
+<circle cx="461" cy="461" r="5" class="star"/>
+<circle cx="434" cy="430" r="5" class="star"/>
+<circle cx="423" cy="392" r="5" class="star"/>
+<circle cx="431" cy="354" r="5" class="star"/>
+<circle cx="455" cy="322" r="5" class="star"/>
+<circle cx="492" cy="300" r="5" class="star"/>
+<path class="line" d="M568 480L602 465L628 440L643 409L644 376L632 344L608 318L576 300"/>
+<circle cx="568" cy="480" r="5" class="star"/>
+<circle cx="602" cy="465" r="5" class="star"/>
+<circle cx="628" cy="440" r="5" class="star"/>
+<circle cx="643" cy="409" r="5" class="star"/>
+<circle cx="644" cy="376" r="5" class="star"/>
+<circle cx="632" cy="344" r="5" class="star"/>
+<circle cx="608" cy="318" r="5" class="star"/>
+<circle cx="576" cy="300" r="5" class="star"/>
+<use xlink:href="#hall" transform="translate(534 372) scale(1.12)"/>
+<text x="534" y="406" class="major red">紫微垣</text>
+<text x="534" y="435" class="ochre">北极宫</text>
+<use xlink:href="#gate" transform="translate(534 485) scale(0.78)"/>
+<text x="477" y="507" class="minor red">阊阖门</text>
+<path class="line" d="M766 631L719 599L700 545L715 491L759 455"/>
+<circle cx="766" cy="631" r="5" class="star"/>
+<circle cx="719" cy="599" r="5" class="star"/>
+<circle cx="700" cy="545" r="5" class="star"/>
+<circle cx="715" cy="491" r="5" class="star"/>
+<circle cx="759" cy="455" r="5" class="star"/>
+<path class="line" d="M824 631L871 599L890 545L875 491L831 455"/>
+<circle cx="824" cy="631" r="5" class="star"/>
+<circle cx="871" cy="599" r="5" class="star"/>
+<circle cx="890" cy="545" r="5" class="star"/>
+<circle cx="875" cy="491" r="5" class="star"/>
+<circle cx="831" cy="455" r="5" class="star"/>
+<use xlink:href="#hall" transform="translate(795 525) scale(1.12)"/>
+<text x="795" y="559" class="major red">太微垣</text>
+<text x="795" y="588" class="ochre">凌霄殿</text>
+<use xlink:href="#gate" transform="translate(795 636) scale(0.78)"/>
+<text x="836" y="658" class="minor red">端门</text>
+<path class="line" d="M310 873L282 863L259 849L241 830L229 808L224 785L227 762L237 740L253 720L275 704L302 693"/>
+<circle cx="310" cy="873" r="5" class="star"/>
+<circle cx="282" cy="863" r="5" class="star"/>
+<circle cx="259" cy="849" r="5" class="star"/>
+<circle cx="241" cy="830" r="5" class="star"/>
+<circle cx="229" cy="808" r="5" class="star"/>
+<circle cx="224" cy="785" r="5" class="star"/>
+<circle cx="227" cy="762" r="5" class="star"/>
+<circle cx="237" cy="740" r="5" class="star"/>
+<circle cx="253" cy="720" r="5" class="star"/>
+<circle cx="275" cy="704" r="5" class="star"/>
+<circle cx="302" cy="693" r="5" class="star"/>
+<path class="line" d="M386 873L414 863L437 849L455 830L467 808L472 785L469 762L459 740L443 720L421 704L394 693"/>
+<circle cx="386" cy="873" r="5" class="star"/>
+<circle cx="414" cy="863" r="5" class="star"/>
+<circle cx="437" cy="849" r="5" class="star"/>
+<circle cx="455" cy="830" r="5" class="star"/>
+<circle cx="467" cy="808" r="5" class="star"/>
+<circle cx="472" cy="785" r="5" class="star"/>
+<circle cx="469" cy="762" r="5" class="star"/>
+<circle cx="459" cy="740" r="5" class="star"/>
+<circle cx="443" cy="720" r="5" class="star"/>
+<circle cx="421" cy="704" r="5" class="star"/>
+<circle cx="394" cy="693" r="5" class="star"/>
+<use xlink:href="#hall" transform="translate(348 765) scale(1.12)"/>
+<text x="348" y="799" class="major red">天市垣</text>
+<text x="348" y="828" class="ochre">市楼</text>
+<use xlink:href="#gate" transform="translate(348 878) scale(0.78)"/>
+<text x="291" y="900" class="minor red">市南门</text>
+<text x="289" y="633" class="minor">贯索</text>
+<text x="350" y="658" class="minor">天纪</text>
+<text x="345" y="721" class="minor blue">北埠</text>
+<path class="branch" d="M350 688Q373 674 410 692L474 709L492 745L552 751"/>
+</g>
+<path class="thin" d="M27 1168H1093"/>
+<circle cx="58" cy="1198" r="6" class="star"/>
+<text x="113" y="1204" class="minor">垣星</text>
+<path class="edge" d="M221 1198h55"/>
+<path class="road" d="M221 1198h55"/>
+<text x="328" y="1204" class="minor">干道</text>
+<path class="branch" d="M420 1198h60"/>
+<text x="530" y="1204" class="minor">支路</text>
+<path class="accent" d="M618 1198h60"/>
+<text x="769" y="1204" class="minor">山道与渡线</text>
+<text x="1088" y="1204" class="note">各处间距为示意</text>
+</svg>

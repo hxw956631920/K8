@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="940" viewBox="0 0 940 940" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">西北天门与瑶池图</title>
+<desc id="desc">西北天门下分道，东南经传舍到文昌，南下经瑶池西岸到西渡。蟠桃园在池北，沿西侧山径可上离恨天。</desc>
+<style>
+text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
+.heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
+.name{font-size:21px;font-weight:bold}.minor,.note{font-size:17px;fill:#476260}.note{text-anchor:end}
+.red{fill:#984637}.blue{fill:#196178}.ochre{fill:#835e26}.stamp{fill:#fffdf2;font-weight:bold}
+.paper{fill:#faf9f4}.earth{fill:#e7ede5}.rock{fill:#c4d2c8}.seal{fill:#9b483b}.ink{fill:#344e51}
+.line,.thin,.wave,.branch,.accent,.wall,.crest,.goldline,.road,.edge{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.line{stroke:#547371;stroke-width:2}.thin{stroke:#829995;stroke-width:1.2}.branch{stroke:#547371;stroke-width:2;stroke-dasharray:5 6}
+.wave{stroke:#34778a;stroke-width:2}.accent{stroke:#9b483b;stroke-width:2.5;stroke-dasharray:6 6}
+.wall{stroke:#496765;stroke-width:10}.crest{stroke:#b3c4b8;stroke-width:4}
+.goldline{stroke:#a18043;stroke-width:2}.star{fill:#ffe7aa;stroke:#885f2e;stroke-width:2}
+.edge{stroke:#b89d6e;stroke-width:13}.road{stroke:#fff8df;stroke-width:10}
+.court{fill:#faf5df;stroke:#b39b69;stroke-width:1.6}.yard{fill:#e7ede5;stroke:#829995;stroke-width:1.5}
+.water{fill:#bedfe4;stroke:#34778a;stroke-width:1.8}.snow{fill:#faf9f4}
+</style>
+<defs>
+<g id="hall">
+<path class="court" d="M-24 -19H24V-2H-24Z"/>
+<path class="ink" d="M-36 -24Q-20 -23 -12 -34H12Q20 -23 36 -24L30 -18H-30Z"/>
+<path class="line" d="M-29 -17H29M-18 -17V-3M18 -17V-3M-7 -2V-14H7V-2M-30 -2H30M-34 2H34"/>
+</g>
+<g id="gate">
+<path class="ink" d="M-30 -19Q-15 -18 -9 -25H9Q15 -18 30 -19L26 -14H-26Z"/>
+<path class="seal" d="M-22 -13H22V6H7V-1A7 7 0 0 0 -7 -1V6H-22Z"/>
+</g>
+<g id="peak">
+<path class="rock" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0Z"/>
+<path class="snow" d="M-21 -30L-6 -56L10 -36L2 -38L-3 -32L-10 -39Z"/>
+<path class="line" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0M-24 -25L-38 -5M-6 -56L-9 -41L-4 -30L-12 -12M16 -29L36 -7"/>
+</g>
+<g id="tower">
+<path class="yard" d="M-15 0L-10 -15H10L15 0Z"/>
+<path class="ink" d="M-17 -18Q-5 -18 0 -25Q5 -18 17 -18L14 -14H-14Z"/>
+<path class="thin" d="M-5 -10H5M-6 -6H6M-7 -2H7"/>
+</g>
+</defs>
+<rect x="0" y="0" width="940" height="940" rx="9" class="paper"/>
+<rect x="26" y="20" width="34" height="34" rx="4" class="seal"/>
+<text x="43" y="44" class="stamp">伍</text>
+<text x="74" y="46" class="heading">西北天门与瑶池图</text>
+<text x="912" y="45" class="note">西北入关　·　东接文昌　·　南渡天河</text>
+<path class="thin" d="M26 72H914"/>
+<g id="spur"><title>蛟龙山与劲草山夹出一道山口</title>
+<path class="earth" d="M46 107H896V276L755 316L642 272L519 266L396 282L276 344L196 467L158 592L69 552Z"/>
+<use xlink:href="#peak" transform="translate(99 228) scale(0.58)"/>
+<use xlink:href="#peak" transform="translate(133 378) scale(1.03)"/>
+<use xlink:href="#peak" transform="translate(110 441) scale(0.72)"/>
+<use xlink:href="#peak" transform="translate(370 193) scale(0.92)"/>
+<use xlink:href="#peak" transform="translate(515 209) scale(1.29)"/>
+<use xlink:href="#peak" transform="translate(646 191) scale(0.8)"/>
+<use xlink:href="#peak" transform="translate(807 233) scale(1.1)"/>
+<text x="604" y="232" class="name">蛟龙山</text>
+<text x="102" y="484" class="name">劲草山</text>
+<path class="accent" d="M112 136L279 302"/>
+<text x="168" y="127" class="minor">往玄洲风山</text>
+<use xlink:href="#gate" transform="translate(224 249) scale(1.35)"/>
+<text x="304" y="209" class="name red">西北天门</text>
+<path class="branch" d="M280 302L160 500L183 679"/>
+<path class="edge" d="M280 302L435 309L604 386L761 557L865 670"/>
+<path class="road" d="M280 302L435 309L604 386L761 557L865 670"/>
+<text x="376" y="282" class="ochre">驿道</text>
+<use xlink:href="#hall" transform="translate(575 297) scale(0.59)"/>
+<use xlink:href="#hall" transform="translate(631 319) scale(0.59)"/>
+<use xlink:href="#hall" transform="translate(687 341) scale(0.59)"/>
+<text x="584" y="349" class="name">传舍九院</text>
+<path class="thin" d="M674 381L603 386M713 427L675 463M641 442L633 487"/>
+<use xlink:href="#hall" transform="translate(767 381) scale(1.1)"/>
+<text x="767" y="407" class="name">御马监</text>
+<path class="thin" d="M787 438V476H719V438ZM729 438V475M739 438V475M749 438V475M759 438V475M769 438V475M779 438V475"/>
+<text x="855" y="453" class="minor">马厩</text>
+<use xlink:href="#hall" transform="translate(853 554) scale(0.97)"/>
+<text x="853" y="580" class="name">文昌六府</text>
+<text x="824" y="698" class="minor">往三台、阊阖门</text>
+</g>
+<g id="garden"><title>三进果园，南门面池。西岸山路升向离恨天，客路从东岸接入</title>
+<path class="water" d="M278 562C313 495 416 551 485 515C580 480 661 521 635 559C605 606 663 634 562 656C489 672 404 597 354 625C279 661 246 612 278 562Z"/>
+<path class="wave" d="M302 586q22 -9 61 -1M473 607q45 26 91 13M518 545q40 -13 70 -4"/>
+<text x="435" y="578" class="major blue">瑶 池</text>
+<path class="branch" d="M176 613L266 494L382 493L423 506M610 602L671 577L755 557M667 575L636 492L547 461M260 492L242 406L191 368L172 292"/>
+<rect x="300" y="358" width="244" height="120" rx="4" class="yard"/>
+<path class="thin" d="M300 398H544M300 438H544"/>
+<text x="413" y="385" class="minor">后园</text>
+<circle cx="321" cy="376" r="7" class="rock"/>
+<path class="line" d="M321 382v7"/>
+<circle cx="349" cy="376" r="7" class="rock"/>
+<path class="line" d="M349 382v7"/>
+<circle cx="476" cy="376" r="7" class="rock"/>
+<path class="line" d="M476 382v7"/>
+<circle cx="504" cy="376" r="7" class="rock"/>
+<path class="line" d="M504 382v7"/>
+<circle cx="530" cy="376" r="7" class="rock"/>
+<path class="line" d="M530 382v7"/>
+<text x="413" y="425" class="minor">中园</text>
+<circle cx="321" cy="416" r="7" class="rock"/>
+<path class="line" d="M321 422v7"/>
+<circle cx="349" cy="416" r="7" class="rock"/>
+<path class="line" d="M349 422v7"/>
+<circle cx="476" cy="416" r="7" class="rock"/>
+<path class="line" d="M476 422v7"/>
+<circle cx="504" cy="416" r="7" class="rock"/>
+<path class="line" d="M504 422v7"/>
+<circle cx="530" cy="416" r="7" class="rock"/>
+<path class="line" d="M530 422v7"/>
+<text x="413" y="465" class="minor">前园</text>
+<circle cx="321" cy="456" r="7" class="rock"/>
+<path class="line" d="M321 462v7"/>
+<circle cx="349" cy="456" r="7" class="rock"/>
+<path class="line" d="M349 462v7"/>
+<circle cx="476" cy="456" r="7" class="rock"/>
+<path class="line" d="M476 462v7"/>
+<circle cx="504" cy="456" r="7" class="rock"/>
+<path class="line" d="M504 462v7"/>
+<circle cx="530" cy="456" r="7" class="rock"/>
+<path class="line" d="M530 462v7"/>
+<text x="422" y="348" class="name">蟠桃园</text>
+<use xlink:href="#gate" transform="translate(423 489) scale(0.64)"/>
+<text x="484" y="504" class="minor red">园门</text>
+<use xlink:href="#hall" transform="translate(638 604) scale(1.08)"/>
+<text x="638" y="630" class="name">瑶池宫</text>
+<text x="689" y="548" class="minor">客道</text>
+<text x="563" y="497" class="minor">送果廊</text>
+<text x="217" y="519" class="minor ochre">西磴</text>
+<text x="96" y="263" class="minor red">上离恨天</text>
+<text x="96" y="292" class="name">兜率宫</text>
+</g>
+<g id="wharf"><title>天河上游西渡接天市，舟船沿水至北埠</title>
+<path class="water" d="M41 615Q262 741 476 699T896 761V826Q741 717 506 771T41 681Z"/>
+<path class="wave" d="M90 672Q189 727 313 727M652 735Q760 734 844 773"/>
+<text x="466" y="744" class="blue">天 河</text>
+<path class="accent" d="M184 682L171 773"/>
+<text x="122" y="753" class="blue">西渡</text>
+<rect x="153" y="667" width="60" height="13" rx="0" class="court"/>
+<rect x="142" y="773" width="60" height="13" rx="0" class="court"/>
+<path class="branch" d="M174 787L263 855M308 850Q424 823 528 828L773 838"/>
+<text x="274" y="809" class="minor">往天市西垣</text>
+<text x="666" y="821" class="minor">沿岸往天市北埠</text>
+</g>
+<path class="thin" d="M26 888H914"/>
+<text x="470" y="920" class="minor">离恨天高于山口，图中只标上行的山径。瑶池与天河隔着一道石堤。</text>
+</svg>

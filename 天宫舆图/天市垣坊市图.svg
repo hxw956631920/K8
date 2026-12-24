@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="930" viewBox="0 0 940 930" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">天市垣坊市图</title>
+<desc id="desc">天市两侧各十一座会馆。北面临河有贯索和天纪。货从南门车肆或北埠入市，分别到斗、斛和帛度验货，市楼居中。</desc>
+<style>
+text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
+.heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
+.name{font-size:21px;font-weight:bold}.minor,.note{font-size:17px;fill:#476260}.note{text-anchor:end}
+.red{fill:#984637}.blue{fill:#196178}.ochre{fill:#835e26}.stamp{fill:#fffdf2;font-weight:bold}
+.paper{fill:#faf9f4}.earth{fill:#e7ede5}.rock{fill:#c4d2c8}.seal{fill:#9b483b}.ink{fill:#344e51}
+.line,.thin,.wave,.branch,.accent,.wall,.crest,.goldline,.road,.edge{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.line{stroke:#547371;stroke-width:2}.thin{stroke:#829995;stroke-width:1.2}.branch{stroke:#547371;stroke-width:2;stroke-dasharray:5 6}
+.wave{stroke:#34778a;stroke-width:2}.accent{stroke:#9b483b;stroke-width:2.5;stroke-dasharray:6 6}
+.wall{stroke:#496765;stroke-width:10}.crest{stroke:#b3c4b8;stroke-width:4}
+.goldline{stroke:#a18043;stroke-width:2}.star{fill:#ffe7aa;stroke:#885f2e;stroke-width:2}
+.edge{stroke:#b89d6e;stroke-width:13}.road{stroke:#fff8df;stroke-width:10}
+.court{fill:#faf5df;stroke:#b39b69;stroke-width:1.6}.yard{fill:#e7ede5;stroke:#829995;stroke-width:1.5}
+.water{fill:#bedfe4;stroke:#34778a;stroke-width:1.8}.snow{fill:#faf9f4}
+</style>
+<defs>
+<g id="hall">
+<path class="court" d="M-24 -19H24V-2H-24Z"/>
+<path class="ink" d="M-36 -24Q-20 -23 -12 -34H12Q20 -23 36 -24L30 -18H-30Z"/>
+<path class="line" d="M-29 -17H29M-18 -17V-3M18 -17V-3M-7 -2V-14H7V-2M-30 -2H30M-34 2H34"/>
+</g>
+<g id="gate">
+<path class="ink" d="M-30 -19Q-15 -18 -9 -25H9Q15 -18 30 -19L26 -14H-26Z"/>
+<path class="seal" d="M-22 -13H22V6H7V-1A7 7 0 0 0 -7 -1V6H-22Z"/>
+</g>
+<g id="peak">
+<path class="rock" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0Z"/>
+<path class="snow" d="M-21 -30L-6 -56L10 -36L2 -38L-3 -32L-10 -39Z"/>
+<path class="line" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0M-24 -25L-38 -5M-6 -56L-9 -41L-4 -30L-12 -12M16 -29L36 -7"/>
+</g>
+<g id="tower">
+<path class="yard" d="M-15 0L-10 -15H10L15 0Z"/>
+<path class="ink" d="M-17 -18Q-5 -18 0 -25Q5 -18 17 -18L14 -14H-14Z"/>
+<path class="thin" d="M-5 -10H5M-6 -6H6M-7 -2H7"/>
+</g>
+</defs>
+<rect x="0" y="0" width="940" height="930" rx="9" class="paper"/>
+<rect x="26" y="20" width="34" height="34" rx="4" class="seal"/>
+<text x="43" y="44" class="stamp">肆</text>
+<text x="74" y="46" class="heading">天市垣坊市图</text>
+<text x="912" y="45" class="note">两垣二十二馆　·　北接天河</text>
+<path class="thin" d="M26 72H914"/>
+<g id="quays"><title>北岸通文昌，南岸有西渡及天市北埠</title>
+<path class="water" d="M53 97Q196 157 459 119T887 124V164Q710 112 466 157T53 136Z"/>
+<text x="468" y="145" class="blue">天 河</text>
+<path class="accent" d="M157 94L137 180"/>
+<text x="98" y="182" class="blue">西渡</text>
+<text x="246" y="108" class="minor">往西北天门</text>
+<path class="branch" d="M510 161H835"/>
+<text x="812" y="190" class="minor blue">沿岸往天津</text>
+<rect x="432" y="153" width="76" height="31" rx="0" class="court"/>
+<path class="thin" d="M443 159H497M443 166H497M443 173H497"/>
+<text x="470" y="208" class="name">北埠</text>
+<path class="goldline" d="M262 221L237 222L209 210L202 190L232 181L269 177L303 181L317 208L302 222"/>
+<circle cx="262" cy="221" r="4" class="star"/>
+<circle cx="237" cy="222" r="4" class="star"/>
+<circle cx="209" cy="210" r="4" class="star"/>
+<circle cx="202" cy="190" r="4" class="star"/>
+<circle cx="232" cy="181" r="4" class="star"/>
+<circle cx="269" cy="177" r="4" class="star"/>
+<circle cx="303" cy="181" r="4" class="star"/>
+<circle cx="317" cy="208" r="4" class="star"/>
+<circle cx="302" cy="222" r="4" class="star"/>
+<text x="258" y="206" class="minor">贯索</text>
+<path class="goldline" d="M586 192L605 186L625 181L644 191L662 186L680 189L699 177L720 181L739 193"/>
+<circle cx="586" cy="192" r="4" class="star"/>
+<circle cx="605" cy="186" r="4" class="star"/>
+<circle cx="625" cy="181" r="4" class="star"/>
+<circle cx="644" cy="191" r="4" class="star"/>
+<circle cx="662" cy="186" r="4" class="star"/>
+<circle cx="680" cy="189" r="4" class="star"/>
+<circle cx="699" cy="177" r="4" class="star"/>
+<circle cx="720" cy="181" r="4" class="star"/>
+<circle cx="739" cy="193" r="4" class="star"/>
+<text x="664" y="218" class="minor">天纪</text>
+</g>
+<g id="market"><title>垣墙内沿街有二十二馆，南门外接市道</title>
+<path class="earth" d="M396 238H544L713 306L796 517L722 680L535 807H405L218 680L144 517L227 306Z"/>
+<path class="wall" d="M407 789L325 757L254 708L206 644L173 575L163 502L173 429L196 368L244 312L310 267L392 242"/>
+<path class="crest" d="M407 789L325 757L254 708L206 644L173 575L163 502L173 429L196 368L244 312L310 267L392 242"/>
+<circle cx="407" cy="789" r="8" class="star"/>
+<text x="360" y="796" class="minor">韩</text>
+<circle cx="325" cy="757" r="8" class="star"/>
+<text x="278" y="764" class="minor">楚</text>
+<circle cx="254" cy="708" r="8" class="star"/>
+<text x="207" y="715" class="minor">梁</text>
+<circle cx="206" cy="644" r="8" class="star"/>
+<text x="159" y="651" class="minor">巴</text>
+<circle cx="173" cy="575" r="8" class="star"/>
+<text x="126" y="582" class="minor">蜀</text>
+<circle cx="163" cy="502" r="8" class="star"/>
+<text x="116" y="509" class="minor">秦</text>
+<circle cx="173" cy="429" r="8" class="star"/>
+<text x="126" y="436" class="minor">周</text>
+<circle cx="196" cy="368" r="8" class="star"/>
+<text x="149" y="375" class="minor">郑</text>
+<circle cx="244" cy="312" r="8" class="star"/>
+<text x="197" y="319" class="minor">晋</text>
+<circle cx="310" cy="267" r="8" class="star"/>
+<text x="263" y="274" class="minor">河间</text>
+<circle cx="392" cy="242" r="8" class="star"/>
+<text x="345" y="249" class="minor">河中</text>
+<path class="wall" d="M533 789L615 757L686 708L734 644L767 575L777 502L767 429L744 368L696 312L630 267L548 242"/>
+<path class="crest" d="M533 789L615 757L686 708L734 644L767 575L777 502L767 429L744 368L696 312L630 267L548 242"/>
+<circle cx="533" cy="789" r="8" class="star"/>
+<text x="580" y="796" class="minor">宋</text>
+<circle cx="615" cy="757" r="8" class="star"/>
+<text x="662" y="764" class="minor">南海</text>
+<circle cx="686" cy="708" r="8" class="star"/>
+<text x="733" y="715" class="minor">燕</text>
+<circle cx="734" cy="644" r="8" class="star"/>
+<text x="781" y="651" class="minor">东海</text>
+<circle cx="767" cy="575" r="8" class="star"/>
+<text x="814" y="582" class="minor">徐</text>
+<circle cx="777" cy="502" r="8" class="star"/>
+<text x="824" y="509" class="minor">吴越</text>
+<circle cx="767" cy="429" r="8" class="star"/>
+<text x="814" y="436" class="minor">齐</text>
+<circle cx="744" cy="368" r="8" class="star"/>
+<text x="791" y="375" class="minor">中山</text>
+<circle cx="696" cy="312" r="8" class="star"/>
+<text x="743" y="319" class="minor">九河</text>
+<circle cx="630" cy="267" r="8" class="star"/>
+<text x="677" y="274" class="minor">赵</text>
+<circle cx="548" cy="242" r="8" class="star"/>
+<text x="595" y="249" class="minor">魏</text>
+<path class="branch" d="M133 184L144 313L198 353M376 222L470 222L760 223L806 197"/>
+<path class="edge" d="M470 223V301L390 340V421L470 461L550 421V340L470 301M470 461V479M470 662V833H804M470 723L332 669L300 591V469H631V627L570 685L470 710"/>
+<path class="road" d="M470 223V301L390 340V421L470 461L550 421V340L470 301M470 461V479M470 662V833H804M470 723L332 669L300 591V469H631V627L570 685L470 710"/>
+<path class="thin" d="M300 461V423M337 366L381 319M635 468V394L565 319M311 595H415M525 595H630M340 670H457M482 670H600"/>
+</g>
+<g id="trade"><title>帝座面南，列肆在斛西北。斗斛在市楼以北，车肆偏在南门东侧</title>
+<rect x="407" y="333" width="126" height="88" rx="4" class="court"/>
+<use xlink:href="#hall" transform="translate(470 382) scale(0.9)"/>
+<text x="470" y="408" class="name">帝座台</text>
+<use xlink:href="#hall" transform="translate(299 387) scale(0.78)"/>
+<text x="299" y="413" class="name">列肆</text>
+<use xlink:href="#hall" transform="translate(366 517) scale(0.68)"/>
+<text x="366" y="543" class="name">斗院</text>
+<use xlink:href="#hall" transform="translate(462 518) scale(0.72)"/>
+<text x="462" y="544" class="name">天斛</text>
+<use xlink:href="#hall" transform="translate(667 384) scale(0.8)"/>
+<text x="667" y="410" class="name">屠肆</text>
+<use xlink:href="#hall" transform="translate(690 528) scale(0.8)"/>
+<text x="690" y="554" class="name">帛度</text>
+<rect x="393" y="553" width="154" height="105" rx="4" class="court"/>
+<use xlink:href="#hall" transform="translate(470 609) scale(1.14)"/>
+<text x="470" y="642" class="major red">市楼</text>
+<circle cx="408" cy="567" r="4" class="star"/>
+<circle cx="408" cy="605" r="4" class="star"/>
+<circle cx="408" cy="642" r="4" class="star"/>
+<circle cx="532" cy="567" r="4" class="star"/>
+<circle cx="532" cy="605" r="4" class="star"/>
+<circle cx="532" cy="642" r="4" class="star"/>
+<use xlink:href="#hall" transform="translate(549 725) scale(0.68)"/>
+<text x="549" y="751" class="name">车肆</text>
+<text x="251" y="541" class="minor">珠玉巷</text>
+<text x="256" y="612" class="minor">寄库</text>
+<text x="693" y="619" class="minor">绢行</text>
+<text x="382" y="742" class="minor">客舍</text>
+<text x="588" y="517" class="minor">宗正</text>
+<use xlink:href="#gate" transform="translate(470 793) scale(1.2)"/>
+<text x="402" y="846" class="name red">市南门</text>
+<text x="668" y="862" class="minor">市道往南天门</text>
+</g>
+<path class="thin" d="M26 882H914"/>
+<text x="470" y="913" class="minor">两垣自南向北读。西垣起于韩，终于河中。东垣起于宋，终于魏。</text>
+</svg>
