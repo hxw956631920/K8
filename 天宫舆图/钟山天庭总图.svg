@@ -26,6 +26,13 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="ink" d="M-30 -19Q-15 -18 -9 -25H9Q15 -18 30 -19L26 -14H-26Z"/>
 <path class="seal" d="M-22 -13H22V6H7V-1A7 7 0 0 0 -7 -1V6H-22Z"/>
 </g>
+<g id="golden-que">
+<path d="M-11 1L-8 -15H8L11 1Z" fill="#e4ba62" stroke="#89632a" stroke-width="1.5"/>
+<path class="seal" d="M-6 -22H6V-15H-6Z"/>
+<path class="ink" d="M-14 -24Q-7 -23 0 -30Q7 -23 14 -24L11 -20H-11Z"/>
+<path d="M-9 -31Q0 -27 9 -31" fill="none" stroke="#627a79" stroke-width="2"/>
+<circle cy="-34" r="4" fill="#fff" stroke="#627a79" stroke-width="1.5"/>
+</g>
 <g id="peak">
 <path class="rock" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0Z"/>
 <path class="snow" d="M-21 -30L-6 -56L10 -36L2 -38L-3 -32L-10 -39Z"/>
@@ -168,8 +175,13 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="wave" d="M335 512l12 1 -7 10M677 475l8 10 5 -11"/>
 </g>
 <g id="entrances"><title>两关入山，建木树冠伸至东南岸</title>
-<path class="accent" d="M160 204L179 229M235 284L269 318L342 394L369 463"/>
-<use xlink:href="#gate" transform="translate(265 319) scale(1)"/>
+<path class="accent" d="M160 204L179 229M232 292L274 335L342 394L369 463"/>
+<g id="northwest-pass"><title>奎、壁之交，金阶从双阙之间穿过</title>
+<path d="M238 310L251 297L277 323L264 336Z" fill="#f9e3a4" stroke="#a18043"/>
+<path d="M243 315L256 302M248 320L261 307M253 325L266 312M258 330L271 317" stroke="#a18043"/>
+<use xlink:href="#golden-que" x="228" y="331"/>
+<use xlink:href="#golden-que" x="286" y="307"/>
+</g>
 <text x="92" y="273" class="name red">西北天门</text>
 <text x="130" y="189" class="minor">往玄洲风山</text>
 <path class="accent" d="M696 1038Q604 999 604 924V877"/>
@@ -186,7 +198,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <g id="routes"><title>南关分三路。三台道接文昌与太微西北，阁道上通阊阖门。</title>
 <path class="edge" d="M604 920V881L552 780V705 M604 881L501 876L429 893L311 875 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L696 511L702 478L742 437H795V456"/>
 <path class="road" d="M604 920V881L552 780V705 M604 881L501 876L429 893L311 875 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L696 511L702 478L742 437H795V456"/>
-<path class="branch" d="M274 323L275 405L246 455M285 490L263 562L248 655L240 698M249 655L321 676L348 677M519 878L552 780M794 781L816 846"/>
+<path class="branch" d="M274 335L275 405L246 455M285 490L263 562L248 655L240 698M249 655L321 676L348 677M519 878L552 780M794 781L816 846"/>
 <path class="accent" d="M243 451L289 498"/>
 <text x="230" y="540" class="blue">西渡</text>
 <path class="water" d="M278 402Q284 379 304 382Q326 387 319 409Q297 423 278 402Z"/>
