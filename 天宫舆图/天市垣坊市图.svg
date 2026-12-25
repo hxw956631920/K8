@@ -1,171 +1,522 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="930" viewBox="0 0 940 930" role="img" aria-labelledby="title desc" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="1510" viewBox="0 0 1360 1510" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">天市垣坊市图</title>
-<desc id="desc">天市两侧各十一座会馆。北面临河有贯索和天纪。货从南门车肆或北埠入市，分别到斗、斛和帛度验货，市楼居中。</desc>
+<desc id="desc">西渡下游，天河在北埠折向东。南北大街以西、以东各十一坊，北段东侧为东北市，南段西侧为南市。天市南门偏西，正对市楼。</desc>
 <style>
-text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
-.heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
-.name{font-size:21px;font-weight:bold}.minor,.note{font-size:17px;fill:#476260}.note{text-anchor:end}
-.red{fill:#984637}.blue{fill:#196178}.ochre{fill:#835e26}.stamp{fill:#fffdf2;font-weight:bold}
-.paper{fill:#faf9f4}.earth{fill:#e7ede5}.rock{fill:#c4d2c8}.seal{fill:#9b483b}.ink{fill:#344e51}
-.line,.thin,.wave,.branch,.accent,.wall,.crest,.goldline,.road,.edge{fill:none;stroke-linejoin:round;stroke-linecap:round}
-.line{stroke:#547371;stroke-width:2}.thin{stroke:#829995;stroke-width:1.2}.branch{stroke:#547371;stroke-width:2;stroke-dasharray:5 6}
-.wave{stroke:#34778a;stroke-width:2}.accent{stroke:#9b483b;stroke-width:2.5;stroke-dasharray:6 6}
-.wall{stroke:#496765;stroke-width:10}.crest{stroke:#b3c4b8;stroke-width:4}
-.goldline{stroke:#a18043;stroke-width:2}.star{fill:#ffe7aa;stroke:#885f2e;stroke-width:2}
-.edge{stroke:#b89d6e;stroke-width:13}.road{stroke:#fff8df;stroke-width:10}
-.court{fill:#faf5df;stroke:#b39b69;stroke-width:1.6}.yard{fill:#e7ede5;stroke:#829995;stroke-width:1.5}
-.water{fill:#bedfe4;stroke:#34778a;stroke-width:1.8}.snow{fill:#faf9f4}
+text{font:21px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#203f40}
+.title{font-size:34px;font-weight:bold;text-anchor:start}.seal{fill:#fff9eb;font-size:29px;font-weight:bold}
+.small{font-size:19px}.bold,.red,.street,.blue,.name{font-weight:bold}
+.name{font-size:26px}.street{font-size:21px;fill:#77511b}.red{fill:#913d28}.blue{fill:#236379}
+.starLabel{font-size:19px;fill:#735222;paint-order:stroke;stroke:#faf9f4;stroke-width:5px}
+path,rect{stroke-linejoin:round}
 </style>
+<rect width="1360" height="1510" fill="#faf9f4"/>
+
 <defs>
-<g id="hall">
-<path class="court" d="M-24 -19H24V-2H-24Z"/>
-<path class="ink" d="M-36 -24Q-20 -23 -12 -34H12Q20 -23 36 -24L30 -18H-30Z"/>
-<path class="line" d="M-29 -17H29M-18 -17V-3M18 -17V-3M-7 -2V-14H7V-2M-30 -2H30M-34 2H34"/>
-</g>
-<g id="gate">
-<path class="ink" d="M-30 -19Q-15 -18 -9 -25H9Q15 -18 30 -19L26 -14H-26Z"/>
-<path class="seal" d="M-22 -13H22V6H7V-1A7 7 0 0 0 -7 -1V6H-22Z"/>
-</g>
-<g id="peak">
-<path class="rock" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0Z"/>
-<path class="snow" d="M-21 -30L-6 -56L10 -36L2 -38L-3 -32L-10 -39Z"/>
-<path class="line" d="M-60 0L-34 -33L-24 -25L-6 -56L16 -29L26 -38L60 0M-24 -25L-38 -5M-6 -56L-9 -41L-4 -30L-12 -12M16 -29L36 -7"/>
-</g>
-<g id="tower">
-<path class="yard" d="M-15 0L-10 -15H10L15 0Z"/>
-<path class="ink" d="M-17 -18Q-5 -18 0 -25Q5 -18 17 -18L14 -14H-14Z"/>
-<path class="thin" d="M-5 -10H5M-6 -6H6M-7 -2H7"/>
-</g>
+<g id="star"><circle r="8" fill="#ffe3a0" stroke="#855d26" stroke-width="2.3"/></g>
+<g id="townGate"><path fill="#9b4835" d="M-30 7V-11H30V7H10V1A10 10 0 0 0-10 1V7Z"/><path d="M-39-17Q-18-18-12-27H12Q18-18 39-17L33-10H-33Z" fill="#254a49"/><path d="M-28-14H28" stroke="#b1c3b2" stroke-width="2"/></g>
+<g id="marketGate"><path d="M-9 0H9" stroke="#fff1cf" stroke-width="7"/><path d="M-11-6V6M11-6V6" stroke="#903d27" stroke-width="5"/></g>
+<g id="shops"><path fill="#deab76" stroke="#bd7f48" d="M-32-21h64v16h-64ZM-32 5h64v16h-64Z"/><path d="M-11-21v16m22 0v-16M-11 5v16m22 0V5" stroke="#fbe2b6" stroke-width="3"/></g>
 </defs>
-<rect x="0" y="0" width="940" height="930" rx="9" class="paper"/>
-<rect x="26" y="20" width="34" height="34" rx="4" class="seal"/>
-<text x="43" y="44" class="stamp">肆</text>
-<text x="74" y="46" class="heading">天市垣坊市图</text>
-<text x="912" y="45" class="note">两垣二十二馆　·　北接天河</text>
-<path class="thin" d="M26 72H914"/>
-<g id="quays"><title>北岸通文昌，南岸有西渡及天市北埠</title>
-<path class="water" d="M53 97Q196 157 459 119T887 124V164Q710 112 466 157T53 136Z"/>
-<text x="468" y="145" class="blue">天 河</text>
-<path class="accent" d="M157 94L137 180"/>
-<text x="98" y="182" class="blue">西渡</text>
-<text x="246" y="108" class="minor">往西北天门</text>
-<path class="branch" d="M510 161H835"/>
-<text x="812" y="190" class="minor blue">沿岸往天津</text>
-<rect x="432" y="153" width="76" height="31" rx="0" class="court"/>
-<path class="thin" d="M443 159H497M443 166H497M443 173H497"/>
-<text x="470" y="208" class="name">北埠</text>
-<path class="goldline" d="M262 221L237 222L209 210L202 190L232 181L269 177L303 181L317 208L302 222"/>
-<circle cx="262" cy="221" r="4" class="star"/>
-<circle cx="237" cy="222" r="4" class="star"/>
-<circle cx="209" cy="210" r="4" class="star"/>
-<circle cx="202" cy="190" r="4" class="star"/>
-<circle cx="232" cy="181" r="4" class="star"/>
-<circle cx="269" cy="177" r="4" class="star"/>
-<circle cx="303" cy="181" r="4" class="star"/>
-<circle cx="317" cy="208" r="4" class="star"/>
-<circle cx="302" cy="222" r="4" class="star"/>
-<text x="258" y="206" class="minor">贯索</text>
-<path class="goldline" d="M586 192L605 186L625 181L644 191L662 186L680 189L699 177L720 181L739 193"/>
-<circle cx="586" cy="192" r="4" class="star"/>
-<circle cx="605" cy="186" r="4" class="star"/>
-<circle cx="625" cy="181" r="4" class="star"/>
-<circle cx="644" cy="191" r="4" class="star"/>
-<circle cx="662" cy="186" r="4" class="star"/>
-<circle cx="680" cy="189" r="4" class="star"/>
-<circle cx="699" cy="177" r="4" class="star"/>
-<circle cx="720" cy="181" r="4" class="star"/>
-<circle cx="739" cy="193" r="4" class="star"/>
-<text x="664" y="218" class="minor">天纪</text>
+<rect x="38" y="23" width="46" height="46" fill="#9b4835" stroke="none" stroke-width="1"/>
+<rect x="42" y="27" width="38" height="38" fill="none" stroke="#f7d8b3" stroke-width="1.2"/>
+<text x="61" y="56" class="seal">市</text>
+<text x="105" y="57" class="title">天市垣坊市图</text>
+<text x="1229" y="54" class="" text-anchor="end" style="text-anchor:end">两市 · 二十二坊</text>
+<text x="1288" y="54" class="name">北 ↑</text>
+<path d="M38 89H1322" fill="none" stroke="#829995" stroke-width="1.5"/>
+<g id="river"><title>西渡下游的天河在北埠转向东，南岸有沿河路</title>
+<path d="M18 99C242 92 371 130 510 161S862 179 1029 158Q1208 133 1342 152V204Q1179 187 1031 209C832 237 647 249 492 211S228 136 18 151Z" fill="#bedfe4" stroke="#34778a" stroke-width="1.8"/>
+<path d="M32 120q88-5 149 0M287 133q45 5 85 16M442 177q30 12 72 17M769 203q75 1 169-13M1123 174q82-10 162 0" fill="none" stroke="#78aebb" stroke-width="2"/>
+<text x="659" y="212" class="blue name">天　河</text>
+<path d="M145 97L108 167" fill="none" stroke="#9b4835" stroke-width="2.8" stroke-dasharray="7 6"/>
+<text x="55" y="182" class="blue">西渡</text>
+<text x="215" y="141" class="small blue">往西北天门</text>
+<path d="M109 159L101 200L65 355Q58 402 109 444M105 170Q244 164 352 194L356 222L473 255L660 252Q1010 239 1306 227" fill="none" stroke="#315652" stroke-width="2.2" stroke-dasharray="7 6"/>
+<text x="1182" y="258" class="blue">沿河路往天津 →</text>
+<rect x="612" y="223" width="96" height="24" fill="#f6e2ba" stroke="#8c6e40" stroke-width="2"/>
+<path d="M619 230H701M619 239H701" fill="none" stroke="#b3976d" stroke-width="2"/>
+<rect x="642" y="247" width="36" height="71" fill="#f6e6b9" stroke="#ceb788" stroke-width="1.6"/>
+<text x="602" y="275" class="blue bold">北埠</text>
+<path d="M416,229L393,222L368,212L367,193L390,189L423,196L455,203L476,217L464,238" fill="none" stroke="#a18043" stroke-width="1.7"/>
+<circle cx="416" cy="229" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="393" cy="222" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="368" cy="212" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="367" cy="193" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="390" cy="189" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="423" cy="196" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="455" cy="203" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="476" cy="217" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="464" cy="238" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<text x="418" y="221" class="small bold">贯索</text>
+<path d="M762,268L789,260L810,267L838,259L857,263L876,258L902,262L922,256L946,265" fill="none" stroke="#a18043" stroke-width="1.7"/>
+<circle cx="762" cy="268" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="789" cy="260" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="810" cy="267" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="838" cy="259" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="857" cy="263" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="876" cy="258" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="902" cy="262" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="922" cy="256" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<circle cx="946" cy="265" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
+<text x="889" y="294" class="small bold">天纪</text>
 </g>
-<g id="market"><title>垣墙内沿街有二十二馆，南门外接市道</title>
-<path class="earth" d="M396 238H544L713 306L796 517L722 680L535 807H405L218 680L144 517L227 306Z"/>
-<path class="wall" d="M407 789L325 757L254 708L206 644L173 575L163 502L173 429L196 368L244 312L310 267L392 242"/>
-<path class="crest" d="M407 789L325 757L254 708L206 644L173 575L163 502L173 429L196 368L244 312L310 267L392 242"/>
-<circle cx="407" cy="789" r="8" class="star"/>
-<text x="360" y="796" class="minor">韩</text>
-<circle cx="325" cy="757" r="8" class="star"/>
-<text x="278" y="764" class="minor">楚</text>
-<circle cx="254" cy="708" r="8" class="star"/>
-<text x="207" y="715" class="minor">梁</text>
-<circle cx="206" cy="644" r="8" class="star"/>
-<text x="159" y="651" class="minor">巴</text>
-<circle cx="173" cy="575" r="8" class="star"/>
-<text x="126" y="582" class="minor">蜀</text>
-<circle cx="163" cy="502" r="8" class="star"/>
-<text x="116" y="509" class="minor">秦</text>
-<circle cx="173" cy="429" r="8" class="star"/>
-<text x="126" y="436" class="minor">周</text>
-<circle cx="196" cy="368" r="8" class="star"/>
-<text x="149" y="375" class="minor">郑</text>
-<circle cx="244" cy="312" r="8" class="star"/>
-<text x="197" y="319" class="minor">晋</text>
-<circle cx="310" cy="267" r="8" class="star"/>
-<text x="263" y="274" class="minor">河间</text>
-<circle cx="392" cy="242" r="8" class="star"/>
-<text x="345" y="249" class="minor">河中</text>
-<path class="wall" d="M533 789L615 757L686 708L734 644L767 575L777 502L767 429L744 368L696 312L630 267L548 242"/>
-<path class="crest" d="M533 789L615 757L686 708L734 644L767 575L777 502L767 429L744 368L696 312L630 267L548 242"/>
-<circle cx="533" cy="789" r="8" class="star"/>
-<text x="580" y="796" class="minor">宋</text>
-<circle cx="615" cy="757" r="8" class="star"/>
-<text x="662" y="764" class="minor">南海</text>
-<circle cx="686" cy="708" r="8" class="star"/>
-<text x="733" y="715" class="minor">燕</text>
-<circle cx="734" cy="644" r="8" class="star"/>
-<text x="781" y="651" class="minor">东海</text>
-<circle cx="767" cy="575" r="8" class="star"/>
-<text x="814" y="582" class="minor">徐</text>
-<circle cx="777" cy="502" r="8" class="star"/>
-<text x="824" y="509" class="minor">吴越</text>
-<circle cx="767" cy="429" r="8" class="star"/>
-<text x="814" y="436" class="minor">齐</text>
-<circle cx="744" cy="368" r="8" class="star"/>
-<text x="791" y="375" class="minor">中山</text>
-<circle cx="696" cy="312" r="8" class="star"/>
-<text x="743" y="319" class="minor">九河</text>
-<circle cx="630" cy="267" r="8" class="star"/>
-<text x="677" y="274" class="minor">赵</text>
-<circle cx="548" cy="242" r="8" class="star"/>
-<text x="595" y="249" class="minor">魏</text>
-<path class="branch" d="M133 184L144 313L198 353M376 222L470 222L760 223L806 197"/>
-<path class="edge" d="M470 223V301L390 340V421L470 461L550 421V340L470 301M470 461V479M470 662V833H804M470 723L332 669L300 591V469H631V627L570 685L470 710"/>
-<path class="road" d="M470 223V301L390 340V421L470 461L550 421V340L470 301M470 461V479M470 662V833H804M470 723L332 669L300 591V469H631V627L570 685L470 710"/>
-<path class="thin" d="M300 461V423M337 366L381 319M635 468V394L565 319M311 595H415M525 595H630M340 670H457M482 670H600"/>
+<g id="streets"><title>南北大街通北埠，北横街和南横街分别通两市。南门内街将市道接入南北大街。</title>
+<path d="M405,1333L237,1258L122,1122L65,969L47,812L66,659L102,519L139,369L213,243L356,247L511,300L660 315L815,319L1090,310L1180,444L1214,585L1259,745L1277,905L1236,1069L1140,1216L976,1292L761,1320L532,1333Z" fill="#fff9e9" stroke="none" stroke-width="1"/>
+<path d="M660 320V1255M94 690H1207M88 905H1240M302 1250L468 1255H806L1030 1222M468 1254V1370Q468 1392 490 1392H894" fill="none" stroke="#ceb788" stroke-width="45" stroke-linecap="round"/>
+<path d="M660 320V1255M94 690H1207M88 905H1240M302 1250L468 1255H806L1030 1222M468 1254V1370Q468 1392 490 1392H894" fill="none" stroke="#f6e6b9" stroke-width="42" stroke-linecap="round"/>
+<text x="660" y="437" class="street"><tspan x="660" dy="0">南</tspan><tspan x="660" dy="27">北</tspan><tspan x="660" dy="27">大</tspan><tspan x="660" dy="27">街</tspan></text>
+<text x="660" y="1014" class="street"><tspan x="660" dy="0">南</tspan><tspan x="660" dy="27">北</tspan><tspan x="660" dy="27">大</tspan><tspan x="660" dy="27">街</tspan></text>
+<text x="856" y="697" class="street">北 横 街</text>
+<text x="473" y="912" class="street">南 横 街</text>
+<text x="736" y="1262" class="street">南门内街</text>
+<text x="1017" y="1400" class="street">市道往南天门 →</text>
 </g>
-<g id="trade"><title>帝座面南，列肆在斛西北。斗斛在市楼以北，车肆偏在南门东侧</title>
-<rect x="407" y="333" width="126" height="88" rx="4" class="court"/>
-<use xlink:href="#hall" transform="translate(470 382) scale(0.9)"/>
-<text x="470" y="408" class="name">帝座台</text>
-<use xlink:href="#hall" transform="translate(299 387) scale(0.78)"/>
-<text x="299" y="413" class="name">列肆</text>
-<use xlink:href="#hall" transform="translate(366 517) scale(0.68)"/>
-<text x="366" y="543" class="name">斗院</text>
-<use xlink:href="#hall" transform="translate(462 518) scale(0.72)"/>
-<text x="462" y="544" class="name">天斛</text>
-<use xlink:href="#hall" transform="translate(667 384) scale(0.8)"/>
-<text x="667" y="410" class="name">屠肆</text>
-<use xlink:href="#hall" transform="translate(690 528) scale(0.8)"/>
-<text x="690" y="554" class="name">帛度</text>
-<rect x="393" y="553" width="154" height="105" rx="4" class="court"/>
-<use xlink:href="#hall" transform="translate(470 609) scale(1.14)"/>
-<text x="470" y="642" class="major red">市楼</text>
-<circle cx="408" cy="567" r="4" class="star"/>
-<circle cx="408" cy="605" r="4" class="star"/>
-<circle cx="408" cy="642" r="4" class="star"/>
-<circle cx="532" cy="567" r="4" class="star"/>
-<circle cx="532" cy="605" r="4" class="star"/>
-<circle cx="532" cy="642" r="4" class="star"/>
-<use xlink:href="#hall" transform="translate(549 725) scale(0.68)"/>
-<text x="549" y="751" class="name">车肆</text>
-<text x="251" y="541" class="minor">珠玉巷</text>
-<text x="256" y="612" class="minor">寄库</text>
-<text x="693" y="619" class="minor">绢行</text>
-<text x="382" y="742" class="minor">客舍</text>
-<text x="588" y="517" class="minor">宗正</text>
-<use xlink:href="#gate" transform="translate(470 793) scale(1.2)"/>
-<text x="402" y="846" class="name red">市南门</text>
-<text x="668" y="862" class="minor">市道往南天门</text>
+<g id="precincts"><title>坊名取自东西两垣。门洞与巷道留白，梁坊另有详图。</title>
+<g id="ward-河中"><title>河中坊 · 两门横街</title>
+<path d="M229,267L354,278L333,464L144,464Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M187,366L344,371" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="184.7" y="355.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="184.7" y="371.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="341.7" y="360.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="341.7" y="376.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M278,284L259,347M246,389L227,451" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M233,281L273,284L254,346L206,344ZM282,284L344,289L335,350L264,347ZM189,387L240,389L221,451L162,451ZM252,389L330,391L321,452L234,452Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M234,289L266,291L263,300L230,298ZM228,304L233,304L220,337L215,337ZM257,306L261,306L251,339L246,338ZM287,292L336,296L334,305L284,302ZM283,307L290,308L282,340L274,340ZM326,310L333,311L329,342L321,342ZM191,395L232,396L229,406L187,405ZM185,411L191,411L178,444L172,444ZM221,411L227,411L217,444L210,444ZM258,397L320,398L319,407L256,406ZM254,412L263,412L255,444L245,444ZM309,413L318,413L313,445L303,444Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="265" y="377" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">河中坊</text>
 </g>
-<path class="thin" d="M26 882H914"/>
-<text x="470" y="913" class="minor">两垣自南向北读。西垣起于韩，终于河中。东垣起于宋，终于魏。</text>
+<g id="ward-河间"><title>河间坊 · 两门横街</title>
+<path d="M375,285L495,326L495,464L354,464Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M365,375L495,395" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="362.7" y="364.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="362.7" y="380.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="492.7" y="384.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="492.7" y="400.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M425,313L421,365M418,401L414,453" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M382,299L420,311L416,364L376,357ZM429,314L487,332L486,378L425,366ZM371,395L413,400L409,453L365,453ZM423,401L486,409L485,455L419,454Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M386,307L416,316L415,325L385,316ZM384,321L388,322L385,352L381,351ZM410,328L415,329L412,357L408,356ZM435,322L480,336L480,343L434,330ZM434,335L440,336L439,363L432,361ZM473,345L480,347L479,371L473,370ZM375,403L408,406L408,414L374,411ZM374,416L379,417L376,446L371,446ZM402,419L407,419L405,447L400,447ZM429,408L479,414L479,421L429,416ZM428,421L435,421L434,448L427,448ZM471,424L478,425L478,449L471,449Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="430" y="394" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">河间坊</text>
+</g>
+<g id="ward-晋"><title>晋坊 · 四门十字街</title>
+<path d="M516,333L627,346L627,464L516,464Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M516,399L627,405M572,340L572,464" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="561.7" y="337.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="577.7" y="337.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="561.7" y="461.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="577.7" y="461.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="513.7" y="388.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="513.7" y="404.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="624.7" y="394.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="624.7" y="410.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M599,412L599,457" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M524,342L563,347L563,388L524,385ZM580,349L619,353L619,392L580,389ZM524,412L563,414L563,455L524,455ZM580,415L596,415L596,455L580,455ZM603,416L619,416L619,456L603,456Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M528,348L558,351L558,357L528,354ZM528,358L532,359L532,381L528,380ZM554,361L558,361L558,383L554,382ZM585,354L615,357L615,363L585,360ZM585,364L589,364L589,385L585,385ZM611,366L615,367L615,387L611,387ZM528,417L558,419L558,425L528,424ZM528,428L532,428L532,450L528,450ZM554,428L558,429L558,450L554,450ZM582,420L594,420L594,426L582,426ZM582,429L584,429L584,451L582,450ZM593,430L594,430L594,451L593,451ZM604,421L617,421L617,427L604,426ZM604,430L606,430L606,451L604,451ZM616,430L617,431L617,451L616,451Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="572" y="411" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">晋坊</text>
+</g>
+<g id="ward-魏"><title>魏坊 · 四门十字街</title>
+<path d="M1004,344L1082,342L1148,491L1004,491Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M1004,418L1115,417M1043,343L1076,491" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="1032.7" y="340.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1048.7" y="340.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1065.7" y="488.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1081.7" y="488.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1001.7" y="407.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1001.7" y="423.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1112.7" y="406.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1112.7" y="422.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M1091,427L1109,482" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M1010,353L1039,353L1048,402L1011,402ZM1052,352L1081,352L1101,401L1064,401ZM1012,432L1053,432L1063,481L1014,481ZM1072,432L1089,432L1104,481L1085,481ZM1096,432L1113,431L1134,481L1113,481Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M1013,359L1036,359L1038,366L1014,366ZM1014,371L1017,371L1019,396L1015,396ZM1035,370L1038,370L1043,396L1039,396ZM1057,358L1080,358L1083,365L1059,366ZM1060,370L1063,370L1071,395L1067,395ZM1081,370L1084,370L1094,395L1091,395ZM1017,438L1050,438L1051,445L1017,445ZM1018,450L1022,450L1024,475L1019,475ZM1047,449L1052,449L1056,475L1051,475ZM1076,438L1089,438L1091,445L1078,445ZM1079,449L1081,449L1088,475L1085,475ZM1090,449L1092,449L1100,475L1098,475ZM1100,437L1114,437L1117,445L1102,445ZM1104,449L1106,449L1115,475L1113,475ZM1117,449L1119,449L1129,475L1127,475Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="1060" y="426" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">魏坊</text>
+</g>
+<g id="ward-郑"><title>郑坊 · 两门横街</title>
+<path d="M136,487L294,487L294,659L94,659Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M115,573L294,573" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="112.7" y="562.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="112.7" y="578.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="291.7" y="562.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="291.7" y="578.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M201,498L193,554M188,592L180,648" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M145,498L195,498L187,554L132,554ZM206,498L283,498L282,554L199,554ZM123,592L181,592L173,648L111,648ZM194,592L281,592L280,648L186,648Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M149,505L189,505L187,513L147,513ZM146,518L151,518L145,547L139,547ZM181,518L186,518L182,547L176,547ZM214,505L274,505L274,513L213,513ZM212,518L221,518L218,547L209,547ZM265,518L274,518L273,547L264,547ZM128,599L174,599L172,607L126,607ZM125,612L132,612L126,641L119,641ZM165,612L172,612L167,641L160,641ZM203,599L271,599L271,607L202,607ZM201,612L211,612L208,641L198,641ZM261,612L271,612L270,641L260,641Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="205" y="582" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">郑坊</text>
+</g>
+<g id="ward-周"><title>周坊 · 三门丁字街</title>
+<path d="M316,487L480,487L480,659L316,659Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M398,573L480,573M398,487L398,659" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="387.7" y="484.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="403.7" y="484.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="387.7" y="656.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="403.7" y="656.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="477.7" y="562.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="477.7" y="578.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M411,619L469,619" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M327,498L385,498L385,648L327,648ZM411,498L469,498L469,555L411,555ZM411,590L469,590L469,614L411,614ZM411,625L469,625L469,649L411,649Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M333,516L378,516L378,539L333,539ZM333,552L339,552L339,630L333,630ZM372,552L378,552L378,630L372,630ZM417,505L462,505L462,514L417,514ZM417,519L424,519L424,548L417,548ZM456,519L462,519L462,548L456,548ZM417,593L462,593L462,597L417,597ZM417,627L462,627L462,631L417,631Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="398" y="582" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">周坊</text>
+</g>
+<g id="ward-秦"><title>秦坊 · 四门十字街</title>
+<path d="M502,487L627,487L627,659L502,659Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M502,573L627,573M565,487L565,659" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="554.7" y="484.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="570.7" y="484.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="554.7" y="656.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="570.7" y="656.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="499.7" y="562.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="499.7" y="578.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="624.7" y="562.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="624.7" y="578.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M511,619L555,619" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M511,498L555,498L555,555L511,555ZM575,498L618,498L618,555L575,555ZM511,590L555,590L555,614L511,614ZM511,625L555,625L555,649L511,649ZM575,590L618,590L618,647L575,647Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M516,505L550,505L550,514L516,514ZM516,519L520,519L520,548L516,548ZM545,519L550,519L550,548L545,548ZM579,505L613,505L613,514L579,514ZM579,519L584,519L584,548L579,548ZM609,519L613,519L613,548L609,548ZM516,593L550,593L550,597L516,597ZM516,627L550,627L550,631L516,631ZM579,597L613,597L613,606L579,606ZM579,611L584,611L584,640L579,640ZM609,611L613,611L613,640L609,640Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="565" y="582" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">秦坊</text>
+</g>
+<g id="ward-赵"><title>赵坊 · 四门十字街</title>
+<path d="M1004,515L1174,515L1204,659L1004,659Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M1004,587L1189,587M1089,515L1104,659" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="1078.7" y="512.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1094.7" y="512.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1093.7" y="656.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1109.7" y="656.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1001.7" y="576.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1001.7" y="592.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1186.7" y="576.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1186.7" y="592.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M1018,626L1085,626" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M1016,524L1076,524L1080,572L1017,572ZM1104,524L1164,524L1173,572L1109,572ZM1017,601L1083,601L1085,622L1017,622ZM1018,630L1085,630L1087,650L1018,650ZM1113,601L1179,601L1188,649L1119,649Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M1023,530L1070,530L1071,537L1023,537ZM1023,541L1030,541L1031,566L1024,566ZM1064,541L1071,541L1073,566L1066,566ZM1111,530L1158,530L1160,537L1112,537ZM1113,541L1119,541L1123,566L1116,566ZM1154,541L1160,541L1165,566L1158,566ZM1024,604L1076,604L1076,607L1025,607ZM1025,633L1078,633L1078,636L1025,636ZM1121,607L1173,607L1174,614L1122,614ZM1122,619L1130,619L1133,643L1126,643ZM1167,619L1175,619L1179,643L1172,643Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="1097" y="596" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">赵坊</text>
+</g>
+<g id="ward-蜀"><title>蜀坊 · 三门丁字街</title>
+<path d="M87,720L275,720L275,874L78,874Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M179,797L275,797M181,720L177,874" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="170.7" y="717.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="186.7" y="717.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="166.7" y="871.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="182.7" y="871.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="272.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="272.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M193,839L261,839" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M99,730L166,730L161,864L91,864ZM196,730L262,730L262,781L195,781ZM194,812L261,812L261,834L193,834ZM193,843L261,843L261,865L192,865Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M105,746L158,746L157,766L104,766ZM104,778L111,778L107,848L100,848ZM149,778L157,778L154,848L146,848ZM203,736L254,736L254,744L203,744ZM203,748L210,748L209,775L202,775ZM247,748L254,748L254,775L247,775ZM201,815L254,815L254,818L201,818ZM200,846L254,846L254,849L200,849Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="179" y="806" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">蜀坊</text>
+</g>
+<g id="ward-巴"><title>巴坊 · 两门横街</title>
+<path d="M297,720L425,720L425,874L297,874Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M297,797L425,797" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="294.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="294.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="422.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="422.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M365,730L365,780M365,814L365,864" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M306,730L360,730L360,780L306,780ZM369,730L416,730L416,780L369,780ZM306,814L360,814L360,864L306,864ZM369,814L416,814L416,864L369,864Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M312,736L354,736L354,744L312,744ZM312,748L318,748L318,774L312,774ZM348,748L354,748L354,774L348,774ZM374,736L411,736L411,744L374,744ZM374,748L380,748L380,774L374,774ZM406,748L411,748L411,774L406,774ZM312,820L354,820L354,827L312,827ZM312,832L318,832L318,858L312,858ZM348,832L354,832L354,858L348,858ZM374,820L411,820L411,827L374,827ZM374,832L380,832L380,858L374,858ZM406,832L411,832L411,858L406,858Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="361" y="806" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">巴坊</text>
+</g>
+<g id="ward-梁"><title>梁坊 · 四门十字街</title>
+<path d="M447,720L627,720L627,874L447,874Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M447,797L627,797M537,720L537,874" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="526.7" y="717.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="542.7" y="717.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="526.7" y="871.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="542.7" y="871.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="444.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="444.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="624.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="624.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M582,808L582,865" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M460,730L523,730L523,781L460,781ZM551,730L614,730L614,781L551,781ZM460,812L523,812L523,863L460,863ZM551,812L577,812L577,863L551,863ZM587,812L614,812L614,863L587,863Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M467,736L516,736L516,744L467,744ZM467,748L473,748L473,775L467,775ZM509,748L516,748L516,775L509,775ZM558,736L607,736L607,744L558,744ZM558,748L565,748L565,775L558,775ZM601,748L607,748L607,775L601,775ZM467,818L516,818L516,826L467,826ZM467,831L473,831L473,857L467,857ZM509,831L516,831L516,857L509,857ZM554,818L574,818L574,826L554,826ZM554,831L557,831L557,857L554,857ZM571,831L574,831L574,857L571,857ZM590,818L611,818L611,826L590,826ZM590,831L593,831L593,857L590,857ZM608,831L611,831L611,857L608,857Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="537" y="806" class="name red" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">梁坊</text>
+</g>
+<g id="ward-齐"><title>齐坊 · 四门十字街</title>
+<path d="M693,720L841,720L841,874L693,874Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M693,797L841,797M767,720L767,874" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="756.7" y="717.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="772.7" y="717.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="756.7" y="871.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="772.7" y="871.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="690.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="690.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="838.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="838.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M804,808L804,865" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M703,730L755,730L755,781L703,781ZM779,730L831,730L831,781L779,781ZM703,812L755,812L755,863L703,863ZM779,812L800,812L800,863L779,863ZM808,812L831,812L831,863L808,863Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M709,736L749,736L749,744L709,744ZM709,748L715,748L715,775L709,775ZM744,748L749,748L749,775L744,775ZM785,736L825,736L825,744L785,744ZM785,748L790,748L790,775L785,775ZM819,748L825,748L825,775L819,775ZM709,818L749,818L749,826L709,826ZM709,831L715,831L715,857L709,857ZM744,831L749,831L749,857L744,857ZM781,818L797,818L797,826L781,826ZM781,831L783,831L783,857L781,857ZM795,831L797,831L797,857L795,857ZM811,818L828,818L828,826L811,826ZM811,831L813,831L813,857L811,857ZM826,831L828,831L828,857L826,857Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="767" y="806" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">齐坊</text>
+</g>
+<g id="ward-中山"><title>中山坊 · 两门横街</title>
+<path d="M863,720L1015,720L1015,874L863,874Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M863,797L1015,797" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="860.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="860.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1012.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1012.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M927,730L927,780M927,814L927,864" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M874,730L922,730L922,780L874,780ZM932,730L1004,730L1004,780L932,780ZM874,814L922,814L922,864L874,864ZM932,814L1004,814L1004,864L932,864Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M879,736L916,736L916,744L879,744ZM879,748L884,748L884,774L879,774ZM911,748L916,748L916,774L911,774ZM940,736L996,736L996,744L940,744ZM940,748L948,748L948,774L940,774ZM988,748L996,748L996,774L988,774ZM879,820L916,820L916,827L879,827ZM879,832L884,832L884,858L879,858ZM911,832L916,832L916,858L911,858ZM940,820L996,820L996,827L940,827ZM940,832L948,832L948,858L940,858ZM988,832L996,832L996,858L988,858Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="939" y="806" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">中山坊</text>
+</g>
+<g id="ward-九河"><title>九河坊 · 三门丁字街</title>
+<path d="M1037,720L1220,720L1243,874L1037,874Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M1037,797L1134,797M1129,720L1140,874" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="1118.7" y="717.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1134.7" y="717.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1129.7" y="871.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1145.7" y="871.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1034.7" y="786.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1034.7" y="802.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M1052,839L1122,839" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M1144,730L1209,730L1227,864L1156,864ZM1051,730L1115,730L1119,781L1051,781ZM1052,812L1121,812L1122,834L1052,834ZM1052,843L1123,843L1124,865L1052,865Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M1153,746L1204,746L1206,766L1154,766ZM1156,778L1163,778L1170,848L1162,848ZM1201,778L1208,778L1217,848L1209,848ZM1058,736L1109,736L1109,744L1058,744ZM1058,748L1065,748L1066,775L1059,775ZM1102,748L1109,748L1111,775L1104,775ZM1059,815L1113,815L1113,818L1059,818ZM1060,846L1115,846L1115,849L1060,849Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="1134" y="806" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">九河坊</text>
+</g>
+<g id="ward-楚"><title>楚坊 · 四门十字街</title>
+<path d="M94,936L285,936L285,1084L139,1084Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M117,1010L285,1010M190,936L212,1084" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="179.7" y="933.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="195.7" y="933.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="201.7" y="1081.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="217.7" y="1081.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="114.7" y="999.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="114.7" y="1015.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="282.7" y="999.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="282.7" y="1015.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M140,1050L194,1050" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M110,946L176,946L185,994L124,994ZM206,946L272,946L273,994L212,994ZM132,1025L190,1025L194,1046L138,1046ZM141,1054L195,1054L199,1075L147,1075ZM216,1025L274,1025L275,1074L222,1074Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M119,951L170,951L171,959L121,959ZM122,963L129,963L136,989L129,989ZM165,963L172,963L177,989L170,989ZM214,951L265,951L265,959L215,959ZM215,963L222,963L225,989L218,989ZM258,963L265,963L266,989L259,989ZM139,1027L184,1027L185,1030L140,1030ZM147,1057L190,1057L190,1060L148,1060ZM223,1031L267,1031L268,1038L224,1038ZM224,1042L231,1042L233,1068L227,1068ZM262,1042L268,1042L269,1068L263,1068Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="201" y="1019" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">楚坊</text>
+</g>
+<g id="ward-韩"><title>韩坊 · 四门十字街</title>
+<path d="M156,1105L285,1105L285,1222L222,1211Z" fill="#e2ead8" stroke="#74886c" stroke-width="2.6"/>
+<path d="M189,1158L285,1164M221,1105L254,1217" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="210.7" y="1102.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="226.7" y="1102.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="243.7" y="1214.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="259.7" y="1214.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="186.7" y="1147.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="186.7" y="1163.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="282.7" y="1153.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="282.7" y="1169.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M212,1187L240,1190" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M169,1112L213,1112L225,1149L189,1147ZM233,1112L276,1113L278,1151L242,1149ZM202,1169L233,1171L239,1187L210,1184ZM214,1190L241,1193L246,1209L223,1205ZM247,1172L279,1175L280,1213L257,1210Z" fill="none" stroke="#74886c" stroke-width="1"/>
+<path d="M176,1116L209,1117L212,1122L179,1122ZM181,1125L185,1125L195,1143L191,1143ZM208,1125L213,1125L220,1144L216,1144ZM238,1117L272,1117L272,1123L240,1122ZM240,1126L245,1126L249,1145L245,1145ZM268,1126L272,1126L274,1146L269,1146ZM206,1171L230,1173L231,1175L208,1173ZM218,1193L239,1195L239,1197L219,1195ZM252,1177L276,1179L276,1185L253,1183ZM254,1186L257,1186L261,1206L258,1205ZM273,1188L276,1188L277,1208L275,1208Z" fill="#74886c" stroke="none" stroke-width="1"/>
+<text x="237" y="1170" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">韩坊</text>
+</g>
+<g id="ward-东海"><title>东海坊 · 四门十字街</title>
+<path d="M693,936L858,936L858,1080L693,1080Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M693,1008L858,1008M776,936L776,1080" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="765.7" y="933.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="781.7" y="933.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="765.7" y="1077.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="781.7" y="1077.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="690.7" y="997.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="690.7" y="1013.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="855.7" y="997.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="855.7" y="1013.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M705,1047L762,1047" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M705,945L762,945L762,993L705,993ZM789,945L846,945L846,993L789,993ZM705,1022L762,1022L762,1043L705,1043ZM705,1051L762,1051L762,1071L705,1071ZM789,1022L846,1022L846,1070L789,1070Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M711,951L756,951L756,958L711,958ZM711,962L717,962L717,987L711,987ZM750,962L756,962L756,987L750,987ZM795,951L840,951L840,958L795,958ZM795,962L801,962L801,987L795,987ZM834,962L840,962L840,987L834,987ZM711,1025L756,1025L756,1028L711,1028ZM711,1054L756,1054L756,1057L711,1057ZM795,1028L840,1028L840,1035L795,1035ZM795,1040L801,1040L801,1064L795,1064ZM834,1040L840,1040L840,1064L834,1064Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="776" y="1017" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">东海坊</text>
+</g>
+<g id="ward-徐"><title>徐坊 · 两门横街</title>
+<path d="M880,936L1023,936L1023,1080L880,1080Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M880,1008L1023,1008" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="877.7" y="997.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="877.7" y="1013.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1020.7" y="997.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1020.7" y="1013.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M940,945L940,992M940,1024L940,1071" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M890,945L935,945L935,992L890,992ZM945,945L1013,945L1013,992L945,992ZM890,1024L935,1024L935,1071L890,1071ZM945,1024L1013,1024L1013,1071L945,1071Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M895,951L930,951L930,958L895,958ZM895,962L900,962L900,987L895,987ZM925,962L930,962L930,987L925,987ZM953,951L1006,951L1006,958L953,958ZM953,962L960,962L960,987L953,987ZM998,962L1006,962L1006,987L998,987ZM895,1029L930,1029L930,1036L895,1036ZM895,1041L900,1041L900,1065L895,1065ZM925,1041L930,1041L930,1065L925,1065ZM953,1029L1006,1029L1006,1036L953,1036ZM953,1041L960,1041L960,1065L953,1065ZM998,1041L1006,1041L1006,1065L998,1065Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="952" y="1017" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">徐坊</text>
+</g>
+<g id="ward-吴越"><title>吴越坊 · 三门丁字街</title>
+<path d="M1045,936L1240,936L1201,1080L1045,1080Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M1045,1008L1133,1008M1143,936L1123,1080" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="1132.7" y="933.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1148.7" y="933.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1112.7" y="1077.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1128.7" y="1077.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1042.7" y="997.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1042.7" y="1013.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M1057,1047L1115,1047" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M1157,945L1224,945L1192,1071L1137,1071ZM1059,945L1127,945L1121,993L1058,993ZM1058,1022L1118,1022L1116,1043L1057,1043ZM1057,1051L1115,1051L1112,1071L1057,1071Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M1162,960L1213,960L1208,979L1158,979ZM1156,990L1163,990L1152,1056L1146,1056ZM1199,990L1206,990L1190,1056L1184,1056ZM1067,951L1119,951L1118,958L1066,958ZM1066,962L1074,962L1073,987L1066,987ZM1110,962L1118,962L1115,987L1108,987ZM1064,1025L1111,1025L1111,1028L1064,1028ZM1064,1054L1108,1054L1108,1057L1063,1057Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="1133" y="1017" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">吴越坊</text>
+</g>
+<g id="ward-宋"><title>宋坊 · 四门十字街</title>
+<path d="M693,1102L833,1102L833,1218L693,1224Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M693,1163L833,1160M763,1102L763,1221" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="752.7" y="1099.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="768.7" y="1099.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="752.7" y="1218.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="768.7" y="1218.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="690.7" y="1152.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="690.7" y="1168.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="830.7" y="1149.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="830.7" y="1165.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M703,1196L752,1194" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M703,1110L752,1110L752,1149L703,1150ZM774,1110L823,1110L823,1148L774,1149ZM703,1175L752,1174L752,1190L703,1192ZM703,1199L752,1198L752,1214L703,1216ZM774,1173L823,1172L823,1210L774,1212Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M708,1115L746,1115L746,1120L708,1121ZM708,1124L714,1124L714,1145L708,1145ZM741,1124L746,1124L746,1145L741,1145ZM780,1114L818,1114L818,1120L780,1120ZM780,1124L785,1124L785,1144L780,1144ZM812,1123L818,1123L818,1143L812,1144ZM708,1177L746,1176L746,1178L708,1179ZM708,1201L746,1200L746,1202L708,1204ZM780,1178L818,1177L818,1182L780,1184ZM780,1187L785,1187L785,1207L780,1207ZM812,1186L818,1186L818,1206L812,1206Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="763" y="1171" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">宋坊</text>
+</g>
+<g id="ward-南海"><title>南海坊 · 两门横街</title>
+<path d="M855,1102L995,1102L995,1197L855,1216Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M855,1159L995,1150" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="852.7" y="1148.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="852.7" y="1164.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="992.7" y="1139.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="992.7" y="1155.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M929,1109L929,1143M929,1165L929,1199" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M865,1109L924,1109L924,1143L865,1146ZM934,1109L985,1108L985,1140L934,1142ZM865,1171L924,1166L924,1200L865,1207ZM934,1165L985,1161L985,1192L934,1199Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M871,1114L918,1113L918,1118L871,1119ZM871,1122L878,1122L878,1141L871,1141ZM911,1121L918,1121L918,1139L911,1139ZM940,1113L980,1112L980,1117L940,1118ZM940,1121L945,1121L945,1138L940,1138ZM974,1120L980,1120L980,1136L974,1136ZM871,1175L918,1170L918,1176L871,1180ZM871,1183L878,1183L878,1201L871,1202ZM911,1179L918,1179L918,1197L911,1197ZM940,1169L980,1165L980,1170L940,1174ZM940,1177L945,1176L945,1193L940,1194ZM974,1173L980,1173L980,1189L974,1190Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="925" y="1163" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">南海坊</text>
+</g>
+<g id="ward-燕"><title>燕坊 · 两门横街</title>
+<path d="M1017,1102L1186,1102L1123,1193L1017,1193Z" fill="#d6eae6" stroke="#507f7e" stroke-width="2.6"/>
+<path d="M1017,1148L1155,1148" fill="none" stroke="#fff9e9" stroke-width="13" stroke-linecap="square"/>
+<rect x="1014.7" y="1137.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1014.7" y="1153.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1152.7" y="1137.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<rect x="1152.7" y="1153.7" width="4.6" height="4.6" fill="#315652" stroke="none" stroke-width="1"/>
+<path d="M1104,1108L1094,1137M1086,1158L1075,1187" fill="none" stroke="#fff9e9" stroke-width="4"/>
+<path d="M1029,1108L1099,1108L1088,1137L1027,1137ZM1110,1108L1170,1108L1151,1137L1099,1137ZM1026,1158L1082,1158L1071,1187L1025,1187ZM1091,1158L1138,1158L1119,1187L1079,1187Z" fill="none" stroke="#507f7e" stroke-width="1"/>
+<path d="M1036,1111L1090,1111L1088,1116L1036,1116ZM1035,1119L1043,1119L1041,1134L1034,1134ZM1080,1119L1088,1119L1083,1134L1076,1134ZM1115,1111L1162,1111L1159,1116L1113,1116ZM1112,1119L1119,1119L1112,1134L1106,1134ZM1151,1119L1157,1119L1148,1134L1142,1134ZM1032,1161L1074,1161L1073,1165L1032,1165ZM1031,1168L1037,1168L1035,1184L1030,1184ZM1066,1168L1072,1168L1067,1184L1062,1184ZM1095,1161L1131,1161L1128,1165L1093,1165ZM1092,1168L1097,1168L1090,1184L1085,1184ZM1122,1168L1127,1168L1117,1184L1113,1184Z" fill="#507f7e" stroke="none" stroke-width="1"/>
+<text x="1086" y="1157" class="name" style="paint-order:stroke;stroke:#fff9e9;stroke-width:6;stroke-linejoin:round">燕坊</text>
+</g>
+</g>
+<g id="market-ne"><title>东北市 · 四街九区，四面各开两门</title>
+<rect x="693" y="346" width="289" height="313" fill="#fff1cf" stroke="#9e472d" stroke-width="5"/>
+<rect x="703" y="380" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(744 416) rotate(0) scale(1)"/>
+<rect x="797" y="380" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(838 416) rotate(0) scale(1)"/>
+<rect x="890" y="380" width="82" height="72" fill="#fbe2be" stroke="#c38151" stroke-width="1.4"/>
+<path d="M905 388h52m-52 56h52" fill="none" stroke="#bf7746" stroke-width="2"/>
+<text x="931" y="424" class="red" style="font-size:24px">屠肆</text>
+<rect x="703" y="475" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(744 511) rotate(0) scale(1)"/>
+<rect x="797" y="475" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(838 511) rotate(0) scale(1)"/>
+<rect x="890" y="475" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(931 511) rotate(0) scale(1)"/>
+<rect x="703" y="570" width="82" height="72" fill="#fbe2be" stroke="#c38151" stroke-width="1.4"/>
+<path d="M718 578h52m-52 56h52" fill="none" stroke="#bf7746" stroke-width="2"/>
+<text x="744" y="614" class="red" style="font-size:24px">帛度</text>
+<rect x="797" y="570" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(838 606) rotate(0) scale(1)"/>
+<rect x="890" y="570" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(931 606) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(791 346) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(693 463) rotate(90) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(791 659) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(982 463) rotate(90) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(884 346) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(693 559) rotate(90) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(884 659) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(982 559) rotate(90) scale(1)"/>
+<rect x="797.5" y="338" width="80" height="34" fill="#9e472d" stroke="none" stroke-width="1"/>
+<text x="837.5" y="363" class="seal" style="font-size:23px">东北市</text>
+</g>
+<g id="market-s"><title>南 市 · 四街九区，四面各开两门</title>
+<rect x="309" y="936" width="318" height="284" fill="#fff1cf" stroke="#9e472d" stroke-width="5"/>
+<rect x="324" y="965" width="82" height="72" fill="#fbe2be" stroke="#c38151" stroke-width="1.4"/>
+<path d="M339 973h52m-52 56h52" fill="none" stroke="#bf7746" stroke-width="2"/>
+<text x="365" y="1009" class="red" style="font-size:24px">列肆</text>
+<rect x="427" y="965" width="82" height="72" fill="#fbe2be" stroke="#c38151" stroke-width="1.4"/>
+<path d="M442 973h52m-52 56h52" fill="none" stroke="#bf7746" stroke-width="2"/>
+<text x="468" y="1009" class="red" style="font-size:24px">斗</text>
+<rect x="530" y="965" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(571 1001) rotate(0) scale(1)"/>
+<rect x="324" y="1051" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(365 1087) rotate(0) scale(1)"/>
+<rect x="427" y="1051" width="82" height="72" fill="#fbe2be" stroke="#c38151" stroke-width="1.4"/>
+<path d="M442 1059h52m-52 56h52" fill="none" stroke="#bf7746" stroke-width="2"/>
+<text x="468" y="1095" class="red" style="font-size:24px">斛</text>
+<rect x="530" y="1051" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(571 1087) rotate(0) scale(1)"/>
+<rect x="324" y="1136" width="82" height="72" fill="#f4d1a3" stroke="#c38151" stroke-width="1.4"/>
+<use xlink:href="#shops" transform="translate(365 1172) rotate(0) scale(1)"/>
+<rect x="427" y="1136" width="82" height="72" fill="#fbe2be" stroke="#c38151" stroke-width="1.4"/>
+<path d="M442 1144h52m-52 56h52" fill="none" stroke="#bf7746" stroke-width="2"/>
+<text x="468" y="1180" class="red" style="font-size:24px">市楼</text>
+<rect x="530" y="1136" width="82" height="72" fill="#fbe2be" stroke="#c38151" stroke-width="1.4"/>
+<path d="M545 1144h52m-52 56h52" fill="none" stroke="#bf7746" stroke-width="2"/>
+<text x="571" y="1180" class="red" style="font-size:24px">车肆</text>
+<use xlink:href="#marketGate" transform="translate(416 936) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(309 1044) rotate(90) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(416 1220) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(627 1044) rotate(90) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(520 936) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(309 1129) rotate(90) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(520 1220) rotate(0) scale(1)"/>
+<use xlink:href="#marketGate" transform="translate(627 1129) rotate(90) scale(1)"/>
+<rect x="428" y="928" width="80" height="34" fill="#9e472d" stroke="none" stroke-width="1"/>
+<text x="468" y="953" class="seal" style="font-size:23px">南 市</text>
+</g>
+<g id="enclosure"><title>两垣各十一星，南门对市楼，北门接北埠</title>
+<path d="M445 1333L405,1333L237,1258L122,1122L65,969L47,812L66,659L102,519L139,369L213,243L356,247L511,300L639 313M681 315L815,319L1090,310L1180,444L1214,585L1259,745L1277,905L1236,1069L1140,1216L976,1292L761,1320L532,1333L491 1333" fill="none" stroke="#315652" stroke-width="11"/>
+<path d="M445 1333L405,1333L237,1258L122,1122L65,969L47,812L66,659L102,519L139,369L213,243L356,247L511,300L639 313M681 315L815,319L1090,310L1180,444L1214,585L1259,745L1277,905L1236,1069L1140,1216L976,1292L761,1320L532,1333L491 1333" fill="none" stroke="#a9beb2" stroke-width="4"/>
+<use xlink:href="#star" transform="translate(405 1333) rotate(0) scale(1)"/>
+<text x="389" y="1368" class="starLabel">韩</text>
+<use xlink:href="#star" transform="translate(237 1258) rotate(0) scale(1)"/>
+<text x="215" y="1288" class="starLabel">楚</text>
+<use xlink:href="#star" transform="translate(122 1122) rotate(0) scale(1)"/>
+<text x="95" y="1143" class="starLabel">梁</text>
+<use xlink:href="#star" transform="translate(65 969) rotate(0) scale(1)"/>
+<text x="32" y="976" class="starLabel">巴</text>
+<use xlink:href="#star" transform="translate(47 812) rotate(0) scale(1)"/>
+<text x="19" y="819" class="starLabel">蜀</text>
+<use xlink:href="#star" transform="translate(66 659) rotate(0) scale(1)"/>
+<text x="36" y="665" class="starLabel">秦</text>
+<use xlink:href="#star" transform="translate(102 519) rotate(0) scale(1)"/>
+<text x="72" y="525" class="starLabel">周</text>
+<use xlink:href="#star" transform="translate(139 369) rotate(0) scale(1)"/>
+<text x="109" y="374" class="starLabel">郑</text>
+<use xlink:href="#star" transform="translate(213 243) rotate(0) scale(1)"/>
+<text x="187" y="232" class="starLabel">晋</text>
+<use xlink:href="#star" transform="translate(356 247) rotate(0) scale(1)"/>
+<text x="340" y="232" class="starLabel">河间</text>
+<use xlink:href="#star" transform="translate(511 300) rotate(0) scale(1)"/>
+<text x="514" y="283" class="starLabel">河中</text>
+<use xlink:href="#star" transform="translate(532 1333) rotate(0) scale(1)"/>
+<text x="546" y="1368" class="starLabel">宋</text>
+<use xlink:href="#star" transform="translate(761 1320) rotate(0) scale(1)"/>
+<text x="767" y="1357" class="starLabel">南海</text>
+<use xlink:href="#star" transform="translate(976 1292) rotate(0) scale(1)"/>
+<text x="987" y="1326" class="starLabel">燕</text>
+<use xlink:href="#star" transform="translate(1140 1216) rotate(0) scale(1)"/>
+<text x="1172" y="1237" class="starLabel">东海</text>
+<use xlink:href="#star" transform="translate(1236 1069) rotate(0) scale(1)"/>
+<text x="1269" y="1082" class="starLabel">徐</text>
+<use xlink:href="#star" transform="translate(1277 905) rotate(0) scale(1)"/>
+<text x="1317" y="910" class="starLabel">吴越</text>
+<use xlink:href="#star" transform="translate(1259 745) rotate(0) scale(1)"/>
+<text x="1290" y="752" class="starLabel">齐</text>
+<use xlink:href="#star" transform="translate(1214 585) rotate(0) scale(1)"/>
+<text x="1257" y="591" class="starLabel">中山</text>
+<use xlink:href="#star" transform="translate(1180 444) rotate(0) scale(1)"/>
+<text x="1220" y="448" class="starLabel">九河</text>
+<use xlink:href="#star" transform="translate(1090 310) rotate(0) scale(1)"/>
+<text x="1115" y="298" class="starLabel">赵</text>
+<use xlink:href="#star" transform="translate(815 319) rotate(0) scale(1)"/>
+<text x="815" y="303" class="starLabel">魏</text>
+<use xlink:href="#townGate" transform="translate(660 315) rotate(0) scale(0.88)"/>
+<text x="736" y="302" class="red">北门</text>
+<use xlink:href="#townGate" transform="translate(468 1333) rotate(0) scale(1)"/>
+<text x="468" y="1300" class="red">天市南门</text>
+</g>
+<path d="M38 1430H1322" fill="none" stroke="#8ca29d" stroke-width="1.5"/>
+<use xlink:href="#star" transform="translate(70 1468) rotate(0) scale(1)"/>
+<text x="132" y="1476" class="small">垣星</text>
+<rect x="228" y="1456" width="38" height="25" fill="#e2ead8" stroke="#74886c" stroke-width="2"/>
+<text x="338" y="1476" class="small">西垣十一坊</text>
+<rect x="455" y="1456" width="38" height="25" fill="#d6eae6" stroke="#507f7e" stroke-width="2"/>
+<text x="565" y="1476" class="small">东垣十一坊</text>
+<rect x="682" y="1456" width="38" height="25" fill="#f4d1a3" stroke="#9e472d" stroke-width="2"/>
+<text x="792" y="1476" class="small">市内商肆</text>
+<rect x="909" y="1456" width="38" height="25" fill="#f6e6b9" stroke="#ceb788" stroke-width="2"/>
+<text x="1019" y="1476" class="small">城内主街</text>
+<rect x="1136" y="1456" width="38" height="25" fill="#fff9e9" stroke="#bdae90" stroke-width="2"/>
+<text x="1246" y="1476" class="small">坊间街道</text>
 </svg>
