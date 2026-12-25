@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1440" viewBox="0 0 1600 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2160" height="1440" viewBox="0 0 2160 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">西北天门与瑶池图</title>
-<desc id="desc">奎、壁两宿交界处，金阶自西北入双阙。往东经天厩驿、传舍、御马监到文昌，往南经瑶池西磴下西渡。池北是三层蟠桃园，东岸瑶池宫的瑶台面向三座小洲，南有石堤隔开天河。</desc>
+<desc id="desc">奎、壁两宿交界处，金阶自西北入双阙。往东经天厩驿、传舍、御马监到文昌宫，阁道从宫北跨驿道与引水道，连接瑶池宫和紫微宫，往南经瑶池西磴下西渡。池北是三层蟠桃园，东岸瑶池宫的瑶台面向三座小洲，南有石堤隔开天河。</desc>
 <style>
 text{font:22px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#234244}
 .heading{font-size:34px;font-weight:bold;text-anchor:start}.stamp{font-size:29px;font-weight:bold;fill:#fff9eb}
@@ -38,14 +38,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
   <path d="M-21 -105L-29 -109M21 -105L29 -109M0 -116V-125" stroke="#b39653" stroke-width="2.3"/>
 </g>
 <g id="star"><circle r="7.5" fill="#ffdd89" stroke="#845922" stroke-width="2.2"/></g>
-<g id="inn">
-  <path d="M-31 0V-88H31V0Z" fill="#f5eed6"/>
-  <path d="M-10 0H-31V-88H31V0H10" fill="none" stroke="#4d6862" stroke-width="3.4"/>
-  <rect class="house" x="-24" y="-81" width="48" height="28"/>
-  <path class="fine" d="M-23 -80L-14 -67H14L23 -80M-23 -54L-14 -67M14 -67L23 -54"/>
-  <path d="M-24 -43H-13V-11H-24ZM13 -43H24V-11H13Z" fill="#e7d7ae" stroke="#ac8752" stroke-width="1.5"/>
-  <path class="rail" d="M-11 0H-9M9 0H11"/>
-</g>
+
 <g id="stall">
   <path d="M-13 0V-43H13V0Z" fill="#d8e4d7" stroke="#587569" stroke-width="1.8"/>
   <path class="fine" d="M-9 -12H9M-9 -7H9"/>
@@ -72,20 +65,20 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
   <path class="house" d="M-36 0V-39H36V0Z"/>
   <path class="fine" d="M-35 -38L-24 -20H24L35 -38M-35 -1L-24 -20M24 -20L35 -1"/>
 </g>
-<path id="postRoad" d="M364 359L470 372H1346Q1439 372 1453 455L1483 657L1466 873L1543 1012"/>
+<path id="postRoad" d="M364 359L470 372H1346Q1439 372 1453 455L1483 657L1466 873L1543 976H2100"/>
 <path id="cartRoad" d="M1170 576L1180 631Q1186 660 1254 683L1331 720Q1362 740 1362 793V915L1466 873M1362 915H1284"/>
 <path id="deliver" d="M640 817V826L883 829L963 785H1060V836"/>
 </defs>
-<rect width="1600" height="1440" class="paper"/>
+<rect width="2160" height="1440" class="paper"/>
 <rect x="38" y="23" width="46" height="46" fill="#9b4835"/>
 <rect x="42" y="27" width="38" height="38" fill="none" stroke="#f7d8b3" stroke-width="1.2"/>
 <text x="61" y="56" class="stamp">伍</text>
 <text x="105" y="57" class="heading">西北天门与瑶池图</text>
-<text x="1298" y="55" class="faint">钟山西北　·　劲草山与蛟龙山之间</text>
-<text x="1524" y="55" class="name">北 ↑</text>
-<path class="fine" d="M38 89H1562"/>
+<text x="1858" y="55" class="faint">钟山西北　·　劲草山与蛟龙山之间</text>
+<text x="2084" y="55" class="name">北 ↑</text>
+<path class="fine" d="M38 89H2122"/>
 <g id="terrain"><title>蛟龙山沿北边延伸，劲草山西壁下临天河</title>
-<path class="ridge" d="M267 108H1562V410L1479 366L1428 253L1253 221L1023 243L789 205L637 251L469 272L385 296L337 256Z"/>
+<path class="ridge" d="M267 108H2122V275Q1820 177 1562 410L1479 366L1428 253L1253 221L1023 243L789 205L637 251L469 272L385 296L337 256Z"/>
 <path class="ridge" d="M38 255Q194 277 295 403L259 527L243 656L209 776L284 938L219 1077L38 1063Z"/>
 <path class="contour" d="M313 110L350 126M416 236L514 224L550 194M729 190Q903 153 1044 190M1210 188Q1475 183 1561 271M1287 215Q1497 215 1561 314M39 271Q213 321 256 414Q272 455 211 583Q165 720 198 822T185 1022M39 296Q163 328 218 415T184 553Q132 673 176 868L140 1027M39 339Q210 412 155 536T114 817Q122 974 84 1017"/>
 <path class="cliff" d="M295 404L275 475L242 519L251 560L227 638L219 697L199 741L226 824L286 924L252 988L244 1034"/>
@@ -123,6 +116,20 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path class="line" d="M203 413L195 451M210 416L204 443M218 419L213 450M186 426L181 452" stroke-dasharray="3 4"/>
 <text x="158" y="533" class="bold">奎宿石刻崖</text>
 </g>
+<g id="west-wall"><title>西垣水口在少辅和上辅之间，廊门在水口南面</title>
+<path class="ridge" d="M2060 260H2122V920H2060Z"/>
+<path class="wall" d="M2060 260V431M2060 491V580M2060 620V920"/>
+<path class="contour" d="M1532 380Q1634 266 1860 286M1560 396Q1670 310 1810 321M1620 1115Q1760 1090 1810 1040M1660 1138Q1790 1110 1840 1065"/>
+<path id="canal" d="M1570 1216Q1900 1150 1900 870V655Q1900 461 2060 461H2120" fill="none"/>
+<use xlink:href="#canal" stroke="#39798a" stroke-width="62"/>
+<use xlink:href="#canal" stroke="#bcdfe5" stroke-width="57"/>
+<text class="blue bold" x="1610" y="1150">分水口</text>
+<text class="blue" x="1900" y="800" transform="rotate(-90 1900 800)">引 水 道　→</text>
+<text class="blue small" x="2046" y="468">入内湖 →</text>
+<text class="name" x="1967" y="299">紫微西垣</text>
+<use xlink:href="#star" x="2060" y="372"/><text x="2010" y="380">少辅</text>
+<use xlink:href="#star" x="2060" y="800"/><text x="2010" y="808">上辅</text>
+</g>
 <g id="roads"><title>关口往东通文昌，石磴往南至西渡，御马监南门下坡通回车场</title>
 <use xlink:href="#postRoad" class="route"/><use xlink:href="#postRoad" class="paving"/>
 <use xlink:href="#cartRoad" class="route"/><use xlink:href="#cartRoad" class="paving"/>
@@ -157,27 +164,22 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <text x="478" y="353" class="small red">入</text>
 <text x="742" y="353" class="small red">出</text>
 </g>
-<g id="lodgings"><title>传舍九院，各有南门临驿道</title>
-<text x="1139" y="213" class="name">传舍九院</text>
-<use xlink:href="#inn" x="849" y="329"/>
-<use xlink:href="#inn" x="921" y="329"/>
-<use xlink:href="#inn" x="993" y="329"/>
-<use xlink:href="#inn" x="1065" y="329"/>
-<use xlink:href="#inn" x="1137" y="329"/>
-<use xlink:href="#inn" x="1209" y="329"/>
-<use xlink:href="#inn" x="1281" y="329"/>
-<use xlink:href="#inn" x="1353" y="329"/>
-<use xlink:href="#inn" x="1425" y="329"/>
-<use xlink:href="#star" x="849" y="302"/>
-<use xlink:href="#star" x="921" y="302"/>
-<use xlink:href="#star" x="993" y="302"/>
-<use xlink:href="#star" x="1065" y="302"/>
-<use xlink:href="#star" x="1137" y="302"/>
-<use xlink:href="#star" x="1209" y="302"/>
-<use xlink:href="#star" x="1281" y="302"/>
-<use xlink:href="#star" x="1353" y="302"/>
-<use xlink:href="#star" x="1425" y="302"/>
-<path class="fine" d="M849 330v28M921 330v28M993 330v28M1065 330v28M1137 330v28M1209 330v28M1281 330v28M1353 330v28M1425 330L1419 379"/>
+<g id="lodgings"><title>传舍共用一座馆门，东西两翼供来使与随从住宿</title>
+<text x="1000" y="216" class="name">传舍</text>
+<use xlink:href="#star" x="1067" y="207"/>
+<use xlink:href="#star" x="1095" y="207"/>
+<use xlink:href="#star" x="1123" y="207"/>
+<use xlink:href="#star" x="1151" y="207"/>
+<use xlink:href="#star" x="1179" y="207"/>
+<use xlink:href="#star" x="1207" y="207"/>
+<use xlink:href="#star" x="1235" y="207"/>
+<use xlink:href="#star" x="1263" y="207"/>
+<use xlink:href="#star" x="1291" y="207"/>
+<path d="M1130 333V370" stroke="#f9e9be" stroke-width="22"/>
+<rect x="872" y="235" width="516" height="98" class="court"/>
+<path d="M1110 333H872V235H1388V333H1150" class="wall"/>
+<g transform="translate(890 253)"><rect class="house" width="148" height="60"/><path class="fine" d="M0 0l9 9H139l9 -9M0 60l9 -9H139l9 9"/><text x="74" y="37" class="small bold">客舍</text></g><g transform="translate(1065 247)"><rect class="house" width="130" height="53"/><path class="fine" d="M0 0l9 9H121l9 -9M0 53l9 -9H121l9 9"/><text x="65" y="33.5" class="small bold">迎宾堂</text></g><g transform="translate(1222 253)"><rect class="house" width="148" height="60"/><path class="fine" d="M0 0l9 9H139l9 -9M0 60l9 -9H139l9 9"/><text x="74" y="37" class="small bold">随从房</text></g>
+<path class="rail" d="M1107 332h46"/>
 </g>
 <g id="horses"><title>驿与监共用草场。造父五星在传舍之南，取其职掌布置御马监</title>
 <path d="M454 449Q462 418 531 420L818 416Q874 414 902 457L923 532Q870 566 761 549Q591 580 488 544Z" fill="#e3ebcf" stroke="#81986f" stroke-width="2.5" stroke-dasharray="13 5"/>
@@ -312,26 +314,39 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#pine" transform="translate(1252 1014) scale(0.68)"/>
 <path class="contour" d="M1356 1059Q1448 997 1515 1058M1328 1086Q1435 1021 1550 1115M1301 1102Q1430 1056 1557 1146"/>
 </g>
-<g id="wenchang"><title>文昌六府，东南接三台，西南通瑶池东门</title>
-<use xlink:href="#house" transform="translate(1429 735) scale(0.78)"/>
-<use xlink:href="#house" transform="translate(1532 735) scale(0.78)"/>
-<use xlink:href="#house" transform="translate(1423 785) scale(0.78)"/>
-<use xlink:href="#house" transform="translate(1526 785) scale(0.78)"/>
-<use xlink:href="#house" transform="translate(1418 835) scale(0.78)"/>
-<use xlink:href="#house" transform="translate(1521 835) scale(0.78)"/>
-<use xlink:href="#star" x="1429" y="719"/>
-<use xlink:href="#star" x="1532" y="719"/>
-<use xlink:href="#star" x="1423" y="769"/>
-<use xlink:href="#star" x="1526" y="769"/>
-<use xlink:href="#star" x="1418" y="819"/>
-<use xlink:href="#star" x="1521" y="819"/>
-<text x="1403" y="691" class="name">文昌六府</text>
-<text x="1448" y="1022" class="gold bold">往三台 ↘</text>
+<g id="wenchang"><title>文昌宫西门收文，东侧两司分掌功名、仙籍，正殿由文昌帝君主持，南门通三台道</title>
+<path d="M1472 815H1555M1675 909V976" fill="none" stroke="#f9e9be" stroke-width="20"/>
+<rect x="1520" y="685" width="310" height="233" class="court"/>
+<path class="wall" d="M1520 795V685H1830V918H1696M1654 918H1520V835"/>
+<text x="1598" y="664" class="name red">文昌宫</text>
+<use xlink:href="#star" x="1685" y="655"/>
+<use xlink:href="#star" x="1709" y="655"/>
+<use xlink:href="#star" x="1733" y="655"/>
+<use xlink:href="#star" x="1757" y="655"/>
+<use xlink:href="#star" x="1781" y="655"/>
+<use xlink:href="#star" x="1805" y="655"/>
+<path class="trail" d="M1675 917V766M1660 815H1693M1675 868H1693"/>
+<g transform="translate(1578 701)"><rect class="house" width="194" height="63"/><path class="fine" d="M0 0l9 9H185l9 -9M0 63l9 -9H185l9 9"/><text x="97" y="38.5" class="small bold">文昌殿</text></g><g transform="translate(1540 786)"><rect class="house" width="116" height="57"/><path class="fine" d="M0 0l9 9H107l9 -9M0 57l9 -9H107l9 9"/><text x="58" y="35.5" class="small bold">收文厅</text></g><g transform="translate(1695 780)"><rect class="house" width="118" height="56"/><path class="fine" d="M0 0l9 9H109l9 -9M0 56l9 -9H109l9 9"/><text x="59" y="35" class="small bold">功名司</text></g><g transform="translate(1695 847)"><rect class="house" width="118" height="56"/><path class="fine" d="M0 0l9 9H109l9 -9M0 56l9 -9H109l9 9"/><text x="59" y="35" class="small bold">仙籍司</text></g>
+<use xlink:href="#pine" x="1580" y="903"/><use xlink:href="#pine" transform="translate(1615 900) scale(.74)"/>
+<path class="rail" d="M1520 799V831M1658 918H1692"/>
+<path d="M1827 958H1936V994H1827Z" fill="#f5d9ab" stroke="#986044" stroke-width="3"/>
+<path class="step" d="M1842 958v36M1858 958v36M1874 958v36M1890 958v36M1906 958v36M1922 958v36"/>
+<text x="2017" y="1026" class="gold bold">往上台、太微宫 →</text>
+</g>
+<g id="raised-gallery"><title>阁道由紫微宫西出，依次跨引水道、驿道和御马监车道，在瑶池宫东北入宫</title>
+<path id="highway" d="M2060 600H1410L1258 752V856" fill="none"/>
+<use xlink:href="#highway" stroke="#664b31" stroke-width="32" opacity=".18" transform="translate(0 7)"/>
+<use xlink:href="#highway" stroke="#953e30" stroke-width="26"/>
+<use xlink:href="#highway" stroke="#ffd39c" stroke-width="16"/>
+<use xlink:href="#highway" stroke="#a84734" stroke-width="3" stroke-dasharray="5 10"/>
+<path d="M1395 585h30v30h-30ZM1243 737h30v30h-30ZM2042 582h36v36h-36Z" fill="#ffe2a5" stroke="#963e30" stroke-width="5"/>
+<text x="1680" y="570" class="name red">阁道</text>
+<text x="1998" y="571" class="red bold">廊门</text>
 </g>
 <g id="westFerry"><title>天河从山口下的石罅出水，西渡南岸分路到天市西垣与北埠</title>
 <path d="M38 969L82 983L120 1031L93 1096L38 1113Z" class="rock"/>
 <path class="cliff" d="M38 986L78 999L97 1042L77 1083L38 1098M76 1020L63 1043L40 1047"/>
-<path class="water" d="M65 1040Q186 1080 278 1101Q459 1180 668 1174C838 1167 973 1180 1124 1144Q1299 1102 1561 1193V1283Q1326 1201 1125 1239C946 1270 768 1245 624 1258Q419 1270 272 1195Q113 1132 65 1081Z"/>
+<path class="water" d="M65 1040Q186 1080 278 1101Q459 1180 668 1174C838 1167 973 1180 1124 1144Q1299 1102 1561 1193Q1845 1290 2122 1170V1260Q1845 1380 1561 1283Q1326 1201 1125 1239C946 1270 768 1245 624 1258Q419 1270 272 1195Q113 1132 65 1081Z"/>
 <path class="wave" d="M103 1076Q170 1112 229 1124M337 1167Q459 1217 539 1211M947 1231Q996 1239 1143 1205M1302 1163Q1406 1171 1460 1193"/>
 <use xlink:href="#ripple" x="394" y="1210"/>
 <use xlink:href="#ripple" x="638" y="1208"/>
@@ -349,12 +364,14 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <text x="1030" y="1329" class="bold">沿南岸往天市北埠 →</text>
 </g>
 <g id="key"><title>金点标星数，图中距离与星点位置均为示意</title>
-<path class="fine" d="M38 1354H1562"/>
+<path class="fine" d="M38 1354H2122"/>
 <use xlink:href="#star" x="58" y="1394"/><text x="188" y="1401" class="small">星数示意，非实测星位</text>
 <path class="route" d="M362 1394h66"/><path class="paving" d="M362 1394h66"/><text x="490" y="1401" class="small">车马道</text>
 <path class="trail" d="M593 1394h70"/><text x="725" y="1401" class="small">步道</text>
 <path class="gallery" d="M809 1394h70"/><path class="boards" d="M809 1394h70"/><text x="947" y="1401" class="small">廊道</text>
 <path class="voyage" d="M1023 1394h70"/><text x="1193" y="1401" class="small">来路、渡线</text>
-<text x="1440" y="1401" class="small faint">兜率宫仅标上山方向</text>
+<text x="1420" y="1401" class="small">架空阁道</text>
+<path d="M1290 1394h65" stroke="#953e30" stroke-width="21"/><path d="M1290 1394h65" stroke="#ffd39c" stroke-width="13"/><path d="M1290 1394h65" stroke="#a84734" stroke-width="3" stroke-dasharray="5 10"/>
+<text x="1985" y="1401" class="small faint">兜率宫仅标上山方向</text>
 </g>
 </svg>

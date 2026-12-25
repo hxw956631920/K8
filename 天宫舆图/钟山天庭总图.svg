@@ -159,7 +159,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="ink" d="M912 781q0 -29 22 -31l-4 31Z"/>
 <text x="909" y="811" class="minor blue">伏流</text>
 </g>
-<g id="terraces"><title>三台由西向东逐级降低，上台接文昌，中台与阁道相交，下台东边过水到太微平原</title>
+<g id="terraces"><title>三台由西向东逐级降低，上台接文昌，中台与御道相交，下台东边过水到太微平原</title>
 <path d="M559 516Q586 482 623 479L668 471Q691 484 676 520L674 559Q672 589 607 590L574 574Z" fill="#edf0dc" stroke="#93a58d" stroke-width="1.5"/>
 <path d="M448 499Q498 489 540 495T593 491Q608 507 594 534T601 582L586 599Q548 611 508 601L453 580Z" fill="#d9e5d5" stroke="#809984" stroke-width="1.5"/>
 <path d="M352 451Q378 425 404 441L448 472Q482 492 468 525T479 581Q462 595 433 579L393 565L367 518Z" fill="#bfd5c1" stroke="#668874" stroke-width="1.5"/>
@@ -195,7 +195,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="line" d="M861 930L849 881L821 841M849 881L870 840"/>
 <text x="911" y="905" class="name">建木</text>
 </g>
-<g id="routes"><title>南关分三路。三台道接文昌与太微西北，阁道上通阊阖门。</title>
+<g id="routes"><title>南关分三路。三台道接文昌与太微西北，御道上通阊阖门。</title>
 <path class="edge" d="M604 920V881L552 780V705 M604 881L501 876L429 893L311 875 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L696 511L702 478L742 437H795V456"/>
 <path class="road" d="M604 920V881L552 780V705 M604 881L501 876L429 893L311 875 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L696 511L702 478L742 437H795V456"/>
 <path class="branch" d="M274 335L275 405L246 455M285 490L263 562L248 655L240 698M249 655L321 676L348 677M519 878L552 780M794 781L816 846"/>
@@ -226,7 +226,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="thin" d="M784 746h22"/>
 <text x="512" y="726" class="name blue">天津</text>
 <text x="856" y="701" class="blue">朝天桥</text>
-<text x="585" y="625" class="ochre">阁道</text>
+<text x="585" y="625" class="ochre">御道</text>
 <text x="687" y="864" class="minor">朝天道</text>
 <text x="510" y="807" class="minor">津路</text>
 <text x="440" y="913" class="minor">市道</text>

@@ -150,7 +150,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="965" y="596" class="minor blue">出城水道</text>
 <text x="834" y="1076" class="minor blue">往朝天桥</text>
 </g>
-<g id="ways"><title>阊阖门向北穿过官署，过湖桥，沿御阶抵山脊。门外的阁道在中台与三台道相交，向南接天津。</title>
+<g id="ways"><title>阊阖门向北穿过官署，过湖桥，沿御阶抵山脊。门外的御道在中台与三台道相交，向南接天津。</title>
 <path class="edge" d="M560 1090V431M560 370V315M158 784L234 868L321 946H1026M389 790H711M560 510L460 510L383 469M560 510L662 510L751 475"/>
 <path class="road" d="M560 1090V431M560 370V315M158 784L234 868L321 946H1026M389 790H711M560 510L460 510L383 469M560 510L662 510L751 475"/>
 <path class="branch" d="M314 599Q300 530 335 526L397 533L448 550L519 540L560 510M746 591Q721 566 673 559L614 564L560 510M341 670L365 699L444 715L553 711M567 711L712 707L782 678"/>
@@ -200,7 +200,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="thin" d="M985 935v22"/>
 <path class="thin" d="M993 935v22"/>
 <text x="607" y="685" class="minor ochre">湖桥</text>
-<text x="619" y="982" class="minor ochre">阁道</text>
+<text x="619" y="982" class="minor ochre">御道</text>
 <text x="611" y="1051" class="name blue">天津</text>
 <text x="560" y="1119" class="minor">往南天门</text>
 </g>
@@ -331,7 +331,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="thin" d="M26 1144H1094"/>
 <text x="35" y="1182" class="heading">南北地势</text>
 <text x="1086" y="1180" class="note">北在左　·　剖面仅示高低</text>
-<g id="profile"><title>自北向南，支脉上的天帝居所最高，宫苑与禁军在山麓，湖岸及南部官署较低，阁道下通天河。</title>
+<g id="profile"><title>自北向南，支脉上的天帝居所最高，宫苑与禁军在山麓，湖岸及南部官署较低，御道下通天河。</title>
 <path class="earth" d="M34 1290L66 1242L94 1258L132 1205L182 1266L210 1258H325L360 1287H500L536 1316H639L672 1300H876L922 1334H1066L1084 1346H34Z"/>
 <path class="line" d="M34 1290L66 1242L94 1258L132 1205L182 1266L210 1258H325L360 1287H500L536 1316H639L672 1300H876L922 1334H1066L1084 1346"/>
 <path class="water" d="M518 1302H667L639 1316H536Z M914 1328H1058L1066 1334H922Z"/>

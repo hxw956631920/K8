@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="482" viewBox="0 0 1120 482" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">三台地势剖面图</title>
-<desc id="desc">沿三台道由西向东看，文昌在上台西端，中台与阁道相交，下台东坡降至紫微宫内湖出水处。过桥进入太微平原，经虎贲绕到太微北门。三台均为天然台地。</desc>
+<desc id="desc">沿三台道由西向东看，文昌在上台西端，中台与御道相交，下台东坡降至紫微宫内湖出水处。过桥进入太微平原，经虎贲绕到太微北门。三台均为天然台地。</desc>
 <style>
 text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#293f42;text-anchor:middle}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.stamp{fill:#fffdf2;font-weight:bold}
@@ -52,17 +52,17 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fil
   <use xlink:href="#hall" transform="translate(97 193) scale(1.13)"/>
   <use xlink:href="#grass" x="163" y="196"/>
   <use xlink:href="#pines" x="245" y="191"/>
-  <text x="97" y="127" class="red">文昌六府</text>
+  <text x="97" y="127" class="red">文昌宫</text>
   <text x="170" y="232" class="name">上台</text>
 </g>
 <g id="middle">
-  <title>中台交会阁道，向北上紫微宫，向南下天津</title>
+  <title>中台交会御道，向北上紫微宫，向南下天津</title>
   <use xlink:href="#pine" transform="translate(392 262) scale(.82)"/>
   <use xlink:href="#grass" x="426" y="265"/>
   <use xlink:href="#pines" x="560" y="265"/>
   <path class="trail" d="M480 211V259"/>
   <circle cx="480" cy="263" r="5" class="court"/>
-  <text x="480" y="167">阁道交会处</text>
+  <text x="480" y="167">御道交会处</text>
   <text x="480" y="197" class="minor">北上阊阖门　南下天津</text>
   <text x="488" y="302" class="name">中台</text>
 </g>
