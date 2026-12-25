@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="1510" viewBox="0 0 1360 1510" role="img" aria-labelledby="title desc" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="1630" viewBox="0 0 1360 1630" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">天市垣坊市图</title>
-<desc id="desc">西渡下游，天河在北埠折向东。南北大街以西、以东各十一坊，北段东侧为东北市，南段西侧为南市。天市南门偏西，正对市楼。</desc>
+<desc id="desc">西渡下游，天河在北埠折向东。南北大街以西、以东各十一坊，北段东侧为东北市，南段西侧为南市。天市南门偏西，正对市楼。北埠西侧的贯索北开牢户，沿河路接东侧天纪的西门。</desc>
 <style>
 text{font:21px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#203f40}
 .title{font-size:34px;font-weight:bold;text-anchor:start}.seal{fill:#fff9eb;font-size:29px;font-weight:bold}
@@ -9,7 +9,7 @@ text{font:21px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 .starLabel{font-size:19px;fill:#735222;paint-order:stroke;stroke:#faf9f4;stroke-width:5px}
 path,rect{stroke-linejoin:round}
 </style>
-<rect width="1360" height="1510" fill="#faf9f4"/>
+<rect width="1360" height="1630" fill="#faf9f4"/>
 
 <defs>
 <g id="star"><circle r="8" fill="#ffe3a0" stroke="#855d26" stroke-width="2.3"/></g>
@@ -31,35 +31,51 @@ path,rect{stroke-linejoin:round}
 <path d="M145 97L108 167" fill="none" stroke="#9b4835" stroke-width="2.8" stroke-dasharray="7 6"/>
 <text x="55" y="182" class="blue">西渡</text>
 <text x="215" y="141" class="small blue">往西北天门</text>
-<path d="M109 159L101 200L65 355Q58 402 109 444M105 170Q244 164 352 194L356 222L473 255L660 252Q1010 239 1306 227" fill="none" stroke="#315652" stroke-width="2.2" stroke-dasharray="7 6"/>
-<text x="1182" y="258" class="blue">沿河路往天津 →</text>
+<g id="north-bank"><title>天河南岸，北埠西为贯索，北埠东为天纪</title>
+<path d="M109 159L101 200L65 475Q58 522 109 564" fill="none" stroke="#315652" stroke-width="2.2" stroke-dasharray="7 6"/>
+<path d="M105 170Q264 169 355 205L470 236L585 260H775L1008 241L1306 225M459 233V275M736 260V330H783M660 386H864V348" fill="none" stroke="#ceb788" stroke-width="11"/>
+<path d="M105 170Q264 169 355 205L470 236L585 260H775L1008 241L1306 225M459 233V275M736 260V330H783M660 386H864V348" fill="none" stroke="#f6e6b9" stroke-width="9"/>
+<text x="1190" y="266" class="blue">沿河路往天津 →</text>
 <rect x="612" y="223" width="96" height="24" fill="#f6e2ba" stroke="#8c6e40" stroke-width="2"/>
 <path d="M619 230H701M619 239H701" fill="none" stroke="#b3976d" stroke-width="2"/>
-<rect x="642" y="247" width="36" height="71" fill="#f6e6b9" stroke="#ceb788" stroke-width="1.6"/>
-<text x="602" y="275" class="blue bold">北埠</text>
-<path d="M416,229L393,222L368,212L367,193L390,189L423,196L455,203L476,217L464,238" fill="none" stroke="#a18043" stroke-width="1.7"/>
-<circle cx="416" cy="229" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="393" cy="222" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="368" cy="212" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="367" cy="193" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="390" cy="189" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="423" cy="196" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="455" cy="203" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="476" cy="217" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="464" cy="238" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<text x="418" y="221" class="small bold">贯索</text>
-<path d="M762,268L789,260L810,267L838,259L857,263L876,258L902,262L922,256L946,265" fill="none" stroke="#a18043" stroke-width="1.7"/>
-<circle cx="762" cy="268" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="789" cy="260" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="810" cy="267" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="838" cy="259" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="857" cy="263" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="876" cy="258" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="902" cy="262" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="922" cy="256" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<circle cx="946" cy="265" r="4" fill="#ffebae" stroke="#906837" stroke-width="1.4"/>
-<text x="889" y="294" class="small bold">天纪</text>
+<rect x="642" y="247" width="36" height="191" fill="#f6e6b9" stroke="#ceb788" stroke-width="1.6"/>
+<text x="602" y="287" class="blue bold">北埠</text>
+<g id="guansuo"><title>贯索，九星围合一座监牢，牢户北开</title>
+<path d="M448,275L406,287L385,313L407,345L441,358L479,365L513,351L536,317L534,268L470 275Z" fill="#f1e9d6" stroke="none" stroke-width="1"/>
+<path d="M397 297H431M445 297H477M491 297H535M466 297V362M399 334H465M466 333H529" fill="none" stroke="#8c8774" stroke-width="2"/>
+<path d="M448,275L406,287L385,313L407,345L441,358L479,365L513,351L536,317L534,268L470 275" fill="none" stroke="#394e49" stroke-width="5"/>
+<path d="M448,275L406,287L385,313L407,345L441,358L479,365L513,351L536,317L534,268L470 275" fill="none" stroke="#948e75" stroke-width="2.3000000000000003"/>
+<circle cx="448" cy="275" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="406" cy="287" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="385" cy="313" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="407" cy="345" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="441" cy="358" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="479" cy="365" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="513" cy="351" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="536" cy="317" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="534" cy="268" r="5" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<path d="M448 275v6M470 275v6" fill="none" stroke="#9b4835" stroke-width="4"/>
+<text x="340" y="286" class="name">贯索</text>
+<text x="421" y="258" class="small red" style="paint-order:stroke;stroke:#fbf9f2;stroke-width:4px">牢户</text>
+<text x="432" y="323" class="small" style="paint-order:stroke;stroke:#f1e9d6;stroke-width:4px">男监</text>
+<text x="496" y="323" class="small" style="paint-order:stroke;stroke:#f1e9d6;stroke-width:4px">女监</text>
 </g>
+<g id="tianji"><title>天纪，西院接贯索，法厅朝南，东院与格式院沿河向东北延伸</title>
+<path d="M764 300H814V281H917L977 263H1091V339H977L922 355H914V370H814V351H764Z" fill="#ecf1e3" stroke="#315652" stroke-width="3"/>
+<path d="M814 300V351M814 343H914M914 281V370M977 263V339M1027 339V302H1091M914 308L977 281" fill="none" stroke="#758d7f" stroke-width="2"/>
+<rect x="834" y="290" width="62" height="35" fill="#c1ded6" stroke="#315652" stroke-width="1.6"/>
+<text x="865" y="315" class="bold">法厅</text>
+<text x="790" y="323" class="small">西院</text>
+<text x="947" y="333" class="small">连廊</text>
+<text x="1034" y="289" class="small">东院</text>
+<text x="1058" y="327" class="small">格式院</text>
+<path d="M764 323V339M855 370H873" fill="none" stroke="#f6e6b9" stroke-width="5"/>
+<path d="M759 321H769M759 339H769M855 365V375M873 365V375" fill="none" stroke="#9b4835" stroke-width="3"/>
+<text x="1140" y="321" class="name">天纪</text>
+</g>
+</g>
+</g>
+<g id="city" transform="translate(0 120)">
 <g id="streets"><title>南北大街通北埠，北横街和南横街分别通两市。南门内街将市道接入南北大街。</title>
 <path d="M405,1333L237,1258L122,1122L65,969L47,812L66,659L102,519L139,369L213,243L356,247L511,300L660 315L815,319L1090,310L1180,444L1214,585L1259,745L1277,905L1236,1069L1140,1216L976,1292L761,1320L532,1333Z" fill="#fff9e9" stroke="none" stroke-width="1"/>
 <path d="M660 320V1255M94 690H1207M88 905H1240M302 1250L468 1255H806L1030 1222M468 1254V1370Q468 1392 490 1392H894" fill="none" stroke="#ceb788" stroke-width="45" stroke-linecap="round"/>
@@ -519,4 +535,5 @@ path,rect{stroke-linejoin:round}
 <text x="1019" y="1476" class="small">城内主街</text>
 <rect x="1136" y="1456" width="38" height="25" fill="#fff9e9" stroke="#bdae90" stroke-width="2"/>
 <text x="1246" y="1476" class="small">坊间街道</text>
+</g>
 </svg>

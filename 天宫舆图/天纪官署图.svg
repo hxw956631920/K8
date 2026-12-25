@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="1310" viewBox="0 0 1680 1310" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">天纪官署图</title>
+<desc id="desc">天纪在贯索以东。南面署门经前院、内门通法厅，西门连贯索。东庑外有连廊通录事厅与案牍库，格式院单独围合。</desc>
+<style>
+text{font:21px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#203f40}
+.title{font-size:34px;font-weight:bold;text-anchor:start}.seal{fill:#fff9eb;font-size:29px;font-weight:bold}
+.small{font-size:19px}.bold,.red,.street,.blue,.name{font-weight:bold}
+.name{font-size:26px}.street{font-size:21px;fill:#77511b}.red{fill:#913d28}.blue{fill:#236379}
+.starLabel{font-size:19px;fill:#735222;paint-order:stroke;stroke:#faf9f4;stroke-width:5px}
+path,rect{stroke-linejoin:round}
+</style>
+<rect width="1680" height="1310" fill="#faf9f4"/>
+
+<rect x="38" y="23" width="46" height="46" fill="#9b4835" stroke="none" stroke-width="1"/>
+<rect x="42" y="27" width="38" height="38" fill="none" stroke="#f7d8b3" stroke-width="1.2"/>
+<text x="61" y="56" class="seal">纪</text>
+<text x="105" y="57" class="title">天纪官署图</text>
+<text x="1549" y="54" class="" text-anchor="end" style="text-anchor:end">天市北墙外 · 北埠以东</text>
+<text x="1608" y="54" class="name">北 ↑</text>
+<path d="M38 89H1642" fill="none" stroke="#829995" stroke-width="1.5"/>
+<g id="tianji-stars"><title>天纪九星分布示意，西近贯索，东段折向东北</title>
+<text x="160" y="151" class="name">天纪九星示意</text>
+<text x="160" y="194" class="blue">西接贯索</text>
+<text x="160" y="230" class="small">东段向东北折转</text>
+<text x="171" y="347" class="name">天河南岸 · 院落平面</text>
+<path d="M38 277H470" fill="none" stroke="#95afaa" stroke-width="1.6"/>
+<g transform="translate(148 52) scale(1.008 .70)">
+<path d="M497,263L439,289L410,349L447,412L491,423L530,429L572,408L591,329L589,241" fill="none" stroke="#788c7e" stroke-width="3"/>
+<path d="M707,316L812,298L873,295L912,316L920,244L1005,257L1216,145L1344,178L1369,113" fill="none" stroke="#a17c42" stroke-width="3"/>
+</g>
+<circle cx="649" cy="236" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="591" cy="254" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="561" cy="296" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="599" cy="340" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="643" cy="348" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="682" cy="352" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="725" cy="338" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="744" cy="282" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="742" cy="221" r="5.5" fill="#f6e7bb" stroke="#847854" stroke-width="1.6"/>
+<circle cx="861" cy="273" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="966" cy="261" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="1028" cy="259" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="1067" cy="273" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="1075" cy="223" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="1161" cy="232" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="1374" cy="154" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="1503" cy="177" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="1528" cy="131" r="9" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<text x="656" y="297" class="bold">贯索</text>
+<text x="858" y="216" class="small">西段</text>
+<text x="1107" y="166" class="small">中段</text>
+<text x="1399" y="127" class="small">东段</text>
+<path d="M326 128V235" fill="none" stroke="#a4b8ae" stroke-width="1.6"/>
+</g>
+<g transform="translate(0 -61)">
+<g id="riverside"><title>天河南岸，沿河路经过北埠，连贯索牢户和天纪西门</title>
+<path d="M38 440H690L1060 385L1350 302H1642V357H1350L1060 439L690 495H38Z" fill="#bedfe4" stroke="#34778a" stroke-width="1.6"/>
+<text x="857" y="450" class="blue name">天　河</text>
+<path d="M38 535H665L1060 483L1350 400H1642M112 730V535M327 535V921H392" fill="none" stroke="#ceb788" stroke-width="32"/>
+<path d="M38 535H665L1060 483L1350 400H1642M112 730V535M327 535V921H392" fill="none" stroke="#f6e6b9" stroke-width="30"/>
+<rect x="177" y="482" width="90" height="28" fill="#f1d7aa" stroke="#92734c" stroke-width="2"/>
+<path d="M185 490H259M185 499H259" fill="none" stroke="#aa805e" stroke-width="2"/>
+<path d="M222 510V535M327 921V1253" fill="none" stroke="#ceb788" stroke-width="25"/>
+<path d="M222 510V535M327 921V1253" fill="none" stroke="#f6e6b9" stroke-width="23"/>
+<text x="223" y="468" class="blue bold">北埠</text>
+<text x="532" y="543" class="street">沿河路</text>
+<text x="1490" y="407" class="street">往天津 →</text>
+</g>
+<g id="guansuo-east"><title>贯索东侧局部，北面为牢户</title>
+<path d="M38 727H149L271 682L278 887L222 1085L75 1148L38 1139Z" fill="#edeadf" stroke="none" stroke-width="1"/>
+<path d="M38 727H80M149 727L271 682L278 887L222 1085L75 1148L38 1139" fill="none" stroke="#394e49" stroke-width="12"/>
+<path d="M38 727H80M149 727L271 682L278 887L222 1085L75 1148L38 1139" fill="none" stroke="#948e75" stroke-width="5.5200000000000005"/>
+<g transform="translate(114 727) rotate(0)">
+<rect x="-38" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M-34 0l6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<rect x="30" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M34 0l-6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+</g>
+<circle cx="80" cy="727" r="8" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="271" cy="682" r="8" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="278" cy="887" r="8" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="222" cy="1085" r="8" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<circle cx="75" cy="1148" r="8" fill="#ffdc86" stroke="#8b602a" stroke-width="2.3"/>
+<text x="176" y="681" class="red">牢户</text>
+<text x="145" y="867" class="name">贯 索</text>
+<text x="145" y="912" class="small">监院东侧</text>
+</g>
+<g id="compound"><title>西院接贯索，南向前院通天市，法厅居正院北，东院沿河转向东北</title>
+<path d="M375 707H602V634H982L1267 475H1621V903H1248L1075 982V1200H602V1057H375Z" fill="#f8f1e0" stroke="none" stroke-width="1"/>
+<path d="M1248 489L1267 475H1621V903H1248Z" fill="#eef1e5" stroke="none" stroke-width="1"/>
+<path d="M1424 687H1621V903H1424Z" fill="#f4e9d6" stroke="none" stroke-width="1"/>
+<path d="M375 921H493V816M493 850H752V809H837M837 1253V774M708 1113V1145H974V1113M837 809H1058V712L1273 592H1524V562M1336 592V647M1384 592V786H1472" fill="none" stroke="#ceb788" stroke-width="26"/>
+<path d="M375 921H493V816M493 850H752V809H837M837 1253V774M708 1113V1145H974V1113M837 809H1058V712L1273 592H1524V562M1336 592V647M1384 592V786H1472" fill="none" stroke="#f6e6b9" stroke-width="24"/>
+<path d="M327 1287V1253H837V1180" fill="none" stroke="#ceb788" stroke-width="26"/>
+<path d="M327 1287V1253H837V1180" fill="none" stroke="#f6e6b9" stroke-width="24"/>
+<path d="M375 894V707H602V634H982L1267 475H1621V903H1248L1075 982V1200H879M795 1200H602V1057H375V948" fill="none" stroke="#394e49" stroke-width="12"/>
+<path d="M375 894V707H602V634H982L1267 475H1621V903H1248L1075 982V1200H879M795 1200H602V1057H375V948" fill="none" stroke="#948e75" stroke-width="5.5200000000000005"/>
+<path d="M602 707V823M602 877V1057M602 979H800M874 979H1075M1248 489V573M1248 627V903M1075 982V729M1075 675V582M1424 903V813M1424 759V687H1621" fill="none" stroke="#394e49" stroke-width="8"/>
+<path d="M602 707V823M602 877V1057M602 979H800M874 979H1075M1248 489V573M1248 627V903M1075 982V729M1075 675V582M1424 903V813M1424 759V687H1621" fill="none" stroke="#948e75" stroke-width="3.68"/>
+<g transform="translate(375 921) rotate(-90)">
+<rect x="-31" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M-27 0l6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<rect x="23" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M27 0l-6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+</g>
+<g transform="translate(602 850) rotate(-90)">
+<rect x="-31" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M-27 0l6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<rect x="23" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M27 0l-6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+</g>
+<g transform="translate(1248 600) rotate(-90)">
+<rect x="-31" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M-27 0l6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<rect x="23" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M27 0l-6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+</g>
+<g transform="translate(1075 702) rotate(-90)">
+<rect x="-31" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M-27 0l6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<rect x="23" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M27 0l-6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+</g>
+<g transform="translate(1424 786) rotate(-90)">
+<rect x="-31" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M-27 0l6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<rect x="23" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M27 0l-6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+</g>
+<g transform="translate(837 979) rotate(0)">
+<rect x="-41" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M-37 0l6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<rect x="33" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M37 0l-6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+</g>
+<g transform="translate(837 1200) rotate(0)">
+<rect x="-46" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M-42 0l6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<rect x="38" y="-8" width="8" height="16" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M42 0l-6 17" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+</g>
+</g>
+<g id="front"><title>署门朝南，前廊居西，辞曹居东，内门通正院</title>
+<rect x="644" y="1042" width="137" height="74" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="641" y="1038" width="137" height="74" fill="#f1dfbd" stroke="#816338" stroke-width="2.8"/>
+<rect x="646" y="1043" width="127" height="64" fill="none" stroke="#816338" stroke-width="1"/>
+<text x="709.5" y="1082" class="bold">前廊</text>
+<rect x="900" y="1042" width="137" height="74" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="897" y="1038" width="137" height="74" fill="#dceade" stroke="#315652" stroke-width="2.8"/>
+<rect x="902" y="1043" width="127" height="64" fill="none" stroke="#315652" stroke-width="1"/>
+<text x="965.5" y="1082" class="bold">辞曹</text>
+<text x="766" y="1180" class="bold">前院</text>
+<text x="932" y="1230" class="red">署门</text>
+<text x="921" y="1014" class="red">内门</text>
+<text x="212" y="1288" class="street">往天市北门 ↓</text>
+</g>
+<g id="west"><title>天纪西门接沿河路，西舍北靠院墙</title>
+<rect x="417" y="750" width="149" height="70" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="414" y="746" width="149" height="70" fill="#dceade" stroke="#315652" stroke-width="2.8"/>
+<rect x="419" y="751" width="139" height="60" fill="none" stroke="#315652" stroke-width="1"/>
+<text x="488.5" y="788" class="bold">西舍</text>
+<text x="413" y="981" class="red">西门</text>
+<text x="492" y="1009" class="bold">西院</text>
+<circle cx="551" cy="952" r="19" fill="#c2d6b1" stroke="#829e7f" stroke-width="1.5"/>
+<circle cx="564" cy="952" r="8.55" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="555" cy="964" r="8.55" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="541" cy="959" r="8.55" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="541" cy="945" r="8.55" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="555" cy="940" r="8.55" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="551" cy="952" r="3" fill="#315652" stroke="none" stroke-width="1"/>
+</g>
+<g id="hearing"><title>法厅坐北朝南，厅前有两庑及槐树</title>
+<rect x="718" y="665" width="244" height="103" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="715" y="661" width="244" height="103" fill="#d1e6da" stroke="#315652" stroke-width="2.8"/>
+<rect x="720" y="666" width="234" height="93" fill="none" stroke="#315652" stroke-width="1"/>
+<text x="837" y="726" class="name">法　厅</text>
+<rect x="784" y="765" width="106" height="6" fill="#e9ddc1" stroke="#a99166" stroke-width="1"/>
+<rect x="784" y="771" width="106" height="6" fill="#e9ddc1" stroke="#a99166" stroke-width="1"/>
+<rect x="784" y="777" width="106" height="6" fill="#e9ddc1" stroke="#a99166" stroke-width="1"/>
+<rect x="634" y="724" width="68" height="105" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="631" y="720" width="68" height="105" fill="#f0debf" stroke="#896d43" stroke-width="2.8"/>
+<rect x="636" y="725" width="58" height="95" fill="none" stroke="#896d43" stroke-width="1"/>
+<text x="665" y="767" class="street"><tspan x="665" dy="0">西</tspan><tspan x="665" dy="27">庑</tspan></text>
+<rect x="649" y="871" width="27" height="90" fill="#f0debf" stroke="#896d43" stroke-width="1"/>
+<circle cx="662" cy="871" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="901" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="931" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="961" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<rect x="977" y="692" width="68" height="100" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="974" y="688" width="68" height="100" fill="#f0debf" stroke="#896d43" stroke-width="2.8"/>
+<rect x="979" y="693" width="58" height="90" fill="none" stroke="#896d43" stroke-width="1"/>
+<text x="1008" y="735" class="street"><tspan x="1008" dy="0">东</tspan><tspan x="1008" dy="27">庑</tspan></text>
+<rect x="992" y="839" width="27" height="122" fill="#f0debf" stroke="#896d43" stroke-width="1"/>
+<circle cx="1005" cy="839" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<circle cx="1005" cy="869" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<circle cx="1005" cy="899" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<circle cx="1005" cy="929" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<circle cx="1005" cy="959" r="3" fill="#856541" stroke="none" stroke-width="1"/>
+<circle cx="722" cy="900" r="24" fill="#c2d6b1" stroke="#829e7f" stroke-width="1.5"/>
+<circle cx="738" cy="900" r="10.8" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="727" cy="915" r="10.8" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="709" cy="909" r="10.8" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="709" cy="891" r="10.8" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="727" cy="885" r="10.8" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="722" cy="900" r="3" fill="#315652" stroke="none" stroke-width="1"/>
+<circle cx="920" cy="863" r="22" fill="#c2d6b1" stroke="#829e7f" stroke-width="1.5"/>
+<circle cx="935" cy="863" r="9.9" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="877" r="9.9" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="908" cy="872" r="9.9" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="908" cy="854" r="9.9" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="925" cy="849" r="9.9" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="920" cy="863" r="3" fill="#315652" stroke="none" stroke-width="1"/>
+<circle cx="944" cy="924" r="23" fill="#c2d6b1" stroke="#829e7f" stroke-width="1.5"/>
+<circle cx="959" cy="924" r="10.35" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="949" cy="939" r="10.35" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="932" cy="933" r="10.35" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="932" cy="915" r="10.35" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="949" cy="909" r="10.35" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="944" cy="924" r="3" fill="#315652" stroke="none" stroke-width="1"/>
+<text x="721" y="952" class="small">槐</text>
+<text x="780" y="902" class="bold">正院</text>
+</g>
+<g id="east"><title>东院设录事厅与案牍库，格式院以墙分隔，院门朝西</title>
+<path d="M1088 681L1235 599" fill="none" stroke="#aa8455" stroke-width="2.5"/>
+<circle cx="1088" cy="681" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1117.4" cy="664.6" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1146.8" cy="648.2" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1176.2" cy="631.8" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1205.6" cy="615.4" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1235" cy="599" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<path d="M1088 709L1235 627" fill="none" stroke="#aa8455" stroke-width="2.5"/>
+<circle cx="1088" cy="709" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1117.4" cy="692.6" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1146.8" cy="676.2" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1176.2" cy="659.8" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1205.6" cy="643.4" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<circle cx="1235" cy="627" r="4" fill="#8c663f" stroke="none" stroke-width="1"/>
+<text x="1156" y="600" class="street">连廊</text>
+<rect x="1277" y="649" width="92" height="137" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="1274" y="645" width="92" height="137" fill="#dceade" stroke="#315652" stroke-width="2.8"/>
+<rect x="1279" y="650" width="82" height="127" fill="none" stroke="#315652" stroke-width="1"/>
+<text x="1320" y="691" class="bold"><tspan x="1320" dy="0">录</tspan><tspan x="1320" dy="28">事</tspan><tspan x="1320" dy="28">厅</tspan></text>
+<rect x="1434" y="496" width="161" height="74" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="1431" y="492" width="161" height="74" fill="#dceade" stroke="#315652" stroke-width="2.8"/>
+<rect x="1436" y="497" width="151" height="64" fill="none" stroke="#315652" stroke-width="1"/>
+<text x="1511.5" y="536" class="bold">案牍库</text>
+<rect x="1466" y="736" width="131" height="85" fill="#daceb0" stroke="none" stroke-width="1"/>
+<rect x="1463" y="732" width="131" height="85" fill="#efe0c6" stroke="#88663d" stroke-width="2.8"/>
+<rect x="1468" y="737" width="121" height="75" fill="none" stroke="#88663d" stroke-width="1"/>
+<text x="1528.5" y="781.5" class="bold">格式院</text>
+<text x="1336" y="862" class="name">东院</text>
+<path d="M1291 549v-13m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1304 549v-19m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1317 549v-25m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1330 549v-13m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1343 549v-19m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1356 549v-25m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1291 821v-13m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1304 821v-19m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1317 821v-25m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1330 821v-13m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1343 821v-19m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<path d="M1356 821v-25m0 6l-6-5m6 9l7-6" fill="none" stroke="#558268" stroke-width="2.5"/>
+<circle cx="1553" cy="858" r="18" fill="#c2d6b1" stroke="#829e7f" stroke-width="1.5"/>
+<circle cx="1565" cy="858" r="8.1" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1557" cy="869" r="8.1" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1543" cy="865" r="8.1" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1543" cy="851" r="8.1" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1557" cy="847" r="8.1" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1553" cy="858" r="3" fill="#315652" stroke="none" stroke-width="1"/>
+<circle cx="1388" cy="537" r="14" fill="#c2d6b1" stroke="#829e7f" stroke-width="1.5"/>
+<circle cx="1397" cy="537" r="6.3" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1391" cy="546" r="6.3" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1380" cy="543" r="6.3" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1380" cy="531" r="6.3" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1391" cy="528" r="6.3" fill="#aec69e" stroke="none" stroke-width="1"/>
+<circle cx="1388" cy="537" r="3" fill="#315652" stroke="none" stroke-width="1"/>
+</g>
+<g id="passages"><title>贯索经沿河路、西院抵法厅；天市北门经署门、内门抵法厅</title>
+<path d="M112 727V535H327V921H493V816M493 850H752V809H803V784" fill="none" stroke="#9b4835" stroke-width="3.5"/>
+<path d="M327 1287V1253H837V784M837 1145H974V1114" fill="none" stroke="#167373" stroke-width="3.5"/>
+<path d="M112 613l-7 13h14Z" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M247 535l-13-7v14Z" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M460 921l-13-7v14Z" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M493 816l-7 13h14Z" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M668 850l-13-7v14Z" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M803 784l-7 13h14Z" fill="#9b4835" stroke="none" stroke-width="1"/>
+<path d="M837 1180l-7 13h14Z" fill="#167373" stroke="none" stroke-width="1"/>
+<path d="M837 1042l-7 13h14Z" fill="#167373" stroke="none" stroke-width="1"/>
+<path d="M837 846l-7 13h14Z" fill="#167373" stroke="none" stroke-width="1"/>
+<path d="M837 784l-7 13h14Z" fill="#167373" stroke="none" stroke-width="1"/>
+<path d="M974 1114l-7 13h14Z" fill="#167373" stroke="none" stroke-width="1"/>
+<path d="M567 1253l-13-7v14Z" fill="#167373" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<path d="M38 1241H1642" fill="none" stroke="#829995" stroke-width="1.5"/>
+<path d="M58 1275h70" fill="none" stroke="#9b4835" stroke-width="3"/>
+<path d="M128 1275l-13-7v14Z" fill="#9b4835" stroke="none" stroke-width="1"/>
+<text x="221" y="1283" class="small">从贯索来</text>
+<path d="M342 1275h70" fill="none" stroke="#167373" stroke-width="3"/>
+<path d="M412 1275l-13-7v14Z" fill="#167373" stroke="none" stroke-width="1"/>
+<text x="505" y="1283" class="small">自天市入署</text>
+<text x="1295" y="1283" class="small">院落随星列走向布置，图中距离不按比例</text>
+</svg>
