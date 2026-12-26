@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 0 1860 1260" width="1860" height="1260" lang="zh-CN">
 <title>瑶池别宫 · 赴宴、备宴与起居</title>
-<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。酿酒坊取翠水酿酒。北廊东接阁道，西接送果廊，南院光碧堂经曲桥通南湾洲上的寝阁，洲西南有临水小亭。七仙女院在光碧堂东，普通侍女住北廊东院。</desc>
+<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。酿酒坊取翠水酿酒，东侧独设小庖厨。北廊东接阁道，西接送果廊，南院光碧堂经曲桥通南湾洲上的寝阁，洲西南有临水小亭。七仙女院在光碧堂东，普通侍女住北廊东院。</desc>
 <defs>
 <pattern id="brick" width="32" height="24" patternUnits="userSpaceOnUse"><rect width="32" height="24" fill="#f0eadb"/><path d="M0 0H32V24H0Z" fill="none" stroke="#ded8c8" stroke-width="0.8"/></pattern>
 <g id="tree"><circle r="18" cx="4" cy="4" fill="#465842" opacity=".12"/><path d="M-16 4Q-26 -9 -12 -12Q-4 -28 8 -16Q27 -13 17 2Q20 19 2 17Q-14 23 -16 4Z" stroke="#669177" stroke-width="1.6" fill="#a1be92"/><circle r="10" cy="-3" cx="-3" fill="#bfd2a4"/><path d="M-6 -6L3 6M6 -6L-3 6" stroke="#7fa485" stroke-width="1.7"/></g>
@@ -77,6 +77,10 @@
 <rect x="984" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
 <rect x="1048" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
 <rect x="1048" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<g id="kitchen"><title>小庖厨平日供膳，盛会时天厨派人协助</title>
+<rect x="929" y="205" width="124" height="51" fill="#fff4d8" stroke="#935332" stroke-width="3"/>
+<text x="991" y="239" font-family="Noto Sans CJK SC" font-size="21" font-weight="bold" fill="#914533" text-anchor="middle">小庖厨</text>
+</g>
 <g id="brewery"><title>酿酒坊临翠水取水，南门通北廊</title>
 <path d="M623 174V272" stroke="#a17e52" stroke-width="26"/><path d="M623 174V276" stroke="#f1dbac" stroke-width="21"/>
 <rect x="548" y="205" width="150" height="51" fill="#fff4d8" stroke="#935332" stroke-width="3"/>
