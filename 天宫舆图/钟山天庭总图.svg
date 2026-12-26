@@ -198,12 +198,17 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <g id="routes"><title>南关分三路。三台道接文昌与太微西北，御道上通阊阖门。</title>
 <path class="edge" d="M604 920V881L552 780V705 M604 881L501 876L429 893L311 875 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L696 511L702 478L742 437H795V456"/>
 <path class="road" d="M604 920V881L552 780V705 M604 881L501 876L429 893L311 875 M604 881L692 822L795 781V635 M552 665V551L534 485 M369 463L407 526L552 551L680 524L696 511L702 478L742 437H795V456"/>
-<path class="branch" d="M274 335L275 405L246 455M285 490L263 562L248 655L240 698M249 655L321 676L348 677M519 878L552 780M794 781L816 846"/>
+<path class="branch" d="M285 490L263 562L248 655L240 698M249 655L321 676L348 677M519 878L552 780M794 781L816 846"/>
 <path class="accent" d="M243 451L289 498"/>
 <text x="230" y="540" class="blue">西渡</text>
-<path class="water" d="M278 402Q284 379 304 382Q326 387 319 409Q297 423 278 402Z"/>
-<text x="237" y="427" class="minor blue">瑶池</text>
-<path class="branch" d="M320 399L348 422"/>
+<path d="M206 396L237 398L276 415L224 426Z" style="fill:#dbe6da"/>
+<path class="line" d="M213 394L241 400L276 415L250 423"/>
+<path class="branch" d="M274 335L262 404L246 455"/>
+<text x="221" y="386" class="minor">弇山</text>
+<path d="M313 362Q306 372 295 373L290 388" fill="none" stroke="#528e9a" stroke-width="4"/>
+<path class="water" d="M274 401Q290 376 312 386Q330 390 322 409C329 436 281 445 261 425L276 415Z"/>
+<text x="299" y="420" class="minor blue" style="font-size:16px">瑶池</text>
+<path class="branch" d="M324 400L348 422"/>
 <rect x="540" y="650" width="24" height="76" rx="0" class="court"/>
 <path class="thin" d="M541 652h22"/>
 <path class="thin" d="M541 661h22"/>

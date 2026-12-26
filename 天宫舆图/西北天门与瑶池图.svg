@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2160" height="1440" viewBox="0 0 2160 1440" role="img" aria-labelledby="title desc" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2160" height="1620" viewBox="0 0 2160 1620" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">西北天门与瑶池图</title>
-<desc id="desc">奎、壁两宿交界处，金阶自西北入双阙。往东经天厩驿、传舍、御马监到文昌宫，阁道从宫北跨驿道与引水道，连接瑶池宫和紫微宫，往南经瑶池西磴下西渡。池北是三层蟠桃园，东岸瑶池宫的瑶台面向三座小洲，南有石堤隔开天河。</desc>
+<desc id="desc">奎、壁两宿交界处，金阶自西北入双阙。往东经天厩驿、传舍、御马监到文昌宫，阁道从宫北跨驿道与引水道，连接瑶池宫和紫微宫，往南经瑶池西磴下西渡。池北是三层蟠桃园，翠水绕过别宫北侧入池，南湾贴近宫墙。弇山伸入西岸，南堤外为天河。</desc>
 <style>
 text{font:22px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#234244}
 .heading{font-size:34px;font-weight:bold;text-anchor:start}.stamp{font-size:29px;font-weight:bold;fill:#fff9eb}
@@ -69,7 +69,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path id="cartRoad" d="M1170 576L1180 631Q1186 660 1254 683L1331 720Q1362 740 1362 793V915L1466 873M1362 915H1284"/>
 <path id="deliver" d="M640 817V826L883 829L963 785H1060V836"/>
 </defs>
-<rect width="2160" height="1440" class="paper"/>
+<rect width="2160" height="1620" class="paper"/>
 <rect x="38" y="23" width="46" height="46" fill="#9b4835"/>
 <rect x="42" y="27" width="38" height="38" fill="none" stroke="#f7d8b3" stroke-width="1.2"/>
 <text x="61" y="56" class="stamp">伍</text>
@@ -79,7 +79,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path class="fine" d="M38 89H2122"/>
 <g id="terrain"><title>蛟龙山沿北边延伸，劲草山西壁下临天河</title>
 <path class="ridge" d="M267 108H2122V275Q1820 177 1562 410L1479 366L1428 253L1253 221L1023 243L789 205L637 251L469 272L385 296L337 256Z"/>
-<path class="ridge" d="M38 255Q194 277 295 403L259 527L243 656L209 776L284 938L219 1077L38 1063Z"/>
+<path class="ridge" d="M38 255Q194 277 295 403L259 527L243 656L209 776L270 955L243 1150L219 1278L38 1243Z"/>
 <path class="contour" d="M313 110L350 126M416 236L514 224L550 194M729 190Q903 153 1044 190M1210 188Q1475 183 1561 271M1287 215Q1497 215 1561 314M39 271Q213 321 256 414Q272 455 211 583Q165 720 198 822T185 1022M39 296Q163 328 218 415T184 553Q132 673 176 868L140 1027M39 339Q210 412 155 536T114 817Q122 974 84 1017"/>
 <path class="cliff" d="M295 404L275 475L242 519L251 560L227 638L219 697L199 741L226 824L286 924L252 988L244 1034"/>
 <path class="fine" d="M272 452L250 472M265 482L237 505M241 532L227 557M243 579L224 599M221 655L207 679M211 706L185 735M209 811L194 790M236 874L212 857M268 923L238 910M259 951L230 938M236 1002L209 981"/>
@@ -94,7 +94,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#peak" transform="translate(130 907) scale(1.05)"/>
 <use xlink:href="#peak" transform="translate(76 951) scale(0.53)"/>
 <text x="935" y="143" class="name faint">蛟 龙 山</text>
-<text x="94" y="854" class="name faint">劲草山</text>
+<text x="99" y="824" class="name faint">劲草山</text>
 <path class="contour" d="M387 420Q550 387 720 405M385 439Q397 564 457 582M408 430Q416 505 453 553M1358 407L1415 463L1446 633L1442 651M1346 444L1393 487L1418 637L1406 656M1335 475L1374 513L1398 640"/>
 </g>
 <g id="pass"><title>奎宿石刻崖与壁宿书库夹着山口，双阙不标作天门二星</title>
@@ -120,10 +120,10 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path class="ridge" d="M2060 260H2122V920H2060Z"/>
 <path class="wall" d="M2060 260V431M2060 491V580M2060 620V920"/>
 <path class="contour" d="M1532 380Q1634 266 1860 286M1560 396Q1670 310 1810 321M1620 1115Q1760 1090 1810 1040M1660 1138Q1790 1110 1840 1065"/>
-<path id="canal" d="M1570 1216Q1900 1150 1900 870V655Q1900 461 2060 461H2120" fill="none"/>
+<path id="canal" d="M1570 1396Q1900 1330 1900 998V655Q1900 461 2060 461H2120" fill="none"/>
 <use xlink:href="#canal" stroke="#39798a" stroke-width="62"/>
 <use xlink:href="#canal" stroke="#bcdfe5" stroke-width="57"/>
-<text class="blue bold" x="1610" y="1150">分水口</text>
+<text class="blue bold" x="1610" y="1330">分水口</text>
 <text class="blue" x="1900" y="800" transform="rotate(-90 1900 800)">引 水 道　→</text>
 <text class="blue small" x="2046" y="468">入内湖 →</text>
 <text class="name" x="1967" y="299">紫微西垣</text>
@@ -135,11 +135,11 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#cartRoad" class="route"/><use xlink:href="#cartRoad" class="paving"/>
 <path d="M504 331V372M716 331V372M1166 372V418" stroke="#f9e9be" stroke-width="19" fill="none"/>
 <text x="826" y="380" class="gold bold">驿　道</text>
-<path class="trail" d="M364 359L323 475L302 616L325 784L292 909L263 1008L283 1099"/>
+<path class="trail" d="M364 359L323 475L302 616L325 784L294 887L261 967L229 1061L251 1172L283 1279"/>
 <path class="trail" d="M318 735L256 687L266 622L198 667L164 611L87 654L62 581"/>
 <text x="128" y="572" class="red bold">上离恨天</text>
 <text x="119" y="697" class="red name">往兜率宫</text>
-<path class="step" d="M302 524l22 4M301 534l22 4M299 544l22 4M298 554l22 4M296 564l22 4M304 669l22 -3M305 679l22 -3M306 689l22 -3M307 699l22 -3M303 829l22 6M300 839l22 6M297 849l22 6M295 859l22 6M261 950l22 6M258 960l22 6M255 970l22 6"/>
+<path class="step" d="M302 524l22 4M301 534l22 4M299 544l22 4M298 554l22 4M296 564l22 4M304 669l22 -3M305 679l22 -3M306 689l22 -3M307 699l22 -3M303 829l22 6M300 839l22 6M297 849l22 6M295 859l22 6M232 1098l14 -3M234 1108l14 -3M236 1118l14 -3M238 1128l14 -3"/>
 <text x="351" y="666" class="name gold">西</text>
 <text x="351" y="701" class="name gold">磴</text>
 <text x="1526" y="526" class="gold bold">驿</text>
@@ -254,20 +254,42 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path class="rail" d="M610 810H618M662 810H670M618 810L626 797M662 810L654 797"/>
 <text x="573" y="839" class="small red">园门</text>
 </g>
-<g id="lake"><title>瑶池东岸的瑶台与三座小洲相望，南面石堤隔开天河</title>
-<path class="water" d="M402 919C474 865 564 898 654 874S809 885 881 858Q970 825 1046 873L1087 1000Q1063 1074 934 1085C810 1101 750 1060 652 1083Q522 1118 414 1068C334 1028 320 980 402 919Z"/>
-<path class="wave" d="M392 974Q440 907 536 911M406 1037Q463 1082 544 1081M719 887Q773 895 817 889M767 1055Q907 1094 1004 1049"/>
-<use xlink:href="#ripple" x="472" y="974"/>
-<use xlink:href="#ripple" x="527" y="1037"/>
-<use xlink:href="#ripple" x="623" y="932"/>
-<use xlink:href="#ripple" x="670" y="1048"/>
+<g id="lake"><title>弇山支脉探入西岸，瑶池南湾伸至宫墙之下。翠水从东北入池，石堤南临天河。</title>
+<path class="water" d="M304 936Q376 866 520 876T771 870Q904 872 976 837L1046 854L1054 1034Q1124 1093 1257 1056C1327 1167 1127 1241 964 1258C782 1276 756 1228 637 1262Q450 1300 325 1207C260 1165 247 1086 305 1042Q339 1022 304 936Z"/>
+<path class="wave" d="M361 920Q416 886 514 894M304 1153Q328 1225 463 1251M763 887Q820 894 874 876M832 1236Q997 1268 1156 1202M1075 1072Q1153 1102 1248 1074"/>
+<use xlink:href="#ripple" x="478" y="967"/>
+<use xlink:href="#ripple" x="442" y="1161"/>
+<use xlink:href="#ripple" x="635" y="930"/>
+<use xlink:href="#ripple" x="670" y="1185"/>
 <use xlink:href="#ripple" x="895" y="897"/>
 <use xlink:href="#ripple" x="942" y="1012"/>
-<use xlink:href="#ripple" x="797" y="940"/>
-<use xlink:href="#ripple" x="603" y="1070"/>
-<use xlink:href="#ripple" x="439" y="1006"/>
-<text x="595" y="1008" class="waterName blue">瑶池</text>
-<g id="islets"><title>借《咸池斋记》的描写布置三洲，星位不计入本区</title>
+<use xlink:href="#ripple" x="1151" y="1166"/>
+<use xlink:href="#ripple" x="949" y="1207"/>
+<use xlink:href="#ripple" x="794" y="964"/>
+<use xlink:href="#ripple" x="354" y="1106"/>
+<text x="586" y="1077" class="waterName blue" style="font-size:39px;font-weight:bold">瑶池</text>
+<text x="1142" y="1130" class="blue">南湾</text>
+<g id="yan"><title>弇山自劲草山东出，西磴越过山肩，山脚没入瑶池</title>
+<path class="ridge" d="M144 830L217 826L292 900L363 927L389 964L442 992L395 1019L339 1010L296 1049L241 1090L154 1125Z"/>
+<path class="rock" d="M311 909L364 926L389 961L445 992L395 1020L336 1012L303 1041L288 1032L331 991L386 997L378 978Z"/>
+<path class="cliff" d="M279 882L362 925L388 962L445 992L396 1021L336 1013L294 1050L266 1062M352 928L342 940M378 954L365 964M414 977L396 988M385 1016L378 1000M329 1020L315 1011"/>
+<path class="contour" d="M184 857L262 903L312 954L355 976M155 1066L247 1017L285 979M169 1094L276 1041"/>
+<use xlink:href="#peak" x="201" y="934"/>
+<use xlink:href="#pine" x="346" y="979"/>
+<use xlink:href="#pine" x="365" y="989"/>
+<path class="trail" d="M294 887L261 967L229 1061L240 1116M262 968L186 950L148 935"/>
+<text x="135" y="996" class="major">弇山</text>
+<text x="130" y="1030" class="small faint">刻石 · 古槐</text>
+</g>
+<g id="cui"><title>翠水自蛟龙山南麓西流，从送果廊下入池</title>
+<path id="brook" d="M1192 696C1170 740 1110 680 1072 715S1019 804 954 855" fill="none"/>
+<use xlink:href="#brook" stroke="#3a8586" stroke-width="25" stroke-linecap="round"/>
+<use xlink:href="#brook" stroke="#a3d9d3" stroke-width="20" stroke-linecap="round"/>
+<path fill="#bcdfe5" d="M939 856L959 836L976 851L954 872L929 874Z"/>
+<path d="M1164 706l-17 6 14 9" fill="#286f78"/>
+<text x="1100" y="685" class="name blue">翠水</text>
+</g>
+<g id="islets" transform="translate(0 109)"><title>借《咸池斋记》的描写布置三洲，星位不计入本区</title>
 <path d="M737 1026Q715 1014 736 1005T780 1004Q812 1021 768 1028ZM808 993Q791 986 810 974Q842 957 865 980Q875 1002 808 993ZM890 959Q865 951 889 938T937 942Q955 957 923 960Z" fill="#dce6bd" stroke="#457664" stroke-width="2"/>
 <use xlink:href="#pine" transform="translate(744 1013) scale(0.78)"/>
 <use xlink:href="#pine" x="765" y="1016"/>
@@ -277,11 +299,15 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#pine" x="917" y="950"/>
 <text x="827" y="1038" class="small blue">三洲</text>
 </g>
-<path d="M335 1053Q467 1135 663 1104T927 1109Q1033 1113 1100 1076L1124 1110Q1032 1153 908 1142Q749 1121 656 1140T422 1129L326 1090Z" fill="#e4dfca" stroke="#978d70" stroke-width="2"/>
-<path d="M373 1076l-13 27M404 1092l-10 23M438 1104l-8 26M477 1112l-5 24M517 1117l-1 25M554 1117l2 28M593 1112l3 34M629 1108l5 33M656 1105l4 32M694 1100l5 32M732 1099l1 28M776 1099l-3 30M812 1101l-3 33M852 1105l-5 31M896 1110l-2 29M941 1110v31M980 1107l3 34M1015 1101l7 34M1054 1094l12 35M1080 1085l14 31" fill="none" stroke="#bdb398" stroke-width="1.5"/>
-<path id="circuit" d="M300 873L431 855L640 854L640 812M640 854L893 850L977 810L985 746L1134 723L1299 768L1301 915L1301 1061L1145 1081L1010 1121Q950 1130 820 1119T630 1125Q481 1148 337 1071L264 1002" class="trail"/>
-<text x="419" y="892" class="small faint">环池路</text>
-<text x="760" y="1163" class="small gold">石堤</text>
+<path style="stroke-linecap:butt" id="dike" d="M306 1216Q440 1332 651 1280C817 1242 985 1355 1241 1200" fill="none"/>
+<use xlink:href="#dike" stroke="#978d70" stroke-width="39"/>
+<use xlink:href="#dike" stroke="#e4dfca" stroke-width="35"/>
+<use xlink:href="#dike" stroke="#bdb398" stroke-width="34" stroke-dasharray="2 32" style="stroke-linecap:butt"/>
+<path id="circuit" d="M300 873L431 855L640 854L640 812M640 854L893 850L977 810L985 746L1134 742L1299 768L1301 915L1301 1120L1241 1200M306 1216L251 1172" class="trail"/>
+<use xlink:href="#dike" class="trail"/>
+<path d="M1014 732L1066 730L1066 754L1014 756Z" fill="#f6e6ba" stroke="#977654" stroke-width="2"/>
+<text x="450" y="841" class="small faint">环池路</text>
+<text x="766" y="1320" class="small gold">石堤</text>
 </g>
 <g id="palace"><title>回车场入东门，穿前庭到宝阁，西出至瑶台。北廊供酒，园门旁的送果廊接宝阁侧门</title>
 <path d="M1323 870Q1362 833 1401 870L1412 931Q1398 979 1352 975Q1308 971 1306 926Z" fill="#faeac2" stroke="#ba9e65" stroke-width="2"/>
@@ -312,7 +338,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#pine" transform="translate(1193 1013) scale(0.89)"/>
 <use xlink:href="#pine" x="1214" y="1020"/>
 <use xlink:href="#pine" transform="translate(1252 1014) scale(0.68)"/>
-<path class="contour" d="M1356 1059Q1448 997 1515 1058M1328 1086Q1435 1021 1550 1115M1301 1102Q1430 1056 1557 1146"/>
+<path class="contour" d="M1372 1154Q1452 1079 1558 1159M1354 1186Q1479 1106 1615 1212M1318 1217Q1499 1132 1577 1246"/>
 </g>
 <g id="wenchang"><title>文昌宫西门收文，东侧两司分掌功名、仙籍，正殿由文昌帝君主持，南门通三台道</title>
 <path d="M1472 815H1555M1675 909V976" fill="none" stroke="#f9e9be" stroke-width="20"/>
@@ -343,7 +369,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <text x="1680" y="570" class="name red">阁道</text>
 <text x="1998" y="571" class="red bold">廊门</text>
 </g>
-<g id="westFerry"><title>天河从山口下的石罅出水，西渡南岸分路到天市西垣与北埠</title>
+<g id="westFerry" transform="translate(0 180)"><title>天河从山口下的石罅出水，西渡南岸分路到天市西垣与北埠</title>
 <path d="M38 969L82 983L120 1031L93 1096L38 1113Z" class="rock"/>
 <path class="cliff" d="M38 986L78 999L97 1042L77 1083L38 1098M76 1020L63 1043L40 1047"/>
 <path class="water" d="M65 1040Q186 1080 278 1101Q459 1180 668 1174C838 1167 973 1180 1124 1144Q1299 1102 1561 1193Q1845 1290 2122 1170V1260Q1845 1380 1561 1283Q1326 1201 1125 1239C946 1270 768 1245 624 1258Q419 1270 272 1195Q113 1132 65 1081Z"/>
@@ -363,7 +389,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <text x="245" y="1323" class="bold">往天市西垣</text>
 <text x="1030" y="1329" class="bold">沿南岸往天市北埠 →</text>
 </g>
-<g id="key"><title>金点标星数，图中距离与星点位置均为示意</title>
+<g id="key" transform="translate(0 180)"><title>金点标星数，图中距离与星点位置均为示意</title>
 <path class="fine" d="M38 1354H2122"/>
 <use xlink:href="#star" x="58" y="1394"/><text x="188" y="1401" class="small">星数示意，非实测星位</text>
 <path class="route" d="M362 1394h66"/><path class="paving" d="M362 1394h66"/><text x="490" y="1401" class="small">车马道</text>
