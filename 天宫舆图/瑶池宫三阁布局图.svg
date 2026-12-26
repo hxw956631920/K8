@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 0 1680 1260" width="1680" height="1260" lang="zh-CN">
 <title>瑶池别宫 · 赴宴、备宴与起居</title>
-<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。北廊东接阁道，西接送果廊，南院光碧堂经曲桥通南湾洲上的寝阁。</desc>
+<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。北廊东接阁道，西接送果廊，南院光碧堂经曲桥通南湾洲上的寝阁，洲西南有临水小亭。</desc>
 <defs>
 <pattern id="brick" width="32" height="24" patternUnits="userSpaceOnUse"><rect width="32" height="24" fill="#f0eadb"/><path d="M0 0H32V24H0Z" fill="none" stroke="#ded8c8" stroke-width="0.8"/></pattern>
 <g id="tree"><circle r="18" cx="4" cy="4" fill="#465842" opacity=".12"/><path d="M-16 4Q-26 -9 -12 -12Q-4 -28 8 -16Q27 -13 17 2Q20 19 2 17Q-14 23 -16 4Z" stroke="#669177" stroke-width="1.6" fill="#a1be92"/><circle r="10" cy="-3" cx="-3" fill="#bfd2a4"/><path d="M-6 -6L3 6M6 -6L-3 6" stroke="#7fa485" stroke-width="1.7"/></g>
@@ -253,11 +253,19 @@
 <use href="#tree" transform="translate(716 1034) scale(0.6)"/>
 <use href="#tree" transform="translate(516 1054) scale(0.7)"/>
 <use href="#tree" transform="translate(638 1057) scale(0.8)"/>
+<g id="pavilion"><title>寝阁西侧沿林间石径到洲西南的临水小亭</title>
+<path d="M503 1012Q472 1008 455 1028L431 1044" stroke="#c49765" stroke-width="15" fill="none"/>
+<path d="M503 1012Q472 1008 455 1028L431 1044" stroke="#f9e5bd" stroke-width="11" fill="none"/>
+<path d="M383 1046L402 1014H440L459 1046L440 1078H402Z" fill="#f4dcae" stroke="#905a3c" stroke-width="3"/>
+<path d="M392 1046L407 1022H435L450 1046L435 1070H407Z" fill="#fff7e7" stroke="#bc8b55" stroke-width="2"/>
+<text x="421" y="1054" fill="#963f2a" font-size="22">亭</text>
+<path d="M403 1077L378 1109H359" fill="none" stroke="#526d62" stroke-width="2"/>
+<text x="309" y="1116">临水小亭</text></g>
 <use href="#wave" x="362" y="908"/>
 <use href="#wave" x="581" y="852"/>
 <use href="#wave" x="744" y="893"/>
 <use href="#wave" x="1087" y="1023"/>
-<use href="#wave" x="256" y="1105"/>
+<use href="#wave" x="157" y="1085"/>
 <use href="#wave" x="3" y="1000"/>
 <use href="#wave" x="870" y="1098"/>
 <use href="#wave" x="86" y="1140"/>
