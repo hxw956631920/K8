@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 0 1680 1260" width="1680" height="1260" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 0 1860 1260" width="1860" height="1260" lang="zh-CN">
 <title>瑶池别宫 · 赴宴、备宴与起居</title>
-<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。北廊东接阁道，西接送果廊，南院光碧堂经曲桥通南湾洲上的寝阁，洲西南有临水小亭。</desc>
+<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。北廊东接阁道，西接送果廊，南院光碧堂经曲桥通南湾洲上的寝阁，洲西南有临水小亭。七仙女院在光碧堂东，普通侍女住北廊东院。</desc>
 <defs>
 <pattern id="brick" width="32" height="24" patternUnits="userSpaceOnUse"><rect width="32" height="24" fill="#f0eadb"/><path d="M0 0H32V24H0Z" fill="none" stroke="#ded8c8" stroke-width="0.8"/></pattern>
 <g id="tree"><circle r="18" cx="4" cy="4" fill="#465842" opacity=".12"/><path d="M-16 4Q-26 -9 -12 -12Q-4 -28 8 -16Q27 -13 17 2Q20 19 2 17Q-14 23 -16 4Z" stroke="#669177" stroke-width="1.6" fill="#a1be92"/><circle r="10" cy="-3" cx="-3" fill="#bfd2a4"/><path d="M-6 -6L3 6M6 -6L-3 6" stroke="#7fa485" stroke-width="1.7"/></g>
@@ -8,14 +8,14 @@
 <g id="seat"><rect x="-39" y="-11" width="78" height="22" rx="3" fill="#edca94" stroke="#ac8054" stroke-width="2"/><circle cx="-17" r="6" fill="#fff9e6"/><circle cx="17" r="6" fill="#fff9e6"/><circle cy="-24" r="8" fill="#b88765"/></g>
 <g id="wave"><path d="M-30 0q15 -6 30 0t30 0M-6 8q9 -3 22 0" fill="none" stroke="#ecfaf7" stroke-width="3"/></g>
 </defs>
-<rect x="-240" width="1680" height="1260" fill="#faf8ef"/>
+<rect x="-240" width="1860" height="1260" fill="#faf8ef"/>
 <rect x="-192" y="33" width="48" height="48" fill="#9d432d" stroke="none" stroke-width="1"/>
 <rect x="-188" y="37" width="40" height="40" fill="none" stroke="#f5e4c2" stroke-width="1"/>
 <text x="-168" y="67" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="#fff9df">西</text>
 <text x="-125" y="70" text-anchor="start" font-family="Noto Sans CJK SC" font-size="36" font-weight="700" fill="#264846">瑶池别宫 · 三阁与南湾</text>
-<text x="1276" y="65" text-anchor="end" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#526d62">布局初稿　／　平面示意</text>
-<text x="1357" y="65" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#264846">北 ↑</text>
-<path d="M-192 104H1392" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
+<text x="1456" y="65" text-anchor="end" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#526d62">两院布局　／　平面示意</text>
+<text x="1537" y="65" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#264846">北 ↑</text>
+<path d="M-192 104H1572" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
 <path d="M-200 263Q22 231 221 279T364 356L390 591Q335 736 518 798C738 869 969 762 1178 835Q1347 885 1273 1000T967 1162H-200Z" fill="#bfe1e2" stroke="#5994a0" stroke-width="2" stroke-linejoin="round" />
 <use href="#wave" transform="translate(110 362) scale(1) rotate(0)"/>
 <use href="#wave" transform="translate(234 378) scale(1) rotate(0)"/>
@@ -109,7 +109,7 @@
 <path d="M900 598V638H935V673" fill="none" stroke="#f6deb1" stroke-width="24" stroke-linejoin="round" />
 <path d="M900 598V638H935V673" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
 <rect x="878" y="599" width="44" height="23" fill="#f7e6c1" stroke="#855f45" stroke-width="3"/>
-<text x="985" y="635" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#264846">院门</text>
+<text x="842" y="640" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#264846">院门</text>
 <path d="M862 657H915" fill="none" stroke="#557368" stroke-width="7" stroke-linejoin="round" />
 <rect x="965" y="646" width="159" height="74" fill="#f8eed5" stroke="#5d796a" stroke-width="4"/>
 <text x="1045" y="679" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#264846">光碧堂</text>
@@ -272,8 +272,35 @@
 <use href="#wave" x="1184" y="928"/>
 <use href="#wave" x="687" y="1130"/>
 </g>
-<path d="M-192 1184H1392" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M-192 1184H1572" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
 <text x="-185" y="1229" text-anchor="start" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#9d432d">赴宴　东门入庭，穿阁登台</text>
 <text x="595" y="1229" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#946031">备宴　送果廊接北廊，从侧门入席</text>
 <text x="1385" y="1229" text-anchor="end" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#264846">起居　过曲桥入内门，沿内廊赴宴</text>
+<g id="attendants" font-family="Noto Sans CJK SC" font-size="21" text-anchor="middle" fill="#264846">
+<rect x="1244" y="192" width="319" height="158" fill="#edf0de" stroke="#526d62" stroke-width="5"/>
+<rect x="1225" y="612" width="338" height="210" fill="#f1eed9" stroke="#526d62" stroke-width="5"/>
+<path d="M1110 281H1289M935 636H1169V715H1296" fill="none" stroke="#906b48" stroke-width="21"/>
+<path d="M1110 281H1289M935 636H1169V715H1296" fill="none" stroke="#f6deb1" stroke-width="16"/>
+<path d="M1199 267v28M1225 701v28" stroke="#965538" stroke-width="5"/>
+<text x="1410" y="281" font-weight="bold">普通侍女院</text>
+<text x="1395" y="719" font-size="25" font-weight="bold" fill="#95422d">七仙女院</text>
+<text x="1395" y="747" font-size="17">共庭 · 各有居室</text>
+<text x="1280" y="698" font-size="16">西门</text>
+<text x="1050" y="632" font-size="16">堂后廊</text>
+<rect x="1258" y="206" width="72" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1268 214h52v21h-52Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1330" y="206" width="72" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1340 214h52v21h-52Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1402" y="206" width="72" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1412 214h52v21h-52Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1474" y="206" width="72" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1484 214h52v21h-52Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1258" y="299" width="72" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1268 307h52v21h-52Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1330" y="299" width="72" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1340 307h52v21h-52Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1402" y="299" width="72" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1412 307h52v21h-52Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1474" y="299" width="72" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1484 307h52v21h-52Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1242" y="628" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1252 636h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1318" y="628" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1328 636h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1394" y="628" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1404 636h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1470" y="628" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1480 636h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1279" y="763" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1289 771h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1355" y="763" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1365 771h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
+<rect x="1431" y="763" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1441 771h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
+<use href="#tree" transform="translate(1291 257) scale(.8)"/><use href="#tree" transform="translate(1514 274) scale(.8)"/><use href="#tree" transform="translate(1513 694) scale(.8)"/><use href="#tree" transform="translate(1488 731) scale(.8)"/><use href="#tree" transform="translate(1265 760) scale(.8)"/></g>
 </svg>
