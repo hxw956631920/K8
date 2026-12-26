@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 0 1680 990" width="1680" height="990" lang="zh-CN">
+<title>瑶池别宫 · 赴宴、备宴与起居</title>
+<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。北廊东接阁道，西接送果廊，南院临南湾。</desc>
+<defs>
+<pattern id="brick" width="32" height="24" patternUnits="userSpaceOnUse"><rect width="32" height="24" fill="#f0eadb"/><path d="M0 0H32V24H0Z" fill="none" stroke="#ded8c8" stroke-width="0.8"/></pattern>
+<g id="tree"><circle r="18" cx="4" cy="4" fill="#465842" opacity=".12"/><path d="M-16 4Q-26 -9 -12 -12Q-4 -28 8 -16Q27 -13 17 2Q20 19 2 17Q-14 23 -16 4Z" stroke="#669177" stroke-width="1.6" fill="#a1be92"/><circle r="10" cy="-3" cx="-3" fill="#bfd2a4"/><path d="M-6 -6L3 6M6 -6L-3 6" stroke="#7fa485" stroke-width="1.7"/></g>
+<g id="pot"><circle r="10" stroke="#7a4d3b" fill="#ba7958" stroke-width="2"/><circle r="6" fill="#735044" stroke="#edd3a7" stroke-width="2"/></g>
+<g id="seat"><rect x="-39" y="-11" width="78" height="22" rx="3" fill="#edca94" stroke="#ac8054" stroke-width="2"/><circle cx="-17" r="6" fill="#fff9e6"/><circle cx="17" r="6" fill="#fff9e6"/><circle cy="-24" r="8" fill="#b88765"/></g>
+<g id="wave"><path d="M-30 0q15 -6 30 0t30 0M-6 8q9 -3 22 0" fill="none" stroke="#ecfaf7" stroke-width="3"/></g>
+</defs>
+<rect x="-240" width="1680" height="990" fill="#faf8ef"/>
+<rect x="-192" y="33" width="48" height="48" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="-188" y="37" width="40" height="40" fill="none" stroke="#f5e4c2" stroke-width="1"/>
+<text x="-168" y="67" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="#fff9df">西</text>
+<text x="-125" y="70" text-anchor="start" font-family="Noto Sans CJK SC" font-size="36" font-weight="700" fill="#264846">瑶池别宫 · 三阁与瑶台</text>
+<text x="1276" y="65" text-anchor="end" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#526d62">布局初稿　／　平面示意</text>
+<text x="1357" y="65" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#264846">北 ↑</text>
+<path d="M-192 104H1392" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M-200 263Q22 231 221 279T364 356L390 591Q335 736 518 798C738 869 969 762 1178 835L1283 892H-200Z" fill="#bfe1e2" stroke="#5994a0" stroke-width="2" stroke-linejoin="round" />
+<use href="#wave" transform="translate(110 362) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(234 378) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(128 589) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(302 606) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(251 757) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(104 850) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(453 853) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(578 843) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(939 873) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(1096 853) scale(1) rotate(0)"/>
+<path d="M1277 130C1045 212 906 116 690 168S341 136 267 317L234 358" fill="none" stroke="#4c948e" stroke-width="36" stroke-linejoin="round" />
+<path d="M1277 130C1045 212 906 116 690 168S341 136 267 317L234 358" fill="none" stroke="#a8dcd3" stroke-width="32" stroke-linejoin="round" />
+<text x="667" y="143" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#1c6479">翠水</text>
+<path d="M593 171l-18 10 20 5" fill="#1c6479" stroke="#1c6479" stroke-width="1" stroke-linejoin="round" />
+<text x="-96" y="487" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="29" font-weight="700" fill="#1c6479">瑶　池</text>
+<text x="-96" y="525" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#1c6479">← 望弇山</text>
+<text x="740" y="869" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#1c6479">南　湾</text>
+<rect x="383" y="227" width="816" height="528" fill="#eef0df" stroke="none" stroke-width="1"/>
+<path d="M383 417V227H1199V439M1199 527V755H383V551" fill="none" stroke="#526d62" stroke-width="8" stroke-linejoin="round" />
+<rect x="678" y="361" width="499" height="236" fill="url(#brick)" stroke="#526d62" stroke-width="2"/>
+<rect x="421" y="368" width="250" height="224" fill="#fbf1d4" stroke="none" stroke-width="1"/>
+<rect x="731" y="383" width="373" height="193" fill="#f9f3e2" stroke="#d8c7a0" stroke-width="2"/>
+<rect x="1166" y="456" width="205" height="54" fill="#efd9ae" stroke="none" stroke-width="1"/>
+<rect x="1290" y="408" width="98" height="150" fill="#f6e7ca" stroke="#af946c" stroke-width="2"/>
+<text x="1339" y="491" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#946031">回车场</text>
+<path d="M-120 207H343V281H1110V201L1171 140" fill="none" stroke="#885a3a" stroke-width="40" stroke-linejoin="round" />
+<path d="M-120 207H343V281H1110V201L1171 140" fill="none" stroke="#f6deb1" stroke-width="34" stroke-linejoin="round" />
+<path d="M-120 207H343V281H1110V201L1171 140" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
+<path d="M518 281V374" fill="none" stroke="#885a3a" stroke-width="40" stroke-linejoin="round" />
+<path d="M518 281V374" fill="none" stroke="#f6deb1" stroke-width="34" stroke-linejoin="round" />
+<path d="M518 281V374" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
+<path d="M1082 281V379" fill="none" stroke="#885a3a" stroke-width="42" stroke-linejoin="round" />
+<path d="M1082 281V379" fill="none" stroke="#f6deb1" stroke-width="36" stroke-linejoin="round" />
+<path d="M1082 281V379" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
+<path d="M343 195V218M1100 208H1122M1088 263V299" fill="none" stroke="#7b4931" stroke-width="4" stroke-linejoin="round" />
+<path d="M1064 308h36" fill="none" stroke="#ae865c" stroke-width="2" stroke-linejoin="round" />
+<path d="M1064 316h36" fill="none" stroke="#ae865c" stroke-width="2" stroke-linejoin="round" />
+<path d="M1064 324h36" fill="none" stroke="#ae865c" stroke-width="2" stroke-linejoin="round" />
+<path d="M1064 332h36" fill="none" stroke="#ae865c" stroke-width="2" stroke-linejoin="round" />
+<path d="M1064 340h36" fill="none" stroke="#ae865c" stroke-width="2" stroke-linejoin="round" />
+<path d="M1064 348h36" fill="none" stroke="#ae865c" stroke-width="2" stroke-linejoin="round" />
+<path d="M1064 356h36" fill="none" stroke="#ae865c" stroke-width="2" stroke-linejoin="round" />
+<rect x="408" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="408" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="472" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="472" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="536" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="536" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="600" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="600" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="664" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="664" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="728" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="728" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="792" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="792" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="856" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="856" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="920" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="920" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="984" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="984" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="1048" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="1048" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<use href="#pot" transform="translate(619 249) scale(0.9) rotate(0)"/>
+<use href="#pot" transform="translate(651 249) scale(0.9) rotate(0)"/>
+<use href="#pot" transform="translate(683 249) scale(0.9) rotate(0)"/>
+<use href="#pot" transform="translate(715 249) scale(0.9) rotate(0)"/>
+<use href="#pot" transform="translate(747 249) scale(0.9) rotate(0)"/>
+<use href="#pot" transform="translate(779 249) scale(0.9) rotate(0)"/>
+<text x="42" y="165" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="700" fill="#946031">蟠桃园来 · 送果廊</text>
+<text x="1028" y="130" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="700" fill="#9d432d">紫微宫来 · 阁道</text>
+<text x="472" y="253" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#946031">收果</text>
+<text x="707" y="322" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#946031">北廊 · 酿酒洗瓮</text>
+<text x="1124" y="332" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#264846">下阶</text>
+<text x="472" y="351" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#264846">侧门</text>
+<path d="M512 357l6 10 6 -10" fill="#946031" stroke="#946031" stroke-width="2" stroke-linejoin="round" />
+<rect x="1158" y="366" width="84" height="68" fill="#ead9b6" stroke="#96674a" stroke-width="3"/>
+<path d="M1158 366l19 18h46l19 -18M1158 434l19 -18h46l19 18" fill="none" stroke="#b07f53" stroke-width="2" stroke-linejoin="round" />
+<rect x="1177" y="384" width="46" height="32" fill="#fff0cd" stroke="#af7144" stroke-width="2"/>
+<text x="1200" y="407" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#9d432d">阙</text>
+<rect x="1158" y="532" width="84" height="68" fill="#ead9b6" stroke="#96674a" stroke-width="3"/>
+<path d="M1158 532l19 18h46l19 -18M1158 600l19 -18h46l19 18" fill="none" stroke="#b07f53" stroke-width="2" stroke-linejoin="round" />
+<rect x="1177" y="550" width="46" height="32" fill="#fff0cd" stroke="#af7144" stroke-width="2"/>
+<text x="1200" y="573" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#9d432d">阙</text>
+<text x="1200" y="490" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" fill="#9d432d">东门</text>
+<text x="1338" y="390" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#9d432d">琼华阙（拟）</text>
+<path d="M383 612H518M589 612H866M935 612H1197" fill="none" stroke="#526d62" stroke-width="6" stroke-linejoin="round" />
+<rect x="386" y="619" width="808" height="132" fill="#e0e9d7" stroke="none" stroke-width="1"/>
+<path d="M552 579V682H1102" fill="none" stroke="#885a3a" stroke-width="30" stroke-linejoin="round" />
+<path d="M552 579V682H1102" fill="none" stroke="#f6deb1" stroke-width="24" stroke-linejoin="round" />
+<path d="M552 579V682H1102" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
+<path d="M900 598V638H935V673" fill="none" stroke="#885a3a" stroke-width="30" stroke-linejoin="round" />
+<path d="M900 598V638H935V673" fill="none" stroke="#f6deb1" stroke-width="24" stroke-linejoin="round" />
+<path d="M900 598V638H935V673" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
+<rect x="878" y="599" width="44" height="23" fill="#f7e6c1" stroke="#855f45" stroke-width="3"/>
+<text x="985" y="635" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#264846">院门</text>
+<path d="M862 657H915" fill="none" stroke="#557368" stroke-width="7" stroke-linejoin="round" />
+<rect x="469" y="634" width="184" height="94" fill="#f8eed5" stroke="#5d796a" stroke-width="4"/>
+<rect x="481" y="646" width="160" height="70" fill="#fff7e8" stroke="#aba78c" stroke-width="1"/>
+<text x="561" y="678" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#264846">寝阁</text>
+<text x="561" y="703" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#526d62">临南湾</text>
+<rect x="965" y="646" width="159" height="74" fill="#f8eed5" stroke="#5d796a" stroke-width="4"/>
+<text x="1045" y="679" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#264846">光碧堂</text>
+<text x="1045" y="702" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#526d62">会见宾客</text>
+<text x="784" y="653" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" fill="#264846">南院</text>
+<use href="#tree" transform="translate(423 667) scale(1.2) rotate(0)"/>
+<use href="#tree" transform="translate(447 714) scale(0.8) rotate(0)"/>
+<use href="#tree" transform="translate(681 715) scale(1.1) rotate(0)"/>
+<use href="#tree" transform="translate(712 727) scale(0.68) rotate(0)"/>
+<use href="#tree" transform="translate(798 719) scale(0.9) rotate(0)"/>
+<use href="#tree" transform="translate(1150 681) scale(0.8) rotate(0)"/>
+<use href="#tree" transform="translate(1165 711) scale(0.9) rotate(0)"/>
+<use href="#tree" transform="translate(753 412) scale(1) rotate(0)"/>
+<use href="#tree" transform="translate(789 407) scale(0.8) rotate(0)"/>
+<use href="#tree" transform="translate(1073 418) scale(1.1) rotate(0)"/>
+<use href="#tree" transform="translate(1080 551) scale(0.9) rotate(0)"/>
+<use href="#tree" transform="translate(754 553) scale(0.95) rotate(0)"/>
+<use href="#tree" transform="translate(435 318) scale(0.76) rotate(0)"/>
+<use href="#tree" transform="translate(408 336) scale(0.62) rotate(0)"/>
+<use href="#tree" transform="translate(1011 321) scale(0.8) rotate(0)"/>
+<use href="#tree" transform="translate(949 318) scale(1.2) rotate(0)"/>
+<path d="M532 633H570M653 670V694M964 671V694" fill="none" stroke="#f8eed5" stroke-width="7" stroke-linejoin="round" />
+<use href="#wave" transform="translate(-106 370) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(-70 646) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(-133 760) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(83 797) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(-65 859) scale(1) rotate(0)"/>
+<use href="#wave" transform="translate(149 318) scale(1) rotate(0)"/>
+<path d="M401 389H74L20 443V523L74 577H401Z" fill="#f7e9c8" stroke="#946346" stroke-width="3" stroke-linejoin="round" />
+<path d="M399 400H79L32 447V519L79 566H399" fill="none" stroke="#9d432d" stroke-width="4" stroke-linejoin="round" />
+<rect x="76" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="112" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="148" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="184" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="220" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="256" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="292" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="328" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="364" y="396" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="76" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="112" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="148" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="184" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="220" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="256" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="292" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="328" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="364" y="562" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="27" y="443" width="10" height="10" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="27" y="478" width="10" height="10" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="27" y="513" width="10" height="10" fill="#9d432d" stroke="none" stroke-width="1"/>
+<path d="M337 331H365V403H418" fill="none" stroke="#885a3a" stroke-width="30" stroke-linejoin="round" />
+<path d="M337 331H365V403H418" fill="none" stroke="#f6deb1" stroke-width="24" stroke-linejoin="round" />
+<path d="M337 331H365V403H418" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
+<rect x="122" y="274" width="222" height="114" fill="#dbb489" stroke="#915337" stroke-width="3"/>
+<rect x="131" y="283" width="204" height="96" fill="#fff8df" stroke="#ad865f" stroke-width="2"/>
+<path d="M344 317v28M212 387h42M212 400h42" fill="none" stroke="#f7e9c8" stroke-width="10" stroke-linejoin="round" />
+<use href="#seat" transform="translate(164 331) scale(0.68) rotate(-90)"/>
+<use href="#seat" transform="translate(302 331) scale(0.68) rotate(-90)"/>
+<path d="M212 392h42" fill="none" stroke="#f7e9c8" stroke-width="19" stroke-linejoin="round" />
+<rect x="134" y="282" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="134" y="374" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="185" y="282" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="185" y="374" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="275" y="282" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="275" y="374" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="326" y="282" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="326" y="374" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<text x="233" y="339" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#9d432d">北宴阁</text>
+<path d="M337 635H365V563H418" fill="none" stroke="#885a3a" stroke-width="30" stroke-linejoin="round" />
+<path d="M337 635H365V563H418" fill="none" stroke="#f6deb1" stroke-width="24" stroke-linejoin="round" />
+<path d="M337 635H365V563H418" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
+<rect x="122" y="578" width="222" height="114" fill="#dbb489" stroke="#915337" stroke-width="3"/>
+<rect x="131" y="587" width="204" height="96" fill="#fff8df" stroke="#ad865f" stroke-width="2"/>
+<path d="M344 621v28M212 579h42M212 566h42" fill="none" stroke="#f7e9c8" stroke-width="10" stroke-linejoin="round" />
+<use href="#seat" transform="translate(164 635) scale(0.68) rotate(-90)"/>
+<use href="#seat" transform="translate(302 635) scale(0.68) rotate(-90)"/>
+<path d="M212 574h42" fill="none" stroke="#f7e9c8" stroke-width="19" stroke-linejoin="round" />
+<rect x="134" y="586" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="134" y="678" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="185" y="586" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="185" y="678" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="275" y="586" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="275" y="678" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="326" y="586" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="326" y="678" width="6" height="6" fill="#9d432d" stroke="none" stroke-width="1"/>
+<text x="233" y="643" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#9d432d">南宴阁</text>
+<text x="212" y="483" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="31" font-weight="700" fill="#9d432d">瑶　台</text>
+<text x="212" y="519" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#946031">临水观山</text>
+<rect x="401" y="365" width="280" height="231" fill="#e3cfab" stroke="#996244" stroke-width="3"/>
+<rect x="413" y="377" width="256" height="207" fill="#fffaec" stroke="#a87a58" stroke-width="2"/>
+<path d="M401 391V416M401 550V576M401 455V514M681 455V514M498 366H539M533 596H573" fill="none" stroke="#f3deb8" stroke-width="9" stroke-linejoin="round" />
+<rect x="416" y="376" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="416" y="576" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="472" y="376" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="472" y="576" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="566" y="376" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="566" y="576" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="602" y="376" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="602" y="576" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="659" y="376" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<rect x="659" y="576" width="8" height="8" fill="#9d432d" stroke="none" stroke-width="1"/>
+<use href="#seat" transform="translate(458 422) scale(0.92) rotate(0)"/>
+<use href="#seat" transform="translate(458 542) scale(0.92) rotate(180)"/>
+<use href="#seat" transform="translate(619 422) scale(0.92) rotate(0)"/>
+<use href="#seat" transform="translate(619 542) scale(0.92) rotate(180)"/>
+<text x="541" y="482" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="29" font-weight="700" fill="#9d432d">宝　阁</text>
+<text x="541" y="511" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#946031">主宴</text>
+<text x="920" y="474" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#264846">前　庭</text>
+<text x="920" y="509" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#526d62">候宴 · 相迎</text>
+<path d="M1150 483H1088M849 483H696" fill="none" stroke="#ad714a" stroke-width="3" stroke-linejoin="round" />
+<path d="M1088 483l12 -6v12Z" fill="#9d432d" stroke="#9d432d" stroke-width="1" stroke-linejoin="round" />
+<path d="M696 483l12 -6v12Z" fill="#9d432d" stroke="#9d432d" stroke-width="1" stroke-linejoin="round" />
+<text x="754" y="796" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#526d62">白环树与丹刚林</text>
+<path d="M753 769V750L718 728" fill="none" stroke="#526d62" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M-192 914H1392" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
+<text x="-185" y="959" text-anchor="start" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#9d432d">赴宴　东门入庭，穿阁登台</text>
+<text x="595" y="959" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#946031">备宴　送果廊接北廊，从侧门入席</text>
+<text x="1385" y="959" text-anchor="end" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#264846">起居　南院另设院门</text>
+</svg>
