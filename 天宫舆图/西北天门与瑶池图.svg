@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2160" height="1620" viewBox="0 0 2160 1620" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">西北天门与瑶池图</title>
-<desc id="desc">奎、壁两宿交界处，金阶自西北入双阙。往东经天厩驿、传舍、御马监到文昌宫，阁道从宫北跨驿道与引水道，连接瑶池宫和紫微宫，往南经瑶池西磴下西渡。池北是三层蟠桃园，翠水绕过别宫北侧入池，南湾贴近宫墙。弇山伸入西岸，南堤外为天河。</desc>
+<desc id="desc">奎、壁两宿交界处，金阶自西北入双阙。往东经天厩驿、传舍、御马监到文昌宫，阁道从宫北跨驿道与引水道，连接瑶池宫和紫微宫，往南经瑶池西磴下西渡。池北是三层蟠桃园，翠水绕过别宫北侧入池，南湾贴近宫墙。弇山伸入西岸。池水从西南角越坎，穿过南堤石桥，在西渡下游跌入天河。</desc>
 <style>
 text{font:22px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#234244}
 .heading{font-size:34px;font-weight:bold;text-anchor:start}.stamp{font-size:29px;font-weight:bold;fill:#fff9eb}
@@ -307,7 +307,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#dike" class="trail"/>
 <path d="M1014 732L1066 730L1066 754L1014 756Z" fill="#f6e6ba" stroke="#977654" stroke-width="2"/>
 <text x="450" y="841" class="small faint">环池路</text>
-<text x="766" y="1320" class="small gold">石堤</text>
+<text x="884" y="1332" class="small gold">南堤</text>
 </g>
 <g id="palace"><title>回车场入东门，穿前庭到宝阁，西出至瑶台。北廊供酒，园门旁的送果廊接宝阁侧门</title>
 <path d="M1323 870Q1362 833 1401 870L1412 931Q1398 979 1352 975Q1308 971 1306 926Z" fill="#faeac2" stroke="#ba9e65" stroke-width="2"/>
@@ -388,6 +388,17 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path class="trail" d="M256 1203L247 1243L127 1328M247 1243L451 1296Q608 1310 756 1293T1040 1290L1266 1278L1515 1324"/>
 <text x="245" y="1323" class="bold">往天市西垣</text>
 <text x="1030" y="1329" class="bold">沿南岸往天市北埠 →</text>
+</g>
+<g id="falls"><title>瑶池西南角的余水越过石坎，自南堤石桥下跌入天河。西渡在瀑布上游。</title>
+<path fill="#bcdfe5" stroke="#39798a" stroke-width="3" d="M495 1265L503 1303L519 1353L563 1355L548 1303L540 1268"/>
+<path stroke="#fff" fill="none" stroke-width="4" d="M514 1308L527 1345M530 1310L540 1340M542 1312L554 1340M516 1356q16 -8 31 0t29 -1"/>
+<path stroke="#775d3c" stroke-width="8" d="M489 1264L544 1268"/>
+<path fill="#f7e7c4" stroke="#83643d" stroke-width="3" d="M469 1273L571 1278L569 1304L468 1300Z"/>
+<path stroke="#b5986d" stroke-width="2" d="M481 1274v26M496 1275v25M511 1276v26M526 1277v25M541 1278v25M556 1279v24"/>
+<path class="fine" d="M541 1257L584 1226H604M573 1290L604 1326H625M564 1349L590 1368H607"/>
+<text x="632" y="1232" class="small gold">石坎</text>
+<text x="653" y="1333" class="small gold">石桥</text>
+<text x="637" y="1376" class="small blue bold">瀑布</text>
 </g>
 <g id="key" transform="translate(0 180)"><title>金点标星数，图中距离与星点位置均为示意</title>
 <path class="fine" d="M38 1354H2122"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="1230" viewBox="0 0 1120 1230" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">钟山天庭总图</title>
-<desc id="desc">蛟龙山支脉从北面伸入紫微宫。文昌至太微宫之间有三层天然台地，由西向东逐级降低。天河干流绕城而过，分出一支从西垣入城成湖，东垣出水，在天津下游汇回。太微垣居东，天市垣居西南。外圈为四山二十八宿的分界。</desc>
+<desc id="desc">蛟龙山支脉从北面伸入紫微宫。文昌至太微宫之间有三层天然台地，由西向东逐级降低。瑶池西南的瀑布汇入西渡下游。天河干流绕城而过，分出一支从西垣入城成湖，东垣出水，在天津下游汇回。太微垣居东，天市垣居西南。外圈为四山二十八宿的分界。</desc>
 <style>
 text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
@@ -206,6 +206,11 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="branch" d="M274 335L262 404L246 455"/>
 <text x="221" y="386" class="minor">弇山</text>
 <path d="M313 362Q306 372 295 373L290 388" fill="none" stroke="#528e9a" stroke-width="4"/>
+<g id="lake-outlet"><title>瑶池西南角出水，在西渡下游汇入天河</title>
+<path d="M278 430Q275 450 300 500" stroke="#39798a" fill="none" stroke-width="8"/>
+<path d="M278 430Q275 450 300 500" stroke="#bcdfe5" fill="none" stroke-width="5"/>
+<path d="M290 479l9 19m-3 -11l6 11" stroke="#fff" fill="none" stroke-width="2"/>
+</g>
 <path class="water" d="M274 401Q290 376 312 386Q330 390 322 409C329 436 281 445 261 425L276 415Z"/>
 <text x="299" y="420" class="minor blue" style="font-size:16px">瑶池</text>
 <path class="branch" d="M324 400L348 422"/>
