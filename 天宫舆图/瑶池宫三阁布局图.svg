@@ -77,6 +77,11 @@
 <rect x="984" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
 <rect x="1048" y="262" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
 <rect x="1048" y="294" width="7" height="7" fill="#9d432d" stroke="none" stroke-width="1"/>
+<g id="yard-bridge"><title>往翠水北岸杂役院</title>
+<path d="M910 121V265" stroke="#946031" stroke-width="21"/>
+<path d="M910 121V265" stroke="#f8dda4" stroke-width="17"/>
+<path d="M910 123V201" stroke="#a27b46" stroke-width="16" stroke-dasharray="2 9"/>
+<text x="842" y="132" font-family="Noto Sans CJK SC" font-size="17" text-anchor="middle" fill="#244944">往杂役院 ↑</text></g>
 <g id="kitchen"><title>小庖厨平日供膳，盛会时天厨派人协助</title>
 <rect x="929" y="205" width="124" height="51" fill="#fff4d8" stroke="#935332" stroke-width="3"/>
 <text x="991" y="239" font-family="Noto Sans CJK SC" font-size="21" font-weight="bold" fill="#914533" text-anchor="middle">小庖厨</text>
