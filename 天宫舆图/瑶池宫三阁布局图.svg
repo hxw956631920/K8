@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 0 1680 990" width="1680" height="990" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 0 1680 1260" width="1680" height="1260" lang="zh-CN">
 <title>瑶池别宫 · 赴宴、备宴与起居</title>
-<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。北廊东接阁道，西接送果廊，南院临南湾。</desc>
+<desc>上北下南。南北宴阁夹瑶台，以折廊通宝阁。东门经前庭通宝阁，瑶台西出临水。北廊东接阁道，西接送果廊，南院光碧堂经曲桥通南湾洲上的寝阁。</desc>
 <defs>
 <pattern id="brick" width="32" height="24" patternUnits="userSpaceOnUse"><rect width="32" height="24" fill="#f0eadb"/><path d="M0 0H32V24H0Z" fill="none" stroke="#ded8c8" stroke-width="0.8"/></pattern>
 <g id="tree"><circle r="18" cx="4" cy="4" fill="#465842" opacity=".12"/><path d="M-16 4Q-26 -9 -12 -12Q-4 -28 8 -16Q27 -13 17 2Q20 19 2 17Q-14 23 -16 4Z" stroke="#669177" stroke-width="1.6" fill="#a1be92"/><circle r="10" cy="-3" cx="-3" fill="#bfd2a4"/><path d="M-6 -6L3 6M6 -6L-3 6" stroke="#7fa485" stroke-width="1.7"/></g>
@@ -8,34 +8,30 @@
 <g id="seat"><rect x="-39" y="-11" width="78" height="22" rx="3" fill="#edca94" stroke="#ac8054" stroke-width="2"/><circle cx="-17" r="6" fill="#fff9e6"/><circle cx="17" r="6" fill="#fff9e6"/><circle cy="-24" r="8" fill="#b88765"/></g>
 <g id="wave"><path d="M-30 0q15 -6 30 0t30 0M-6 8q9 -3 22 0" fill="none" stroke="#ecfaf7" stroke-width="3"/></g>
 </defs>
-<rect x="-240" width="1680" height="990" fill="#faf8ef"/>
+<rect x="-240" width="1680" height="1260" fill="#faf8ef"/>
 <rect x="-192" y="33" width="48" height="48" fill="#9d432d" stroke="none" stroke-width="1"/>
 <rect x="-188" y="37" width="40" height="40" fill="none" stroke="#f5e4c2" stroke-width="1"/>
 <text x="-168" y="67" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="#fff9df">西</text>
-<text x="-125" y="70" text-anchor="start" font-family="Noto Sans CJK SC" font-size="36" font-weight="700" fill="#264846">瑶池别宫 · 三阁与瑶台</text>
+<text x="-125" y="70" text-anchor="start" font-family="Noto Sans CJK SC" font-size="36" font-weight="700" fill="#264846">瑶池别宫 · 三阁与南湾</text>
 <text x="1276" y="65" text-anchor="end" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#526d62">布局初稿　／　平面示意</text>
 <text x="1357" y="65" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#264846">北 ↑</text>
 <path d="M-192 104H1392" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
-<path d="M-200 263Q22 231 221 279T364 356L390 591Q335 736 518 798C738 869 969 762 1178 835L1283 892H-200Z" fill="#bfe1e2" stroke="#5994a0" stroke-width="2" stroke-linejoin="round" />
+<path d="M-200 263Q22 231 221 279T364 356L390 591Q335 736 518 798C738 869 969 762 1178 835Q1347 885 1273 1000T967 1162H-200Z" fill="#bfe1e2" stroke="#5994a0" stroke-width="2" stroke-linejoin="round" />
 <use href="#wave" transform="translate(110 362) scale(1) rotate(0)"/>
 <use href="#wave" transform="translate(234 378) scale(1) rotate(0)"/>
 <use href="#wave" transform="translate(128 589) scale(1) rotate(0)"/>
 <use href="#wave" transform="translate(302 606) scale(1) rotate(0)"/>
 <use href="#wave" transform="translate(251 757) scale(1) rotate(0)"/>
 <use href="#wave" transform="translate(104 850) scale(1) rotate(0)"/>
-<use href="#wave" transform="translate(453 853) scale(1) rotate(0)"/>
-<use href="#wave" transform="translate(578 843) scale(1) rotate(0)"/>
-<use href="#wave" transform="translate(939 873) scale(1) rotate(0)"/>
-<use href="#wave" transform="translate(1096 853) scale(1) rotate(0)"/>
 <path d="M1277 130C1045 212 906 116 690 168S341 136 267 317L234 358" fill="none" stroke="#4c948e" stroke-width="36" stroke-linejoin="round" />
 <path d="M1277 130C1045 212 906 116 690 168S341 136 267 317L234 358" fill="none" stroke="#a8dcd3" stroke-width="32" stroke-linejoin="round" />
 <text x="667" y="143" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#1c6479">翠水</text>
 <path d="M593 171l-18 10 20 5" fill="#1c6479" stroke="#1c6479" stroke-width="1" stroke-linejoin="round" />
 <text x="-96" y="487" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="29" font-weight="700" fill="#1c6479">瑶　池</text>
 <text x="-96" y="525" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#1c6479">← 望弇山</text>
-<text x="740" y="869" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#1c6479">南　湾</text>
+<text x="248" y="994" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="30" font-weight="400" fill="#1c6479">南　湾</text>
 <rect x="383" y="227" width="816" height="528" fill="#eef0df" stroke="none" stroke-width="1"/>
-<path d="M383 417V227H1199V439M1199 527V755H383V551" fill="none" stroke="#526d62" stroke-width="8" stroke-linejoin="round" />
+<path d="M383 417V227H1199V439M1199 527V755H902M858 755H383V551" fill="none" stroke="#526d62" stroke-width="8" stroke-linejoin="round" />
 <rect x="678" y="361" width="499" height="236" fill="url(#brick)" stroke="#526d62" stroke-width="2"/>
 <rect x="421" y="368" width="250" height="224" fill="#fbf1d4" stroke="none" stroke-width="1"/>
 <rect x="731" y="383" width="373" height="193" fill="#f9f3e2" stroke="#d8c7a0" stroke-width="2"/>
@@ -115,10 +111,6 @@
 <rect x="878" y="599" width="44" height="23" fill="#f7e6c1" stroke="#855f45" stroke-width="3"/>
 <text x="985" y="635" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#264846">院门</text>
 <path d="M862 657H915" fill="none" stroke="#557368" stroke-width="7" stroke-linejoin="round" />
-<rect x="469" y="634" width="184" height="94" fill="#f8eed5" stroke="#5d796a" stroke-width="4"/>
-<rect x="481" y="646" width="160" height="70" fill="#fff7e8" stroke="#aba78c" stroke-width="1"/>
-<text x="561" y="678" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#264846">寝阁</text>
-<text x="561" y="703" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#526d62">临南湾</text>
 <rect x="965" y="646" width="159" height="74" fill="#f8eed5" stroke="#5d796a" stroke-width="4"/>
 <text x="1045" y="679" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#264846">光碧堂</text>
 <text x="1045" y="702" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#526d62">会见宾客</text>
@@ -139,7 +131,7 @@
 <use href="#tree" transform="translate(408 336) scale(0.62) rotate(0)"/>
 <use href="#tree" transform="translate(1011 321) scale(0.8) rotate(0)"/>
 <use href="#tree" transform="translate(949 318) scale(1.2) rotate(0)"/>
-<path d="M532 633H570M653 670V694M964 671V694" fill="none" stroke="#f8eed5" stroke-width="7" stroke-linejoin="round" />
+<path d="M964 671V694" fill="none" stroke="#f8eed5" stroke-width="7" stroke-linejoin="round" />
 <use href="#wave" transform="translate(-106 370) scale(1) rotate(0)"/>
 <use href="#wave" transform="translate(-70 646) scale(1) rotate(0)"/>
 <use href="#wave" transform="translate(-133 760) scale(1) rotate(0)"/>
@@ -231,10 +223,49 @@
 <path d="M1150 483H1088M849 483H696" fill="none" stroke="#ad714a" stroke-width="3" stroke-linejoin="round" />
 <path d="M1088 483l12 -6v12Z" fill="#9d432d" stroke="#9d432d" stroke-width="1" stroke-linejoin="round" />
 <path d="M696 483l12 -6v12Z" fill="#9d432d" stroke="#9d432d" stroke-width="1" stroke-linejoin="round" />
-<text x="754" y="796" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#526d62">白环树与丹刚林</text>
-<path d="M753 769V750L718 728" fill="none" stroke="#526d62" stroke-width="1.5" stroke-linejoin="round" />
-<path d="M-192 914H1392" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
-<text x="-185" y="959" text-anchor="start" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#9d432d">赴宴　东门入庭，穿阁登台</text>
-<text x="595" y="959" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#946031">备宴　送果廊接北廊，从侧门入席</text>
-<text x="1385" y="959" text-anchor="end" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#264846">起居　南院另设院门</text>
+<g id="south-bay" font-family="Noto Sans CJK SC" text-anchor="middle" fill="#294940" font-size="19">
+<path d="M400 1003Q380 941 495 906Q584 874 681 917T766 1020Q712 1115 513 1092Q383 1078 400 1003Z" fill="none" stroke="#82b8bd" stroke-width="2"/>
+<path d="M416 1009Q405 947 505 921C607 881 643 950 716 937Q775 960 749 1015C695 1092 581 1088 501 1070Q427 1054 416 1009Z" fill="#e0e9cd" stroke="#648b76" stroke-width="3"/>
+<path d="M880 682V814H947V888H823V984H666" stroke="#81543a" stroke-width="34" fill="none"/>
+<path d="M880 682V814H947V888H823V984H666" stroke="#f7deb0" stroke-width="27" fill="none"/>
+<path d="M880 682V814H947V888H823V984H666" stroke="#b48d5c" stroke-width="24" stroke-dasharray="2 12" fill="none"/>
+<path d="M866 682H894" stroke="#f7deb0" stroke-width="6"/>
+<rect x="853" y="739" width="54" height="28" fill="#f7e6c1" stroke="#855f45" stroke-width="3"/>
+<text x="947" y="749">内门</text>
+<text x="1060" y="907" fill="#805126" font-size="26">曲桥</text>
+<text x="627" y="655">内廊</text>
+<text x="553" y="737">丹刚林</text>
+<text x="1060" y="788">白环树</text>
+<rect x="491" y="942" width="182" height="103" fill="#f0d5a3" stroke="#92553a" stroke-width="4"/>
+<rect x="503" y="953" width="158" height="80" fill="#fff7e7" stroke="#bf9056" stroke-width="2"/>
+<path d="M667 971V997" stroke="#f7deb0" stroke-width="16"/>
+<text x="581" y="992" font-weight="bold" font-size="27" fill="#963f2a">寝　阁</text>
+<text x="581" y="1019" font-size="17">洲上起居</text>
+<use href="#tree" transform="translate(482 718) scale(1)"/>
+<use href="#tree" transform="translate(616 723) scale(0.83)"/>
+<use href="#tree" transform="translate(646 716) scale(0.55)"/>
+<use href="#tree" transform="translate(749 723) scale(1)"/>
+<use href="#tree" transform="translate(1031 738) scale(0.65)"/>
+<use href="#tree" transform="translate(1100 737) scale(0.72)"/>
+<use href="#tree" transform="translate(453 990) scale(0.9)"/>
+<use href="#tree" transform="translate(476 962) scale(0.66)"/>
+<use href="#tree" transform="translate(694 1019) scale(1)"/>
+<use href="#tree" transform="translate(716 1034) scale(0.6)"/>
+<use href="#tree" transform="translate(516 1054) scale(0.7)"/>
+<use href="#tree" transform="translate(638 1057) scale(0.8)"/>
+<use href="#wave" x="362" y="908"/>
+<use href="#wave" x="581" y="852"/>
+<use href="#wave" x="744" y="893"/>
+<use href="#wave" x="1087" y="1023"/>
+<use href="#wave" x="256" y="1105"/>
+<use href="#wave" x="3" y="1000"/>
+<use href="#wave" x="870" y="1098"/>
+<use href="#wave" x="86" y="1140"/>
+<use href="#wave" x="1184" y="928"/>
+<use href="#wave" x="687" y="1130"/>
+</g>
+<path d="M-192 1184H1392" fill="none" stroke="#8da498" stroke-width="1.5" stroke-linejoin="round" />
+<text x="-185" y="1229" text-anchor="start" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#9d432d">赴宴　东门入庭，穿阁登台</text>
+<text x="595" y="1229" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#946031">备宴　送果廊接北廊，从侧门入席</text>
+<text x="1385" y="1229" text-anchor="end" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#264846">起居　过曲桥入内门，沿内廊赴宴</text>
 </svg>
