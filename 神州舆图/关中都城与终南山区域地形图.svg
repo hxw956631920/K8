@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
-<title>关中都城与终南山 · 渭南坊市与秦岭北麓</title>
-<desc>北临渭水渡口，中土都城居关中平原，宫城居北、朱雀大街贯南北、东西二市分列，司天台、大城隍与大寺各有落位；南出城门直抵终南山北麓与进山诸道。</desc>
+<title>大唐长安与终南山 · 渭南坊市与秦岭北麓</title>
+<desc>北临渭水渡口，大唐都城长安居关中平原，宫城居北、朱雀大街贯南北、东西二市分列，司天台、大城隍与大寺各有落位；南出城门直抵终南山北麓与进山诸道。</desc>
 <style>
   text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
   .big{font-size:26px;font-weight:bold}
@@ -14,7 +14,7 @@
   <g id="peaks"><path d="M-58 18L-22 -16 -6 -2 16 -28 58 18Z" fill="#9fb9b2" stroke="#45645e" stroke-width="1.5"/><path d="M-22 -16L-15 6M16 -28L12 4" stroke="#45645e" fill="none"/></g>
 </defs>
 <rect width="1060" height="812" fill="#faf8ef"/>
-<text x="262" y="44" class="big">关中都城与终南山 · 渭南坊市与北麓</text>
+<text x="262" y="44" class="big">大唐长安与终南山 · 渭南坊市与北麓</text>
 <text x="886" y="44" class="s">北 ↑　方位示意 · 不等比</text>
 
 <!-- 地图底板 -->
@@ -36,7 +36,7 @@
 <use href="#peaks" x="748" y="512"/>
 <use href="#peaks" x="920" y="518"/>
 
-<!-- 中土都城（类长安唐风方城） -->
+<!-- 大唐长安（唐风方城里坊） -->
 <g transform="translate(530 294)">
   <rect x="-192" y="-114" width="384" height="228" fill="#f7f2e0" stroke="#8a4c3b" stroke-width="3"/>
   <!-- 里坊网格 -->
@@ -59,7 +59,7 @@
   <rect x="-196" y="-12" width="8" height="24" fill="#f7f2e0"/>
   <rect x="188" y="-12" width="8" height="24" fill="#f7f2e0"/>
   <!-- 城内标注 -->
-  <text x="0" y="-79" class="red" font-weight="bold">宫城（朝廷）</text>
+  <text x="0" y="-79" class="red" font-weight="bold">大唐宫城</text>
   <text x="26" y="-31" class="s">皇城百司</text>
   <text x="-34" y="-31" class="s">司天台</text>
   <text x="-128" y="23" class="s">西市</text>
@@ -101,14 +101,14 @@
 <text x="282" y="458" class="s halo">谷口驿亭</text>
 
 <!-- 南北地势剖面 -->
-<text x="224" y="636" font-size="20" font-weight="bold">南北地势剖面 · 渭水—中土都城—终南山</text>
+<text x="224" y="636" font-size="20" font-weight="bold">南北地势剖面 · 渭水—长安—终南山</text>
 <text x="794" y="636" class="s">北（左）→ 南（右）　褐线为官道与山径</text>
 <path fill="#a9d2dc" d="M126 734H224L202 752H148Z"/>
 <path fill="#d8e3d4" stroke="#476761" stroke-width="1.6" d="M40 726L126 734 148 752 202 752 224 734 316 728 576 724 656 716 742 702 856 678 946 694 1018 682V786H40Z"/>
 <!-- 城墙剪影 -->
 <path fill="#f2e6c8" stroke="#8a4c3b" stroke-width="1.6" d="M352 726V704H364V714H416V696H454V714H532V704H544V724Z"/>
 <text x="175" y="720" class="s sea">渭水渡口</text>
-<text x="448" y="688" class="red" font-weight="bold">中土都城（关中平原）</text>
+<text x="448" y="688" class="red" font-weight="bold">长安（关中平原）</text>
 <text x="708" y="698" class="s">山麓道观</text>
 <text x="856" y="668" class="red" font-weight="bold">终南山脊</text>
 <text x="976" y="714" class="s">秦岭深处</text>

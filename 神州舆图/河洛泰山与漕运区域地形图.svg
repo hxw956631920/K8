@@ -64,7 +64,7 @@
 
 <!-- 标注 -->
 <text x="66" y="276" class="s sea">渭水</text>
-<text x="86" y="346" class="red halo">← 往关中都城</text>
+<text x="86" y="346" class="red halo">← 往长安</text>
 <text x="164" y="302" class="red halo" font-weight="bold">潼关</text>
 <text x="276" y="236" class="sea" font-weight="bold">黄　河（河伯所司）</text>
 <text x="242" y="380" class="s sea">洛水</text>

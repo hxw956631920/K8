@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" lang="zh-CN">
 <title>中土神州 · 山川水系与通途</title>
-<desc>西倚昆仑山脉，西北接不周山、酆都城与大漠，北接北荒草原与东北山林，南隔十万大山接南荒，东临东海与花果山。黄河、长江自昆仑东流入海，秦岭横亘其间，中土都城居关中平原，借五条干线通连四方。</desc>
+<desc>西倚昆仑山脉，西北接不周山、酆都城与大漠，北接北荒草原与东北山林，南隔十万大山接南荒，东临东海与花果山。黄河、长江自昆仑东流入海，秦岭横亘其间，大唐都城长安居关中平原，借五条干线通连四方。</desc>
 <defs>
 <g id="ridge" fill="#afc6bf" stroke="#496963" stroke-width="1.6">
   <path d="M-44 0L-23 -21 -14 -14 0 -36 14 -16 22 -24 44 0Z"/>
@@ -175,7 +175,7 @@
 
   <text x="536" y="242" font-size="19" fill="#196178" font-weight="bold" class="halo">黄河</text>
   <text x="392" y="368" font-size="15" fill="#196178" class="halo">渭水</text>
-  <text x="506" y="352" font-size="20" font-weight="bold" fill="#984637" class="halo">中土都城（关中）</text>
+  <text x="506" y="352" font-size="20" font-weight="bold" fill="#984637" class="halo">长安（大唐都城）</text>
   <text x="498" y="422" font-size="13" fill="#5a4f46" class="halo">司天台 · 大城隍 · 大寺</text>
 
   <text x="336" y="432" font-size="15" font-weight="bold" class="halo">五庄观</text>
@@ -219,7 +219,7 @@
   <ellipse cx="1108" cy="952" rx="34" ry="10" stroke="#24687e" stroke-dasharray="4 4" stroke-width="1.6" fill="#a8d3dc"/>
   <text x="110" y="844" font-size="15" font-weight="bold">昆仑山脉</text>
   <text x="242" y="886" font-size="15">西陲/五庄观</text>
-  <text x="422" y="916" font-size="15" fill="#984637" font-weight="bold">关中都城</text>
+  <text x="422" y="916" font-size="15" fill="#984637" font-weight="bold">长安</text>
   <text x="580" y="914" font-size="14" fill="#196178">黄河</text>
   <text x="665" y="924" font-size="15">河洛平原</text>
   <text x="804" y="874" font-size="15" fill="#984637" font-weight="bold">泰山</text>
