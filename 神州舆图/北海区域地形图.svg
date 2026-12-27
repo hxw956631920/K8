@@ -54,8 +54,8 @@
 <text x="863" y="490" fill="#206d84" font-size="30">北　海</text>
 <text x="1055" y="516" font-weight="bold">沧海岛</text><text x="1055" y="545">九老仙都</text>
 <text x="770" y="570" font-weight="bold">元洲</text><text x="770" y="597">五芝玄涧</text>
-<ellipse cx="684" cy="455" rx="45" ry="16" stroke="#24687e" stroke-dasharray="4 5" stroke-width="2" fill="#bedee0"/>
-<text x="688" y="504" fill="#206d84">北海龙宫 · 水下暂位</text>
+<ellipse cx="684" cy="455" rx="45" ry="16" stroke="#24687e" stroke-width="2" fill="#bedee0"/>
+<text x="688" y="504" fill="#206d84">北海龙宫 · 水下岩台</text>
 <text x="442" y="590" fill="#206d84" transform="rotate(-58 442 590)">海底山脊</text>
 <use href="#wave" x="922" y="572"/><use href="#wave" x="1090" y="367"/>
 <use href="#ice" x="85" y="643"/><use href="#ice" x="208" y="651"/><use href="#ice" x="323" y="659"/><use href="#ice" x="858" y="661"/><use href="#ice" x="1070" y="641"/>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812">
+<title>北海龙宫 · 钟山东外海</title>
+<desc>海底岩台南坡接三洲来客，北口沿终北国西侧往冰缘。西侧岩脊与钟山东崖之间隔着海槽。</desc>
+<style>text{font:19px "Noto Serif CJK SC",serif;fill:#21484a;text-anchor:middle}.big{font-size:27px;font-weight:bold}.s{font-size:16px}.sea{fill:#1e6075}.rock{fill:#553e5b}</style>
+<rect width="1060" height="812" fill="#faf8ef"/>
+<text x="210" y="44" class="big">北海龙宫 · 钟山东外海</text><text x="863" y="44" class="s">北 ↑　水下方位示意 · 不等比</text>
+<rect x="22" y="68" width="1016" height="492" fill="#b7d9d9"/>
+<path fill="#84b6be" d="M104 68H850L758 168 833 305 1001 419 954 560H103L161 349Z"/>
+<path fill="#407789" d="M154 68H338L276 185 294 342 204 454 133 560H22V480L139 352 180 216Z"/>
+<path fill="#407789" d="M449 68H697L659 161 775 289 1038 375V480L805 418 653 352 496 224Z"/>
+<path fill="#edf0df" stroke="#466863" stroke-width="2" d="M22 68H102L145 188 109 296 22 356Z M772 68H1038V165L914 205 801 167Z M590 560L658 504 771 479 877 503 927 560Z"/>
+<path fill="#91aea2" stroke="#507977" stroke-width="2" d="M321 361L312 231 387 163 492 190 583 190 664 236 710 332 653 439 525 478 403 430Z"/>
+<path fill="#cad6b7" stroke="#648377" d="M410 238L460 210 592 211 661 287 627 376 543 419 479 407 396 349Z"/>
+<path fill="#547973" d="M327 336L325 250 383 184 414 212 371 279 386 338Z"/>
+<g stroke="#f9edc7" stroke-width="4" fill="none" stroke-dasharray="9 6">
+<path d="M535 241L535 164 577 103 M533 352L533 427 421 455 232 442 84 393 M232 442L155 535 M232 442L221 301 235 173 200 108 M533 427L553 521 M533 427L737 393 973 422"/>
+</g>
+<path fill="#fff0cc" stroke="#926939" stroke-width="3" d="M447 248H503V231H567V248H620V334H566V356H502V334H447Z"/>
+<text x="534" y="299" class="big">北海龙宫</text>
+<text x="580" y="185" style="fill:white" class="s">北口</text><text x="599" y="359" class="s">南门</text>
+<text x="535" y="391" class="s">南坡</text><text x="354" y="291" style="fill:white">岩脊</text>
+<text x="90" y="169">钟山</text><text x="90" y="197">东崖</text>
+<text x="921" y="126">终北国</text><text x="759" y="540">元洲</text>
+<text x="198" y="259" style="fill:white" transform="rotate(-90 198 259)">西侧海槽</text>
+<text x="237" y="92" style="fill:white">绕钟山北麓</text><text x="389" y="124">往玄洲风山</text>
+<text x="566" y="88" style="fill:white" class="s">往北冥南侧冰缘</text>
+<text x="615" y="152" style="fill:white">北槽</text>
+<text x="69" y="280">东南麓</text><text x="278" y="531">往北海南岸</text>
+<text x="470" y="513">元洲西侧</text><text x="864" y="388" style="fill:white">往沧海岛西湾</text>
+<text x="203" y="600">东西剖面　钟山东崖至宫东</text><text x="817" y="600" class="s">浅色虚线为水族往来方向</text>
+<rect x="22" y="635" width="1016" height="158" fill="#38687c"/>
+<path fill="#91aea2" stroke="#466863" d="M22 614H107L149 713 216 766 285 765 359 663 417 702H662L746 757 834 780 1038 753V793H22Z"/>
+<path fill="#ffe6af" stroke="#936438" d="M461 701V679H438L480 665H527L545 655 563 665H610L648 679H625V701Z"/>
+<text x="544" y="737">宫址岩台</text><text x="354" y="737">岩脊</text>
+<text x="225" y="704" style="fill:white">海槽</text><text x="846" y="704" style="fill:white">宫东深水</text>
+<text x="944" y="627" class="s">北海水面</text>
+</svg>
