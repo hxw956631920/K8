@@ -197,7 +197,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#grass" x="496" y="523"/>
 <text x="673" y="494" class="name faint">共用草场</text>
 <path d="M911 498H922" fill="none" stroke="#faf9f4" stroke-width="21"/>
-<path class="trail" d="M873 498H1020"/>
+<path class="trail" d="M873 498H940V475H971M940 498V523H971"/>
 <g id="pasture-crossing"><title>蛟龙山溪与驿马牧道并行穿桥</title>
 <path d="M430 219Q402 245 413 296T408 373Q407 411 493 462T520 531" fill="none" stroke="#4b989e" stroke-width="12"/>
 <ellipse cx="520" cy="531" rx="25" ry="11" fill="#91d6d3" stroke="#4b989e" stroke-width="2"/>
@@ -205,13 +205,13 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <rect x="389" y="351" width="78" height="38" fill="#e5ddc8" stroke="#786c59" stroke-width="2"/>
 <text x="428" y="377" class="small">石桥</text></g>
 <rect x="966" y="418" width="362" height="160" fill="#f8f0d7"/>
-<path class="wall" d="M966 482V418H1148M1184 418H1328V578H1186M1154 578H966V515"/>
+<path class="wall" d="M966 463V418H1148M1184 418H1328V578H1186M1154 578H966V536M966 488V510"/>
 <path class="rail" d="M1142 418H1148M1184 418H1190M1149 578H1154M1186 578H1191"/>
 <path class="house" d="M980 430H1095V471H980ZM1220 430H1314V471H1220ZM1220 524H1314V564H1220ZM980 524H1095V564H980Z"/>
 <text x="1038" y="458" class="small">御厩</text>
-<text x="1267" y="458" class="small">鞍辔库</text>
-<text x="1267" y="551" class="small">料房</text>
-<text x="1037" y="551" class="small">马槽</text>
+<text x="1267" y="458" class="small">监署</text>
+<text x="1267" y="551" class="small">鞍辔库</text>
+<text x="1037" y="551" class="small">洗马场</text>
 <text x="1150" y="502" class="name">御马监</text>
 <use xlink:href="#star" x="1112" y="453"/>
 <use xlink:href="#star" x="1135" y="453"/>
