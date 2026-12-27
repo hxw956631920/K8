@@ -337,19 +337,32 @@ for sx1, sx2 in [(-22.5, -14.5), (14.5, 22.5)]:
         yk2 = -9.0 - k * 0.35
         out.append(f'<line x1="{mx(sx1):.1f}" y1="{my(yk1):.1f}" x2="{mx(sx2):.1f}" y2="{my(yk1):.1f}" stroke="#ab9266" stroke-width="0.9"/>')
         out.append(f'<line x1="{mx(sx1):.1f}" y1="{my(yk2):.1f}" x2="{mx(sx2):.1f}" y2="{my(yk2):.1f}" stroke="#ab9266" stroke-width="0.9"/>')
-for sy1, sy2 in [(-2.5, 2.5)]:
-    out.append(svg_rect_m(-29.0, sy1, -27.0, sy2, "#f7eed6", "#8c744c", 1.2))
-    out.append(svg_rect_m(27.0, sy1, 29.0, sy2, "#f7eed6", "#8c744c", 1.2))
+# 两侧门均开在前厅，避开值房隔墙。侧阶与纵路相接。
+for side, name in [(-1, "西"), (1, "东")]:
+    def wing_rect(a, b, y1, y2, fill, stroke="none"):
+        x1, x2 = sorted((side*a, side*b))
+        out.append(svg_rect_m(x1, y1, x2, y2, fill, stroke, 1))
+    wing_rect(27, 29.1, 2.5, 6.5, "#fff2cf", "#8c744c")
+    for k in range(1, 6):
+        x = mx(side*(27 + k*0.35))
+        out.append(f'<path d="M{x:.1f} {my(2.5)}V{my(6.5)}" stroke="#947443"/>')
+    # 庑南端至殿北角，朱色双扇示闭朝状态
+    wing_rect(28, 29, -18, -14, "#b8ccc2", "#486360")
+    wing_rect(27.8, 28.2, -14, -10, "#385250")
+    wing_rect(27.7, 28.3, -13.3, -10.7, "#b5513c")
+    wing_rect(27.6, 28.4, -12.05, -11.95, "#fff2cf")
+    for y, label in [(-15.4, name+"庑"), (-11.5, name+"角门"), (4.95, name+"侧门"), (7.5, "六阶")]:
+        out.append(f'<text x="{mx(side*32)}" y="{my(y)}" class="sm red halo">{label}</text>')
 
 # 西翼与东翼殿厢
 out.append(svg_rect_m(-27.0, -9.0, -9.0, 9.0, "#fff2cf", "#8f5538", 2.8))
 out.append(f'<line x1="{mx(-27.0):.1f}" y1="{my(0.0):.1f}" x2="{mx(-9.0):.1f}" y2="{my(0.0):.1f}" stroke="#8f5538" stroke-width="2.2"/>')
-for a, b, c, d in [(-19.5, 0, -16.5, 0), (-19.8, 9, -17.2, 9), (-19.8, -9, -17.2, -9), (-27, -1.3, -27, 1.3)]:
+for a, b, c, d in [(-19.5, 0, -16.5, 0), (-19.8, 9, -17.2, 9), (-19.8, -9, -17.2, -9), (-27, 3.2, -27, 5.8)]:
     out.append(f'<line x1="{mx(a):.1f}" y1="{my(b):.1f}" x2="{mx(c):.1f}" y2="{my(d):.1f}" stroke="#fff2cf" stroke-width="4.5"/>')
 
 out.append(svg_rect_m(9.0, -9.0, 27.0, 9.0, "#fff2cf", "#8f5538", 2.8))
 out.append(f'<line x1="{mx(9.0):.1f}" y1="{my(0.0):.1f}" x2="{mx(27.0):.1f}" y2="{my(0.0):.1f}" stroke="#8f5538" stroke-width="2.2"/>')
-for a, b, c, d in [(16.5, 0, 19.5, 0), (17.2, 9, 19.8, 9), (17.2, -9, 19.8, -9), (27, -1.3, 27, 1.3)]:
+for a, b, c, d in [(16.5, 0, 19.5, 0), (17.2, 9, 19.8, 9), (17.2, -9, 19.8, -9), (27, 3.2, 27, 5.8)]:
     out.append(f'<line x1="{mx(a):.1f}" y1="{my(b):.1f}" x2="{mx(c):.1f}" y2="{my(d):.1f}" stroke="#fff2cf" stroke-width="4.5"/>')
 
 # 中厅次间 (+0.30 m)
@@ -542,8 +555,8 @@ summary_lines = [
     (f"· 反例 B（中门收窄至 3.6 m 扣开扇）：最小净距 {min_cb:.3f} m → 剐蹭门扇失败", False, "#984637"),
     ("4. 图例与《西游记》分时运转", True, "#253d3f"),
     ("· 青色带：北行入朝扫掠　　浅绿带：南行出驾扫掠　　绿框：殿前朝南受礼位", False, "#385250"),
-    ("· 平日闭中门与东西角门：外客止于前坪/候宣轩，直符走西厅，天师经北便门启奏", False, "#385250"),
-    ("· 大典演礼：龙车北出通明殿于中轴受礼（百官分列东西坪），礼毕顺行屏东出端门", False, "#385250"),
+    ("· 平日闭中门与东西角门（朱色门扇）：外客止于前坪/候宣轩，直符走西厅，天师经北便门启奏", False, "#385250"),
+    ("· 大典演礼：百官先横过御道分列，清道后御驾南出通明殿受礼，礼毕绕屏东出端门", False, "#385250"),
     ("· 执殿防务：中厅北两侧设执殿灵官值位（呼应第 7 回通明殿里截敌旧事）", False, "#385250"),
 ]
 ty = 752
