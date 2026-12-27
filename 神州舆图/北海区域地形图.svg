@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" lang="zh-CN">
+<title>北海 · 钟山外海与北冥冰缘</title>
+<desc>南岸以北是元洲，西北有钟山、玄洲，东有沧海岛。钟山东崖与终北国之间是深水。北冥四面封冰，海底遗迹在终北国以北。</desc>
+<defs>
+<g id="ridge" fill="#afc6bf" stroke="#496963" stroke-width="1.6"><path d="M-46 0L-24 -22 -15 -15 0 -38 15 -17 22 -25 45 0"/><path d="M-26 0L-15 -15M-8 -6L0 -25 0 -38M15 -17L28 -3" fill="none"/></g>
+<g id="ice" fill="#f7fbfa" stroke="#76a9b6"><path d="M-28 6L-17 -4 -4 -2 3 -18 13 -7 26 8 0 12Z"/><path d="M3 -18L5 4 -4 11" fill="none"/></g>
+<path id="wave" d="M-25 0q6 -6 12 0t12 0t12 0t12 0M-9 8q6 -6 12 0t12 0" stroke="#4d929c" fill="none" stroke-width="2"/>
+</defs>
+<rect width="1200" height="1000" fill="#faf9f4"/>
+<g text-anchor="middle" font-family="Noto Serif CJK SC,serif" fill="#254442" font-size="18">
+<text x="258" y="48" font-size="30">北海 · 钟山外海与北冥冰缘</text>
+<text x="991" y="46">北 ↑　方位示意 · 不等比</text>
+<path fill="#dceff0" d="M24 75H1176V772H24Z"/>
+<path fill="#b3d6df" d="M24 75H1176V315Q1100 282 952 307T659 285L570 220 433 203 372 222 238 196 145 208 24 179Z"/>
+<path fill="#284b5b" d="M24 75H1176V235Q1068 221 956 243T689 218Q613 138 447 156T24 135Z"/>
+<g fill="#f4fcfa">
+<text x="395" y="123" font-size="25">北冥　·　鲲鹏栖息之地</text>
+<text x="903" y="118">极寒　终年不冻</text>
+<text x="775" y="201">岱舆遗迹</text><text x="1012" y="201">员峤遗迹</text>
+<path d="M731 171l21 -13 15 6 18 -21 33 28ZM967 171l26 -26 13 9 12 -7 36 24Z" stroke="#afced3" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+</g>
+<use href="#ice" x="87" y="160"/><use href="#ice" x="342" y="186"/><use href="#ice" x="588" y="189"/><use href="#ice" x="692" y="248"/><use href="#ice" x="1109" y="267"/>
+<text x="470" y="188">北部连冰</text>
+<path fill="#aad1db" d="M24 588L170 625 278 602 448 631 618 612 837 646 988 622 1176 592V722H24Z"/>
+<path d="M345 728L456 527 524 495 464 695" stroke="#5f97a6" fill="#bddade" stroke-width="2" stroke-dasharray="7 6"/>
+<g fill="#e9eee3" stroke="#567673" stroke-width="2">
+<path d="M47 282L71 247 119 224 165 244 199 239 226 290 182 331 114 324 74 338Z"/>
+<path d="M252 392L305 328 368 315 412 264 485 284 542 276 596 336 619 405 573 487 507 501 475 542 328 528 273 487Z"/>
+<path d="M744 347L783 302 862 321 932 301 1002 355 984 416 916 441 819 426 754 406Z"/>
+<path d="M968 513L993 466 1040 476 1083 455 1146 506 1125 563 1050 582 998 565Z"/>
+<path d="M670 566L704 536 748 543 784 518 859 547 875 591 833 622 723 617Z"/>
+<path d="M24 708L115 677 262 688 351 712 459 682 576 703 659 687 728 702 818 678 877 703 991 683 1078 699 1176 660V772H24Z"/>
+</g>
+<use href="#ridge" x="165" y="286"/><text x="105" y="272">太玄都</text><text x="163" y="310">风山</text><text x="86" y="306" font-weight="bold">玄洲</text>
+<path stroke="#ac4e3a" stroke-width="3" stroke-dasharray="7 5" d="M201 286L318 338"/>
+<text x="266" y="276" fill="#9b483b">隔海相望</text>
+<use href="#ridge" x="442" y="313"/><use href="#ridge" x="560" y="363"/>
+<path fill="#b98b49" d="M302 350v-24h12v24ZM327 350v-24h12v24Z"/>
+<text x="343" y="375" fill="#923627">西北天门</text>
+<text x="451" y="339">蛟龙山</text><text x="442" y="407" font-size="24">钟山（章尾山）</text>
+<text x="443" y="439">山巅天庭</text>
+<path d="M283 457Q351 479 412 488" fill="none" stroke="#ac4e3a" stroke-width="3"/>
+<text x="342" y="510" fill="#973f31">赤水</text><text x="340" y="447">烛龙</text>
+<path d="M450 482q17 -32 34 0Z" fill="#294954"/>
+<text x="461" y="509">入山洞口</text><text x="584" y="526">建木</text>
+<path d="M505 495L538 432M525 461L515 442M530 446L558 439" stroke="#477366" stroke-width="6" fill="none"/>
+<path d="M556 316Q591 316 611 333L628 347" fill="none" stroke="#25869c" stroke-width="6"/>
+<text x="636" y="296" fill="#186b82">斗箕岩峡</text><text x="671" y="373" fill="#186b82">东崖落水</text>
+<text x="152" y="437" font-size="24" fill="#246c80">钟山西侧海面</text><use href="#wave" x="150" y="469"/>
+<text x="136" y="563" fill="#246c80">南麓外海</text>
+<use href="#ridge" x="793" y="357"/><use href="#ridge" x="955" y="362"/>
+<text x="870" y="353" font-weight="bold">终北国</text><text x="870" y="383">壶领山</text><text x="870" y="410" fill="#216a81">神瀵</text>
+<path d="M841 392L794 372M839 401L808 411M899 390L956 375M899 398L939 414" stroke="#25869c" stroke-width="3"/>
+<text x="863" y="490" fill="#206d84" font-size="30">北　海</text>
+<text x="1055" y="516" font-weight="bold">沧海岛</text><text x="1055" y="545">九老仙都</text>
+<text x="770" y="570" font-weight="bold">元洲</text><text x="770" y="597">五芝玄涧</text>
+<ellipse cx="684" cy="455" rx="45" ry="16" stroke="#24687e" stroke-dasharray="4 5" stroke-width="2" fill="#bedee0"/>
+<text x="688" y="504" fill="#206d84">北海龙宫 · 水下暂位</text>
+<text x="442" y="590" fill="#206d84" transform="rotate(-58 442 590)">海底山脊</text>
+<use href="#wave" x="922" y="572"/><use href="#wave" x="1090" y="367"/>
+<use href="#ice" x="85" y="643"/><use href="#ice" x="208" y="651"/><use href="#ice" x="323" y="659"/><use href="#ice" x="858" y="661"/><use href="#ice" x="1070" y="641"/>
+<text x="653" y="663">近岸季冰 · 浮冰与岛群</text>
+<text x="263" y="741">北海南岸</text><text x="795" y="733" font-size="22">令正之谷</text><text x="795" y="758">往北荒 ↓</text>
+<text x="219" y="814" font-size="23">南北剖面 · 沿元洲一线展开</text>
+<path fill="#bbdce3" d="M120 875H1081V973H120Z"/>
+<path fill="#284b5b" d="M874 875H1081V973H874Z"/>
+<path fill="#e0e5d6" stroke="#577575" d="M35 836L120 875 248 928 376 854 454 935 582 948 695 836 773 928 869 940 955 968 1081 968V985H35Z"/>
+<path d="M134 875h56m21 0h31m482 0h150" stroke="#87bcc9" stroke-width="12"/>
+<text x="105" y="843">南岸</text><text x="376" y="838">元洲</text><text x="695" y="823">终北国</text><text x="810" y="854">连冰</text><text x="978" y="852">北冥</text>
+<text x="977" y="919" fill="#fff">海底遗迹</text>
+<path d="M928 960l32 -27 19 16 23 -8 28 23" stroke="#c5e0e4" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
+</g></svg>

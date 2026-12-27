@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="1050" viewBox="0 0 720 1050" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">北方地理简图</title>
-  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。玄洲在西北，沧海岛在东，元洲偏南。章尾山在赤水之北。终北国北面为北冥，海底有岱舆、员峤遗迹。</desc>
+  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。玄洲在西北，沧海岛在东，元洲偏南。章尾山即钟山，在赤水之北，西北天门与玄洲风山相对。终北国北面为北冥，海底有岱舆、员峤遗迹。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -87,16 +87,7 @@
       <use xlink:href="#waves" x="99" y="149" class="foam"/>
       <use xlink:href="#waves" x="620" y="149" class="foam"/>
     </g>
-    <g id="zhangwei">
-      <title>《山海经·大荒北经》记章尾山在西北海外、赤水之北。赤水河道与昆仑赤水是否相接未定。</title>
-      <path class="earth coast" d="M12 203L50 222L74 245L109 241L148 269L154 301L176 328L162 349L173 373L135 392L98 395L61 400L12 393Z"/>
-      <use xlink:href="#peak" transform="translate(97 289) scale(.83)"/>
-      <text x="97" y="316" class="name">章尾山</text>
-      <text x="97" y="339" class="red">烛龙</text>
-      <path class="accent" d="M27 360C46 350 55 372 80 358S119 364 147 353"/>
-      <text x="85" y="381" class="red subtitle">赤水</text>
-    </g>
-    <g id="zhongbei">
+    <g id="zhongbei" transform="translate(170 95) scale(.79)">
       <title>《列子·汤问》记终北国四周高山，壶领山顶滋穴涌出神瀵，分四道流遍全境。</title>
       <path class="earth coast" d="M237 313L257 284L289 280L321 261L360 266L405 256L445 275L468 279L486 308L476 342L479 365L445 381L405 379L365 395L333 384L286 389L253 365L258 343Z"/>
       <use xlink:href="#peak" transform="translate(279 323) scale(.47)"/>
@@ -106,13 +97,24 @@
       <text x="360" y="359" class="blue">神瀵</text>
       <path class="wave" d="M329 348Q307 351 298 337T273 337 M329 355Q318 350 309 365T280 364 M391 348Q413 351 422 337T447 337 M391 355Q402 350 411 365T440 364"/>
     </g>
+    <g id="zhangwei">
+      <title>钟山即章尾山。西北天门正对玄洲风山，东南麓入洞可上南天门。</title>
+      <path class="earth coast" d="M110 423L150 379 188 386 216 345 280 324 316 351 344 407 325 467 285 485 200 503 133 476Z"/>
+      <use xlink:href="#peak" transform="translate(255 374) scale(.63)"/>
+      <text x="249" y="399" class="name">钟山天庭</text>
+      <text x="231" y="426" class="minor">章尾山 · 烛龙</text>
+      <path class="accent" d="M134 447L173 455 197 450 224 466"/>
+      <text x="173" y="479" class="red subtitle">赤水</text>
+      <text x="286" y="455" class="minor">入山洞口</text>
+      <path d="M133 353L151 379" stroke="#984637" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="227" y="333" class="red subtitle" style="text-anchor:end">西北天门</text>
+    </g>
     <g id="north-sea">
-      <title>《海内十洲记》记玄洲在西北，距南岸三十六万里。元洲距南岸十万里。沧海岛距岸二十一万里，未明哪一岸，暂居东侧。</title>
-      <text x="362" y="456" class="major blue">北海</text>
-      <use xlink:href="#waves" class="wave" x="360" y="478"/>
-      <path class="earth coast" d="M76 453L103 441L119 408L151 426L180 412L210 432L232 472L208 497L171 499L148 516L101 505L84 484Z"/>
-      <text x="155" y="460" class="name">玄洲</text>
-      <text x="155" y="485" class="minor">太玄都</text>
+      <title>北海三洲与终北国。西北天门和风山之间的虚线示相望方向。</title>
+      <text x="409" y="480" class="major blue">北海</text>
+      <path class="earth coast" d="M35 318L54 296 96 287 138 298 153 342 119 359 91 370 43 357Z"/>
+      <text x="91" y="317" class="name">玄洲</text>
+      <text x="92" y="342" class="minor" style="font-size:14px">太玄都 · 风山</text>
       <path class="water" d="M479 448Q507 391 574 406T670 475Q687 546 614 561T492 540Q455 503 479 448Z"/>
       <path class="earth coast" d="M494 462L517 443L548 446L579 425L598 440L627 446L641 472L627 509L598 513L583 540L550 525L518 528L496 508Z"/>
       <text x="566" y="477" class="name">沧海岛</text>
