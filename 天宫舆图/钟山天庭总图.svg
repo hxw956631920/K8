@@ -403,4 +403,5 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <path class="accent" d="M618 1198h60"/>
 <text x="769" y="1204" class="minor">山道与渡线</text>
 <text x="1088" y="1204" class="note">各处间距为示意</text>
+<g><title>太微北墙外经东路至房宿，斗宿东泄经箕北岩峡出外崖</title><path class="branch" d="M795 437L838 405H854L861 453 889 480 900 538 905 579"/><path fill="none" stroke="#39878e" stroke-width="5" d="M805 302Q816 326 859 312L901 301"/><path fill="#39878e" d="M891 297L912 298 895 309Z"/></g>
 </svg>

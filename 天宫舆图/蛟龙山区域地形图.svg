@@ -45,7 +45,7 @@
 <text x="892" y="252" font-size="17" fill="#254442">牛宿牧坡</text>
 <text x="1044" y="239" font-size="17" fill="#254442">斗宿水库</text>
 <text x="1042" y="329" font-size="17" fill="#254442">坝脚</text>
-<text x="1100" y="408" font-size="17" fill="#254442">泄洪沟 ↓</text>
+<text x="1100" y="408" font-size="17" fill="#254442">泄洪沟 → 斗箕岩峡</text>
 <text x="865" y="196" font-size="17" fill="#254442">引渠西行</text>
 <text x="803" y="389" font-size="17" fill="#254442">院东取水</text>
 <text x="590" y="366" font-size="17" fill="#254442">南伸支脉</text>
@@ -98,6 +98,6 @@
 <text x="622" y="838">牛宿牧坡</text><text x="542" y="929">下栏</text><text x="643" y="928" font-size="14">饮槽</text>
 <text x="808" y="836">西闸</text><text x="964" y="848">斗宿水库</text>
 <text x="953" y="907">坝脚</text><text x="834" y="918">巡坝阶</text>
-<text x="1101" y="843">溢口</text><text x="1060" y="980">东南泄洪沟</text>
+<text x="1101" y="843">溢口</text><text x="1045" y="995">泄洪沟往斗箕岩峡</text>
 <text x="81" y="878">往虚宿 ↖</text><text x="218" y="996">南门</text><text x="565" y="996">栏门</text><text x="823" y="996">驮道</text>
 </g></svg>

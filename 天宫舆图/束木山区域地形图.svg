@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1060" viewBox="0 0 1080 1060" lang="zh-CN">
+<title>束木山七宿与斗箕交界</title>
+<desc>北接蛟龙山，东临北海。泄洪沟在箕宿北侧转东。房宿西接三台道，天河在氐亢之间的山脚潜流。</desc>
+<rect width="1080" height="1060" fill="#faf8ef"/>
+<g font-family="Noto Serif CJK SC,serif" text-anchor="middle" font-size="19" fill="#234541">
+<text x="208" y="48" font-size="29">束木山 · 东方七宿</text>
+<text x="887" y="46">北 ↑　区域示意 · 不等比</text>
+<path d="M28 74H1052V825H28Z" fill="#f7efd8"/>
+<path d="M28 74H1052V825H843L878 629 846 375 765 205 28 126Z" fill="#cbe3e3"/>
+<path fill="#dce6d9" d="M28 74H535L693 141 817 150 861 299 912 431 873 580 927 825H313L375 744 417 633 331 537 430 420 388 336 463 247 28 185Z"/>
+<path fill="#b2c8be" d="M28 74H535L693 141 817 150 861 299 912 431 873 580 927 825H771L696 747 720 645 658 554 758 453 675 378 700 276 627 219 485 153 28 107Z"/>
+<path fill="none" stroke="#819d91" stroke-width="2" d="M490 119L664 183 778 174 828 341 870 431 821 551 879 802M661 253L740 279 753 367 818 443 757 538 838 801M450 356L570 320 626 345M450 369L568 336 623 359M429 628L579 635 700 605M428 643L585 651 701 624"/>
+<path fill="#b9ce91" d="M369 509Q463 425 627 477L668 552 536 576 396 547Z"/>
+<path fill="#8cc7cb" stroke="#327c80" stroke-width="2" d="M149 155L217 109 329 131 355 167 333 205H179Z"/>
+<path stroke="#71523e" stroke-width="9" d="M177 205H335"/>
+<g stroke="#32838b" fill="none" stroke-width="8">
+<path d="M156 160L92 175H28M347 157Q411 165 436 216T540 230L657 205 745 218 832 199 936 220"/>
+<path d="M28 651Q176 646 230 678T414 690" stroke-width="23"/>
+</g>
+<path fill="#266771" d="M432 196L449 229 417 213ZM626 202L658 205 632 221ZM921 206L954 224 915 230ZM391 708Q394 664 423 672L417 708Z"/>
+<path stroke="#8b623d" stroke-width="7" fill="none" stroke-linejoin="round" d="M28 239H247M553 282L499 346 518 411 469 489 498 589 573 666 603 745 556 793M499 346L621 336M518 411L638 414M469 489L523 512M498 589L564 602M573 666L693 673M603 745L683 757M469 489L386 470 340 393 270 348H43"/>
+<path d="M247 239L180 205" fill="none" stroke="#715740" stroke-width="4" stroke-dasharray="4 5"/>
+<path fill="none" stroke="#6c8479" stroke-width="7" d="M46 574L82 421 135 391H247L293 430 318 558"/>
+<path d="M188 348V390" stroke="#8b623d" stroke-width="6"/>
+<path fill="#99b49c" d="M178 788Q138 744 202 741Q224 708 256 741Q324 724 289 791Z"/>
+<g fill="#fff5d9" stroke="#826342" stroke-width="2">
+<rect x="540" y="258" width="153" height="42" rx="5"/>
+<rect x="618" y="317" width="142" height="39" rx="4"/>
+<rect x="630" y="392" width="137" height="42" rx="4"/>
+<rect x="519" y="490" width="139" height="43" rx="5"/>
+<rect x="555" y="580" width="136" height="42" rx="4"/>
+<rect x="686" y="651" width="137" height="42" rx="4"/>
+<rect x="678" y="736" width="143" height="42" rx="4"/>
+</g>
+<g font-size="21" font-weight="bold">
+<text x="617" y="287">箕宿扬谷场</text><text x="689" y="344">尾宿长岭</text>
+<text x="699" y="421">心宿烽台</text><text x="588" y="519">房宿马场</text>
+<text x="623" y="609">氐宿台基</text><text x="754" y="680">亢宿风口</text><text x="749" y="765">角宿木栈</text>
+</g>
+<text x="128" y="108">蛟龙山东坳</text><text x="253" y="171">斗宿水库</text>
+<text x="102" y="215">← 往牧坡</text><text x="253" y="266">驮道止于坝脚</text>
+<text x="388" y="143">溢口</text><text x="480" y="188">泄洪沟</text><text x="702" y="176">斗箕岩峡</text>
+<text x="905" y="266">东崖落水</text><text x="971" y="446" font-size="25">北海</text>
+<text x="149" y="319">← 三台道</text><text x="327" y="318">轮牧东路</text>
+<text x="188" y="422">北门</text><text x="179" y="502" font-size="25">太微垣</text>
+<text x="462" y="460" font-size="16">卸谷</text><text x="592" y="556" font-size="16">育驹地</text><text x="440" y="394">岭西山道</text><text x="405" y="537">交马坪</text>
+<path d="M416 516L460 489" stroke="#705a45" fill="none"/>
+<circle cx="469" cy="489" r="10" fill="#ffe2ac" stroke="#92653d" stroke-width="3"/>
+<text x="114" y="628">天河东流 →</text><text x="411" y="734">伏流</text>
+<text x="232" y="775">建木枝梢</text><text x="548" y="815">平邪山方向</text>
+<text x="968" y="681">东海方向 →</text>
+<path stroke="#729085" d="M28 847H1052"/>
+<text x="207" y="887" font-size="23">斗箕交界 · 沿沟向东展开</text>
+<text x="838" y="887">沟南高台另设扬谷场</text>
+<path fill="#d5e1d4" d="M40 960L190 944 355 975 551 981 702 1000 730 1035 730 1040H40Z"/>
+<path fill="none" stroke="#37848b" stroke-width="6" d="M40 944H190L355 975 551 981 702 1000Q725 1004 730 1035H1032"/>
+<text x="107" y="928">库东溢口</text><text x="357" y="952">东南石沟</text><text x="560" y="962">岩峡</text><text x="723" y="976">断崖</text><text x="900" y="1019">北海</text>
+</g></svg>
