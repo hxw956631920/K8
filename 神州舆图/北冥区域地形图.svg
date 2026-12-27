@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812">
+<title>北冥 · 鲲与两座沉山</title>
+<desc>终北国北岸之外，浮冰渐密成冰原。冰原内的黑海终年不冻，岱舆西、员峤东，鲲栖于中央深水。</desc>
+<style>text{font:19px "Noto Serif CJK SC",serif;fill:#21484a;text-anchor:middle}.big{font-size:27px;font-weight:bold}.s{font-size:16px}.sea{fill:#1e6075}.rock{fill:#553e5b}</style>
+<rect width="1060" height="812" fill="#faf8ef"/>
+<defs>
+<radialGradient id="deep"><stop stop-color="#0c2134"/><stop offset=".65" stop-color="#16354a"/><stop offset="1" stop-color="#326074"/></radialGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#315e73"/><stop offset="1" stop-color="#0c2134"/></linearGradient>
+</defs>
+<text x="185" y="44" class="big">北冥 · 鲲与两座沉山</text><text x="881" y="44" class="s">北 ↑　地形示意 · 不等比</text>
+<rect x="22" y="68" width="1016" height="478" fill="#e6f4f5"/>
+<path fill="#fcffff" stroke="#b4ced4" d="M53 221L125 146 251 115 352 126 485 88 606 98 726 88 808 126 958 158 1019 267 899 382 744 391 664 427 510 405 338 434 169 383 104 312Z"/>
+<path fill="url(#deep)" d="M92 230L146 163 264 139 355 147 489 108 629 124 712 103 804 141 942 177 986 265 883 359 746 365 661 397 508 383 348 408 187 356 137 302Z"/>
+<g stroke="#72a6ae" fill="none" stroke-width="1.5">
+<path d="M183 247Q278 172 417 172T669 158Q819 156 912 243Q803 354 660 350T382 365Q224 347 183 247Z"/>
+<path d="M361 264Q413 193 541 197T710 256Q691 334 528 333T361 264Z"/>
+</g>
+<g fill="#557382" stroke="#e9d8ae" stroke-width="2" stroke-dasharray="6 5">
+<path d="M185 266L227 221 325 212 376 249 347 300 260 314 201 291Z"/>
+<path d="M685 277L734 212 786 228 819 205 873 245 838 293 787 310 763 279 729 301Z"/>
+</g>
+<g stroke="#e9d8ae" stroke-width="2" fill="none"><path d="M225 269L246 240 320 240 345 267Z M708 272L742 239 770 261 792 287 M779 242L814 224 847 252 817 268Z"/></g>
+<g style="fill:white"><text x="530" y="156" style="fill:white" class="big">北冥 · 终年不冻</text>
+<text x="530" y="239" style="fill:white" class="big">鲲栖深水</text>
+<text x="280" y="340" style="fill:white">岱舆遗迹</text><text x="794" y="338" style="fill:white">员峤遗迹</text></g>
+<path d="M116 257H979" stroke="#dae8e9" stroke-dasharray="12 5 2 5"/>
+<text x="82" y="263">甲</text><text x="1005" y="263">乙</text>
+<text x="185" y="110">北海冰原</text><text x="514" y="423">连冰</text>
+<path fill="#b4d7df" d="M22 442L159 412 284 451 431 438 635 454 773 420 899 428 1038 395V546H22Z"/>
+<path fill="#faffff" stroke="#89b7bf" d="M109 470l49-26 28 19 -50 14Z M287 478l39-17 32 17 -53 8Z M622 474l33-13 41 12 -37 9Z M840 476l55-26 41 28 -50 6Z"/>
+<text x="524" y="479" class="sea">浮冰带</text>
+<path fill="#c5d8cd" stroke="#466863" d="M248 546L350 500 465 516 544 493 652 510 719 501 809 546Z"/>
+<text x="531" y="535">终北国北岸</text>
+<text x="181" y="587">甲—乙　东西向海底剖面</text><text x="820" y="587" class="s">金色虚线为沉山范围 · 深色示深水</text>
+<rect x="22" y="615" width="1016" height="177" fill="url(#water)"/>
+<path fill="#f4ffff" stroke="#b4ced4" d="M22 605H120L105 635H22Z M966 605H1038V635H977Z"/>
+<path fill="#819b9c" stroke="#d7dda7" d="M22 679L143 709 194 706 239 669 312 669 353 711 414 742 469 770 587 778 674 743 730 685 775 721 813 667 869 712 935 701 1038 674V792H22Z"/>
+<text x="272" y="654" style="fill:white">岱舆 · 残台</text><text x="786" y="654" style="fill:white">员峤 · 断脊</text>
+<text x="529" y="703" style="fill:white">中央深水</text><text x="528" y="737" style="fill:#c8e5e6" class="s">海盆深度未定</text>
+</svg>
