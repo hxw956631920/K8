@@ -404,4 +404,5 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <text x="769" y="1204" class="minor">山道与渡线</text>
 <text x="1088" y="1204" class="note">各处间距为示意</text>
 <g><title>太微北墙外经东路至房宿，斗宿东泄经箕北岩峡出外崖</title><path class="branch" d="M795 437L838 405H854L861 453 889 480 900 538 905 579"/><path fill="none" stroke="#39878e" stroke-width="5" d="M805 302Q816 326 859 312L901 301"/><path fill="#39878e" d="M891 297L912 298 895 309Z"/></g>
+<g><title>南天门北洞口外沿岭内山道往东，经轸宿车场接角宿木栈</title><path class="branch" d="M604 909L662 905 728 892 763 930 850 941 883 887 919 842"/></g>
 </svg>

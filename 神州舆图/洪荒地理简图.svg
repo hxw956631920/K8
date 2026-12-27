@@ -216,7 +216,7 @@
         <text x="-186" y="-71" class="red name halo">西北天门</text>
       </g>
       <g id="pingxie">
-        <title>平邪山东南的入山洞口即南天门入口，沿洞道穿过山腹，便抵天庭南关。</title>
+        <title>自平邪山东南麓入洞，沿山腹上行至南天门，过关出北洞口入盆地。</title>
         <use xlink:href="#crag" transform="translate(-111 137) scale(.82 .78)"/>
         <use xlink:href="#crag" transform="translate(-51 154) scale(1.04 .95)"/>
         <use xlink:href="#crag" transform="translate(87 144) scale(.86 .86)"/>

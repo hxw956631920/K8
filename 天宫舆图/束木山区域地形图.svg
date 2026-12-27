@@ -18,7 +18,7 @@
 <path d="M28 651Q176 646 230 678T414 690" stroke-width="23"/>
 </g>
 <path fill="#266771" d="M432 196L449 229 417 213ZM626 202L658 205 632 221ZM921 206L954 224 915 230ZM391 708Q394 664 423 672L417 708Z"/>
-<path stroke="#8b623d" stroke-width="7" fill="none" stroke-linejoin="round" d="M28 239H247M553 282L499 346 518 411 469 489 498 589 573 666 603 745 556 793M499 346L621 336M518 411L638 414M469 489L523 512M498 589L564 602M573 666L693 673M603 745L683 757M469 489L386 470 340 393 270 348H43"/>
+<path stroke="#8b623d" stroke-width="7" fill="none" stroke-linejoin="round" d="M28 239H247M553 282L499 346 518 411 469 489 498 589 573 666 603 745M499 346L621 336M518 411L638 414M469 489L523 512M498 589L564 602M573 666L693 673M603 745L701 757 701 790 556 793M469 489L386 470 340 393 270 348H43"/>
 <path d="M247 239L180 205" fill="none" stroke="#715740" stroke-width="4" stroke-dasharray="4 5"/>
 <path fill="none" stroke="#6c8479" stroke-width="7" d="M46 574L82 421 135 391H247L293 430 318 558"/>
 <path d="M188 348V390" stroke="#8b623d" stroke-width="6"/>
@@ -47,7 +47,7 @@
 <path d="M416 516L460 489" stroke="#705a45" fill="none"/>
 <circle cx="469" cy="489" r="10" fill="#ffe2ac" stroke="#92653d" stroke-width="3"/>
 <text x="114" y="628">天河东流 →</text><text x="411" y="734">伏流</text>
-<text x="232" y="775">建木枝梢</text><text x="548" y="815">平邪山方向</text>
+<text x="232" y="775">建木枝梢</text><text x="548" y="815">往平邪山东肩、轸宿车场</text>
 <text x="968" y="681">东海方向 →</text>
 <path stroke="#729085" d="M28 847H1052"/>
 <text x="207" y="887" font-size="23">斗箕交界 · 沿沟向东展开</text>

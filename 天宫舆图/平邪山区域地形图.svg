@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" lang="zh-CN">
+<title>平邪山七宿与南天门</title>
+<desc>东南麓入洞，沿山腹向西北上行过南天门，出洞分三路。角宿木栈经东肩接轸宿车场旁山道。</desc>
+<rect width="1200" height="860" fill="#faf8ef"/>
+<g font-family="Noto Serif CJK SC,serif" font-size="19" fill="#254442" text-anchor="middle">
+<text x="205" y="47" font-size="29">平邪山 · 南方七宿</text><text x="1010" y="44">北 ↑　地势示意 · 不等比</text>
+<path fill="#f8efd6" d="M24 76H1176V547H24Z"/>
+<path fill="#dce7d8" d="M24 173L231 224 393 202 572 273 718 204 904 188 1015 157 1176 100V547H24Z"/>
+<path fill="#b8ccc0" d="M24 333L128 287 256 342 391 331 492 369 581 319 692 361 862 296 986 330 1176 244V547H24Z"/>
+<path fill="#cedfd9" d="M24 474L202 413 330 441 445 386 603 426 745 395 930 468 1176 381V547H24Z"/>
+<path fill="none" stroke="#839d92" stroke-width="2" d="M42 382L131 340 241 379 381 358 462 392M46 399L135 361 242 397 375 379 427 401M713 376L865 323 976 352 1144 280M747 386L868 347 986 368 1144 306"/>
+<path fill="none" stroke="#418c93" stroke-width="6" d="M119 317Q150 279 183 277L352 236V206M119 317Q94 348 89 396"/>
+<ellipse cx="89" cy="400" rx="27" ry="13" fill="#83bfc2"/>
+<path fill="#a8c587" d="M300 183H424V227H300Z"/>
+<g fill="none" stroke-linejoin="round">
+<path stroke="#ad8143" stroke-width="18" d="M65 137L307 156 580 165 513 85M580 165L819 96M580 165V302"/>
+<path stroke="#ffe2a3" stroke-width="12" d="M65 137L307 156 580 165 513 85M580 165L819 96M580 165V302"/>
+<path stroke="#986e45" stroke-width="7" d="M135 319L203 308 250 267 358 267 466 249 580 249 713 257 843 234 988 245 1084 203 1120 141M244 273V320M358 267V227M483 247V213M713 257V307M843 234V285M988 245V287"/>
+<path stroke="#62482e" stroke-width="10" stroke-dasharray="4 4" d="M1084 203L1120 141"/>
+<path stroke="#ae4934" stroke-width="6" stroke-dasharray="12 7" d="M840 495C768 456 670 449 620 404Q580 373 580 301"/>
+</g>
+<g fill="#fff5da" stroke="#795d3d" stroke-width="2">
+<rect x="49" y="296" width="123" height="42" rx="4"/>
+<rect x="191" y="311" width="108" height="42" rx="4"/>
+<rect x="298" y="181" width="129" height="46" rx="4" fill="#c0d994"/>
+<rect x="437" y="181" width="127" height="41" rx="4"/>
+<rect x="646" y="297" width="132" height="42" rx="4"/>
+<rect x="781" y="279" width="124" height="42" rx="4"/>
+<rect x="922" y="279" width="132" height="42" rx="4"/>
+</g>
+<text x="111" y="324">井宿泉谷</text><text x="245" y="339">鬼宿祠</text>
+<text x="362" y="211">柳宿苗圃</text><text x="501" y="208">星宿候关坪</text>
+<text x="712" y="325">张宿客厨</text><text x="843" y="307">翼宿乐坊</text><text x="988" y="307">轸宿车场</text>
+<text x="147" y="114">市道 · 往天市南门</text><text x="397" y="106">津路 · 往天津</text>
+<text x="918" y="103">朝天道 · 往朝天桥</text><text x="590" y="132">三岔</text>
+<text x="1112" y="123">束木山</text><text x="1021" y="163">角宿木栈</text>
+<text x="1111" y="247">东肩</text><text x="796" y="209">岭内山道</text>
+<text x="224" y="238" fill="#286d76">引泉入圃 →</text><text x="117" y="439">石潭</text>
+<text x="387" y="302">北坡</text><text x="304" y="488" font-size="24">平邪山南坡</text>
+<path d="M553 305Q580 270 607 305" fill="none" stroke="#4c6964" stroke-width="8"/>
+<text x="501" y="300">北洞口</text>
+<path fill="#a04032" d="M552 365V339H608V365H590V349H570V365Z"/>
+<path fill="#294948" d="M539 338L556 331 565 323H595L604 331 621 338Z"/>
+<text x="488" y="359" fill="#9d382a" font-size="23">南天门</text>
+<text x="782" y="414" fill="#9d382a">山腹洞道 ↖</text>
+<path fill="#314e4f" d="M817 505a23 25 0 0 1 46 0Z"/>
+<text x="977" y="502" font-size="23">东南入山洞口</text>
+<text x="1077" y="414">外崖</text>
+<path stroke="#789087" d="M24 571H1176"/>
+<text x="219" y="612" font-size="24">沿洞展开 · 西北至东南</text>
+<text x="962" y="611" fill="#9d382a">红虚线为山腹路　棕线为地面路</text>
+<path fill="#c4d6c9" d="M38 727H326L437 670 495 688 646 634 753 679 863 672 1023 808H1160V837H38Z"/>
+<path d="M38 727H326L488 738 705 768 1023 808H1160" fill="none" stroke="#926841" stroke-width="7"/>
+<path d="M326 727L488 738 705 768 1023 808" fill="none" stroke="#fff6de" stroke-width="23"/>
+<path d="M326 727L488 738 705 768 1023 808" fill="none" stroke="#ad4836" stroke-width="5" stroke-dasharray="12 7"/>
+<path d="M488 712V749" stroke="#9d382a" stroke-width="9"/>
+<text x="130" y="704">盆地三岔</text><text x="297" y="771">北洞口</text><text x="488" y="790">山腹南天门</text>
+<text x="717" y="733">沿洞上行 ←</text><text x="1084" y="782">东南麓</text>
+</g></svg>
