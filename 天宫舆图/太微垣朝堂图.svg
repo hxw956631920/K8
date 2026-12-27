@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1540" height="1390" viewBox="0 0 1540 1390" role="img" aria-labelledby="title desc" lang="zh-CN">
-<title id="title">太微垣朝堂图 · 明堂与灵台</title>
-<desc id="desc">北门经常陈宿卫营至后殿。凌霄殿揭顶俯视，五帝座居殿北，九卿在三公北，内五诸侯在九卿西。殿门以南经月台、台阶至露天朝庭，其余官员分列御道两侧。西北有文书库，东北有郎署。两庑外设官署，西南有仪仗场，东南有议事厅。两掖门外分设候朝院、来使馆。沿天河北岸西行，过明堂到灵台。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1540" height="1550" viewBox="0 0 1540 1550" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">太微垣朝堂图 · 通明殿、明堂与灵台</title>
+<desc id="desc">北门经常陈宿卫营至后殿。凌霄殿揭顶俯视，五帝座居殿北，九卿在三公北，内五诸侯在九卿西。殿门以南经月台、台阶至露天朝庭，群臣分列御道两侧。朝庭以南、内屏与端门之间设穿堂前殿通明殿（不另标星点），西翼设天师西值房与直符收表厅，东翼设天师东值房与外客候宣轩，南接演礼听宣前坪。西北有文书库，东北有郎署。两庑外设官署，西南有仪仗场，东南有议事厅。两掖门外分设候朝院、来使馆。沿天河北岸西行，过明堂到灵台。</desc>
 <style>
 text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:26px;font-weight:bold;letter-spacing:3px}
 .name{font-size:21px;font-weight:bold}.minor,.note{font-size:17px;fill:#476260}.note{text-anchor:end}
+.sublbl{font-size:15px;fill:#476260}
 .red{fill:#984637}.blue{fill:#196178}.ochre{fill:#835e26}.stamp{fill:#fffdf2;font-weight:bold}
 .paper{fill:#faf9f4}.earth{fill:#e7ede5}.rock{fill:#c4d2c8}.seal{fill:#9b483b}.ink{fill:#344e51}
 .line,.thin,.wave,.branch,.wall,.crest,.goldline,.road,.edge,.paths,.foot,.contour,.gilt{fill:none;stroke-linejoin:round;stroke-linecap:round}
@@ -103,33 +104,33 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
  <path class="roofline" d="M0 0L8 9V38L0 47M34 0L26 9V38L34 47M0 73L6 80V187L0 194M34 73L28 80V187L34 194"/>
  <path class="line" d="M-2 47H36M-2 73H36"/>
 </g>
-<path id="enclosure" d="M519 244L647 186H1193L1321 244L1390 492L1398 810L1327 1020H513L442 810L450 492Z"/>
-<path id="borders" d="M880 186H647L519 244L501 309M495 331L450 492L445 684M444 728L442 810L513 1020H644M696 1020H880M960 1020H1144M1196 1020H1327L1398 810L1396 728M1395 684L1390 492L1345 331M1339 309L1321 244L1193 186H960"/>
-<path id="arteries" d="M29 174C129 172 175 239 289 239H410L585 135H893Q920 135 920 162V338M920 1317V991M920 1218H388V1173"/>
-<path id="lanes" d="M361 239Q373 284 362 320L334 569Q317 706 372 706H1468M670 1218V706M1170 1218V706M920 1218H1170M388 1218H176V1172M246 1095H388M362 320H593V340H1247V320H1410Q1468 320 1468 378V706M651 340V706M1189 340V706M670 794H1170M670 970H1170M670 1094H482M670 1140H643M1170 1140H1197M920 340V405"/>
+<path id="enclosure" d="M519 244L647 186H1193L1321 244L1390 492L1398 810L1327 1180H513L442 810L450 492Z"/>
+<path id="borders" d="M880 186H647L519 244L501 309M495 331L450 492L445 684M444 728L442 810L513 1180H644M696 1180H880M960 1180H1144M1196 1180H1327L1398 810L1396 728M1395 684L1390 492L1345 331M1339 309L1321 244L1193 186H960"/>
+<path id="arteries" d="M29 174C129 172 175 239 289 239H410L585 135H893Q920 135 920 162V338M920 1477V1151M920 1378H388V1333"/>
+<path id="lanes" d="M361 239Q373 284 362 320L334 569Q317 706 372 706H1468M670 1378V706M1170 1378V706M920 1378H1170M388 1378H176V1332M246 1255H388M362 320H593V340H1247V320H1410Q1468 320 1468 378V706M651 340V706M1189 340V706M670 794H1170M670 980H720M1120 980H1170M670 1130H1170M670 1254H482M670 1300H643M1170 1300H1197M920 340V405"/>
 </defs>
-<rect width="1540" height="1390" class="paper"/>
+<rect width="1540" height="1550" class="paper"/>
 <rect x="26" y="20" width="34" height="34" rx="4" class="seal"/>
 <text x="43" y="44" class="stamp">叁</text>
 <text x="74" y="46" class="heading">太微垣朝堂图</text>
-<text x="1512" y="45" class="note">上北下南　·　凌霄殿内班位与殿前朝庭</text>
+<text x="1512" y="45" class="note">上北下南　·　凌霄殿、朝庭与通明殿</text>
 <path class="thin" d="M26 72H1514"/>
 <g id="terrain"><title>下台东坡与内湖出水道，水向南汇入天河</title>
  <path d="M26 91H230Q266 122 246 185T191 291Q160 316 154 376T67 494L26 513Z" fill="#dee8d8"/>
  <path d="M26 91H198Q238 125 206 193T141 280Q117 316 116 357T26 458Z" fill="#edf0dc" stroke="#99ad92" stroke-width="1.5"/>
  <path class="contour" d="M214 97Q250 141 206 217T156 282Q138 305 133 360T31 474M231 98C265 157 215 239 186 269S163 362 131 409S65 465 30 493"/>
- <path class="earth" transform="translate(0 300)" d="M102 624C187 559 337 621 395 655S465 706 511 761L505 878Q425 904 275 889T95 894Z"/>
- <path class="contour" transform="translate(0 300)" d="M111 671Q171 622 243 651T357 678M105 692Q162 645 240 666M107 711Q153 673 206 681"/>
- <path class="water" d="M284 91C308 181 264 268 201 311S219 428 129 500C42 609 122 768 89 899S29 1168 83 1268L26 1268V1300C287 1279 560 1289 745 1294S1269 1336 1514 1297V1252C1302 1287 1027 1257 781 1251S309 1242 107 1266C57 1167 79 1035 110 905S70 616 145 516C237 438 151 375 217 329S329 176 303 91"/>
- <path class="wave" d="M190 354Q183 369 185 388M91 645L96 721M64 1094Q56 1177 79 1213M140 1276Q229 1265 330 1265M447 1277Q519 1279 563 1280M1257 1284Q1359 1293 1469 1272"/>
+ <path class="earth" transform="translate(0 460)" d="M102 624C187 559 337 621 395 655S465 706 511 761L505 878Q425 904 275 889T95 894Z"/>
+ <path class="contour" transform="translate(0 460)" d="M111 671Q171 622 243 651T357 678M105 692Q162 645 240 666M107 711Q153 673 206 681"/>
+ <path class="water" d="M284 91C308 181 264 268 201 311S219 428 129 500C42 609 122 768 89 899C56 1030 48 1290 83 1428L26 1428V1460C287 1439 560 1449 745 1454S1269 1496 1514 1457V1412C1302 1447 1027 1417 781 1411S309 1402 107 1426C72 1290 80 1030 110 905S70 616 145 516C237 438 151 375 217 329S329 176 303 91"/>
+ <path class="wave" d="M190 354Q183 369 185 388M91 645L96 721M68 1190Q64 1280 80 1365M140 1436Q229 1425 330 1425M447 1437Q519 1439 563 1440M1257 1444Q1359 1453 1469 1432"/>
  <use xlink:href="#current" transform="translate(292 157) rotate(93)"/>
  <use xlink:href="#current" transform="translate(157 480) rotate(130)"/>
- <use xlink:href="#current" transform="translate(70 1050) rotate(95)"/>
- <use xlink:href="#current" x="345" y="1271"/><use xlink:href="#current" x="1420" y="1291"/>
+ <use xlink:href="#current" transform="translate(72 1170) rotate(93)"/>
+ <use xlink:href="#current" x="345" y="1431"/><use xlink:href="#current" x="1420" y="1451"/>
  <use xlink:href="#grove" x="65" y="272"/><use xlink:href="#pine" x="86" y="321"/>
  <use xlink:href="#grove" x="289" y="410"/><use xlink:href="#pine" x="249" y="434"/>
- <use xlink:href="#grove" x="181" y="900"/><use xlink:href="#grove" x="1480" y="1168"/>
- <use xlink:href="#pine" x="1436" y="1183"/><use xlink:href="#grove" x="1454" y="210"/>
+ <use xlink:href="#grove" x="181" y="1038"/><use xlink:href="#grove" x="1480" y="1328"/>
+ <use xlink:href="#pine" x="1436" y="1343"/><use xlink:href="#grove" x="1454" y="210"/>
  <use xlink:href="#grove" x="1353" y="136"/>
  <use xlink:href="#grove" x="210" y="724"/><use xlink:href="#pine" x="248" y="733"/>
  <use xlink:href="#current" transform="translate(104 786) rotate(92)"/>
@@ -140,7 +141,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
  <use xlink:href="#lanes" class="paths"/><use xlink:href="#lanes" class="foot"/>
  <use xlink:href="#arteries" class="edge"/><use xlink:href="#arteries" class="road"/>
  <use xlink:href="#bridge" transform="translate(279 239) rotate(90)"/>
- <use xlink:href="#bridge" transform="translate(920 1283) scale(1.35 1.42)"/>
+ <use xlink:href="#bridge" transform="translate(920 1443) scale(1.35 1.42)"/>
  <text x="94" y="144" class="minor">往中台、文昌</text>
  <text x="125" y="257" class="major">下台</text>
  <text x="378" y="115" class="minor blue">紫微宫内湖来水</text>
@@ -150,29 +151,29 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
  <text x="1132" y="109" class="minor">往北斗校场</text>
  <path class="branch" d="M884 135H1280L1400 169"/><text x="1255" y="167" class="minor">东路往房宿</text>
  <text x="226" y="551" class="minor blue">内湖出水道</text>
- <text x="761" y="1283" class="name blue">天　河</text>
- <text x="1001" y="1291" class="name blue">朝天桥</text>
+ <text x="761" y="1443" class="name blue">天　河</text>
+ <text x="1001" y="1451" class="name blue">朝天桥</text>
 </g>
 <g id="walls"><title>十座垣楼。北门与端门为大门，中华两门设门楼，两掖为中型宫门，太阴两门为宿卫便门，太阳门所在墙段封闭</title>
  <use xlink:href="#borders" class="wall"/><use xlink:href="#borders" class="crest"/>
  <use xlink:href="#grand" x="920" y="186"/><text x="989" y="159" class="name red">北门</text>
- <use xlink:href="#grand" x="920" y="1020"/><text x="970" y="1060" class="name red">端门</text>
- <use xlink:href="#gate" x="670" y="1020"/><text x="611" y="1056" class="red">右掖门</text>
- <use xlink:href="#gate" x="1170" y="1020"/><text x="1230" y="1060" class="red">左掖门</text>
+ <use xlink:href="#grand" x="920" y="1180"/><text x="970" y="1220" class="name red">端门</text>
+ <use xlink:href="#gate" x="670" y="1180"/><text x="611" y="1216" class="red">右掖门</text>
+ <use xlink:href="#gate" x="1170" y="1180"/><text x="1230" y="1220" class="red">左掖门</text>
  <use xlink:href="#sideGate" x="445" y="706"/><text x="371" y="741" class="red">中华西门</text>
  <use xlink:href="#sideGate" x="1395" y="706"/><text x="1460" y="741" class="red">中华东门</text>
  <use xlink:href="#wicket" x="498" y="324"/>
  <use xlink:href="#wicket" x="1342" y="324"/>
  <text x="417" y="304" class="minor">西太阴门</text><text x="1423" y="304" class="minor">东太阴门</text>
- <text x="402" y="926" class="minor">西太阳门</text><text x="1438" y="926" class="minor">东太阳门</text>
- <text x="402" y="950" class="minor">封墙</text><text x="1438" y="950" class="minor">封墙</text>
+ <text x="415" y="998" class="minor">西太阳门</text><text x="1425" y="998" class="minor">东太阳门</text>
+ <text x="415" y="1022" class="minor">封墙</text><text x="1425" y="1022" class="minor">封墙</text>
  <use xlink:href="#post" x="519" y="244"/><text x="475" y="250" class="minor">上相</text>
  <use xlink:href="#post" x="450" y="492"/><text x="407" y="498" class="minor">次相</text>
  <use xlink:href="#post" x="442" y="810"/><text x="399" y="816" class="minor">次将</text>
- <use xlink:href="#post" x="513" y="1020"/><text x="551" y="1001" class="minor">上将</text>
- <use xlink:href="#post" x="810" y="1020"/><text x="810" y="1056" class="minor">右执法</text>
- <use xlink:href="#post" x="1030" y="1020"/><text x="1040" y="1056" class="minor">左执法</text>
- <use xlink:href="#post" x="1327" y="1020"/><text x="1289" y="1001" class="minor">上相</text>
+ <use xlink:href="#post" x="513" y="1180"/><text x="551" y="1161" class="minor">上将</text>
+ <use xlink:href="#post" x="810" y="1180"/><text x="810" y="1216" class="minor">右执法</text>
+ <use xlink:href="#post" x="1030" y="1180"/><text x="1040" y="1216" class="minor">左执法</text>
+ <use xlink:href="#post" x="1327" y="1180"/><text x="1289" y="1161" class="minor">上相</text>
  <use xlink:href="#post" x="1398" y="810"/><text x="1441" y="816" class="minor">次相</text>
  <use xlink:href="#post" x="1390" y="492"/><text x="1433" y="498" class="minor">次将</text>
  <use xlink:href="#post" x="1321" y="244"/><text x="1365" y="250" class="minor">上将</text>
@@ -258,9 +259,9 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
  <text x="1286" y="714" class="minor halo">殿前横街</text>
 </g>
 <g id="outer-court"><title>殿外朝庭，群臣分列御道两侧。谒者在左执法东北、三公西南</title>
- <rect x="720" y="734" width="400" height="214" class="plaza"/>
- <path fill="url(#tiles)" d="M728 742H1112V939H728Z"/>
- <path d="M900 706H940V948H900Z" fill="#fff8df" stroke="#bca97e" stroke-width="1.5"/>
+ <rect x="720" y="734" width="400" height="194" class="plaza"/>
+ <path fill="url(#tiles)" d="M728 742H1112V922H728Z"/>
+ <path d="M900 706H940V938H900Z" fill="#fff8df" stroke="#bca97e" stroke-width="1.5"/>
  <g id="outer-ranks">
   <text x="920" y="770" class="name halo">殿外朝庭</text>
   <use xlink:href="#dot" x="1048" y="769"/><text x="1082" y="775" class="minor">谒者</text>
@@ -272,12 +273,41 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
   <text x="703" y="858" class="name">西</text><text x="703" y="887" class="name">庑</text>
   <text x="1137" y="858" class="name">东</text><text x="1137" y="887" class="name">庑</text>
  </g>
- <g id="screen"><title>端门内，内屏偏西靠右执法，入朝自屏东绕行</title>
-  <path class="wall" d="M810 939H945"/><path class="crest" d="M810 939H945"/>
-  <use xlink:href="#dot" x="810" y="939"/><use xlink:href="#dot" x="855" y="939"/><use xlink:href="#dot" x="900" y="939"/><use xlink:href="#dot" x="945" y="939"/>
-  <text x="852" y="922" class="minor ochre">内屏</text>
-  <path class="branch" d="M920 970H972V908H920V806"/><path class="line" d="M913 813L920 805L927 813"/>
- </g>
+</g>
+<g id="tongming"><title>通明殿（不另标星点）。面阔七间穿堂前殿，正中平地穿堂御道贯通，东西两翼高台分置四大天师值房、直符收表厅与外客候宣轩，南接演礼听宣前坪</title>
+ <rect x="720" y="1034" width="400" height="60" class="plaza"/>
+ <path fill="url(#tiles)" d="M726 1040H1114V1088H726Z"/>
+ <path d="M900 938H940V1094H900Z" fill="#fff8df" stroke="#bca97e" stroke-width="1.5"/>
+ <rect x="720" y="938" width="164" height="84" class="plinth"/>
+ <rect x="956" y="938" width="164" height="84" class="plinth"/>
+ <path class="line" d="M720 928V938M1120 928V938"/>
+ <path class="wall" d="M694 933H718M1122 933H1146" style="stroke-width:5"/>
+ <path class="crest" d="M694 933H718M1122 933H1146" style="stroke-width:2"/>
+ <rect x="758" y="929" width="60" height="9" class="plinth"/>
+ <rect x="1022" y="929" width="60" height="9" class="plinth"/>
+ <rect x="758" y="1022" width="60" height="10" class="plinth"/>
+ <rect x="1022" y="1022" width="60" height="10" class="plinth"/>
+ <rect x="728" y="945" width="152" height="70" class="room"/>
+ <rect x="960" y="945" width="152" height="70" class="room"/>
+ <rect x="880" y="945" width="80" height="70" fill="#fff6da" stroke="#9b673c" stroke-width="2.4"/>
+ <path d="M895 945H945M895 1015H945" fill="none" stroke="#fff8df" stroke-width="5"/>
+ <path class="goldline" d="M895 945V956M945 945V956M895 1015V1004M945 1015V1004"/>
+ <path class="thin" d="M728 980H880M960 980H1112"/>
+ <path d="M728 973V987M1112 973V987" stroke="#fff1cd" stroke-width="4"/>
+ <use xlink:href="#column" x="884" y="949"/><use xlink:href="#column" x="956" y="949"/>
+ <use xlink:href="#column" x="884" y="1011"/><use xlink:href="#column" x="956" y="1011"/>
+ <text x="920" y="988" class="name red halo">通明殿</text>
+ <text x="804" y="968" class="sublbl">天师西值房</text>
+ <text x="804" y="1003" class="sublbl">直符收表厅</text>
+ <text x="1036" y="968" class="sublbl">天师东值房</text>
+ <text x="1036" y="1003" class="sublbl">外客候宣轩</text>
+ <text x="808" y="1069" class="minor ochre halo">通明殿前坪（演礼）</text>
+</g>
+<g id="screen"><title>端门内，内屏偏西靠右执法，入朝自屏东绕行入通明殿前坪</title>
+ <path class="wall" d="M810 1104H945"/><path class="crest" d="M810 1104H945"/>
+ <use xlink:href="#dot" x="810" y="1104"/><use xlink:href="#dot" x="855" y="1104"/><use xlink:href="#dot" x="900" y="1104"/><use xlink:href="#dot" x="945" y="1104"/>
+ <text x="768" y="1110" class="minor ochre halo">内屏</text>
+ <path class="branch" d="M920 1130H974V1068H920V906"/><path class="line" d="M913 913L920 905L927 913"/>
 </g>
 <g id="offices"><title>两庑外分置东西官署，仪仗场在西南，议事厅在东南</title>
  <use xlink:href="#office" x="496" y="738"/><text x="567" y="779" class="name">西官署</text>
@@ -293,14 +323,14 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
  <path class="branch" d="M638 925H670M1170 925H1202"/>
 </g>
 <g id="waiting"><title>两掖门外分别设候朝院与来使馆</title>
- <use xlink:href="#office" transform="translate(519 1108) scale(.91 .76)"/>
- <text x="584" y="1141" class="name">候朝院</text><text x="584" y="1184" class="minor">百官等候</text>
- <use xlink:href="#office" transform="translate(1192 1108) scale(.91 .76)"/>
- <text x="1257" y="1141" class="name">来使馆</text><text x="1257" y="1184" class="minor">投帖候见</text>
- <use xlink:href="#grove" x="1067" y="1185"/><use xlink:href="#pine" x="1107" y="1198"/>
- <use xlink:href="#grove" x="734" y="1145"/>
+ <use xlink:href="#office" transform="translate(519 1268) scale(.91 .76)"/>
+ <text x="584" y="1301" class="name">候朝院</text><text x="584" y="1344" class="minor">百官等候</text>
+ <use xlink:href="#office" transform="translate(1192 1268) scale(.91 .76)"/>
+ <text x="1257" y="1301" class="name">来使馆</text><text x="1257" y="1344" class="minor">投帖候见</text>
+ <use xlink:href="#grove" x="1067" y="1345"/><use xlink:href="#pine" x="1107" y="1358"/>
+ <use xlink:href="#grove" x="734" y="1305"/>
 </g>
-<g id="rites" transform="translate(0 300)"><title>明堂在太微西南角外，灵台在明堂西。两处均可从天河北岸抵达</title>
+<g id="rites" transform="translate(0 460)"><title>明堂在太微西南角外，灵台在明堂西。两处均可从天河北岸抵达</title>
  <g id="mingtang" transform="translate(388 796)"><title>明堂三星。诸侯在堂前列位，受朝、宗祀、颁令皆在垣外举行</title>
   <path fill="#faf5df" d="M-101 -83H101V83H-101Z"/>
   <path class="line" d="M-101 -14V-83H101V-14M101 14V83H24M-24 83H-101V14"/>
@@ -332,9 +362,9 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
  <text x="799" y="902" class="minor ochre">往明堂、灵台</text>
 </g>
 <g id="plain">
- <text x="1039" y="1131" style="letter-spacing:9px;fill:#637e6d">太微平原</text>
+ <text x="1039" y="1291" style="letter-spacing:9px;fill:#637e6d">太微平原</text>
 </g>
-<g id="legend" transform="translate(0 300)"><title>图例</title>
+<g id="legend" transform="translate(0 460)"><title>图例</title>
  <path class="thin" d="M26 1036H1514"/>
  <use xlink:href="#post" x="47" y="1063"/><text x="96" y="1070" class="minor">垣楼</text>
  <use xlink:href="#three" x="190" y="1063"/><text x="251" y="1070" class="minor">星官</text>
@@ -345,6 +375,6 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
  <path class="wall" d="M824 1063H860"/><path class="crest" d="M824 1063H860"/><text x="901" y="1070" class="minor">宫墙</text>
  <use xlink:href="#rank-file" transform="translate(1000 1063) scale(.7)"/>
  <text x="1082" y="1070" class="minor">殿外班列</text>
- <text x="1512" y="1070" class="note">星点表示星数，班列与距离为示意</text>
+ <text x="1512" y="1070" class="note">星点表示星数，通明殿详图见米制专题</text>
 </g>
 </svg>
