@@ -82,6 +82,9 @@
 <path d="M910 121V265" stroke="#f8dda4" stroke-width="17"/>
 <path d="M910 123V201" stroke="#a27b46" stroke-width="16" stroke-dasharray="2 9"/>
 <text x="842" y="132" font-family="Noto Sans CJK SC" font-size="17" text-anchor="middle" fill="#244944">往杂役院 ↑</text></g>
+<path d="M990 165V209" fill="none" stroke="#ab8c59" stroke-width="19" stroke-linejoin="round"/>
+<path d="M990 165V209" fill="none" stroke="#f8e8c4" stroke-width="17" stroke-linejoin="round"/>
+<rect x="967" y="161" width="46" height="15" fill="#ead3a4" stroke="#577365" stroke-width="1.5"/>
 <g id="kitchen"><title>小庖厨平日供膳，盛会时天厨派人协助</title>
 <rect x="929" y="205" width="124" height="51" fill="#fff4d8" stroke="#935332" stroke-width="3"/>
 <text x="991" y="239" font-family="Noto Sans CJK SC" font-size="21" font-weight="bold" fill="#914533" text-anchor="middle">小庖厨</text>
@@ -317,4 +320,10 @@
 <rect x="1355" y="763" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1365 771h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
 <rect x="1431" y="763" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1441 771h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
 <use href="#tree" transform="translate(1291 257) scale(.8)"/><use href="#tree" transform="translate(1514 274) scale(.8)"/><use href="#tree" transform="translate(1513 694) scale(.8)"/><use href="#tree" transform="translate(1488 731) scale(.8)"/><use href="#tree" transform="translate(1265 760) scale(.8)"/></g>
+<g id="lake-islets"><title>瑶台西南的三洲与南湾寝阁洲分开</title>
+<g transform="translate(-125 736)"><ellipse rx="34" ry="14" fill="#e1e7ba" stroke="#628477" stroke-width="2"/><path d="M-20 0l8 -19 8 19M-4 -3l9 -26 9 26M12 1l6 -14 6 14" fill="#668d76"/></g>
+<g transform="translate(-42 687)"><ellipse rx="34" ry="14" fill="#e1e7ba" stroke="#628477" stroke-width="2"/><path d="M-20 0l8 -19 8 19M-4 -3l9 -26 9 26M12 1l6 -14 6 14" fill="#668d76"/></g>
+<g transform="translate(41 638)"><ellipse rx="34" ry="14" fill="#e1e7ba" stroke="#628477" stroke-width="2"/><path d="M-20 0l8 -19 8 19M-4 -3l9 -26 9 26M12 1l6 -14 6 14" fill="#668d76"/></g>
+<text x="-39" y="766" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:22px;font-weight:bold;fill:#337281">三洲</text>
+</g>
 </svg>

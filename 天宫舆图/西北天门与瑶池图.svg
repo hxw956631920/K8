@@ -2,7 +2,7 @@
 <title id="title">西北天门与瑶池图</title>
 <desc id="desc">奎、壁两宿交界处，金阶自西北入双阙。往东经天厩驿、传舍、御马监到文昌宫，阁道从宫北跨驿道与引水道，连接瑶池宫和紫微宫，往南经瑶池西磴下西渡。池北是三层蟠桃园，翠水绕过别宫北侧入池，南湾贴近宫墙。弇山伸入西岸。池水从西南角越坎，穿过南堤石桥，在西渡下游跌入天河。</desc>
 <style>
-text{font:22px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#234244}
+text{font-size:22px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#234244}
 .heading{font-size:34px;font-weight:bold;text-anchor:start}.stamp{font-size:29px;font-weight:bold;fill:#fff9eb}
 .major{font-size:30px;font-weight:bold;letter-spacing:3px}.name{font-size:25px;font-weight:bold}
 .small{font-size:19px}.waterName{font-size:39px;font-weight:bold;letter-spacing:12px}
@@ -111,7 +111,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <text x="357" y="293" class="small gold">金阙</text>
 <text x="151" y="380" class="small gold">金阙</text>
 <use xlink:href="#house" transform="translate(425 164) scale(.77)"/>
-<text x="487" y="210" class="bold">壁宿书库</text>
+<text x="478" y="193" class="bold">壁宿书库</text>
 <path d="M166 426L208 397L239 411L221 464H167Z" fill="#a8bdaf" stroke="#5d746a" stroke-width="2"/>
 <path class="line" d="M203 413L195 451M210 416L204 443M218 419L213 450M186 426L181 452" stroke-dasharray="3 4"/>
 <text x="158" y="533" class="bold">奎宿石刻崖</text>
@@ -195,7 +195,13 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#grass" x="750" y="518"/>
 <use xlink:href="#grass" x="719" y="449"/>
 <use xlink:href="#grass" x="496" y="523"/>
-<text x="673" y="494" class="name faint">共用草场</text>
+<path d="M430 220Q620 224 791 218V335L980 405V424" fill="none" stroke="#397e8b" stroke-width="8" stroke-linejoin="round"/>
+<path d="M430 220Q620 224 791 218V335L980 405V424" fill="none" stroke="#96d5d8" stroke-width="6" stroke-linejoin="round"/>
+<rect x="880" y="354" width="31" height="32" fill="#e9daba" stroke="#577365" stroke-width="1.5"/>
+<path d="M855 357L930 384" fill="none" stroke="#418b90" stroke-width="4" stroke-linejoin="round"/>
+<rect x="970" y="421" width="30" height="10" fill="#a6dcdc" stroke="#577365" stroke-width="1.5"/>
+<text x="806" y="308" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:16px;font-weight:bold;fill:#1e6475">引水</text>
+<text x="664" y="471" class="name faint">共用草场</text>
 <path d="M911 498H922" fill="none" stroke="#faf9f4" stroke-width="21"/>
 <path class="trail" d="M873 498H940V475H971M940 498V523H971"/>
 <g id="pasture-crossing"><title>蛟龙山溪与驿马牧道并行穿桥</title>
@@ -231,16 +237,16 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path d="M398 677H625M655 677H889M398 740H625M655 740H889" class="fine"/>
 <path class="wall" d="M618 810H398V616H889V810H662"/>
 <path class="step" d="M622 674H658M622 680H658M622 686H658M622 738H658M622 744H658M622 750H658"/>
-<use xlink:href="#peach" x="429" y="669"/>
-<use xlink:href="#peach" x="478" y="660"/>
-<use xlink:href="#peach" x="527" y="669"/>
+<use xlink:href="#peach" x="420" y="659"/>
+<use xlink:href="#peach" x="458" y="674"/>
+<use xlink:href="#peach" x="493" y="653"/>
 <use xlink:href="#peach" x="576" y="660"/>
 <use xlink:href="#peach" x="743" y="669"/>
 <use xlink:href="#peach" x="798" y="660"/>
 <use xlink:href="#peach" x="853" y="669"/>
 <use xlink:href="#peach" x="435" y="732"/>
 <use xlink:href="#peach" x="484" y="723"/>
-<use xlink:href="#peach" x="533" y="732"/>
+<use xlink:href="#peach" x="507" y="725"/>
 <use xlink:href="#peach" x="582" y="723"/>
 <use xlink:href="#peach" x="749" y="732"/>
 <use xlink:href="#peach" x="804" y="723"/>
@@ -251,6 +257,9 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#peach" x="752" y="796"/>
 <use xlink:href="#peach" x="798" y="787"/>
 <use xlink:href="#peach" x="853" y="796"/>
+<path d="M414 631Q489 622 561 684Q617 731 530 751L507 816V892" fill="none" stroke="#397e8b" stroke-width="11" stroke-linejoin="round"/>
+<path d="M414 631Q489 622 561 684Q617 731 530 751L507 816V892" fill="none" stroke="#96d5d8" stroke-width="9" stroke-linejoin="round"/>
+<rect x="485" y="845" width="43" height="18" fill="#ecdfc8" stroke="#577365" stroke-width="1.5"/>
 <text x="640" y="657" class="bold">后园</text>
 <text x="640" y="721" class="bold">中园</text>
 <text x="578" y="785" class="bold">前园</text>
@@ -274,7 +283,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <use xlink:href="#ripple" x="794" y="964"/>
 <use xlink:href="#ripple" x="354" y="1106"/>
 <text x="586" y="1077" class="waterName blue" style="font-size:39px;font-weight:bold">瑶池</text>
-<text x="1142" y="1130" class="blue">南湾</text>
+<text x="1187" y="1154" class="blue">南湾</text>
 <g id="yan"><title>弇山自劲草山东出，西磴越过山肩，山脚没入瑶池</title>
 <path class="ridge" d="M144 830L217 826L292 900L363 927L389 964L442 992L395 1019L339 1010L296 1049L241 1090L154 1125Z"/>
 <path class="rock" d="M311 909L364 926L389 961L445 992L395 1020L336 1012L303 1041L288 1032L331 991L386 997L378 978Z"/>
@@ -322,6 +331,8 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path d="M1050 675L1110 746L1110 810" stroke="#f5e0b9" stroke-width="10" fill="none"/>
 <path d="M1061 702l16 -14 38 45 -16 14Z" fill="#f5e0b9" stroke="#89582d" stroke-width="2"/>
 <text x="1051" y="644" class="bold">杂役院</text></g>
+<path d="M890 644H905M950 676V690H1063" fill="none" stroke="#ab8c59" stroke-width="9" stroke-linejoin="round"/>
+<path d="M890 644H905M950 676V690H1063" fill="none" stroke="#f8e8c4" stroke-width="7" stroke-linejoin="round"/>
 <g id="palace"><title>回车场入东门，穿前庭到宝阁，西出至瑶台。北廊供酒，园门旁的送果廊接宝阁侧门</title>
 <path d="M1323 870Q1362 833 1401 870L1412 931Q1398 979 1352 975Q1308 971 1306 926Z" fill="#faeac2" stroke="#ba9e65" stroke-width="2"/>
 <text x="1359" y="921" class="small gold bold">回车场</text>
@@ -346,11 +357,24 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path class="rail" d="M1285 887V894M1285 936V943M1285 894L1270 900M1285 936L1270 930"/>
 <text x="1205" y="954" class="small">前庭</text>
 <text x="1257" y="890" class="small red">东门</text>
-<use xlink:href="#pine" x="1071" y="1025"/>
-<use xlink:href="#pine" transform="translate(1107 1021) scale(0.73)"/>
-<use xlink:href="#pine" transform="translate(1193 1013) scale(0.89)"/>
-<use xlink:href="#pine" x="1214" y="1020"/>
-<use xlink:href="#pine" transform="translate(1252 1014) scale(0.68)"/>
+
+
+
+
+
+<path d="M1197 1021V1062H1154V1092H1097V1114" fill="none" stroke="#ab8c59" stroke-width="12" stroke-linejoin="round"/>
+<path d="M1197 1021V1062H1154V1092H1097V1114" fill="none" stroke="#f8e8c4" stroke-width="10" stroke-linejoin="round"/>
+<rect x="1146" y="982" width="110" height="40" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
+<text x="1201.0" y="1009.56" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:21px;font-weight:bold;fill:#284e47">光碧堂</text>
+<ellipse cx="1068" cy="1120" rx="83" ry="40" fill="#dce6bd" stroke="#457664" stroke-width="2"/><rect x="1031" y="1101" width="75" height="38" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
+<text x="1068.5" y="1127.56" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:21px;font-weight:bold;fill:#284e47">寝阁</text>
+<rect x="986" y="1131" width="23" height="20" fill="#f8efd4" stroke="#577365" stroke-width="1.5"/>
+<rect x="929" y="832" width="92" height="39" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
+<text x="975.0" y="858.34" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:19px;font-weight:bold;fill:#284e47">北宴阁</text>
+<rect x="929" y="980" width="92" height="39" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
+<text x="975.0" y="1006.34" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:19px;font-weight:bold;fill:#284e47">南宴阁</text>
+<path d="M1003 871V891M1003 961V980" fill="none" stroke="#ab8c59" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1003 871V891M1003 961V980" fill="none" stroke="#f8e8c4" stroke-width="9" stroke-linejoin="round"/>
 <path class="contour" d="M1372 1154Q1452 1079 1558 1159M1354 1186Q1479 1106 1615 1212M1318 1217Q1499 1132 1577 1246"/>
 </g>
 <g id="wenchang"><title>文昌宫西门收文，东侧两司分掌功名、仙籍，正殿由文昌帝君主持，南门通三台道</title>
@@ -427,4 +451,10 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path d="M520 531C486 567 382 550 378 616S386 757 365 806Q352 846 388 900" fill="none" stroke="#478b96" stroke-width="14"/>
 <path d="M520 531C486 567 382 550 378 616S386 757 365 806Q352 846 388 900" fill="none" stroke="#92d4d6" stroke-width="10"/>
 <path d="M342 856l39 -6 3 17 -39 6Z" fill="#ebdfc5" stroke="#856641" stroke-width="2"/>
+<g id="training"><title>试马场南侧林带东端设净水塘，独收洗马场排水</title>
+<ellipse cx="792" cy="521" rx="80" ry="25" fill="#f7e4b9" stroke="#997046" stroke-width="2"/>
+<path d="M876 524H962M1013 564V584H896" stroke="#ae704a" stroke-width="5" fill="none"/>
+<ellipse cx="855" cy="582" rx="46" ry="20" fill="#cce5cb" stroke="#487665" stroke-width="2"/>
+</g><text x="792" y="528" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:18px;font-weight:bold;fill:#284e47">试马场</text>
+<text x="855" y="588" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:17px;font-weight:bold;fill:#284e47">净水塘</text>
 </svg>

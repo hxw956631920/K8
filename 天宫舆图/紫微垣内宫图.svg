@@ -2,7 +2,7 @@
 <title id="title">紫微宫皇城图</title>
 <desc id="desc">蛟龙山支脉自北入城，天帝居所在高处。西麓为北极皇室宫苑，东麓为勾陈禁军驻地。天河在西侧分出一支入城成湖，东出后汇回干流。湖以南为官署和阊阖门。下附南北地势剖面。</desc>
 <style>
-text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
+text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
 .name{font-size:21px;font-weight:bold}.minor,.note{font-size:17px;fill:#476260}.note{text-anchor:end}
 .red{fill:#984637}.blue{fill:#196178}.ochre{fill:#835e26}.stamp{fill:#fffdf2;font-weight:bold}
@@ -115,22 +115,22 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <g id="terraces"><title>紫微宫南麓的三层天然台地，西起文昌，经阊阖门外中台，东至出城水道西岸的下台</title>
 <path d="M621 907Q746 899 803 836Q862 802 919 799L999 838L976 961Q932 989 832 988L665 992Z" fill="#edf0dc" stroke="#93a58d" stroke-width="1.6"/>
 <path d="M325 813L477 878H645L732 855Q695 895 710 919T722 983Q683 998 590 996L427 993L356 972Z" fill="#d9e5d5" stroke="#809984" stroke-width="1.6"/>
-<path d="M103 688L188 705Q231 761 298 816L366 859Q400 899 379 922T403 991L318 998L207 929L124 775Z" fill="#bfd5c1" stroke="#668874" stroke-width="1.6"/>
+<path d="M190 705L198 709Q231 761 298 816L366 859Q400 899 379 922T403 991L318 998L227 918L208 777Z" fill="#bfd5c1" stroke="#668874" stroke-width="1.6"/>
 <path class="thin" d="M382 866Q411 898 389 926T418 990M395 873Q420 904 400 927T431 987M734 867Q707 890 723 912T735 982M747 870Q721 888 736 914T748 976M939 827Q904 848 894 902T857 974M952 831Q916 858 908 898T870 979"/>
 </g>
 <g id="outside-river"><title>主河道绕行皇城西南。西岸上游分水，东侧在天津下游汇回。</title>
-<path class="water" d="M36 415C122 486 72 664 132 763S258 993 438 1008Q552 1015 679 1005C835 991 922 1022 1082 1008L1082 1064C943 1076 849 1048 689 1061S380 1081 273 1027C159 970 101 884 68 781S51 533 36 487Z"/>
+<path class="water" d="M36 415C108 472 56 645 116 748S258 993 438 1008Q552 1015 679 1005C835 991 922 1022 1082 1008L1082 1064C943 1076 849 1048 689 1061S380 1081 273 1027C159 970 101 884 68 781S51 533 36 487Z"/>
 <path class="wave" d="M60 498Q71 536 67 602M93 746Q108 794 148 849M197 924Q220 951 255 969M368 1024Q439 1042 473 1033M717 1041Q784 1032 835 1041M987 1044Q1028 1048 1051 1040"/>
 <text x="121" y="431" class="minor blue">天河上游</text>
 <text x="368" y="1092" class="name blue">天河干流</text>
-<use xlink:href="#flow" transform="translate(75 676) rotate(80)"/>
+<use xlink:href="#flow" transform="translate(69 676) rotate(80)"/>
 <use xlink:href="#flow" transform="translate(195 954) rotate(44)"/>
 <use xlink:href="#flow" transform="translate(657 1035) rotate(-4)"/>
 <use xlink:href="#flow" transform="translate(1040 1027) rotate(0)"/>
 </g>
 <g id="lake"><title>支流由西垣水口入城，穿行园林，汇成内湖，出东垣折南汇回天河</title>
-<path class="wave" d="M74 553C135 538 154 591 190 591S263 586 306 612S375 628 420 631M703 633C772 634 784 607 845 620L913 631C1001 641 1059 694 1030 786S960 931 945 1035" style="stroke-width:23"/>
-<path class="wave" d="M74 553C135 538 154 591 190 591S263 586 306 612S375 628 420 631M703 633C772 634 784 607 845 620L913 631C1001 641 1059 694 1030 786S960 931 945 1035" style="stroke:#bedfe4;stroke-width:19"/>
+<path class="wave" d="M166 877Q212 855 200 787L169 651Q156 591 190 591C226 591 263 586 306 612S375 628 420 631M703 633C772 634 784 607 845 620L913 631C1001 641 1059 694 1030 786S960 931 945 1035" style="stroke-width:23"/>
+<path class="wave" d="M166 877Q212 855 200 787L169 651Q156 591 190 591C226 591 263 586 306 612S375 628 420 631M703 633C772 634 784 607 845 620L913 631C1001 641 1059 694 1030 786S960 931 945 1035" style="stroke:#bedfe4;stroke-width:19"/>
 <path class="water" d="M321 621Q332 574 408 581Q462 594 496 571Q531 550 568 574C620 593 658 549 717 587C740 604 792 604 799 636Q792 675 752 681C714 689 690 664 666 680Q631 712 571 692Q516 686 476 698Q402 710 373 679Q329 672 321 621Z"/>
 <path class="wave" d="M349 615Q370 593 404 598M448 620Q489 616 508 602M463 668Q500 658 527 664M601 600Q620 607 644 598M611 670Q632 678 660 658M696 651Q718 668 750 662"/>
 <path class="yard" d="M372 649Q389 628 404 644Q421 624 439 647Q403 662 372 649Z"/>
@@ -138,21 +138,21 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <use xlink:href="#tower" transform="translate(701 621) scale(0.88)"/>
 <path class="yard" d="M670 628Q688 617 716 621Q729 621 735 630Z"/>
 <text x="493" y="651" class="name blue">内 湖</text>
-<path fill="#bedfe4" d="M60 542L88 542L90 562L59 562Z"/>
+<path fill="#bedfe4" d="M143 875l28 -12 10 22 -29 12Z"/>
 <path fill="#bedfe4" d="M930 1024H957V1047H930Z"/>
-<use xlink:href="#flow" transform="translate(132 563) rotate(28)"/>
+<use xlink:href="#flow" transform="translate(187 735) rotate(-104)"/>
 <use xlink:href="#flow" transform="translate(275 598) rotate(18)"/>
 <use xlink:href="#flow" transform="translate(616 635) rotate(0)"/>
 <use xlink:href="#flow" transform="translate(857 622) rotate(10)"/>
 <use xlink:href="#flow" transform="translate(1027 796) rotate(110)"/>
 <use xlink:href="#flow" transform="translate(958 966) rotate(104)"/>
-<text x="120" y="478" class="minor blue">引水入城</text>
+<text x="123" y="584" class="minor blue">引水入城</text>
 <text x="965" y="596" class="minor blue">出城水道</text>
 <text x="834" y="1076" class="minor blue">往朝天桥</text>
 </g>
 <g id="ways"><title>阊阖门向北穿过官署，过湖桥，沿御阶抵山脊。门外的御道在中台与三台道相交，向南接天津。</title>
-<path class="edge" d="M560 1090V431M560 370V315M158 784L234 868L321 946H1026M389 790H711M560 510L460 510L383 469M560 510L662 510L751 475"/>
-<path class="road" d="M560 1090V431M560 370V315M158 784L234 868L321 946H1026M389 790H711M560 510L460 510L383 469M560 510L662 510L751 475"/>
+<path class="edge" d="M560 1090V431M560 370V315M145 734L217 813L234 868L321 946H1026M389 790H711M560 510L460 510L383 469M560 510L662 510L751 475"/>
+<path class="road" d="M560 1090V431M560 370V315M145 734L217 813L234 868L321 946H1026M389 790H711M560 510L460 510L383 469M560 510L662 510L751 475"/>
 <path class="branch" d="M314 599Q300 530 335 526L397 533L448 550L519 540L560 510M746 591Q721 566 673 559L614 564L560 510M341 670L365 699L444 715L553 711M567 711L712 707L782 678"/>
 <path class="thin" d="M545 329h30"/>
 <path class="thin" d="M545 337h30"/>
@@ -186,13 +186,14 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <path class="thin" d="M545 694h30"/>
 <path class="thin" d="M545 704h30"/>
 <rect x="543" y="1000" width="34" height="75" rx="1" class="court"/>
-<path class="thin" d="M545 1006h30"/>
-<path class="thin" d="M545 1016h30"/>
-<path class="thin" d="M545 1026h30"/>
-<path class="thin" d="M545 1036h30"/>
-<path class="thin" d="M545 1046h30"/>
-<path class="thin" d="M545 1056h30"/>
-<path class="thin" d="M545 1066h30"/>
+<path d="M545 1008.33h30" fill="none" stroke="#829995" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M545 1016.66h30" fill="none" stroke="#829995" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M545 1024.99h30" fill="none" stroke="#829995" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M545 1033.32h30" fill="none" stroke="#829995" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M545 1041.65h30" fill="none" stroke="#829995" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M545 1049.98h30" fill="none" stroke="#829995" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M545 1058.31h30" fill="none" stroke="#829995" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M545 1066.64h30" fill="none" stroke="#829995" stroke-width="1.2" stroke-linejoin="round"/>
 <rect x="955" y="933" width="45" height="26" rx="1" class="court"/>
 <path class="thin" d="M961 935v22"/>
 <path class="thin" d="M969 935v22"/>
@@ -278,7 +279,7 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <circle cx="325" cy="813" r="8" class="star"/>
 <text x="283" y="819" class="minor">少尉</text>
 <circle cx="210" cy="680" r="8" class="star"/>
-<text x="168" y="686" class="minor">上辅</text>
+<text x="252" y="677" class="minor">上辅</text>
 <circle cx="174" cy="514" r="8" class="star"/>
 <text x="132" y="520" class="minor">少辅</text>
 <circle cx="225" cy="355" r="8" class="star"/>
@@ -312,15 +313,22 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
 <text x="223" y="280" class="minor">西垣</text>
 <text x="912" y="275" class="minor">东垣</text>
 </g>
+<rect x="183" y="778" width="36" height="22" fill="#f8efd4" stroke="#577365" stroke-width="1.5"/>
+<path d="M190 779v20m10 -20v20m10 -20v20" fill="none" stroke="#ae9262" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M201 638H123L95 620" fill="none" stroke="#963e30" stroke-width="12" stroke-linejoin="round"/>
+<path d="M201 638H123L95 620" fill="none" stroke="#ffd59e" stroke-width="10" stroke-linejoin="round"/>
+<rect x="193" y="630" width="16" height="16" fill="#ffdfaa" stroke="#963e30" stroke-width="1.5"/>
+<text x="124" y="612" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:16px;font-weight:bold;fill:#963e30">往瑶池宫</text>
+<text x="233" y="634" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:16px;font-weight:bold;fill:#963e30">廊门</text>
 <g id="outside"><title>天床在阊阖门外，天厨在东北，内厨在西南。文昌经三台连接太微。</title>
 <use xlink:href="#hall" transform="translate(967 240) scale(0.75)"/>
 <text x="967" y="266" class="minor">天厨</text>
 <path class="branch" d="M971 281Q1025 443 1021 583L1031 622M1041 680L1080 747L1055 899L1028 945"/>
 <text x="1044" y="480" class="minor">膳道</text>
 <use xlink:href="#hall" transform="translate(230 759) scale(0.67)"/>
-<text x="230" y="785" class="minor">内厨</text>
-<use xlink:href="#hall" transform="translate(158 740) scale(0.65)"/>
-<text x="158" y="766" class="minor">文昌</text>
+<text x="250" y="785" class="minor">内厨</text>
+<use xlink:href="#hall" transform="translate(136 705) scale(0.65)"/>
+<text x="139" y="727" class="minor">文昌</text>
 <use xlink:href="#hall" transform="translate(435 908) scale(0.6)"/>
 <text x="435" y="930" class="minor">天床</text>
 <text x="321" y="899" class="name">上台</text>

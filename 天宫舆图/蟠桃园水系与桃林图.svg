@@ -22,7 +22,7 @@
 <path d="M1310 977q12 -6 26 0t26 0m-35 9h21" stroke="white" stroke-width="2" fill="none" />
 <text x="735" y="1004" font-size="32" font-weight="600" fill="#125d70" stroke="#faf8ef" stroke-width="0" paint-order="stroke">瑶　池</text>
 <text x="716" y="132" font-size="20" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">天厩驿与御马监共用草场</text>
-<text x="1335" y="568" font-size="18" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">杂役院 →</text>
+<text x="1335" y="568" font-size="18" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">力士院 →</text>
 <text x="1332" y="192" font-size="18" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">御马监 →</text>
 <text x="78" y="281" font-size="23" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">劲</text>
 <text x="78" y="314" font-size="23" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">草</text>
@@ -219,4 +219,8 @@
 <text x="353" y="1074" font-size="19" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">灌渠</text>
 <path d="M423 1067h58" stroke="#dbb278" stroke-width="10" fill="none" />
 <text x="530" y="1074" font-size="19" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">园路</text>
+<path d="M175 111Q148 319 175 526T157 862L151 944" fill="none" stroke="#397e8b" stroke-width="13" stroke-linejoin="round"/>
+<path d="M175 111Q148 319 175 526T157 862L151 944" fill="none" stroke="#96d5d8" stroke-width="11" stroke-linejoin="round"/>
+<rect x="129" y="877" width="49" height="21" fill="#ebdcbb" stroke="#577365" stroke-width="1.5"/>
+<text x="246" y="134" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:17px;font-weight:bold;fill:#1e6475">饮马塘来水 ↓</text>
 </svg>

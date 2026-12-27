@@ -285,4 +285,10 @@
 <path d="M1400 918H1868" stroke="#f5d8a9" stroke-width="23" fill="none" />
 <text x="1808" y="841" font-size="21" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">往北廊 →</text>
 <text x="1610" y="1074" font-size="20" font-weight="600" fill="#294e46" stroke="#faf8ef" stroke-width="0" paint-order="stroke">西侧游赏　／　东侧园务　／　墙外两院</text>
+<path d="M175 111Q148 319 175 526T157 862L151 944" fill="none" stroke="#397e8b" stroke-width="13" stroke-linejoin="round"/>
+<path d="M175 111Q148 319 175 526T157 862L151 944" fill="none" stroke="#96d5d8" stroke-width="11" stroke-linejoin="round"/>
+<rect x="129" y="877" width="49" height="21" fill="#ebdcbb" stroke="#577365" stroke-width="1.5"/>
+<text x="246" y="134" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:17px;font-weight:bold;fill:#1e6475">饮马塘来水 ↓</text>
+<rect x="1485" y="875" width="118" height="24" fill="#f6e3b8" stroke="#577365" stroke-width="1.5"/>
+<path d="M1503 877v20m20 -20v20m20 -20v20m20 -20v20m20 -20v20" fill="none" stroke="#997854" stroke-width="2" stroke-linejoin="round"/>
 </svg>

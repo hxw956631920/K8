@@ -71,6 +71,13 @@
 <path d="M721 525h36" stroke="#997849" stroke-width="2" fill="none" stroke-linejoin="round"/>
 <path d="M721 535h36" stroke="#997849" stroke-width="2" fill="none" stroke-linejoin="round"/>
 <path d="M721 545h36" stroke="#997849" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="100" y="250" width="289" height="199" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
+<text x="244.5" y="359.94" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:29px;font-weight:bold;fill:#284e47">力 士 院</text>
+<rect x="143" y="272" width="196" height="39" fill="#cfdfce" stroke="#577365" stroke-width="1.5"/>
+<rect x="143" y="392" width="196" height="36" fill="#cfdfce" stroke="#577365" stroke-width="1.5"/>
+<path d="M235 432V488H738M100 357H42" fill="none" stroke="#ab8c59" stroke-width="15" stroke-linejoin="round"/>
+<path d="M235 432V488H738M100 357H42" fill="none" stroke="#f8e8c4" stroke-width="13" stroke-linejoin="round"/>
+<text x="363" y="526" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:21px;font-weight:bold;fill:#284e47">共用便道</text>
 <text x="812" y="519" font-size="21" font-weight="600" fill="#244944">下坡石阶</text>
 </g>
 <path d="M-190 -244H290V92H-190" fill="#e9edd4" stroke="#597960" stroke-width="4"/>
@@ -115,9 +122,9 @@
 <rect x="1166" y="456" width="205" height="54" fill="#efd9ae" stroke="none" stroke-width="1"/>
 <rect x="1290" y="408" width="98" height="150" fill="#f6e7ca" stroke="#af946c" stroke-width="2"/>
 <text x="1339" y="491" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#946031">回车场</text>
-<path d="M-120 207H343V281H1110V201L1250 61" fill="none" stroke="#885a3a" stroke-width="40" stroke-linejoin="round" />
-<path d="M-120 207H343V281H1110V201L1250 61" fill="none" stroke="#f6deb1" stroke-width="34" stroke-linejoin="round" />
-<path d="M-120 207H343V281H1110V201L1250 61" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
+<path d="M-120 207H343V281H1110V201L1330 -19H1596" fill="none" stroke="#885a3a" stroke-width="40" stroke-linejoin="round" />
+<path d="M-120 207H343V281H1110V201L1330 -19H1596" fill="none" stroke="#f6deb1" stroke-width="34" stroke-linejoin="round" />
+<path d="M-120 207H343V281H1110V201L1330 -19H1596" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
 <path d="M518 281V374" fill="none" stroke="#885a3a" stroke-width="40" stroke-linejoin="round" />
 <path d="M518 281V374" fill="none" stroke="#f6deb1" stroke-width="34" stroke-linejoin="round" />
 <path d="M518 281V374" fill="none" stroke="#c19d6f" stroke-width="2" stroke-linejoin="round" />
@@ -161,6 +168,9 @@
 <text x="842" y="132" font-family="Noto Sans CJK SC" font-size="17" text-anchor="middle" fill="#244944">小桥</text></g>
 <path d="M1533 83L1595 69" stroke="#90633c" stroke-width="38"/><path d="M1533 83L1595 69" stroke="#f6dfb8" stroke-width="32"/>
 <rect x="754" y="197" width="106" height="36" fill="#fff4d8" stroke="#935332" stroke-width="2"/><text x="807" y="222" font-family="Noto Sans CJK SC" font-size="19" text-anchor="middle" fill="#914533">酒库</text>
+<path d="M990 165V209" fill="none" stroke="#ab8c59" stroke-width="19" stroke-linejoin="round"/>
+<path d="M990 165V209" fill="none" stroke="#f8e8c4" stroke-width="17" stroke-linejoin="round"/>
+<rect x="967" y="161" width="46" height="15" fill="#ead3a4" stroke="#577365" stroke-width="1.5"/>
 <g id="kitchen"><title>小庖厨平日供膳，盛会时天厨派人协助</title>
 <rect x="929" y="205" width="124" height="51" fill="#fff4d8" stroke="#935332" stroke-width="3"/>
 <text x="991" y="239" font-family="Noto Sans CJK SC" font-size="21" font-weight="bold" fill="#914533" text-anchor="middle">小庖厨</text>
@@ -177,7 +187,7 @@
 <use href="#pot" transform="translate(747 249) scale(0.9) rotate(0)"/>
 <use href="#pot" transform="translate(779 249) scale(0.9) rotate(0)"/>
 <text x="68" y="165" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="700" fill="#946031">送果廊</text>
-<text x="1070" y="122" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="700" fill="#9d432d">紫微宫来 · 阁道</text>
+<text x="1400" y="-56" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="700" fill="#9d432d">紫微宫来 · 阁道</text>
 <text x="472" y="253" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#946031">收果</text>
 <text x="707" y="322" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#946031">北廊 · 洗瓮</text>
 <text x="1124" y="332" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#264846">下阶</text>
@@ -396,4 +406,12 @@
 <rect x="1355" y="763" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1365 771h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
 <rect x="1431" y="763" width="76" height="37" fill="#faf6e9" stroke="#678175" stroke-width="2"/><path d="M1441 771h56v21h-56Z" fill="#dae6d6" stroke="#9ea998"/>
 <use href="#tree" transform="translate(1291 257) scale(.8)"/><use href="#tree" transform="translate(1514 274) scale(.8)"/><use href="#tree" transform="translate(1513 694) scale(.8)"/><use href="#tree" transform="translate(1488 731) scale(.8)"/><use href="#tree" transform="translate(1265 760) scale(.8)"/></g>
+<path d="M290 -46H363" fill="none" stroke="#ab8c59" stroke-width="13" stroke-linejoin="round"/>
+<path d="M290 -46H363" fill="none" stroke="#f8e8c4" stroke-width="11" stroke-linejoin="round"/>
+<g id="lake-islets"><title>瑶台西南的三洲与南湾寝阁洲分开</title>
+<g transform="translate(-125 736)"><ellipse rx="34" ry="14" fill="#e1e7ba" stroke="#628477" stroke-width="2"/><path d="M-20 0l8 -19 8 19M-4 -3l9 -26 9 26M12 1l6 -14 6 14" fill="#668d76"/></g>
+<g transform="translate(-42 687)"><ellipse rx="34" ry="14" fill="#e1e7ba" stroke="#628477" stroke-width="2"/><path d="M-20 0l8 -19 8 19M-4 -3l9 -26 9 26M12 1l6 -14 6 14" fill="#668d76"/></g>
+<g transform="translate(41 638)"><ellipse rx="34" ry="14" fill="#e1e7ba" stroke="#628477" stroke-width="2"/><path d="M-20 0l8 -19 8 19M-4 -3l9 -26 9 26M12 1l6 -14 6 14" fill="#668d76"/></g>
+<text x="-39" y="766" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:22px;font-weight:bold;fill:#337281">三洲</text>
+</g>
 </svg>
