@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="706" viewBox="0 0 1060 706">
+<title>元洲 · 五芝玄涧</title>
+<desc>北岭出水，玄涧向南入海。东岸山路分接南渡和东渡，西侧外海通向钟山东南麓。</desc>
+<style>text{font:19px "Noto Serif CJK SC",serif;fill:#21484a;text-anchor:middle}.big{font-size:27px;font-weight:bold}.s{font-size:16px}.sea{fill:#1e6075}.rock{fill:#553e5b}</style>
+<rect width="1060" height="706" fill="#faf8ef"/>
+<text x="167" y="44" class="big">元洲 · 五芝玄涧</text><text x="890" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+<rect x="22" y="68" width="1016" height="442" fill="#dceef0"/>
+<path fill="#bcdde2" d="M22 436L182 404 263 436 406 419 569 445 752 397 913 436 1038 399V510H22Z"/>
+<path fill="#fbfdfc" stroke="#7ca5af" d="M135 447l26-22 37 14 -22 12Z M365 469l26-19 19 14 -14 8Z M777 448l25-16 32 7 -19 14Z"/>
+<path fill="#edf0df" stroke="#426e68" stroke-width="2" d="M258 253L345 177 418 180 511 112 615 161 708 179 801 242 778 292 834 333 727 393 604 403 533 374 438 394 366 357Z"/>
+<path fill="#cfdece" d="M292 253L356 199 435 196 512 130 621 180 701 202 782 244 721 284 656 267 596 292 545 214 491 243 472 315 420 361 372 332Z"/>
+<path fill="#a2bfb1" d="M331 252L452 205 512 142 606 192 727 234 620 222 585 254 540 205 466 228 421 300Z"/>
+<path fill="#76988b" stroke="#426e68" d="M424 202L480 152 495 166 518 135 596 205 542 178 519 193 480 175Z"/>
+<text x="619" y="143">北岭</text>
+<path fill="none" stroke="#237f96" stroke-width="5" d="M520 190Q545 219 511 245T502 306Q533 332 500 395"/>
+<path fill="#237f96" d="M494 405L494 383 510 392Z"/>
+<path fill="#608c62" d="M544 217q35 -19 43 20l-31 21 -27 -3Z M486 230l-21 15 -4 34 21 -9Z"/>
+<text x="391" y="256" class="big">五芝玄涧</text><text x="629" y="220">芝坪</text>
+<path fill="none" stroke="#a26139" stroke-width="5" d="M596 399L583 351 608 319 570 288 593 261 568 242 M608 319L689 331 736 302 784 299"/>
+<path fill="#b07946" stroke="#764925" d="M586 386h18v31h-18Z M769 291h37v16h-37Z"/>
+<g stroke="#905631" fill="#fff8e4" stroke-width="3"><circle cx="608" cy="319" r="6"/><circle cx="568" cy="242" r="5"/></g>
+<text x="650" y="303">谷口</text><text x="734" y="282">东渡</text><text x="634" y="378">南渡</text><text x="465" y="373" class="sea">涧口</text>
+<path fill="none" stroke="#246582" stroke-width="2.5" stroke-dasharray="8 6" d="M596 419V469 M596 435Q330 426 238 302L116 148 M811 298L950 154"/>
+<g class="s"><text x="159" y="113" class="sea">西北 · 钟山东南麓</text><text x="908" y="115" class="sea">东北 · 沧海岛南岬</text><text x="908" y="139" class="sea">绕岬入西湾</text></g>
+<text x="125" y="327" class="sea">元洲西侧外海</text><text x="596" y="494" class="sea">北海南岸 · 令正之谷方向</text><text x="911" y="475" class="sea">季节浮冰</text>
+<text x="203" y="550">沿涧纵剖　北岭至涧口</text><text x="758" y="550" class="s">褐线为山路　蓝实线为水流　虚线仅示海上去向</text>
+<path fill="#d0dfce" stroke="#476761" d="M44 647L149 568 228 604 382 613 488 640 656 645 813 665H44Z"/>
+<path fill="none" stroke="#237f96" stroke-width="4" d="M228 604L382 613 488 640 656 645 813 665H1018"/>
+<text x="92" y="581">北岭</text><text x="319" y="595">芝坪旁</text><text x="550" y="624">谷口旁</text><text x="784" y="641">涧口</text><text x="928" y="642" class="sea">北海</text>
+</svg>
