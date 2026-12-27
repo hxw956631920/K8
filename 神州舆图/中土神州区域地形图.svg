@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" lang="zh-CN">
+<title>中土神州 · 山川水系与通途</title>
+<desc>西倚昆仑山脉，西北接不周山、酆都城与大漠，北接北荒草原与东北山林，南隔十万大山接南荒，东临东海与花果山。黄河、长江自昆仑东流入海，秦岭横亘其间，中土都城居关中平原，借五条干线通连四方。</desc>
+<defs>
+<g id="ridge" fill="#afc6bf" stroke="#496963" stroke-width="1.6">
+  <path d="M-44 0L-23 -21 -14 -14 0 -36 14 -16 22 -24 44 0Z"/>
+  <path d="M-25 0L-14 -14M-7 -5L0 -24 0 -36M14 -16L26 -3" fill="none"/>
+</g>
+<g id="crag" fill="#9fb9b2" stroke="#45645e" stroke-width="1.7">
+  <path d="M-48 0L-26 -29 -17 -21 -3 -49 11 -24 22 -34 46 0Z"/>
+  <path d="M-26 -29L-19 -6M-3 -49L-2 -24 -8 -14M22 -34L19 -14" fill="none"/>
+</g>
+<g id="tree" fill="#b7cbbd" stroke="#4d6d63" stroke-width="1.3">
+  <path d="M0 -24L-8 -11H-3L-11 0H11L3 -11H8Z"/>
+  <path d="M0 -6V4" fill="none"/>
+</g>
+<g id="city" fill="#faf5df" stroke="#8a4c3b" stroke-width="1.8">
+  <rect x="-15" y="-11" width="30" height="22" rx="1"/>
+  <path d="M-15 -4H15M-15 4H15M-5 -11V11M5 -11V11" stroke="#b38c69" stroke-width="1.1"/>
+  <path d="M-18 -11H18M-18 11H18" stroke="#8a4c3b" stroke-width="2"/>
+</g>
+<g id="gate" fill="#d9c6a3" stroke="#8a4c3b" stroke-width="1.6">
+  <path d="M-12 0V-13H12V0H5V-5A5 5 0 0 0 -5 -5V0Z"/>
+  <path d="M-16 -15Q0 -22 16 -15L12 -11H-12Z"/>
+</g>
+<g id="temple" fill="#e6dec7" stroke="#567673" stroke-width="1.5">
+  <path d="M-11 0V-9H11V0Z"/>
+  <path d="M-15 -9Q0 -18 15 -9Z"/>
+</g>
+<path id="wave" d="M-24 0q6 -5 12 0t12 0t12 0t12 0M-8 7q6 -5 12 0t12 0" stroke="#4d929c" fill="none" stroke-width="1.9"/>
+<style>
+  .halo { paint-order: stroke; stroke: #e9eee3; stroke-width: 4.5px; stroke-linejoin: round; }
+  .halo-sea { paint-order: stroke; stroke: #dceff0; stroke-width: 4.5px; stroke-linejoin: round; }
+  .halo-sand { paint-order: stroke; stroke: #efe8d4; stroke-width: 4.5px; stroke-linejoin: round; }
+  .halo-rock { paint-order: stroke; stroke: #d6dfd5; stroke-width: 4.5px; stroke-linejoin: round; }
+</style>
+</defs>
+
+<rect width="1200" height="1000" fill="#faf9f4"/>
+<g text-anchor="middle" font-family="Noto Serif CJK SC, Noto Sans CJK SC, serif" fill="#254442" font-size="16">
+  <!-- 标题栏 -->
+  <text x="242" y="48" font-size="30" font-weight="bold">中土神州 · 山川水系与通途</text>
+  <text x="990" y="46" font-size="18">北 ↑　方位示意 · 不等比</text>
+
+  <!-- 地图底板 -->
+  <rect x="24" y="75" width="1152" height="697" fill="#e9eee3" stroke="#567673" stroke-width="1.8"/>
+
+  <!-- 北荒草原过渡带 -->
+  <path fill="#f0f2e6" d="M24 75H1015L978 130 855 138 720 155 560 152 440 142 320 125 220 112 24 128Z"/>
+  <path stroke="#8fa69d" stroke-width="1.2" fill="none" d="M460 118Q530 105 605 118M640 122Q705 108 775 120M515 136Q565 126 625 136"/>
+
+  <!-- 东海与南海海域 -->
+  <path fill="#dceff0" stroke="#567673" stroke-width="1.8" d="M1015 75H1176V772H825L865 732 885 690 912 662 932 618 960 584 942 548 965 516 938 485 954 445 992 414 960 398 916 408 898 378 934 344 958 308 935 280 962 248 994 218 982 178 1005 132Z"/>
+
+  <!-- 南荒雨林过渡带 -->
+  <path fill="#dde6da" d="M24 705L180 698 320 715 510 708 690 712 865 732 825 772H24Z"/>
+
+  <!-- 昆仑山脉基底 -->
+  <path fill="#d6dfd5" stroke="#7d9690" stroke-width="1.4" d="M24 75H130L178 148 166 225 188 300 176 385 198 460 182 548 195 628 165 698 118 712 24 705Z"/>
+
+  <!-- 西北大漠 -->
+  <path fill="#efe8d4" stroke="#b9ad8e" stroke-width="1.2" stroke-dasharray="4 4" d="M192 212Q285 192 385 208Q448 228 456 276Q432 320 355 325Q256 332 194 316Z"/>
+  <path stroke="#b9ad8e" stroke-width="1.3" fill="none" d="M235 244Q265 234 295 244T355 244M265 276Q295 266 325 276T385 276M225 298Q255 290 285 298"/>
+
+  <!-- 巴蜀大泽 -->
+  <path fill="#bfd9dc" stroke="#5c8e98" stroke-width="1.3" d="M312 648Q342 630 378 640Q405 654 388 672Q354 682 320 670Q296 662 312 648Z"/>
+
+  <!-- 洞庭湖 -->
+  <path fill="#b3d6df" stroke="#3c7e90" stroke-width="1.6" d="M604 598Q632 580 668 588Q702 598 692 628Q672 652 632 644Q594 634 604 598Z"/>
+
+  <!-- 水系：黄河与渭水 -->
+  <path d="M180 342C240 345 305 344 378 332C442 320 462 242 508 214C546 192 595 204 606 250C616 292 594 336 604 364C624 382 695 366 765 345C825 328 880 310 946 300" fill="none" stroke="#25869c" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- 渭水 -->
+  <path d="M352 384Q442 374 522 372Q568 370 604 364" fill="none" stroke="#25869c" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- 水系：长江与灌江 -->
+  <path d="M182 548C225 568 258 614 316 610C378 606 436 566 502 566C554 566 592 582 644 584C705 586 762 560 832 546C884 536 922 528 958 524" fill="none" stroke="#25869c" stroke-width="5.8" stroke-linecap="round"/>
+  <!-- 灌江（岷江） -->
+  <path d="M236 492Q268 526 286 564Q298 588 312 610" fill="none" stroke="#25869c" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- 江南水网支流与南北漕运水脉 -->
+  <path d="M745 568Q768 612 798 636M815 552Q842 596 868 618M768 608Q820 604 868 584" fill="none" stroke="#4d929c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M778 342Q790 426 786 485Q784 522 794 554" fill="none" stroke="#2d7f94" stroke-width="2.4" stroke-dasharray="6 5"/>
+
+  <!-- 水系：黑水（酆都城东微脉） -->
+  <path d="M402 152Q432 146 462 156Q482 162 496 154" fill="none" stroke="#365763" stroke-width="2.6" stroke-dasharray="4 3"/>
+
+  <!-- 水系：赤水（昆仑东南流入南荒） -->
+  <path d="M158 648Q178 672 152 706Q134 734 118 772" fill="none" stroke="#a64838" stroke-width="3.4" stroke-linecap="round"/>
+
+  <!-- 昆仑山脉山峰与不周山 -->
+  <use href="#crag" x="88" y="160" transform="translate(88 160) scale(0.95) translate(-88 -160)"/>
+  <use href="#crag" x="148" y="182" transform="translate(148 182) scale(1.05) translate(-148 -182)"/>
+  <use href="#crag" x="96" y="268"/>
+  <use href="#crag" x="128" y="346" transform="translate(128 346) scale(0.92) translate(-128 -346)"/>
+  <use href="#crag" x="94" y="438"/>
+  <use href="#crag" x="132" y="514" transform="translate(132 514) scale(1.18) translate(-132 -514)"/>
+  <use href="#crag" x="108" y="608" transform="translate(108 608) scale(0.95) translate(-108 -608)"/>
+  <use href="#ridge" x="136" y="676"/>
+
+  <!-- 翠云山·火焰山 -->
+  <use href="#ridge" x="224" y="330" transform="translate(224 330) scale(0.86) translate(-224 -330)"/>
+  <path d="M210 318Q224 300 238 318" fill="none" stroke="#b34a36" stroke-width="2.2"/>
+
+  <!-- 秦岭与终南山 -->
+  <use href="#ridge" x="352" y="458" transform="translate(352 458) scale(0.95) translate(-352 -458)"/>
+  <use href="#ridge" x="436" y="462" transform="translate(436 462) scale(1.08) translate(-436 -462)"/>
+  <use href="#ridge" x="518" y="458" transform="translate(518 458) scale(1.12) translate(-518 -458)"/>
+  <use href="#ridge" x="606" y="460" transform="translate(606 460) scale(0.92) translate(-606 -460)"/>
+
+  <!-- 三峡巫山一带 -->
+  <use href="#ridge" x="536" y="556" transform="translate(536 556) scale(0.75) translate(-536 -556)"/>
+  <use href="#ridge" x="546" y="604" transform="translate(546 604) scale(0.72) translate(-546 -604)"/>
+
+  <!-- 东岳泰山 -->
+  <use href="#crag" x="854" y="400" transform="translate(854 400) scale(0.96) translate(-854 -400)"/>
+
+  <!-- 东北山林（青丘） -->
+  <use href="#ridge" x="875" y="198" transform="translate(875 198) scale(0.88) translate(-875 -198)"/>
+  <use href="#tree" x="822" y="218"/><use href="#tree" x="852" y="226"/>
+  <use href="#tree" x="902" y="224"/><use href="#tree" x="932" y="214"/>
+
+  <!-- 十万大山 -->
+  <use href="#ridge" x="256" y="726" transform="translate(256 726) scale(0.96) translate(-256 -726)"/>
+  <use href="#ridge" x="424" y="724" transform="translate(424 724) scale(1.02) translate(-424 -724)"/>
+  <use href="#ridge" x="532" y="728" transform="translate(532 728) scale(0.96) translate(-532 -728)"/>
+  <use href="#ridge" x="626" y="722" transform="translate(626 722) scale(0.92) translate(-626 -722)"/>
+  <use href="#ridge" x="774" y="726" transform="translate(774 726) scale(0.95) translate(-774 -726)"/>
+
+  <!-- 东海花果山与海外群岛 -->
+  <path fill="#e9eee3" stroke="#567673" stroke-width="1.8" d="M1006 462L1026 436 1054 432 1084 446 1096 474 1072 492 1034 494 1010 480Z"/>
+  <use href="#ridge" x="1050" y="466" transform="translate(1050 466) scale(0.74) translate(-1050 -466)"/>
+  <ellipse cx="1095" cy="586" rx="48" ry="18" stroke="#24687e" stroke-dasharray="4 5" stroke-width="2" fill="#bedee0"/>
+  <!-- 东南海外群岛 -->
+  <path fill="#e9eee3" stroke="#567673" stroke-width="1.4" d="M976 664L994 654 1006 664 992 675Z M948 700L968 688 982 698 965 711Z M1008 712L1026 702 1038 712 1022 723Z M916 734L935 726 946 736 928 744Z"/>
+  <use href="#wave" x="1088" y="280"/><use href="#wave" x="1046" y="366"/><use href="#wave" x="1096" y="692"/>
+
+  <!-- 五大干线通途（红褐虚线示意） -->
+  <g fill="none" stroke="#9b483b" stroke-width="2.4" stroke-dasharray="6 5" stroke-linecap="round">
+    <!-- 1. 西出昆仑商道：都城 -> 五庄观 -> 大漠南缘/火焰山 -> 昆仑山口 -->
+    <path d="M480 398Q412 406 346 408Q284 396 244 344Q198 338 148 358L66 362"/>
+    <!-- 2. 北赴酆都与北荒道 -->
+    <path d="M292 346Q302 270 284 186"/>
+    <path d="M512 384Q542 308 552 222Q564 160 592 122"/>
+    <!-- 3. 秦岭蜀道：都城 -> 终南山西侧越秦岭 -> 巴蜀盆地灌江口 -> 南荒西口 -->
+    <path d="M484 406Q442 436 408 468Q368 506 312 548"/>
+    <path d="M312 566Q336 626 350 676L354 736"/>
+    <!-- 4. 河洛东行官道：都城 -> 河洛 -> 泰山南麓 -> 东海之滨；并接江南南口 -->
+    <path d="M515 394Q574 384 632 386Q716 392 812 406Q860 410 902 404"/>
+    <path d="M778 584Q736 646 704 698L692 738"/>
+  </g>
+
+  <!-- 重要锚点建筑图标 -->
+  <use href="#city" x="498" y="394"/>
+  <use href="#city" x="282" y="168"/>
+  <use href="#gate" x="348" y="168"/>
+  <use href="#temple" x="336" y="408"/>
+  <use href="#temple" x="292" y="556"/>
+  <use href="#temple" x="832" y="590"/>
+
+  <!-- 区域与地名标注 -->
+  <text x="96" y="102" font-size="14" fill="#476260" class="halo-rock">↖ 昆仑北支往北海</text>
+  <text x="615" y="102" font-size="18" fill="#476260">北荒 · 游牧草原 ↑</text>
+
+  <text x="152" y="198" font-weight="bold" class="halo-rock">不周山</text>
+  <text x="282" y="148" font-size="18" font-weight="bold" class="halo">酆都城</text>
+  <text x="378" y="192" font-size="15" fill="#984637" class="halo">鬼门关（通幽冥）</text>
+  <text x="462" y="138" font-size="14" fill="#365763" class="halo">黑水</text>
+
+  <text x="358" y="266" font-size="20" font-weight="bold" fill="#6b5c3e" class="halo-sand">大　漠</text>
+  <text x="224" y="288" font-size="15" fill="#984637" class="halo-sand">翠云山 · 火焰山</text>
+  <text x="78" y="388" font-size="14" fill="#984637" class="halo-rock">← 往西天诸国</text>
+
+  <text x="132" y="534" font-size="16" font-weight="bold" class="halo-rock">昆仑之丘</text>
+  <text x="64" y="486" font-size="20" font-weight="bold" class="halo-rock">昆<tspan x="64" dy="23">仑</tspan><tspan x="64" dy="23">山</tspan><tspan x="64" dy="23">脉</tspan></text>
+
+  <text x="536" y="242" font-size="19" fill="#196178" font-weight="bold" class="halo">黄河</text>
+  <text x="392" y="368" font-size="15" fill="#196178" class="halo">渭水</text>
+  <text x="506" y="352" font-size="20" font-weight="bold" fill="#984637" class="halo">中土都城（关中）</text>
+  <text x="498" y="422" font-size="13" fill="#5a4f46" class="halo">司天台 · 大城隍 · 大寺</text>
+
+  <text x="336" y="432" font-size="15" font-weight="bold" class="halo">五庄观</text>
+  <text x="518" y="482" font-size="17" font-weight="bold" class="halo">终南山</text>
+  <text x="612" y="482" font-size="19" font-weight="bold" class="halo">秦　岭</text>
+
+  <text x="684" y="352" font-size="17" font-weight="bold" class="halo">河洛</text>
+  <text x="854" y="434" font-size="18" font-weight="bold" fill="#984637" class="halo">泰山（东岳）</text>
+  <text x="742" y="472" font-size="15" fill="#196178" class="halo">南北漕运</text>
+
+  <text x="876" y="168" font-size="18" font-weight="bold" class="halo">东北山林</text>
+  <text x="876" y="246" font-size="15" fill="#5a4f46" class="halo">青丘</text>
+
+  <text x="385" y="544" font-size="20" font-weight="bold" class="halo">巴蜀盆地</text>
+  <text x="272" y="582" font-size="16" font-weight="bold" fill="#984637" class="halo">灌江口</text>
+  <text x="438" y="502" font-size="14" fill="#984637" class="halo">秦岭蜀道</text>
+  <text x="536" y="534" font-size="14" fill="#476260" class="halo">三峡</text>
+  <text x="456" y="608" font-size="19" fill="#196178" font-weight="bold" class="halo">长江</text>
+  <text x="352" y="662" font-size="14" fill="#196178">巴蜀大泽</text>
+
+  <text x="646" y="622" font-size="16" font-weight="bold" fill="#196178">洞庭湖</text>
+  <text x="836" y="646" font-size="20" font-weight="bold" class="halo">江　南</text>
+  <text x="836" y="612" font-size="14" fill="#5a4f46" class="halo">名刹 · 水网</text>
+
+  <text x="518" y="742" font-size="18" font-weight="bold" class="halo">十万大山</text>
+  <text x="172" y="748" font-size="16" fill="#984637" class="halo">赤水</text>
+  <text x="518" y="764" font-size="15" fill="#476260">↓ 往南荒（原始雨林 · 大泽）</text>
+
+  <text x="1084" y="218" font-size="30" font-weight="bold" fill="#206d84">东　海</text>
+  <text x="1052" y="514" font-size="18" font-weight="bold" fill="#984637" class="halo-sea">花果山</text>
+  <text x="1095" y="622" font-size="15" fill="#206d84" class="halo-sea">东海龙宫 · 水下暂位</text>
+  <text x="1056" y="756" font-size="15" fill="#206d84" class="halo-sea">东南海外群岛 · 往南海 ↓</text>
+
+  <!-- 东西地势剖面 -->
+  <text x="342" y="808" font-size="22" font-weight="bold">东西地势剖面 · 沿昆仑之丘—关中—河洛—泰山—东海一线</text>
+  <path fill="#bbdce3" d="M846 916H1155V978H846Z"/>
+  <path fill="#e0e5d6" stroke="#577575" stroke-width="1.6" d="M40 894L92 852 148 864 218 896 302 900 368 924 472 926 530 912 580 932 692 934 756 930 804 882 846 916 882 936 958 956 1018 892 1062 954 1155 964V986H40Z"/>
+  <!-- 剖面中黄河小凹槽与水体 -->
+  <path fill="#87bcc9" d="M562 925H598L580 933Z"/>
+  <!-- 剖面中东海龙宫暂位 -->
+  <ellipse cx="1108" cy="952" rx="34" ry="10" stroke="#24687e" stroke-dasharray="4 4" stroke-width="1.6" fill="#a8d3dc"/>
+  <text x="110" y="844" font-size="15" font-weight="bold">昆仑山脉</text>
+  <text x="242" y="886" font-size="15">西陲/五庄观</text>
+  <text x="422" y="916" font-size="15" fill="#984637" font-weight="bold">关中都城</text>
+  <text x="580" y="914" font-size="14" fill="#196178">黄河</text>
+  <text x="665" y="924" font-size="15">河洛平原</text>
+  <text x="804" y="874" font-size="15" fill="#984637" font-weight="bold">泰山</text>
+  <text x="928" y="906" font-size="15" fill="#196178">东海</text>
+  <text x="1018" y="884" font-size="15" fill="#984637" font-weight="bold">花果山</text>
+  <text x="1108" y="934" font-size="13" fill="#196178">东海龙宫暂位</text>
+</g>
+</svg>
