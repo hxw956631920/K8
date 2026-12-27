@@ -119,7 +119,7 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <use xlink:href="#peak" transform="translate(564 225) scale(0.72)"/>
 <use xlink:href="#peak" transform="translate(678 252) scale(0.82)"/>
 <use xlink:href="#peak" transform="translate(762 302) scale(0.76)"/>
-<use xlink:href="#peak" transform="translate(231 367) scale(0.68)"/>
+<use xlink:href="#peak" transform="translate(221 359) scale(0.56)"/>
 <use xlink:href="#peak" transform="translate(188 504) scale(0.85)"/>
 <use xlink:href="#peak" transform="translate(175 577) scale(0.86)"/>
 <use xlink:href="#peak" transform="translate(164 750) scale(0.75)"/>
@@ -128,7 +128,7 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <use xlink:href="#peak" transform="translate(927 466) scale(0.9)"/>
 <use xlink:href="#peak" transform="translate(953 567) scale(0.75)"/>
 <use xlink:href="#peak" transform="translate(951 744) scale(0.69)"/>
-<use xlink:href="#peak" transform="translate(310 948) scale(0.72)"/>
+<use xlink:href="#peak" transform="translate(302 948) scale(0.66)"/>
 <use xlink:href="#peak" transform="translate(398 982) scale(1)"/>
 <use xlink:href="#peak" transform="translate(512 1036) scale(1)"/>
 <use xlink:href="#peak" transform="translate(733 966) scale(0.84)"/>
@@ -203,7 +203,7 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <text x="230" y="540" class="blue">西渡</text>
 <path d="M206 396L237 398L276 415L224 426Z" style="fill:#dbe6da"/>
 <path class="line" d="M213 394L241 400L276 415L250 423"/>
-<path class="branch" d="M274 335L247 392L233 437L246 455"/>
+<path class="branch" d="M274 335L256 363 247 392L233 437L246 455"/>
 <text x="221" y="386" class="minor">弇山</text>
 
 <g id="lake-outlet"><title>瑶池西南角出水，在西渡下游汇入天河</title>
@@ -239,24 +239,30 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <text x="585" y="625" class="ochre">御道</text>
 <text x="687" y="864" class="minor">朝天道</text>
 <text x="510" y="807" class="minor">津路</text>
-<text x="440" y="913" class="minor">市道</text>
+<text x="459" y="867" class="minor">市道</text>
 <text x="430" y="561" class="name">上台</text>
 <text x="522" y="581" class="name">中台</text>
 <text x="644" y="562" class="name">下台</text>
 </g>
-<g id="northwest"><title>双阙内驿道南北分列，阁道跨越引水道、驿道和车道</title>
-<path d="M306 303L306 342Q258 357 262 402M322 365L310 391M361 390L325 404" fill="none" stroke="#397e8b" stroke-width="4" stroke-linejoin="round"/>
-<path d="M306 303L306 342Q258 357 262 402M322 365L310 391M361 390L325 404" fill="none" stroke="#96d5d8" stroke-width="2" stroke-linejoin="round"/>
+<g id="northwest"><title>驿溪从天厩驿西侧过石桥，沿草场西缘入瑶池。传舍和御马监分列驿道南北，阁道跨越引水道、驿道和车道</title>
+<path d="M285 312V334Q275 339 275 350C275 363 256 350 262 402M322 365L310 391M361 390L325 404" fill="none" stroke="#397e8b" stroke-width="4" stroke-linejoin="round"/>
+<path d="M285 312V334Q275 339 275 350C275 363 256 350 262 402M322 365L310 391M361 390L325 404" fill="none" stroke="#96d5d8" stroke-width="2" stroke-linejoin="round"/>
 <path d="M271 334H361V467" fill="none" stroke="#ab8c59" stroke-width="6" stroke-linejoin="round"/>
 <path d="M271 334H361V467" fill="none" stroke="#f8e8c4" stroke-width="4" stroke-linejoin="round"/>
-<path d="M326 319V358M322 355L349 405V430H361M334 430H349" fill="none" stroke="#ab8c59" stroke-width="5" stroke-linejoin="round"/>
-<path d="M326 319V358M322 355L349 405V430H361M334 430H349" fill="none" stroke="#f8e8c4" stroke-width="3" stroke-linejoin="round"/>
-<rect x="271" y="310" width="45" height="19" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
-<text x="293.5" y="324.18" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:13px;font-weight:bold;fill:#284e47">天厩驿</text>
-<rect x="320" y="309" width="36" height="20" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
-<text x="338.0" y="323.68" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:13px;font-weight:bold;fill:#284e47">传舍</text>
-<rect x="265" y="340" width="44" height="18" fill="#d5e6bf" stroke="#577365" stroke-width="1.5"/>
-<text x="287.0" y="353.32" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:12px;font-weight:bold;fill:#284e47">草场</text>
+<path d="M344 320V334H326V358M322 355L349 405V430H361M334 430H349" fill="none" stroke="#ab8c59" stroke-width="5" stroke-linejoin="round"/>
+<path d="M344 320V334H326V358M322 355L349 405V430H361M334 430H349" fill="none" stroke="#f8e8c4" stroke-width="3" stroke-linejoin="round"/>
+<g id="post-bridge"><title>石桥西头分路上壁宿，桥东接天厩驿</title>
+<path class="branch" d="M277 334V313L267 295"/>
+<rect x="280" y="330" width="10" height="8" fill="#f8efd4" stroke="#987b49"/>
+<path d="M283 331V337M287 331V337" stroke="#ab8c59"/>
+<path d="M306 328V334" stroke="#ab8c59" stroke-width="3"/>
+</g>
+<rect x="291" y="310" width="37" height="19" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
+<text x="309.5" y="323.5" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:11px;font-weight:bold;fill:#284e47">天厩驿</text>
+<rect x="331" y="309" width="30" height="20" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
+<text x="346" y="323.68" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:13px;font-weight:bold;fill:#284e47">传舍</text>
+<rect x="281" y="340" width="28" height="18" fill="#d5e6bf" stroke="#577365" stroke-width="1.5"/>
+<text x="295" y="353.32" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:12px;font-weight:bold;fill:#284e47">草场</text>
 <rect x="312" y="340" width="45" height="21" fill="#faf0d6" stroke="#577365" stroke-width="1.5"/>
 <text x="334.5" y="355.18" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:13px;font-weight:bold;fill:#284e47">御马监</text>
 <rect x="266" y="363" width="53" height="20" fill="#e5ebce" stroke="#577365" stroke-width="1.5"/>
@@ -405,5 +411,5 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <text x="1088" y="1204" class="note">各处间距为示意</text>
 <g><title>太微北墙外经东路至房宿，斗宿东泄经箕北岩峡出外崖</title><path class="branch" d="M795 437L838 405H854L861 453 889 480 900 538 905 579"/><path fill="none" stroke="#39878e" stroke-width="5" d="M805 302Q816 326 859 312L901 301"/><path fill="#39878e" d="M891 297L912 298 895 309Z"/></g>
 <g><title>南天门北洞口外沿岭内山道往东，经轸宿车场接角宿木栈</title><path class="branch" d="M604 909L662 905 728 892 763 930 850 941 883 887 919 842"/></g>
-<g><title>劲草山腰道绕石罅上方，南接井宿泉谷。仓道通西渡南岸。</title>
-<path class="branch" d="M265 354L252 365 193 365 166 393 141 447 117 516 114 563 126 580 172 588 181 662 111 700 116 756 160 822 184 882 246 912 260 964 342 962M172 588L242 612 263 562"/></g></svg>
+<g><title>劲草山腰道绕石罅上方，越西南鞍部接井宿泉谷，沿平邪山北坡经鬼宿祠下、柳宿苗圃至北洞口外。仓道通西渡南岸。</title>
+<path class="branch" d="M261.8 354L252 365 193 365 166 393 141 447 117 516 114 563 126 580 172 588 181 662 111 700 116 756 160 822 184 882 246 912 260 964 342 962L365 925 423 909 489 933 545 909H604M172 588L242 612 263 562"/></g></svg>
