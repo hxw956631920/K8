@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" width="1200" height="730" lang="zh-CN">
+<title>蛟龙山七宿与南麓</title><desc>北海在上。山道从西北天门内侧沿南坡东上至斗宿水库。虚宿以南支脉伸入紫微宫。</desc>
+<rect width="1200" height="730" fill="#faf8ef"/>
+<g font-family="Noto Serif CJK SC, serif" text-anchor="middle" fill="#254442">
+<path fill="#d4e6e4" d="M24 74H1176V180H24Z"/>
+<path fill="#dfe6d9" d="M24 240L165 158 280 170 425 98 513 132 607 110 810 162 1040 125 1176 179V390L900 363 730 379 630 483 532 464 494 378 300 400 200 365 24 389Z"/>
+<path fill="#b7cbc1" d="M24 240L165 158 280 170 425 98 513 132 607 110 810 162 1040 125 1176 179V208L1030 158 821 193 604 149 490 178 425 151 282 208 155 189Z"/>
+<path fill="#c1d1c1" d="M565 230L620 230 660 369 631 475 548 472 567 371Z"/>
+<path stroke="#62847a" fill="none" d="M101 264Q300 215 430 196T746 216L920 207M182 373Q350 340 531 350M676 347L970 333"/>
+<path fill="#acc58c" d="M810 238L950 216 969 281 820 293Z"/>
+<path fill="#8ecacb" stroke="#307577" stroke-width="2" d="M975 229Q984 186 1038 199L1083 183 1106 218 1083 273 999 278Z"/>
+<path fill="none" stroke="#39878e" stroke-width="6" d="M1052 158L1045 204M987 251L944 255 917 279 811 284 804 246H793M1092 251Q1158 300 1152 373M219 357Q180 374 187 414M480 444Q466 465 393 465"/>
+<path stroke="#624e42" stroke-width="7" d="M995 281L1088 275"/>
+<g fill="none" stroke-linejoin="round">
+<path stroke="#799184" stroke-width="1.8" d="M95 225L158 202 275 221 369 188M463 178L534 163 615 165 699 198M313 367L347 331 380 326 427 314 479 315 524 297M321 376L352 342 394 333 435 323 477 325 525 306M340 374L361 350 407 341 451 333 490 334 525 317M641 303L675 323 714 354 786 355M649 323L681 343 707 362 780 365M651 342L693 372 757 377"/>
+<path stroke="#94714c" stroke-width="6" d="M317 306L347 289 367 305 398 285 420 294 509 275 590 277 665 294 705 316 742 317 885 312 1042 301V279M590 277V244M742 317V264M885 312V288"/>
+<path stroke="#a97b41" stroke-width="16" d="M68 353H96Q112 353 112 336Q112 316 132 316H303M155 316V277M286 316V265"/>
+<path stroke="#ffe1a5" stroke-width="11" d="M68 353H96Q112 353 112 336Q112 316 132 316H303M155 316V277M286 316V265"/>
+<path stroke="#786b59" stroke-width="4" stroke-dasharray="3 4" d="M420 294V174M322 305L339 296"/>
+<rect x="285" y="296" width="36" height="36" rx="6" fill="#ffdfa3" stroke="#946339" stroke-width="2"/>
+</g>
+<g font-size="16">
+<text x="303" y="320">转</text><text x="195" y="343">避车坪</text>
+<text x="375" y="268">石阶</text><text x="444" y="378">南崖</text>
+<text x="506" y="253">低鞍</text><text x="659" y="257">东坳</text>
+<text x="240" y="293">干沟</text>
+</g>
+<path d="M232 303L241 297 245 306Z" fill="#687d71"/>
+<path stroke="#55706e" stroke-width="8" fill="none" d="M510 463Q590 384 691 463"/>
+<path fill="#cb993c" d="M58 303h30v32H58ZM28 352h29v32H28Z"/>
+
+<text x="178" y="48" font-size="29" fill="#254442">蛟龙山  ·  区域地形</text>
+<text x="985" y="46" font-size="18" fill="#254442">北 ↑　折展示意 · 疏密线示坡势</text>
+<text x="750" y="112" font-size="22" fill="#254442">北　海</text>
+<rect x="104" y="237" width="102" height="40" fill="#fff2d5" stroke="#715e46" stroke-width="2"/>
+<text x="155" y="263" font-size="19" fill="#254442">壁宿书库</text>
+<rect x="235" y="225" width="102" height="40" fill="#fff2d5" stroke="#715e46" stroke-width="2"/>
+<text x="286" y="251" font-size="19" fill="#254442">室宿工场</text>
+<rect x="369" y="134" width="102" height="40" fill="#fff2d5" stroke="#715e46" stroke-width="2"/>
+<text x="420" y="160" font-size="19" fill="#254442">危宿望楼</text>
+<rect x="539" y="204" width="102" height="40" fill="#fff2d5" stroke="#715e46" stroke-width="2"/>
+<text x="590" y="230" font-size="19" fill="#254442">虚宿祭场</text>
+<rect x="691" y="224" width="102" height="40" fill="#fff2d5" stroke="#715e46" stroke-width="2"/>
+<text x="742" y="250" font-size="19" fill="#254442">女宿织院</text>
+<text x="892" y="252" font-size="17" fill="#254442">牛宿牧坡</text>
+<text x="1044" y="239" font-size="17" fill="#254442">斗宿水库</text>
+<text x="1042" y="329" font-size="17" fill="#254442">坝脚</text>
+<text x="1100" y="408" font-size="17" fill="#254442">泄洪沟 ↓</text>
+<text x="865" y="196" font-size="17" fill="#254442">引渠西行</text>
+<text x="803" y="389" font-size="17" fill="#254442">院东取水</text>
+<text x="590" y="366" font-size="17" fill="#254442">南伸支脉</text>
+<text x="597" y="457" font-size="17" fill="#254442">紫微垣北墙</text>
+<text x="596" y="489" font-size="17" fill="#254442">天帝居所</text>
+<text x="108" y="407" font-size="17" fill="#254442">西北天门</text>
+<text x="74" y="298" font-size="17" fill="#254442">东北金阙</text>
+<text x="240" y="408" font-size="17" fill="#254442">驿溪 ↓</text>
+<text x="294" y="440" font-size="17" fill="#254442">往天厩驿石桥</text>
+<text x="430" y="490" font-size="17" fill="#254442">← 翠水入瑶池</text>
+<text x="883" y="404" font-size="17" fill="#254442">南坡</text>
+<text x="1112" y="157" font-size="17" fill="#254442">汇水谷</text>
+<text x="275" y="150" font-size="17" fill="#254442">主脊</text>
+<path stroke="#759089" d="M24 516H1176"/>
+<path fill="#d9e3d6" stroke="#68887e" d="M43 691L205 585 304 609 422 620 553 645 708 645 806 672 941 689H1156V704H43Z"/>
+<path stroke="#8f613e" stroke-width="10" d="M620 645V609"/>
+<text x="166" y="554" font-size="22" fill="#254442">虚宿以南  ·  地势剖面</text>
+<text x="75" y="632" font-size="17" fill="#254442">北海侧</text>
+<text x="219" y="578" font-size="17" fill="#254442">主脊</text>
+<text x="361" y="598" font-size="17" fill="#254442">祭场</text>
+<text x="478" y="617" font-size="17" fill="#254442">山道</text>
+<text x="617" y="595" font-size="17" fill="#254442">北墙</text>
+<text x="742" y="634" font-size="17" fill="#254442">帝居</text>
+<text x="1060" y="677" font-size="17" fill="#254442">南向盆地 →</text>
+</g><g font-family="Noto Sans CJK SC" font-size="17" fill="#29423e">
+<path d="M355 40h44" stroke="#ca9047" stroke-width="12"/><text x="410" y="46">车道 6 米</text>
+<path d="M526 40h44" stroke="#94714c" stroke-width="6"/><text x="581" y="46">驮道 2.4 米</text>
+<text x="720" y="46">转 · 回车换驮</text>
+</g></svg>

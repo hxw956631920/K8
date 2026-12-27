@@ -457,4 +457,5 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <ellipse cx="855" cy="582" rx="46" ry="20" fill="#cce5cb" stroke="#487665" stroke-width="2"/>
 </g><text x="792" y="528" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:18px;font-weight:bold;fill:#284e47">试马场</text>
 <text x="855" y="588" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:17px;font-weight:bold;fill:#284e47">净水塘</text>
+<g><title>桥西折上壁宿书库，沿泉眼北侧往室宿。宽度见西段详图。</title><path d="M374 360H378Q384 360 384 350Q384 340 395 338Q401 337 401 330V222Q401 205 418 205H545M425 205V164" fill="none" stroke="#ac7538" stroke-width="8"/><path d="M374 360H378Q384 360 384 350Q384 340 395 338Q401 337 401 330V222Q401 205 418 205H545M425 205V164" fill="none" stroke="#ffe3a9" stroke-width="5"/><text x="580" y="209" class="small gold">往室宿</text></g>
 </svg>
