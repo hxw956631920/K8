@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="704" viewBox="0 0 1060 704">
+<title>玄洲 · 风山与北海</title>
+<desc>西部太玄都与南湾渡口在谷口相接。东上风山向东南隔海望钟山西北天门。</desc>
+<style>text{font:19px "Noto Serif CJK SC",serif;fill:#21484a;text-anchor:middle}.big{font-size:27px;font-weight:bold}.s{font-size:16px}.sea{fill:#236c87}.red{fill:#a4422b}</style>
+<rect width="1060" height="704" fill="#faf8ef"/>
+<text x="162" y="43" class="big">玄洲 · 风山与北海</text><text x="897" y="42" class="s">北 ↑　方位示意 · 不等比</text>
+<rect x="22" y="68" width="1016" height="442" fill="#dcedef"/>
+<path fill="#eaeedf" stroke="#446965" stroke-width="2" d="M80 254L116 175 218 114 322 136 413 111 505 146 582 115 702 154 778 247 745 298 689 322 635 396 578 409Q534 330 472 358L391 400 311 452 222 414 175 362 108 337Z"/>
+<path fill="#d0dfce" d="M101 250L136 181 225 135 326 158 411 128 500 162 578 129 694 165 760 244 716 288 665 311 618 377 590 360 544 300 468 278 389 234 301 212 197 240 164 309Z"/>
+<path fill="#acc6ba" d="M463 230L568 151 669 173 734 247 674 295 578 268Z"/>
+<path fill="#8aaea3" stroke="#446965" d="M504 234L558 184 580 202 624 154 695 232 649 213 630 237 568 218Z"/>
+<path fill="#f9fbef" d="M596 185L624 154 655 188 624 175 616 188 612 179Z"/>
+<path fill="#d9dfc2" stroke="#9aaa84" d="M172 269L240 215 340 229 375 266 313 318 222 328Z"/>
+<path fill="none" stroke="#a27344" stroke-width="4" stroke-linejoin="round" d="M263 273L339 274 404 309 473 356 M404 309L455 297 520 309 564 278 535 267 596 251 663 284"/>
+<g fill="#ae7b44" stroke="#744726"><path d="M232 260h61v25h-61Z"/><path d="M473 351l18 21 -8 7 -18 -21Z"/></g>
+<g fill="#fffbed" stroke="#955f39" stroke-width="3"><circle cx="404" cy="309" r="6"/><circle cx="663" cy="284" r="6"/></g>
+<text x="289" y="188">西部高台</text><text x="263" y="250" class="big">太玄都</text><text x="397" y="341">谷口</text>
+<text x="471" y="208" class="big">风山</text><text x="674" y="267">东南山肩</text><text x="815" y="237">东崖</text>
+<text x="493" y="403" class="sea">风山渡口</text><text x="493" y="439" class="sea s">南湾 · 出北海 ↓</text>
+<text x="169" y="452" class="sea big">北　海</text>
+<path d="M670 289L875 432" stroke="#ac4932" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="844" y="358" class="red">隔海望双阙</text>
+<path fill="#d0dfce" stroke="#446965" d="M757 510L836 457 864 462 894 427 944 400 1038 433V510Z"/>
+<g fill="#bd883f"><path d="M849 441h14v22h-14ZM889 411h14v22h-14Z"/><circle cx="856" cy="435" r="5"/><circle cx="896" cy="405" r="5"/></g>
+<text x="921" y="490">钟山 · 西北天门</text>
+<text x="226" y="550">沿路展开　南湾至风山东南山肩</text><text x="853" y="550" class="s">褐实线为山路　红虚线为望向</text>
+<path d="M42 661H204V680H42Z" fill="#94c5ce"/>
+<path d="M187 661L270 644 427 625 533 619 650 587 804 571 884 572 915 658H1018V680H187Z" fill="#d0dfce" stroke="#527873"/>
+<path d="M915 658H1018V680H915Z" fill="#94c5ce"/>
+<text x="173" y="638">渡口</text><text x="425" y="609">谷口</text><text x="712" y="624">风山南坡</text><text x="828" y="599">山肩</text><text x="968" y="637" class="sea">北海</text>
+</svg>
