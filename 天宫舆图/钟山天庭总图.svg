@@ -405,4 +405,5 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <text x="1088" y="1204" class="note">各处间距为示意</text>
 <g><title>太微北墙外经东路至房宿，斗宿东泄经箕北岩峡出外崖</title><path class="branch" d="M795 437L838 405H854L861 453 889 480 900 538 905 579"/><path fill="none" stroke="#39878e" stroke-width="5" d="M805 302Q816 326 859 312L901 301"/><path fill="#39878e" d="M891 297L912 298 895 309Z"/></g>
 <g><title>南天门北洞口外沿岭内山道往东，经轸宿车场接角宿木栈</title><path class="branch" d="M604 909L662 905 728 892 763 930 850 941 883 887 919 842"/></g>
-</svg>
+<g><title>劲草山腰道绕石罅上方，南接井宿泉谷。仓道通西渡南岸。</title>
+<path class="branch" d="M265 354L252 365 193 365 166 393 141 447 117 516 114 563 126 580 172 588 181 662 111 700 116 756 160 822 184 882 246 912 260 964 342 962M172 588L242 612 263 562"/></g></svg>

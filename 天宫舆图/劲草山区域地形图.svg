@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1080" viewBox="0 0 1100 1080" lang="zh-CN">
+<title>劲草山七宿 · 奎壁山口至井宿泉谷</title>
+<desc>西北天门内侧分出山腰道和瑶池西磴。山腰道绕过天河出水石罅，南经参宿军营外接井宿泉谷。下附河源剖面。</desc>
+<rect width="1100" height="1080" fill="#faf8ef"/>
+<g text-anchor="middle" font-family="Noto Serif CJK SC,serif" fill="#254442" font-size="18">
+<text x="240" y="48" font-size="30">劲草山 · 西方七宿</text>
+<text x="890" y="45">北 ↑　区域地势示意 · 不等比</text>
+<path fill="#f9efd5" d="M25 78H1075V892H25Z"/>
+<path fill="#dee7db" d="M25 78H305L425 163 583 78H1075V127L703 185 567 212 431 299 389 440 355 570 419 701 574 781 834 831 1075 786V892H25Z"/>
+<path fill="#b4cbbf" d="M25 78H290L369 181 217 237 229 367 170 487 200 596 166 684 278 776 520 856 742 892H25Z"/>
+<path stroke="#79948a" fill="none" stroke-width="2" d="M53 115L228 163 163 243 166 367 94 476 114 591 108 695 223 812 399 871M67 192L100 287 109 373 68 515 73 660 132 798M159 307L200 350 135 488 157 580M320 339L356 374 329 448M310 356L327 393 309 437M187 711L284 754 388 773"/>
+<path fill="#b4ce95" d="M112 258L223 232 249 285 190 327 116 317Z"/>
+<path fill="#bdd0a4" d="M85 587L207 570 263 615 207 674 95 645Z"/>
+<g stroke="#337e85" fill="#a2d8d8" stroke-width="2">
+<path d="M365 408Q500 430 608 469T818 531L1075 550V600L816 581Q664 555 573 516T365 449Z"/>
+<path d="M582 292Q702 233 865 304T1000 402Q936 451 807 449Q631 451 587 391Z"/>
+<path d="M656 441L659 487 677 491 674 442" stroke-width="1"/>
+</g>
+<path fill="#337e85" d="M655 479L685 488 668 504ZM894 550L918 565 892 572Z"/>
+<path fill="#b7cbbf" stroke="#80998d" d="M409 320L521 299 650 340 621 365 570 351 422 376Z"/>
+<path d="M433 154 552 231 500 310 469 388 492 444M500 310L442 293M552 231L621 261 744 240 931 259 1015 324" stroke="#506d61" stroke-width="4" stroke-dasharray="6 5" fill="none"/>
+<path d="M538 254L465 245 428 277 380 241" fill="none" stroke="#506d61" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M492 444L475 489" stroke="#a44333" stroke-width="4" stroke-dasharray="7 5"/>
+<path stroke="#9c7346" stroke-width="7" fill="none" stroke-linejoin="round" d="M480 184L394 182 348 218 292 289 262 375 272 467 301 548 289 615 326 696 409 778 519 815 693 848 826 823 1058 823M348 218L282 198M292 289H221M272 467H209M301 548H210M289 615H194M326 696L224 711M409 778H333M272 467L388 512 475 510 475 489M475 510L568 548 786 606 1034 620M475 510L544 636 574 685"/>
+<path fill="none" stroke="#b68847" stroke-width="12" d="M433 154H1059M572 154L624 116H1010"/>
+<path stroke="#ffe0a2" stroke-width="7" fill="none" d="M433 154H1059M572 154L624 116H1010"/>
+<path d="M339 90L433 154" stroke="#c29849" stroke-width="25"/>
+<path d="M339 90L433 154" stroke="#ffe4a3" stroke-width="20" stroke-dasharray="6 2"/>
+<g fill="#c99746" stroke="#835a26" stroke-width="2"><path d="M326 158H360L353 126H333Z"/><path d="M439 119H473L466 87H446Z"/></g>
+<path d="M477 444H507M461 489H490" stroke="#805630" stroke-width="10"/>
+<path d="M369 406L352 427 365 453" fill="none" stroke="#476669" stroke-width="8"/>
+<path d="M628 780L573 686 608 646 733 650 851 683 941 776" stroke="#56736c" stroke-width="5" fill="none"/>
+<g fill="#fff6df" stroke="#806344" stroke-width="2">
+<rect x="151" y="177" width="152" height="42"/><rect x="107" y="265" width="132" height="42"/>
+<rect x="119" y="445" width="135" height="44"/><rect x="132" y="527" width="139" height="42"/>
+<rect x="119" y="596" width="137" height="43"/><rect x="132" y="690" width="144" height="42"/>
+<rect x="237" y="757" width="146" height="42"/><rect x="694" y="810" width="139" height="46"/>
+<rect x="653" y="92" width="133" height="42"/>
+</g>
+<text x="227" y="205">奎宿石刻崖</text><text x="173" y="293">娄宿牧场</text>
+<text x="186" y="474">胃宿粮仓</text><text x="201" y="555">昴宿关亭</text>
+<text x="187" y="624">毕宿猎场</text><text x="204" y="718">觜宿石隙</text>
+<text x="310" y="785">参宿军营</text><text x="764" y="840">井宿泉谷</text>
+<text x="719" y="120">壁宿书库</text><text x="916" y="105">往室宿工场 →</text>
+<text x="224" y="117" fill="#993a2b" font-size="22">西北天门</text>
+<text x="783" y="187">驿道 · 往天厩驿与文昌 →</text>
+<text x="514" y="125" font-size="15">奎壁山口</text>
+<text x="398" y="224">往兜率宫</text><text x="584" y="221">西磴</text>
+<text x="791" y="223">蟠桃园</text><text x="974" y="250">往瑶池宫</text>
+<text x="541" y="342">弇山</text><text x="804" y="370" font-size="26">瑶池</text>
+<text x="346" y="323">山腰道</text><text x="406" y="389">石罅</text>
+<text x="532" y="479">西渡</text><text x="737" y="480">池水跌入天河</text>
+<text x="998" y="582">天河</text><text x="374" y="548">仓道</text>
+<text x="855" y="637">沿河路 · 往北埠 →</text>
+<text x="752" y="734" font-size="25">天市垣</text><text x="489" y="660">往天市西垣</text>
+<text x="533" y="856">西南鞍部</text><text x="957" y="860">往柳宿、南天门 →</text>
+<path d="M25 915H1075" stroke="#78958c"/>
+<text x="171" y="951" font-size="22">河源剖面 · 西高东低</text>
+<path fill="#c2d5c7" d="M45 979L183 995 365 996 446 1012 451 1059H45Z"/>
+<path stroke="#37838a" stroke-width="12" fill="none" d="M447 1031L628 1044H1040"/>
+<path stroke="#966b3d" stroke-width="9" d="M250 994H312"/>
+<text x="280" y="978">山腰道</text><text x="506" y="1010">石罅出水</text>
+<text x="774" y="1017">天河往西渡 →</text>
+</g></svg>

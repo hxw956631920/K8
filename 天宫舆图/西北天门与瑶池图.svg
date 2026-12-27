@@ -114,7 +114,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <text x="478" y="193" class="bold">壁宿书库</text>
 <path d="M166 426L208 397L239 411L221 464H167Z" fill="#a8bdaf" stroke="#5d746a" stroke-width="2"/>
 <path class="line" d="M203 413L195 451M210 416L204 443M218 419L213 450M186 426L181 452" stroke-dasharray="3 4"/>
-<text x="158" y="533" class="bold">奎宿石刻崖</text>
+<text x="231" y="555" class="bold">奎宿石刻崖</text>
 </g>
 <g id="west-wall"><title>西垣水口在少辅和上辅之间，廊门在水口南面</title>
 <path class="ridge" d="M2060 260H2122V920H2060Z"/>
@@ -458,4 +458,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 </g><text x="792" y="528" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:18px;font-weight:bold;fill:#284e47">试马场</text>
 <text x="855" y="588" text-anchor="middle" style="font-family:Noto Sans CJK SC;font-size:17px;font-weight:bold;fill:#284e47">净水塘</text>
 <g><title>桥西折上壁宿书库，沿泉眼北侧往室宿。宽度见西段详图。</title><path d="M374 360H378Q384 360 384 350Q384 340 395 338Q401 337 401 330V222Q401 205 418 205H545M425 205V164" fill="none" stroke="#ac7538" stroke-width="8"/><path d="M374 360H378Q384 360 384 350Q384 340 395 338Q401 337 401 330V222Q401 205 418 205H545M425 205V164" fill="none" stroke="#ffe3a9" stroke-width="5"/><text x="580" y="209" class="small gold">往室宿</text></g>
-</svg>
+<g><title>西磴上段往劲草山腰，西渡南岸往胃宿粮仓</title>
+<path class="trail" d="M346 410L263 408 230 473 178 496 47 496M247 1423L134 1399 43 1399"/>
+<text x="92" y="524" class="small">往娄宿牧场</text>
+<text x="109" y="1378" class="small">往胃宿粮仓</text></g></svg>
