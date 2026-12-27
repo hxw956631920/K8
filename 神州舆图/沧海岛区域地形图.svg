@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="706" viewBox="0 0 1060 706">
+<title>沧海岛 · 紫石山下九老仙都</title>
+<desc>西湾向北海敞开，西北向终北国，西南向元洲。湾底沿溪北岸上行至紫石山西麓。</desc>
+<style>text{font:19px "Noto Serif CJK SC",serif;fill:#21484a;text-anchor:middle}.big{font-size:27px;font-weight:bold}.s{font-size:16px}.sea{fill:#1e6075}.rock{fill:#553e5b}</style>
+<rect width="1060" height="706" fill="#faf8ef"/>
+<text x="217" y="44" class="big">沧海岛 · 紫石山下九老仙都</text><text x="889" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+<rect x="22" y="68" width="1016" height="442" fill="#dceef0"/>
+<path fill="#9cc8ce" d="M241 225Q295 109 463 111L627 85Q820 80 957 218Q1016 359 827 451Q615 511 432 467Q225 447 216 367Z"/>
+<path fill="#edf0df" stroke="#426e68" stroke-width="2" d="M313 206L391 155 502 170 630 114 710 137 764 126 900 230 872 288 910 326 809 403 668 419 625 454 517 421 427 431 292 367 372 360Q518 317 402 237Z"/>
+<path fill="#d1dfcf" d="M357 198L401 174 498 185 631 131 755 148 878 228 851 297 884 323 793 382 667 404 553 394 431 412 352 375 498 348 617 362 733 309 679 229 548 212 451 235Z"/>
+<path fill="#bdb6c2" d="M502 199L631 144 735 165 854 225 828 298 866 323 794 361 676 389 614 367 746 311 703 229Z"/>
+<path fill="#98879e" stroke="#695770" d="M612 218L671 173 696 196 735 151 812 239 763 217 739 246 694 211 675 231Z"/>
+<path fill="#eee8e9" d="M710 181L735 151 764 184 734 171 728 183 724 175Z"/>
+<path fill="#dcdcbb" stroke="#adac87" d="M492 254L553 221 665 239 692 287 636 316 546 308 503 322Z"/>
+<path stroke="#2888a4" stroke-width="4" fill="none" d="M747 262Q760 310 681 322T553 330L486 322 410 337"/>
+<path fill="#2888a4" d="M400 339L421 327 424 344Z"/>
+<path stroke="#a26139" fill="none" stroke-width="5" d="M426 290L483 290 521 270 555 270"/>
+<path fill="#b07946" stroke="#764925" d="M416 283h45v14h-45Z M555 257h96v35h-96Z"/>
+<path fill="none" stroke="#fff7dd" stroke-width="3" d="M565 264H641V285H565Z M555 274H590"/>
+<text x="600" y="248" class="big">九老仙都</text>
+<text x="835" y="158" class="rock">紫石山</text>
+<text x="561" y="378" class="sea">山溪西流</text><text x="479" y="270" class="s">渡口</text>
+<text x="353" y="281" class="sea big">西湾</text><text x="331" y="184">北岬</text><text x="308" y="404">南岬</text>
+<text x="145" y="291" class="sea big">北　海</text>
+<path fill="none" stroke="#246582" stroke-width="2.5" stroke-dasharray="8 6" d="M135 144L268 287 129 427M268 287L408 290"/>
+<text x="134" y="120" class="sea">西北 · 终北国南岸</text><text x="134" y="459" class="sea">西南 · 元洲东岸</text>
+<text x="945" y="288" class="sea">东崖</text><text x="810" y="465" class="sea">环岛苍水</text>
+<text x="199" y="552">东西剖面　西湾至东崖</text><text x="773" y="552" class="s">褐线为入都路　海上虚线仅示来向</text>
+<path d="M40 661H1020V682H40Z" fill="#95c6cd"/>
+<path fill="#d0dfce" stroke="#476761" d="M210 661L274 641 406 615 585 615 675 583 705 599 755 566 864 616 880 661V682H210Z"/>
+<path fill="#ac9bb2" d="M585 615L675 583 705 599 755 566 864 616 880 661 752 628 711 642Z"/>
+<text x="114" y="641" class="sea">西湾</text><text x="244" y="623">渡口</text><text x="487" y="602">九老仙都</text><text x="757" y="616" class="rock">紫石山</text><text x="939" y="642" class="sea">北海</text>
+</svg>
