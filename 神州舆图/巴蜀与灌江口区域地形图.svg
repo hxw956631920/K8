@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
+<title>秦岭蜀道、巴蜀盆地与灌江口</title>
+<desc>北越秦岭栈道入巴蜀盆地，西倚昆仑东麓，灌江自西峡出灌江口（二郎庙）汇入长江；东出三峡往洞庭江南，南经巴蜀大泽越十万大山往南荒。</desc>
+<style>
+  text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
+  .big{font-size:26px;font-weight:bold}
+  .s{font-size:14px}
+  .sea{fill:#1e6075}
+  .red{fill:#984637}
+  .halo{paint-order:stroke;stroke:#edf0e4;stroke-width:4px;stroke-linejoin:round}
+</style>
+<defs>
+  <marker id="flow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path fill="#147797" d="M0 0L5 2.5 0 5Z"/></marker>
+  <g id="peaks"><path d="M-54 16L-20 -16 -5 -3 16 -26 54 16Z" fill="#9fb9b2" stroke="#45645e" stroke-width="1.5"/><path d="M-20 -16L-14 5M16 -26L12 4" stroke="#45645e" fill="none"/></g>
+  <g id="temple" fill="#ece2c8" stroke="#8a4c3b" stroke-width="1.6"><rect x="-14" y="-10" width="28" height="14"/><path d="M-19 -10Q0 -22 19 -10Z"/></g>
+</defs>
+<rect width="1060" height="812" fill="#faf8ef"/>
+<text x="232" y="44" class="big">秦岭蜀道、巴蜀盆地与灌江口</text>
+<text x="886" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+
+<!-- 底板与四面环山 -->
+<rect x="22" y="68" width="1016" height="528" fill="#cedad0" stroke="#567673" stroke-width="1.8"/>
+<!-- 巴蜀盆地内原 -->
+<path fill="#edf0e4" stroke="#7f9b90" stroke-width="1.5" d="M240 264Q390 198 620 218Q800 242 848 338Q862 430 742 478Q550 518 356 492Q206 462 214 358Z"/>
+
+<!-- 北面秦岭 -->
+<use href="#peaks" x="190" y="138"/><use href="#peaks" x="342" y="128"/>
+<use href="#peaks" x="598" y="128"/><use href="#peaks" x="772" y="138"/>
+<use href="#peaks" x="930" y="148"/>
+
+<!-- 西面昆仑东麓 -->
+<use href="#peaks" x="100" y="256"/><use href="#peaks" x="92" y="376"/><use href="#peaks" x="108" y="512"/>
+
+<!-- 东面巫山三峡 -->
+<use href="#peaks" x="916" y="286"/><use href="#peaks" x="926" y="426"/>
+
+<!-- 南面十万大山 -->
+<use href="#peaks" x="266" y="562"/><use href="#peaks" x="630" y="560"/><use href="#peaks" x="802" y="556"/>
+
+<!-- 巴蜀大泽 -->
+<path fill="#b6d6dc" stroke="#4d8b97" stroke-width="1.5" d="M362 474Q426 446 502 462Q542 486 506 512Q442 528 378 508Q336 496 362 474Z"/>
+
+<!-- 水系：灌江（岷江）与长江 -->
+<path d="M126 196Q194 252 246 312Q282 356 314 422" fill="none" stroke="#25869c" stroke-width="8" stroke-linecap="round"/>
+<!-- 灌江分水支渠 -->
+<path d="M254 322Q322 318 398 336Q462 352 512 394" fill="none" stroke="#4d9bb0" stroke-width="3.2" marker-end="url(#flow)"/>
+<!-- 长江干流 -->
+<path d="M22 446Q156 442 296 426Q442 406 604 388Q756 372 882 356L1038 352" fill="none" stroke="#25869c" stroke-width="12" stroke-linecap="round"/>
+<path d="M120 442L240 432M450 404L580 390M780 368L950 355" fill="none" stroke="#8dc8d4" stroke-width="2.2" marker-end="url(#flow)"/>
+
+<!-- 交通路线：秦岭蜀道、盆地官道、南下山口 -->
+<g fill="none" stroke="#9b483b" stroke-width="3.2" stroke-dasharray="7 5" stroke-linecap="round">
+  <!-- 秦岭蜀道（自北岭越栈道下灌江口与蜀中州府） -->
+  <path d="M472 74L464 138Q452 178 486 212Q506 238 456 276L348 312L262 324"/>
+  <!-- 盆地南下经大泽西缘越十万大山 -->
+  <path d="M456 276Q472 346 436 416Q406 472 442 534L448 590"/>
+  <!-- 沿江栈道东出三峡 -->
+  <path d="M518 396Q676 374 842 350L1018 334"/>
+</g>
+
+<!-- 节点建筑：灌江口二郎庙、蜀中州府、栈道关隘 -->
+<use href="#temple" x="252" y="314"/>
+<rect x="442" y="264" width="28" height="22" fill="#f7f2e0" stroke="#8a4c3b" stroke-width="1.8"/>
+<rect x="454" y="132" width="22" height="14" fill="#d9c6a3" stroke="#8a4c3b" stroke-width="1.5"/>
+
+<!-- 文字标注 -->
+<text x="476" y="96" class="red halo">↑ 秦岭蜀道（往关中都城）</text>
+<text x="466" y="170" class="s halo">秦岭栈道关隘</text>
+<text x="698" y="116" font-weight="bold" class="halo">秦　岭</text>
+<text x="96" y="330" font-weight="bold" class="halo">昆仑东麓</text>
+<text x="176" y="218" class="s sea halo">灌江（岷江）</text>
+<text x="252" y="284" class="red halo" font-weight="bold">灌江口 · 二郎庙</text>
+<text x="364" y="346" class="s sea">灌区水渠</text>
+<text x="536" y="278" font-weight="bold" class="halo">蜀中州府</text>
+<text x="652" y="310" font-size="22" font-weight="bold" class="halo">巴蜀盆地</text>
+<text x="628" y="422" class="sea" font-weight="bold">长　江</text>
+<text x="438" y="492" class="s sea">巴蜀大泽</text>
+<text x="938" y="324" class="red halo">三峡水口 →</text>
+<text x="938" y="384" class="s sea halo">往洞庭 · 江南</text>
+<text x="652" y="546" font-weight="bold" class="halo">十万大山</text>
+<text x="454" y="582" class="s red halo">↓ 南荒西山口（往雨林与蛊寨）</text>
+
+<!-- 南北剖面 -->
+<text x="234" y="636" font-size="20" font-weight="bold">南北地势剖面 · 秦岭—巴蜀盆地—巴蜀大泽—十万大山</text>
+<text x="816" y="636" class="s">北（左）→ 南（右）　蓝线为长江水面</text>
+<path fill="#a9d2dc" d="M518 740H618L594 756H542Z"/>
+<path fill="#b6d6dc" d="M674 744H758L742 752H688Z"/>
+<path fill="#d8e3d4" stroke="#476761" stroke-width="1.6" d="M40 718L142 678 238 696 316 738 518 740 542 756 594 756 618 740 674 744 688 752 742 752 758 744 824 720 916 678 1018 704V786H40Z"/>
+<path fill="none" stroke="#9b483b" stroke-width="2.6" stroke-dasharray="6 4" d="M142 678L238 696 316 738"/>
+<text x="142" y="668" class="red" font-weight="bold">秦岭脊线</text>
+<text x="242" y="718" class="s red">栈道下坡</text>
+<text x="412" y="726" font-weight="bold">巴蜀盆地（灌江口）</text>
+<text x="568" y="732" class="s sea">长江</text>
+<text x="716" y="736" class="s sea">巴蜀大泽</text>
+<text x="916" y="668" font-weight="bold">十万大山</text>
+</svg>

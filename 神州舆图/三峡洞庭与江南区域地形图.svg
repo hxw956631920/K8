@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
+<title>长江三峡、洞庭湖与江南水网</title>
+<desc>西接巴蜀出三峡，长江经洞庭湖（橘井水府）东流入东海；北接南北漕运通河洛，南岸为江南水网与名刹，西南越十万大山东山口通南荒。</desc>
+<style>
+  text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
+  .big{font-size:26px;font-weight:bold}
+  .s{font-size:14px}
+  .sea{fill:#1e6075}
+  .red{fill:#984637}
+  .halo{paint-order:stroke;stroke:#edf0e4;stroke-width:4px;stroke-linejoin:round}
+</style>
+<defs>
+  <marker id="flow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path fill="#147797" d="M0 0L5 2.5 0 5Z"/></marker>
+  <g id="peaks"><path d="M-52 16L-20 -16 -5 -3 14 -28 52 16Z" fill="#9fb9b2" stroke="#45645e" stroke-width="1.5"/><path d="M-20 -16L-14 5M14 -28L11 4" stroke="#45645e" fill="none"/></g>
+  <g id="temple" fill="#efe2bc" stroke="#8c6d36" stroke-width="1.5"><rect x="-14" y="-9" width="28" height="13"/><path d="M-19 -9Q0 -20 19 -9Z"/></g>
+</defs>
+<rect width="1060" height="812" fill="#faf8ef"/>
+<text x="236" y="44" class="big">长江三峡、洞庭湖与江南水网</text>
+<text x="886" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+
+<!-- 底板与东海 -->
+<rect x="22" y="68" width="1016" height="528" fill="#edf0e4" stroke="#567673" stroke-width="1.8"/>
+<path fill="#dceff0" stroke="#567673" stroke-width="1.8" d="M936 68H1038V596H856L896 522 924 446 958 386 922 332 952 252 924 166Z"/>
+
+<!-- 西部三峡山地 -->
+<path fill="#cedad0" stroke="#6c8981" stroke-width="1.4" d="M22 68H256L222 198 242 296 218 424 188 532 22 544Z"/>
+<use href="#peaks" x="108" y="182"/><use href="#peaks" x="184" y="216"/>
+<use href="#peaks" x="116" y="344"/><use href="#peaks" x="192" y="376"/>
+
+<!-- 南部十万大山东段 -->
+<path fill="#d4dfd5" stroke="#7d9690" stroke-width="1.4" d="M22 504Q250 518 480 514Q690 508 866 534L856 596H22Z"/>
+<use href="#peaks" x="164" y="562"/><use href="#peaks" x="342" y="556"/>
+<use href="#peaks" x="546" y="562"/><use href="#peaks" x="772" y="562"/>
+
+<!-- 洞庭湖 -->
+<path fill="#a9d2dc" stroke="#3c7e90" stroke-width="1.8" d="M352 338Q406 286 488 298Q566 312 558 394Q536 456 446 448Q346 436 352 338Z"/>
+<!-- 君山与橘井水府 -->
+<ellipse cx="458" cy="372" rx="34" ry="18" fill="#dce5d5" stroke="#567673" stroke-width="1.5"/>
+<circle cx="458" cy="372" r="5" fill="#1e6075"/>
+
+<!-- 长江干流 -->
+<path d="M22 252Q138 258 246 274Q348 286 446 292Q596 296 738 272Q848 256 952 248" fill="none" stroke="#25869c" stroke-width="16" stroke-linecap="round"/>
+<path d="M88 256L196 268M358 286L488 292M668 280L818 262" fill="none" stroke="#8dc8d4" stroke-width="2.2" marker-end="url(#flow)"/>
+<!-- 洞庭通江水口 -->
+<path d="M448 308V292" stroke="#25869c" stroke-width="14"/>
+
+<!-- 南北漕运北来汇江并入江南水网 -->
+<path d="M686 68Q692 164 704 274Q718 358 756 426Q788 468 842 478" fill="none" stroke="#1e7d96" stroke-width="6.5" stroke-dasharray="9 5"/>
+<!-- 江南水网支渠 -->
+<path d="M776 268Q806 336 846 392M662 356Q736 364 832 346M646 416Q732 426 838 408" fill="none" stroke="#4d9bb0" stroke-width="3"/>
+
+<!-- 纤道与南下山口陆路 -->
+<g fill="none" stroke="#9b483b" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round">
+  <!-- 三峡沿江纤道 -->
+  <path d="M26 226Q136 232 248 248L326 260"/>
+  <!-- 江南往西南越十万大山东山口 -->
+  <path d="M756 426Q704 476 668 532L652 590"/>
+</g>
+
+<!-- 节点建筑：三峡纤夫驿、江南水乡市镇、江南大寺 -->
+<rect x="242" y="236" width="22" height="14" fill="#d9c6a3" stroke="#8a4c3b" stroke-width="1.4"/>
+<rect x="742" y="346" width="32" height="24" fill="#f7f2e0" stroke="#8a4c3b" stroke-width="1.8"/>
+<use href="#temple" x="832" y="384"/>
+
+<!-- 标注 -->
+<text x="98" y="218" class="red halo">← 往巴蜀灌江口</text>
+<text x="156" y="298" font-size="20" font-weight="bold" class="halo">三　峡</text>
+<text x="272" y="226" class="s halo">峡口驿站</text>
+<text x="582" y="264" class="sea" font-weight="bold">长　江（长江水神）</text>
+<text x="686" y="96" class="sea halo" font-weight="bold">↑ 南北漕运（往河洛 · 泰山）</text>
+<text x="458" y="346" class="s red halo">君山 · 橘井水府</text>
+<text x="458" y="424" font-size="20" font-weight="bold" class="sea">洞庭湖</text>
+<text x="748" y="328" font-weight="bold" class="halo">江南市镇</text>
+<text x="832" y="412" class="red halo" font-weight="bold">江南大寺</text>
+<text x="786" y="464" font-size="20" font-weight="bold" class="halo">江南水网</text>
+<text x="984" y="216" font-size="22" font-weight="bold" class="sea">东　海</text>
+<text x="974" y="284" class="s sea">长江口 →</text>
+<text x="444" y="544" font-weight="bold" class="halo">十万大山东段</text>
+<text x="664" y="582" class="s red halo">↓ 东南山口（往南荒雨林）</text>
+
+<!-- 东西剖面 -->
+<text x="242" y="636" font-size="20" font-weight="bold">东西地势剖面 · 三峡—洞庭湖—江南水网—长江口</text>
+<text x="826" y="636" class="s">西（左）→ 东（右）　虚线为水府深度示意</text>
+<path fill="#a9d2dc" d="M892 748H1018V786H892Z"/>
+<path fill="#b6d6dc" d="M388 738H552L526 764H416Z"/>
+<path fill="#d8e3d4" stroke="#476761" stroke-width="1.6" d="M40 692L124 682 176 728 242 734 388 738 416 764 456 754 476 734 496 756 526 764 552 738 712 742 824 744 892 748 960 768 1018 776V786H40Z"/>
+<ellipse cx="476" cy="762" rx="28" ry="8" stroke="#1e6075" stroke-dasharray="3 3" stroke-width="1.5" fill="#9bcad5"/>
+<text x="118" y="672" font-weight="bold">三峡峭壁</text>
+<text x="272" y="724" class="s">峡口缓坡</text>
+<text x="476" y="724" class="red" font-weight="bold">君山 · 橘井水府</text>
+<text x="476" y="778" class="s sea">洞庭深水</text>
+<text x="698" y="730" font-weight="bold">江南水网 · 大寺</text>
+<text x="954" y="736" class="sea" font-weight="bold">长江口入东海</text>
+</svg>

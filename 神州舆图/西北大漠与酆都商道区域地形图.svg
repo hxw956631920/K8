@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
+<title>西北大漠、五庄观、火焰山与酆都商道</title>
+<desc>东接关中经秦岭西端五庄观入大漠南缘，向西经翠云山火焰山翻越昆仑山口往西天诸国，向北穿沙道抵不周山东麓酆都城与鬼门关，城东留黑水微脉。</desc>
+<style>
+  text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
+  .big{font-size:26px;font-weight:bold}
+  .s{font-size:14px}
+  .sea{fill:#1e6075}
+  .red{fill:#984637}
+  .halo{paint-order:stroke;stroke:#edf0e4;stroke-width:4px;stroke-linejoin:round}
+  .halo-sand{paint-order:stroke;stroke:#efe8d4;stroke-width:4px;stroke-linejoin:round}
+</style>
+<defs>
+  <marker id="flow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path fill="#147797" d="M0 0L5 2.5 0 5Z"/></marker>
+  <g id="peaks"><path d="M-54 16L-20 -16 -5 -3 16 -28 54 16Z" fill="#9fb9b2" stroke="#45645e" stroke-width="1.5"/><path d="M-20 -16L-14 5M16 -28L12 4" stroke="#45645e" fill="none"/></g>
+  <g id="gate" fill="#d9c6a3" stroke="#8a4c3b" stroke-width="1.6"><path d="M-12 0V-14H12V0H5V-6A5 5 0 0 0 -5 -6V0Z"/><path d="M-16 -16Q0 -23 16 -16L12 -12H-12Z"/></g>
+  <g id="temple" fill="#ece2c8" stroke="#567673" stroke-width="1.5"><rect x="-14" y="-9" width="28" height="13"/><path d="M-19 -9Q0 -20 19 -9Z"/></g>
+</defs>
+<rect width="1060" height="812" fill="#faf8ef"/>
+<text x="272" y="44" class="big">西北大漠、五庄观、火焰山与酆都商道</text>
+<text x="886" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+
+<!-- 底板 -->
+<rect x="22" y="68" width="1016" height="528" fill="#edf0e4" stroke="#567673" stroke-width="1.8"/>
+
+<!-- 西侧昆仑山脉与不周山 -->
+<path fill="#cedad0" stroke="#6c8981" stroke-width="1.5" d="M22 68H258L226 196 244 316 218 446 246 596H22Z"/>
+<use href="#peaks" x="152" y="164" transform="translate(152 164) scale(1.15) translate(-152 -164)"/>
+<use href="#peaks" x="112" y="294"/>
+<use href="#peaks" x="118" y="468"/>
+<use href="#peaks" x="156" y="556"/>
+
+<!-- 西北大漠 -->
+<path fill="#efe8d4" stroke="#b9ad8e" stroke-width="1.4" stroke-dasharray="5 4" d="M242 212Q440 192 678 214Q792 246 774 342Q720 402 520 412Q310 418 232 378Z"/>
+<path stroke="#b9ad8e" stroke-width="1.4" fill="none" d="M356 266Q396 254 436 266T516 266M526 322Q566 310 606 322T686 322M336 356Q376 346 416 356"/>
+
+<!-- 东南秦岭西端（万寿山台地） -->
+<path fill="#d4dfd5" stroke="#7d9690" stroke-width="1.4" d="M618 596Q658 512 786 498Q918 492 1038 518V596Z"/>
+<use href="#peaks" x="726" y="562"/><use href="#peaks" x="886" y="564"/>
+
+<!-- 翠云山 · 火焰山 -->
+<use href="#peaks" x="328" y="384" transform="translate(328 384) scale(0.95) translate(-328 -384)"/>
+<path d="M306 368Q328 344 350 368" fill="none" stroke="#c04b36" stroke-width="2.6"/>
+
+<!-- 黄河上游 -->
+<path d="M212 436Q380 444 568 432Q768 418 898 358Q976 312 1038 242" fill="none" stroke="#25869c" stroke-width="12" stroke-linecap="round"/>
+<path d="M320 439L450 436M680 422L810 392" fill="none" stroke="#8dc8d4" stroke-width="2.2" marker-end="url(#flow)"/>
+
+<!-- 黑水微脉（酆都城东汇入北缘洼地） -->
+<path d="M642 152Q728 142 806 158Q858 168 896 154" fill="none" stroke="#365763" stroke-width="4" stroke-dasharray="6 4"/>
+<ellipse cx="914" cy="154" rx="34" ry="14" fill="#b4cbd1" stroke="#4f6f78" stroke-width="1.4"/>
+
+<!-- 干线商道与分岔 -->
+<g fill="none" stroke="#9b483b" stroke-width="3.2" stroke-dasharray="7 5" stroke-linecap="round">
+  <!-- 东来官道经五庄观 -> 大漠南缘驿镇 -> 火焰山 -> 昆仑山口 -->
+  <path d="M1018 486L838 492Q698 488 588 456Q456 436 352 406Q248 394 148 392L42 392"/>
+  <!-- 大漠南缘驿镇分路北上穿大漠抵酆都城 -->
+  <path d="M562 452Q526 364 496 286Q466 218 446 168"/>
+  <!-- 酆都城东通鬼门关 -->
+  <path d="M468 152H556"/>
+</g>
+
+<!-- 关键节点图标：酆都城、鬼门关、大漠废城、南缘驿镇、五庄观 -->
+<rect x="424" y="138" width="44" height="28" fill="#e5e2dc" stroke="#5a4f4a" stroke-width="2"/>
+<use href="#gate" x="568" y="158"/>
+<rect x="518" y="294" width="22" height="16" fill="#e3dac2" stroke="#8b7a5e" stroke-width="1.3" stroke-dasharray="3 2"/>
+<rect x="548" y="446" width="26" height="16" fill="#d9c6a3" stroke="#8a4c3b" stroke-width="1.5"/>
+<use href="#temple" x="838" y="486"/>
+
+<!-- 文字标注 -->
+<text x="116" y="96" class="s halo">↖ 昆仑北支往北海</text>
+<text x="156" y="198" font-size="19" font-weight="bold" class="halo">不周山</text>
+<text x="446" y="124" font-size="19" font-weight="bold" class="halo">酆都城</text>
+<text x="568" y="186" class="red halo" font-weight="bold">鬼门关（通幽冥）</text>
+<text x="768" y="134" class="s halo" fill="#365763">黑水微脉</text>
+<text x="914" y="184" class="s halo" fill="#365763">北缘洼地（待定）</text>
+<text x="896" y="96" class="s halo">↑ 往北荒草原</text>
+
+<text x="456" y="246" font-size="22" font-weight="bold" fill="#6b5c3e" class="halo-sand">西 北 大 漠</text>
+<text x="598" y="308" class="s halo-sand">废城古冢</text>
+<text x="328" y="340" class="red halo-sand" font-weight="bold">翠云山 · 火焰山</text>
+<text x="108" y="376" class="red halo" font-weight="bold">← 昆仑山口</text>
+<text x="108" y="418" class="s halo">（往西天诸国）</text>
+
+<text x="562" y="484" class="s halo">大漠南缘驿镇</text>
+<text x="716" y="408" class="sea halo" font-weight="bold">黄河上游</text>
+<text x="838" y="522" class="red halo" font-weight="bold">五庄观（万寿山）</text>
+<text x="954" y="468" class="red halo">往关中都城 →</text>
+
+<!-- 南北剖面 -->
+<text x="242" y="636" font-size="20" font-weight="bold">南北地势剖面 · 不周山/酆都—大漠—黄河上游—五庄观</text>
+<text x="832" y="636" class="s">北（左）→ 南（右）　虚线为沙道与官道</text>
+<path fill="#a9d2dc" d="M642 746H716L696 760H662Z"/>
+<path fill="#d8e3d4" stroke="#476761" stroke-width="1.6" d="M40 718L116 678 186 724 286 728 388 738 566 742 642 746 662 760 696 760 716 746 792 722 868 688 942 696 1018 678V786H40Z"/>
+<path fill="#efe8d4" d="M342 734L588 742 588 756 342 752Z"/>
+<text x="116" y="668" font-weight="bold">不周山</text>
+<text x="242" y="710" class="red" font-weight="bold">酆都城 · 鬼门关</text>
+<text x="468" y="728" fill="#6b5c3e" font-weight="bold">西北大漠沙道</text>
+<text x="679" y="734" class="s sea">黄河上游</text>
+<text x="868" y="676" class="red" font-weight="bold">五庄观台地</text>
+</svg>

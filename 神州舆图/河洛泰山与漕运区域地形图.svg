@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
+<title>河洛、泰山（东岳）与南北漕运</title>
+<desc>西扼潼关接关中，黄河东流经河洛漕仓入东海；南北漕运自河洛南通江南，东岳泰山立于黄河下游南岸，南麓设封禅登道并东通东海之滨。</desc>
+<style>
+  text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
+  .big{font-size:26px;font-weight:bold}
+  .s{font-size:14px}
+  .sea{fill:#1e6075}
+  .red{fill:#984637}
+  .halo{paint-order:stroke;stroke:#edf0e4;stroke-width:4px;stroke-linejoin:round}
+</style>
+<defs>
+  <marker id="flow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path fill="#147797" d="M0 0L5 2.5 0 5Z"/></marker>
+  <g id="peaks"><path d="M-56 18L-22 -18 -6 -4 14 -34 56 18Z" fill="#9fb9b2" stroke="#45645e" stroke-width="1.6"/><path d="M-22 -18L-14 6M14 -34L11 4" stroke="#45645e" fill="none"/></g>
+  <g id="gate" fill="#d9c6a3" stroke="#8a4c3b" stroke-width="1.6"><path d="M-12 0V-14H12V0H5V-6A5 5 0 0 0 -5 -6V0Z"/><path d="M-16 -16Q0 -23 16 -16L12 -12H-12Z"/></g>
+</defs>
+<rect width="1060" height="812" fill="#faf8ef"/>
+<text x="236" y="44" class="big">河洛、泰山（东岳）与南北漕运</text>
+<text x="886" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+
+<!-- 底板与东海 -->
+<rect x="22" y="68" width="1016" height="528" fill="#edf0e4" stroke="#567673" stroke-width="1.8"/>
+<path fill="#dceff0" stroke="#567673" stroke-width="1.8" d="M906 68H1038V596H944L922 528 958 456 986 410 936 376 902 318 938 242 918 164Z"/>
+
+<!-- 西侧秦岭余脉（伏牛/崤函） -->
+<path fill="#d4dfd5" stroke="#7d9690" stroke-width="1.4" d="M22 334Q96 322 152 368Q192 406 238 452L218 596H22Z"/>
+<use href="#peaks" x="88" y="418"/><use href="#peaks" x="156" y="512"/>
+
+<!-- 黄河干流（北来折东入东海） -->
+<path d="M126 68V252Q130 288 184 282Q340 264 520 248Q720 232 924 202" fill="none" stroke="#25869c" stroke-width="15" stroke-linecap="round"/>
+<path d="M230 276L360 262M520 248L660 234M760 222L880 208" fill="none" stroke="#8dc8d4" stroke-width="2.2" marker-end="url(#flow)"/>
+<!-- 渭水西来汇黄河 -->
+<path d="M22 292Q76 290 126 266" fill="none" stroke="#25869c" stroke-width="6"/>
+<!-- 洛水汇黄河 -->
+<path d="M210 388Q292 342 366 268" fill="none" stroke="#4d9bb0" stroke-width="4.5"/>
+
+<!-- 南北漕运水脉（自河洛漕仓向南通江南） -->
+<path d="M466 254Q516 336 534 428Q548 510 564 596" fill="none" stroke="#1e7d96" stroke-width="7" stroke-dasharray="10 5"/>
+<path d="M518 358L534 432M542 478L556 548" fill="none" stroke="#147797" stroke-width="2.2" marker-end="url(#flow)"/>
+
+<!-- 东岳泰山山体 -->
+<path fill="#cedad0" stroke="#5d7b73" stroke-width="1.6" d="M652 384Q692 292 778 286Q856 294 878 378Q862 436 772 444Q674 440 652 384Z"/>
+<use href="#peaks" x="774" y="362" transform="translate(774 362) scale(1.26) translate(-774 -362)"/>
+<!-- 封禅登道（自南麓东岳庙登顶） -->
+<path d="M774 446Q762 414 786 386L774 342" fill="none" stroke="#9b483b" stroke-width="3"/>
+
+<!-- 官道与渡口 -->
+<g fill="none" stroke="#9b483b" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round">
+  <!-- 西出潼关接关中 -> 河洛 -> 泰山南麓 -> 东海沿岸 -->
+  <path d="M24 316H142Q248 316 368 334Q520 356 646 446Q732 468 836 456L954 446"/>
+  <!-- 河洛北渡往北荒/东北 -->
+  <path d="M368 334L412 256L466 142L538 76"/>
+  <!-- 东渡北上东北山林 -->
+  <path d="M774 286Q788 206 818 128L844 76"/>
+</g>
+
+<!-- 关键建筑图标 -->
+<use href="#gate" x="136" y="320"/>
+<!-- 河洛重镇与漕仓 -->
+<rect x="342" y="316" width="44" height="32" fill="#f7f2e0" stroke="#8a4c3b" stroke-width="2"/>
+<rect x="444" y="268" width="42" height="24" fill="#ece2c8" stroke="#4d7068" stroke-width="1.6"/>
+<!-- 东岳庙 -->
+<rect x="758" y="446" width="32" height="18" fill="#f2e6c8" stroke="#8a4c3b" stroke-width="1.7"/>
+
+<!-- 标注 -->
+<text x="66" y="276" class="s sea">渭水</text>
+<text x="86" y="346" class="red halo">← 往关中都城</text>
+<text x="164" y="302" class="red halo" font-weight="bold">潼关</text>
+<text x="276" y="236" class="sea" font-weight="bold">黄　河（河伯所司）</text>
+<text x="242" y="380" class="s sea">洛水</text>
+<text x="364" y="370" font-weight="bold" class="halo">河洛重镇</text>
+<text x="466" y="312" class="s halo">河洛漕仓</text>
+<text x="476" y="106" class="s halo">↑ 渡河往北荒</text>
+<text x="820" y="106" class="s halo">↑ 往东北山林（青丘）</text>
+<text x="598" y="492" class="sea halo" font-weight="bold">南北漕运</text>
+<text x="564" y="582" class="s sea halo">↓ 往长江 · 江南</text>
+<text x="774" y="394" font-size="20" font-weight="bold" class="red halo">泰山（东岳）</text>
+<text x="774" y="484" class="red halo">东岳庙 · 封禅登道</text>
+<text x="688" y="310" class="s halo">蒿里旧脉（山阴）</text>
+<text x="988" y="316" font-size="24" font-weight="bold" class="sea">东　海</text>
+<text x="954" y="476" class="s red halo">东海沿岸 →</text>
+<text x="954" y="496" class="s sea halo">（渡海往花果山）</text>
+
+<!-- 东西剖面 -->
+<text x="246" y="636" font-size="20" font-weight="bold">东西地势剖面 · 潼关—河洛平原—泰山—东海之滨</text>
+<text x="826" y="636" class="s">西（左）→ 东（右）　褐线为封禅登道</text>
+<path fill="#a9d2dc" d="M896 742H1018V786H896Z"/>
+<path fill="#d8e3d4" stroke="#476761" stroke-width="1.6" d="M40 718L116 694 176 728 320 740 462 742 480 752 508 752 526 742 644 736 706 716 776 678 844 718 896 742 948 764 1018 772V786H40Z"/>
+<path fill="#8dc4d4" d="M466 742H522L506 752H482Z"/>
+<path fill="none" stroke="#9b483b" stroke-width="2.6" d="M688 722L736 698 776 678"/>
+<text x="116" y="684" class="red" font-weight="bold">潼关隘口</text>
+<text x="296" y="728" font-weight="bold">河洛平原</text>
+<text x="494" y="730" class="s sea">漕运水渠</text>
+<text x="688" y="710" class="s red">东岳庙</text>
+<text x="776" y="668" class="red" font-weight="bold">泰山主峰</text>
+<text x="956" y="732" class="sea" font-weight="bold">东海之滨</text>
+</svg>

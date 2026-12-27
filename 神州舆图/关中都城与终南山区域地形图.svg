@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
+<title>关中都城与终南山 · 渭南坊市与秦岭北麓</title>
+<desc>北临渭水渡口，中土都城居关中平原，宫城居北、朱雀大街贯南北、东西二市分列，司天台、大城隍与大寺各有落位；南出城门直抵终南山北麓与进山诸道。</desc>
+<style>
+  text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
+  .big{font-size:26px;font-weight:bold}
+  .s{font-size:14px}
+  .sea{fill:#1e6075}
+  .red{fill:#984637}
+  .halo{paint-order:stroke;stroke:#edf0e4;stroke-width:4px;stroke-linejoin:round}
+</style>
+<defs>
+  <marker id="flow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path fill="#147797" d="M0 0L5 2.5 0 5Z"/></marker>
+  <g id="peaks"><path d="M-58 18L-22 -16 -6 -2 16 -28 58 18Z" fill="#9fb9b2" stroke="#45645e" stroke-width="1.5"/><path d="M-22 -16L-15 6M16 -28L12 4" stroke="#45645e" fill="none"/></g>
+</defs>
+<rect width="1060" height="812" fill="#faf8ef"/>
+<text x="262" y="44" class="big">关中都城与终南山 · 渭南坊市与北麓</text>
+<text x="886" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+
+<!-- 地图底板 -->
+<rect x="22" y="68" width="1016" height="528" fill="#edf0e4" stroke="#567673" stroke-width="1.8"/>
+
+<!-- 北侧渭水平原与渭水 -->
+<path fill="#e3ebd9" d="M22 68H1038V168Q780 154 530 164T22 158Z"/>
+<path d="M22 128Q240 112 470 124T880 118L1038 122" fill="none" stroke="#25869c" stroke-width="16" stroke-linecap="round"/>
+<path d="M90 126H220M440 123H590M780 120H920" fill="none" stroke="#8dc8d4" stroke-width="2.2" marker-end="url(#flow)"/>
+<text x="150" y="102" class="sea">渭水（东汇黄河 →）</text>
+<rect x="506" y="114" width="48" height="24" fill="#d9c6a3" stroke="#8a4c3b" stroke-width="1.6"/>
+<text x="606" y="106" class="red">渭水北渡</text>
+
+<!-- 终南山（秦岭北麓山带） -->
+<path fill="#cedad0" stroke="#6c8981" stroke-width="1.5" d="M22 456Q210 434 420 448Q620 436 820 446L1038 438V596H22Z"/>
+<use href="#peaks" x="152" y="518"/>
+<use href="#peaks" x="328" y="508"/>
+<use href="#peaks" x="530" y="520" transform="translate(530 520) scale(1.22) translate(-530 -520)"/>
+<use href="#peaks" x="748" y="512"/>
+<use href="#peaks" x="920" y="518"/>
+
+<!-- 中土都城（类长安唐风方城） -->
+<g transform="translate(530 294)">
+  <rect x="-192" y="-114" width="384" height="228" fill="#f7f2e0" stroke="#8a4c3b" stroke-width="3"/>
+  <!-- 里坊网格 -->
+  <path stroke="#cbbda0" stroke-width="1.1" d="M-192 -56H192M-192 0H192M-192 56H192M-128 -114V114M-64 -114V114M64 -114V114M128 -114V114"/>
+  <!-- 宫城与皇城 -->
+  <rect x="-74" y="-114" width="148" height="58" fill="#ecd9b0" stroke="#8a4c3b" stroke-width="2"/>
+  <rect x="-74" y="-56" width="148" height="40" fill="#f2e6c8" stroke="#8a4c3b" stroke-width="1.6"/>
+  <!-- 朱雀大街 -->
+  <rect x="-12" y="-16" width="24" height="130" fill="#e6d6b5" stroke="#9b483b" stroke-width="1.4"/>
+  <!-- 东西二市 -->
+  <rect x="-156" y="-8" width="56" height="52" fill="#e8dfc6" stroke="#7d6e52" stroke-width="1.5"/>
+  <rect x="100" y="-8" width="56" height="52" fill="#e8dfc6" stroke="#7d6e52" stroke-width="1.5"/>
+  <!-- 司天台 / 大城隍 / 大寺 -->
+  <rect x="-56" y="-50" width="44" height="28" fill="#dce7e2" stroke="#3c6662" stroke-width="1.4"/>
+  <rect x="-152" y="64" width="52" height="34" fill="#e2d9d5" stroke="#7a4c42" stroke-width="1.4"/>
+  <rect x="100" y="64" width="56" height="34" fill="#efe2bc" stroke="#8c6d36" stroke-width="1.4"/>
+  <!-- 四向城门缺口 -->
+  <rect x="-14" y="-118" width="28" height="8" fill="#f7f2e0"/>
+  <rect x="-14" y="110" width="28" height="8" fill="#f7f2e0"/>
+  <rect x="-196" y="-12" width="8" height="24" fill="#f7f2e0"/>
+  <rect x="188" y="-12" width="8" height="24" fill="#f7f2e0"/>
+  <!-- 城内标注 -->
+  <text x="0" y="-79" class="red" font-weight="bold">宫城（朝廷）</text>
+  <text x="26" y="-31" class="s">皇城百司</text>
+  <text x="-34" y="-31" class="s">司天台</text>
+  <text x="-128" y="23" class="s">西市</text>
+  <text x="128" y="23" class="s">东市</text>
+  <text x="-126" y="86" class="s red">大城隍</text>
+  <text x="128" y="86" class="s">城南大寺</text>
+  <text x="0" y="54" class="s red" writing-mode="tb">朱雀大街</text>
+</g>
+
+<!-- 城外干线与山道 -->
+<g fill="none" stroke="#9b483b" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round">
+  <!-- 北通渭水北渡 -->
+  <path d="M530 176V138M530 114V78"/>
+  <!-- 西出西门往五庄观/大漠 -->
+  <path d="M334 294H46"/>
+  <!-- 东出东门往潼关/河洛 -->
+  <path d="M726 294H1016"/>
+  <!-- 南出南门直抵终南山道观与山口 -->
+  <path d="M530 412V468L572 528L618 574"/>
+  <!-- 西南分路入秦岭蜀道 -->
+  <path d="M530 434Q410 442 292 474L192 568"/>
+</g>
+
+<!-- 终南山麓节点 -->
+<g fill="#e6dec7" stroke="#567673" stroke-width="1.5">
+  <rect x="556" y="458" width="28" height="16"/>
+  <path d="M552 458Q570 446 588 458Z"/>
+  <rect x="268" y="468" width="26" height="14"/>
+</g>
+
+<!-- 城外与山麓标注 -->
+<text x="530" y="88" class="s halo">↑ 往黄河大弯 · 北荒</text>
+<text x="164" y="276" class="red halo">← 西行官道（往五庄观 · 大漠）</text>
+<text x="892" y="276" class="red halo">东行官道（往河洛 · 泰山）→</text>
+<text x="646" y="472" class="s halo">终南山麓道观</text>
+<text x="530" y="544" font-size="22" font-weight="bold" class="halo">终　南　山</text>
+<text x="688" y="576" class="s red halo">山中巡行旧路（钟馗）</text>
+<text x="206" y="586" class="s red halo">↙ 秦岭蜀道口（往巴蜀灌江口）</text>
+<text x="282" y="458" class="s halo">谷口驿亭</text>
+
+<!-- 南北地势剖面 -->
+<text x="224" y="636" font-size="20" font-weight="bold">南北地势剖面 · 渭水—中土都城—终南山</text>
+<text x="794" y="636" class="s">北（左）→ 南（右）　褐线为官道与山径</text>
+<path fill="#a9d2dc" d="M126 734H224L202 752H148Z"/>
+<path fill="#d8e3d4" stroke="#476761" stroke-width="1.6" d="M40 726L126 734 148 752 202 752 224 734 316 728 576 724 656 716 742 702 856 678 946 694 1018 682V786H40Z"/>
+<!-- 城墙剪影 -->
+<path fill="#f2e6c8" stroke="#8a4c3b" stroke-width="1.6" d="M352 726V704H364V714H416V696H454V714H532V704H544V724Z"/>
+<text x="175" y="720" class="s sea">渭水渡口</text>
+<text x="448" y="688" class="red" font-weight="bold">中土都城（关中平原）</text>
+<text x="708" y="698" class="s">山麓道观</text>
+<text x="856" y="668" class="red" font-weight="bold">终南山脊</text>
+<text x="976" y="714" class="s">秦岭深处</text>
+</svg>
