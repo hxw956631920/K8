@@ -163,6 +163,9 @@
 <rect x="918" y="1006" width="10" height="10" fill="#d97c73" stroke="none" stroke-width="2" rx="5"/>
 <path d="M318 133C436 182 282 224 315 308S331 423 304 507S497 571 404 676S281 717 328 794" stroke="#478b96" stroke-width="28" fill="none" />
 <path d="M318 133C436 182 282 224 315 308S331 423 304 507S497 571 404 676S281 717 328 794" stroke="#92d4d6" stroke-width="24" fill="none" />
+<path d="M295 813C262 896 154 865 155 966V1035" fill="none" stroke="#478b96" stroke-width="19"/>
+<path d="M295 813C262 896 154 865 155 966V1035" fill="none" stroke="#92d4d6" stroke-width="15"/>
+<path d="M155 1038l-14 -22h28Z" fill="#195e73"/>
 <path d="M320 780C253 774 225 831 315 840S459 799 343 775" stroke="#478b96" stroke-width="2" fill="#92d4d6" />
 <text x="337" y="818" font-size="20" font-weight="600" fill="#195e73" stroke="#faf8ed" stroke-width="0" paint-order="stroke">饮马塘</text>
 <text x="224" y="272" font-size="22" font-weight="600" fill="#195e73" stroke="#faf8ed" stroke-width="0" paint-order="stroke">山溪</text>
@@ -296,5 +299,5 @@
 <text x="724" y="1237" font-size="18" font-weight="600" fill="#875c30" stroke="#faf8ed" stroke-width="0" paint-order="stroke">牧道</text>
 <text x="1354" y="1129" font-size="23" font-weight="600" fill="#294e46" stroke="#faf8ed" stroke-width="0" paint-order="stroke">驿马　　牧门 → 桥下东岸 → 北牧区</text>
 <text x="1354" y="1176" font-size="21" font-weight="600" fill="#294e46" stroke="#faf8ed" stroke-width="0" paint-order="stroke">御马　　西北牧门通草场，西南马门通试马场</text>
-<text x="1354" y="1225" font-size="18" font-weight="600" fill="#294e46" stroke="#faf8ed" stroke-width="0" paint-order="stroke">水路暂绘至饮马塘　·　马匹与建筑不按实数及比例</text>
+<text x="1354" y="1225" font-size="18" font-weight="600" fill="#294e46" stroke="#faf8ed" stroke-width="0" paint-order="stroke">塘水南流入瑶池西北角　·　马匹与建筑不按实数及比例</text>
 </svg>

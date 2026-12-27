@@ -424,4 +424,7 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <path d="M1290 1394h65" stroke="#953e30" stroke-width="21"/><path d="M1290 1394h65" stroke="#ffd39c" stroke-width="13"/><path d="M1290 1394h65" stroke="#a84734" stroke-width="3" stroke-dasharray="5 10"/>
 <text x="1985" y="1401" class="small faint">兜率宫仅标上山方向</text>
 </g>
+<path d="M520 531C486 567 382 550 378 616S386 757 365 806Q352 846 388 900" fill="none" stroke="#478b96" stroke-width="14"/>
+<path d="M520 531C486 567 382 550 378 616S386 757 365 806Q352 846 388 900" fill="none" stroke="#92d4d6" stroke-width="10"/>
+<path d="M342 856l39 -6 3 17 -39 6Z" fill="#ebdfc5" stroke="#856641" stroke-width="2"/>
 </svg>
