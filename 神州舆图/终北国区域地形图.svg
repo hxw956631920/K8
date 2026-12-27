@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812">
+<title>终北国 · 壶领山与神瀵四流</title>
+<desc>一泉向四隅分流，在围山内麓下渗。南北山口之间的路绕行东侧两泽外缘。</desc>
+<style>text{font:19px "Noto Serif CJK SC",serif;fill:#21484a;text-anchor:middle}.big{font-size:27px;font-weight:bold}.s{font-size:16px}.sea{fill:#1e6075}.rock{fill:#553e5b}</style>
+<rect width="1060" height="812" fill="#faf8ef"/>
+<defs>
+<marker id="flow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path fill="#147797" d="M0 0L5 2.5 0 5Z"/></marker>
+<g id="pool" fill="#8ac4c7" stroke="#569fa6"><path d="M-37 1Q-31 -19 -8 -11Q26 -22 36 5Q15 21 3 12Q-28 20 -37 1Z"/><path fill="none" d="M-24 21l16 -1M14 -20h14"/></g>
+<path id="peaks" d="M-54 15L-18 -16 -6 -4 16 -24 54 15 15 -6 1 8 -14 0Z" fill="#89a69d" stroke="#54756b"/>
+</defs>
+<text x="224" y="44" class="big">终北国 · 壶领山与神瀵四流</text><text x="880" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+<rect x="22" y="68" width="1016" height="528" fill="#dceef0"/>
+<path fill="#284b5a" d="M22 68H1038V119L811 95 651 110 339 101 22 120Z"/>
+<text x="523" y="92" style="fill:white">北冥 · 不冻黑海</text>
+<path fill="#fafdfa" d="M22 120L339 101 651 110 811 95 1038 119V143L889 139 817 161 647 148 516 157 293 142 22 174Z"/>
+<text x="521" y="135" class="sea">连冰</text>
+<path fill="#fff" stroke="#96bfc5" d="M112 196l34-24 28 14 -12 11Z M819 184l34-13 21 19 -46 7Z M416 167l17-13 24 11 -19 8Z"/>
+<text x="930" y="184" class="sea">浮冰</text>
+<path fill="#c5d8cd" stroke="#466863" stroke-width="2" d="M124 323L206 229 344 181 460 202 600 178 728 202 839 186 947 276 917 375 951 417 825 501 667 524 553 505 397 535 244 497 151 429Z"/>
+<path fill="#edf0dc" stroke="#99b2a2" d="M205 339Q227 231 417 234L551 246Q849 188 858 348Q888 502 567 459Q195 528 205 339Z"/>
+<g><use href="#peaks" x="294" y="225"/><use href="#peaks" x="711" y="223"/><use href="#peaks" x="182" y="335"/><use href="#peaks" x="889" y="314"/><use href="#peaks" x="361" y="495"/><use href="#peaks" x="723" y="489"/></g>
+<path d="M442 345L494 299 561 301 608 349 561 395 486 385Z" fill="#b0c5a6" stroke="#729284"/>
+<use href="#pool" x="296" y="286"/><use href="#pool" x="310" y="418"/><use href="#pool" x="738" y="283"/><use href="#pool" x="733" y="413"/>
+<g stroke="#147797" stroke-width="4" fill="none" marker-end="url(#flow)">
+<path d="M523 345Q454 286 406 302T311 287"/>
+<path d="M523 345Q457 406 417 391T325 415"/>
+<path d="M523 345Q599 283 638 303T721 286"/>
+<path d="M523 345Q592 403 633 389T717 411"/>
+</g>
+<circle cx="523" cy="345" r="11" fill="#187d99" stroke="white" stroke-width="3"/>
+<text x="522" y="322">壶领山</text><text x="523" y="382" class="sea">神瀵</text>
+<text x="345" y="357">内原</text><text x="717" y="357" class="sea">东麓浅泽</text>
+<path d="M526 511L509 478 534 446 521 402 M534 446L642 451 764 445 805 403 815 324 790 260 661 248 559 265 534 225 555 186" stroke="#a46738" fill="none" stroke-width="4"/>
+<g fill="#a46738"><circle cx="534" cy="446" r="6"/><circle cx="521" cy="402" r="5"/><circle cx="555" cy="187" r="5"/><path d="M518 502H535V525H518Z"/></g>
+<text x="470" y="435" class="s">岔路</text><text x="458" y="485">南鞍</text><text x="481" y="228">北鞍</text><text x="604" y="173" class="s">北岸</text>
+<text x="849" y="374" class="s">山脚路</text>
+<text x="455" y="551">南岸渡口</text><text x="236" y="568" class="big sea">北　海</text>
+<path d="M531 527L748 573" stroke="#246582" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="882" y="579" class="sea">东南 · 沧海岛北岬</text>
+<text x="172" y="637">沿西北支展开 · 水流剖面</text><text x="765" y="637" class="s">蓝箭头为水流　褐线为陆路　虚线为海上来向</text>
+<path fill="#cedec9" stroke="#476761" d="M40 751L132 675H194L252 724 355 735 655 754 774 754 938 668 1017 760V790H40Z"/>
+<path fill="none" stroke="#147797" stroke-width="4" marker-end="url(#flow)" d="M163 718V669H194L252 720 355 731 646 750"/>
+<path fill="#8ac4c7" d="M646 750H776Q707 771 646 750Z"/>
+<path d="M683 756v25M712 756v25M741 756v25" stroke="#147797" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="153" y="659" class="s">滋穴</text><text x="153" y="759">壶领山</text><text x="454" y="701">内原缓降</text><text x="711" y="732">浅泽下渗</text><text x="909" y="741">外围高山</text>
+</svg>
