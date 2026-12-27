@@ -310,11 +310,12 @@ path,rect,polyline{stroke-linejoin:round;stroke-linecap:round}
 <text x="884" y="1332" class="small gold">南堤</text>
 </g>
 <g id="service-yard"><title>御马监南坡的杂役院过翠水小桥通北廊</title>
-<rect x="929" y="596" width="169" height="80" class="court"/>
+<rect x="905" y="596" width="90" height="80" class="court"/><text x="950" y="643" class="bold">力士院</text>
+<rect x="1005" y="596" width="93" height="80" class="court"/>
 <path d="M1050 675L1110 746L1110 810" stroke="#986448" stroke-width="14" fill="none"/>
 <path d="M1050 675L1110 746L1110 810" stroke="#f5e0b9" stroke-width="10" fill="none"/>
 <path d="M1061 702l16 -14 38 45 -16 14Z" fill="#f5e0b9" stroke="#89582d" stroke-width="2"/>
-<text x="1014" y="644" class="bold">杂役院</text></g>
+<text x="1051" y="644" class="bold">杂役院</text></g>
 <g id="palace"><title>回车场入东门，穿前庭到宝阁，西出至瑶台。北廊供酒，园门旁的送果廊接宝阁侧门</title>
 <path d="M1323 870Q1362 833 1401 870L1412 931Q1398 979 1352 975Q1308 971 1306 926Z" fill="#faeac2" stroke="#ba9e65" stroke-width="2"/>
 <text x="1359" y="921" class="small gold bold">回车场</text>
