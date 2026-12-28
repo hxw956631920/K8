@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="930" viewBox="0 0 1060 930">
+<title>北荒 · 从黄河大弯到北海南岸</title>
+<desc>关中北路与东北山林西麓路在草原北缘相会。入寒林，绕石湖东岸，经低鞍穿令正之谷到海岸。昆仑北支在西。</desc>
+<style>text{font:19px "Noto Serif CJK SC",serif;fill:#21484a;text-anchor:middle}.big{font-size:27px;font-weight:bold}.s{font-size:16px}.sea{fill:#1e6075}.rock{fill:#553e5b}</style>
+<rect width="1060" height="930" fill="#faf8ef"/>
+<defs>
+<path id="m" d="M-54 15L-18 -16 -6 -4 16 -24 54 15 15 -6 1 8 -14 0Z" fill="#98b0a9" stroke="#506d66"/>
+<g id="f" fill="#799b87" stroke="#456e63"><path d="M0 0l12 -23 12 23H0M25 5l16 -34 16 34Z"/><path d="M12 0v9M41 4v9"/></g>
+</defs>
+<text x="250" y="44" class="big">北荒 · 从黄河大弯到北海南岸</text><text x="881" y="44" class="s">北 ↑　方位示意 · 不等比</text>
+<rect x="22" y="68" width="1016" height="628" fill="#edead6"/>
+<path fill="#dfe8cd" d="M22 404H1038V555Q825 534 721 581L514 572 295 598 22 544Z"/>
+<path fill="#c1d8ca" d="M22 379H1038V536Q901 497 796 541L680 476 555 510 324 483 22 523Z"/>
+<path fill="#edf5f4" d="M22 131H1038V356L828 405 727 389 503 414 301 388 22 433Z"/>
+<path fill="#c5e1e9" stroke="#68939c" d="M22 68H1038V149L904 130 771 153 629 135 541 155 387 130 260 150 127 124 22 150Z"/>
+<path fill="white" stroke="#87b5be" d="M119 105l36-15 23 15 -44 9Z M374 105l28-18 23 17 -32 7Z M781 105l39-13 15 14 -31 7Z"/>
+<text x="553" y="100" class="sea">北海 · 北往元洲南渡</text><text x="925" y="112" class="sea">季节浮冰</text>
+<path fill="#b4c7be" d="M179 141L282 146 235 244 265 322 214 433 248 505 140 592 99 543 136 420 170 341 128 231Z"/>
+<path d="M178 136L260 68H348L269 147" fill="#b6d5df" stroke="#55879b" stroke-dasharray="6 5"/>
+<text x="278" y="107" class="sea">西北往钟山</text>
+<use href="#m" x="212" y="185"/><use href="#m" x="198" y="278"/><use href="#m" x="187" y="388"/><use href="#m" x="172" y="494"/>
+<text x="205" y="333">昆仑北支</text><text x="114" y="569">往不周山</text>
+<path fill="#d0dfd6" d="M296 183L403 166 489 206 531 277 396 245 304 256Z M612 181L792 167 969 215 859 252 664 247 601 271Z"/>
+<use href="#m" x="401" y="213"/><use href="#m" x="737" y="214"/><use href="#m" x="846" y="213"/>
+<text x="437" y="162">北海南岸</text><text x="637" y="172">北口</text>
+<text x="493" y="253" class="big">令正之谷</text><text x="714" y="267" class="s">颛顼、玄冥</text>
+<text x="476" y="293">南口低鞍</text><text x="829" y="326">万里层冰</text>
+<path fill="#a0cfdf" stroke="#448398" stroke-width="2" d="M392 353Q423 306 505 322L574 343 552 380 475 388 406 375Z"/>
+<text x="480" y="362" class="sea big">石湖</text><text x="723" y="370">东岸石坡</text>
+<use href="#f" x="316" y="454"/><use href="#f" x="385" y="464"/><use href="#f" x="458" y="447"/><use href="#f" x="664" y="448"/><use href="#f" x="772" y="469"/><use href="#f" x="873" y="452"/>
+<path d="M75 686Q266 664 337 625T526 657L658 696" stroke="#31889d" stroke-width="8" fill="none"/>
+<path d="M423 694L422 627 M421 601L421 598 496 551 544 501 589 465 574 423 632 364 613 328 563 287 581 228 553 190 560 151 M544 501L699 547 797 571 818 624 926 677 M699 547L638 591 693 694" fill="none" stroke="#9d582b" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#fff8de" stroke="#9d582b" stroke-width="3"><circle cx="544" cy="501" r="6"/><circle cx="563" cy="287" r="5"/><circle cx="560" cy="151" r="5"/></g>
+<text x="807" y="420">寒带原始森林</text><text x="446" y="512">林缘岔口</text>
+<text x="306" y="553" class="big">游牧草原</text><text x="253" y="618" class="sea">黄河大弯</text>
+<path d="M422 627L421 601" stroke="#9d582b" stroke-width="4" stroke-dasharray="4 4"/><text x="374" y="592" class="s">渡处</text>
+<text x="307" y="686">南接渭水北渡</text><text x="737" y="602">山外林道</text>
+<text x="909" y="580">东北山林</text><text x="736" y="654" class="s">往河洛渡口</text><text x="817" y="683">往林口驿站</text>
+<text x="586" y="625">中土神州</text>
+<text x="244" y="747">南北剖面 · 经石湖湖盆至谷北口</text><text x="889" y="747" class="s">褐线示陆路 · 断处渡河</text>
+<path fill="#d9e5d3" stroke="#527873" d="M31 878L204 863 358 818 481 827 535 844 588 827 680 781 751 816 931 880 1027 899H31Z"/>
+<path fill="#87bdce" d="M486 828H586L535 844Z M931 880H1027V899Z"/>
+<text x="104" y="846">草原</text><text x="340" y="800">寒林</text><text x="532" y="810">石湖</text><text x="678" y="771">低鞍</text><text x="819" y="817">令正之谷</text><text x="970" y="865" class="sea">北海</text>
+</svg>
