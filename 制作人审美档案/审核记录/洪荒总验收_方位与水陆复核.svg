@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="906" viewBox="0 0 1120 906" lang="zh-CN">
+<title>洪荒总验收 · 三处跨区复核（审稿建议）</title>
+<style>text{font:19px "Noto Sans CJK SC",sans-serif;fill:#19394b;text-anchor:middle;paint-order:stroke;stroke:#fffdf5;stroke-width:4px}.h{font-size:25px;font-weight:bold}.old,.new,.river{fill:none;stroke:#a24d35;stroke-width:3;stroke-dasharray:7 4}.new{stroke:#16735d;stroke-dasharray:none}.river{stroke:#56a4c0;stroke-dasharray:none}.sea{fill:#c4e5e9;stroke:#4c8b9b}</style>
+<rect width="1120" height="906" fill="#fffdf5"/>
+<text x="560" y="38" class="h">洪荒总验收　上北下南 · 审稿建议，未改正式图</text>
+<text x="560" y="74">赭虚线为现稿路线或方位　　绿实线为候选改法　　下两行截取原图路径，省略其他图层</text>
+<path stroke="#cbbe9c" d="M28 98H1092M28 366H1092M28 623H1092M560 98V878"/>
+<text x="280" y="135" class="h">现稿 · 玄英洞在府西北</text>
+<text x="840" y="135" class="h">建议 · 从东界连续向东北</text>
+<path class="sea" d="M300 165H485L462 220L356 249L316 232Z"/>
+<path class="old" d="M404 344L311 306L246 268L346 235"/>
+<text x="388" y="200">西海</text><text x="204" y="268">玄英洞</text><text x="310" y="323">金平府</text><text x="460" y="350">天竺主城</text>
+<path class="sea" d="M870 165H1070L1040 215L940 224L897 198Z"/>
+<path class="new" d="M660 334L792 308L858 256L939 223"/>
+<text x="970" y="192">西海</text><text x="944" y="265">青龙山玄英洞</text><text x="792" y="332">金平府</text><text x="655" y="319">天竺主城</text>
+<text x="280" y="406" class="h">大泽西缘 · 中土总图</text><text x="840" y="406" class="h">大泽西缘 · 巴蜀分区</text>
+<text x="280" y="661" class="h">黄河与驿路 · 中土总图</text><text x="840" y="661" class="h">黄河与驿路 · 大漠分区</text>
+<svg x="50" y="421" width="460" height="185" viewBox="220 565 230 175">
+<path class="sea" d="M312 648Q342 630 378 640Q405 654 388 672Q354 682 320 670Q296 662 312 648Z"/>
+<path class="old" d="M312 566Q336 626 350 676L354 736"/>
+<path class="new" d="M312 566Q283 612 289 672L354 736"/>
+</svg>
+<svg x="610" y="421" width="460" height="185" viewBox="260 409 323 183">
+<path class="sea" d="M362 474Q426 446 502 462Q542 486 506 512Q442 528 378 508Q336 496 362 474Z"/>
+<path class="old" d="M456 276Q472 346 436 416Q406 472 442 534L448 590"/>
+<path class="new" d="M456 276Q472 346 436 416L335 446L334 523L448 590"/>
+</svg>
+<svg x="50" y="678" width="460" height="185" viewBox="58 267 366 160">
+<path class="river" d="M180 342C240 345 305 344 378 332C442 320 462 242 508 214C546 192 595 204 606 250C616 292 594 336 604 364C624 382 695 366 765 345C825 328 880 310 946 300" style="stroke-width:5.2"/>
+<path class="old" d="M480 398Q412 406 346 408Q284 396 244 344Q198 338 148 358L66 362"/>
+<path class="new" d="M480 398Q412 406 346 408L292 385L220 369L66 362"/>
+<path class="old" d="M292 346Q302 270 284 186"/><path class="new" d="M292 385Q302 270 284 186"/></svg>
+<svg x="610" y="678" width="460" height="185" viewBox="138 299 565 243">
+<path class="river" d="M212 436Q380 444 568 432Q768 418 898 358Q976 312 1038 242" style="stroke-width:12"/>
+<path class="old" d="M1018 486L838 492Q698 488 588 456Q456 436 352 406Q248 394 148 392L42 392"/>
+<path class="new" d="M1018 486L838 492L562 452L412 477L219 474L42 392"/>
+<path class="new" d="M562 452Q526 364 496 286Q466 218 446 168"/></svg>
+<text x="560" y="891">北支路保留渡河，西行路留在南岸。示意线只用于核对水陆关系。</text></svg>
