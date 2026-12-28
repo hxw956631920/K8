@@ -24,7 +24,8 @@
 <text class="" x="619" y="310">断礁</text>
 <text class="" x="211" y="294">海心</text>
 <text class="" x="338" y="394">南向浅水</text>
-<text class="" x="92" y="397">往金平府</text>
+<text x="105" y="325" class="water">西南砾岸</text>
+<text class="" x="103" y="405" style="font-size:17px">经青龙山往金平府</text>
 <rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/></svg>
 <text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　蓝点线为水下或隔水联系　蓝箭头为水流</text>
 <path d="M60 549H940" stroke="#bda578"/>

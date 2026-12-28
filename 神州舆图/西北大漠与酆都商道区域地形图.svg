@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
 <title>西北大漠、五庄观、火焰山与酆都商道</title>
-<desc>东接关中经秦岭西端五庄观入大漠南缘，向西经翠云山火焰山翻越昆仑山口往西天诸国，向北穿沙道抵不周山东麓酆都城与鬼门关，城东留黑水微脉。</desc>
+<desc>东接关中经秦岭西端五庄观入大漠南缘，向西经火焰山对岸隘口翻越昆仑山口往西天诸国，向北穿沙道抵不周山东麓酆都城与鬼门关，城东留黑水微脉。</desc>
 <style>
   text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
   .big{font-size:26px;font-weight:bold}
@@ -53,7 +53,7 @@
 <!-- 干线商道与分岔 -->
 <g fill="none" stroke="#9b483b" stroke-width="3.2" stroke-dasharray="7 5" stroke-linecap="round">
   <!-- 东来官道经五庄观 -> 大漠南缘驿镇 -> 火焰山 -> 昆仑山口 -->
-  <path d="M1018 486L838 492Q698 488 588 456Q456 436 352 406Q248 394 148 392L42 392"/>
+  <path d="M1018 486L838 492L562 452L412 477L219 474L42 392"/>
   <!-- 大漠南缘驿镇分路北上穿大漠抵酆都城 -->
   <path d="M562 452Q526 364 496 286Q466 218 446 168"/>
   <!-- 酆都城东通鬼门关 -->
@@ -68,19 +68,21 @@
 <use href="#temple" x="838" y="486"/>
 
 <!-- 文字标注 -->
+<text x="326" y="505" class="s red halo">南岸炎脉隘口</text>
+<text x="609" y="411" class="s halo">北渡</text>
 <text x="116" y="96" class="s halo">↖ 昆仑北支往北海</text>
 <text x="156" y="198" font-size="19" font-weight="bold" class="halo">不周山</text>
 <text x="446" y="124" font-size="19" font-weight="bold" class="halo">酆都城</text>
 <text x="568" y="186" class="red halo" font-weight="bold">鬼门关（通幽冥）</text>
 <text x="768" y="134" class="s halo" fill="#365763">黑水微脉</text>
-<text x="914" y="184" class="s halo" fill="#365763">北缘洼地（待定）</text>
+<text x="914" y="184" class="s halo" fill="#365763">黑水尾闾</text>
 <text x="896" y="96" class="s halo">↑ 往北荒草原</text>
 
 <text x="456" y="246" font-size="22" font-weight="bold" fill="#6b5c3e" class="halo-sand">西 北 大 漠</text>
 <text x="598" y="308" class="s halo-sand">废城古冢</text>
 <text x="328" y="340" class="red halo-sand" font-weight="bold">翠云山 · 火焰山</text>
 <text x="108" y="376" class="red halo" font-weight="bold">← 昆仑山口</text>
-<text x="108" y="418" class="s halo">（往西天诸国）</text>
+<text x="108" y="511" class="s halo">（往西天诸国）</text>
 
 <text x="562" y="484" class="s halo">大漠南缘驿镇</text>
 <text x="716" y="408" class="sea halo" font-weight="bold">黄河上游</text>

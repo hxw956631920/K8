@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
 <title>秦岭蜀道、巴蜀盆地与灌江口</title>
-<desc>北越秦岭栈道入巴蜀盆地，西倚昆仑东麓，灌江自西峡出灌江口（二郎庙）汇入长江；东出三峡往洞庭江南，南经巴蜀大泽越十万大山往南荒。</desc>
+<desc>北越秦岭栈道入巴蜀盆地，西倚昆仑东麓，灌江自西峡出灌江口（二郎庙）汇入长江；东出三峡往洞庭江南，南绕巴蜀大泽西岸越十万大山往南荒。</desc>
 <style>
   text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
   .big{font-size:26px;font-weight:bold}
@@ -53,11 +53,13 @@
   <!-- 秦岭蜀道（自北岭越栈道下灌江口与蜀中州府） -->
   <path d="M472 74L464 138Q452 178 486 212Q506 238 456 276L348 312L262 324"/>
   <!-- 盆地南下经大泽西缘越十万大山 -->
-  <path d="M456 276Q472 346 436 416Q406 472 442 534L448 590"/>
+  <path d="M456 276Q472 346 436 416L335 446L334 523L448 590"/>
   <!-- 沿江栈道东出三峡 -->
   <path d="M518 396Q676 374 842 350L1018 334"/>
 </g>
 
+<circle cx="438" cy="406" r="5" fill="#faf5da" stroke="#8a4c3b" stroke-width="2"/>
+<text x="492" y="444" class="s halo">过江处</text>
 <!-- 节点建筑：灌江口二郎庙、蜀中州府、栈道关隘 -->
 <use href="#temple" x="252" y="314"/>
 <rect x="442" y="264" width="28" height="22" fill="#f7f2e0" stroke="#8a4c3b" stroke-width="1.8"/>

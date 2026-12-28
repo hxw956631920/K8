@@ -16,7 +16,8 @@
 <path d="M695 218L914 186L929 298L541 398L567 312Z" fill="#abcaa6" stroke="#739697"/>
 <path d="M579 191q46 -19 69 4q-34 26 -69 -4" fill="#a5cfd2" stroke="#739697"/>
 <path d="M942 0Q909 128 935 204T924 420" fill="none" stroke="#267992" stroke-width="12"/>
-<path d="M938 217L785 267L595 339L397 346L425 234L563 159L405 94M947 284L785 267" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<path d="M938 217L785 267L595 339L397 346L425 234L563 159L405 94M939 284L785 267" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<circle cx="939" cy="284" r="4" fill="#195775"/><text x="888" y="312">西埠</text>
 <text class="" x="70" y="180">西望</text>
 <text class="" x="70" y="212">极乐</text>
 <rect x="399" y="88" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>

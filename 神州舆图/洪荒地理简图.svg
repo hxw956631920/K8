@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1420" height="1860" viewBox="-700 -220 1420 1860" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">洪荒大地地理简图</title>
-  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。昆仑山脉北支潜入北海，在赤水以北隆起为章尾山（钟山）与四面群山。天庭坐落在钟山之巅的高盆地内，北为蛟龙山、西为劲草山、南为平邪山、东为束木山。西北天门正对玄洲风山，平邪山东南的入山洞口经山腹通南天门。建木根植于昆仑北支，树冠越过山脊伸入天庭。烛龙居钟山下。北海西北有玄洲，东有沧海岛，南有元洲。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中，西海在金平府东北。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。中土神州西倚昆仑、西北接不周山与酆都城，黄河、长江东入东海，秦岭横亘其间；大唐都城长安居秦岭北麓，东有泰山，东北山林有青丘，长江中游南岸有洞庭湖，东海近岸有花果山。昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
+  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。昆仑山脉北支潜入北海，在赤水以北隆起为章尾山（钟山）与四面群山。天庭坐落在钟山之巅的高盆地内，北为蛟龙山、西为劲草山、南为平邪山、东为束木山。西北天门正对玄洲风山，平邪山东南的入山洞口经山腹通南天门。建木根植于昆仑北支，树冠越过山脊伸入天庭。烛龙居钟山下。北海西北有玄洲，东有沧海岛，南有元洲。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中，金平府在天竺东界，东北经青龙山至西海西南岸，北岸未详。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。中土神州西倚昆仑、西北接不周山与酆都城，黄河、长江东入东海，秦岭横亘其间；大唐都城长安居秦岭北麓，东有泰山，东北山林有青丘，长江中游南岸有洞庭湖，东海近岸有花果山。昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -205,7 +205,7 @@
         <use xlink:href="#hall" transform="translate(110 0) scale(.67)"/>
         <text x="109" y="21" class="ochre">太微垣</text>
         <use xlink:href="#hall" transform="translate(-111 54) scale(.65)"/>
-        <text x="-56" y="53" class="ochre">天市垣</text>
+        <text x="-56" y="48" class="ochre">天市垣</text>
         <text x="9" y="81" class="name">章尾山（钟山）</text>
       </g>
       <g id="northwest-gate">
@@ -394,22 +394,28 @@
         <path class="line" d="M499 1212V1228M552 1212V1228"/>
         <text x="521" y="1192" class="name blue crossing">凌云渡</text>
         <text x="586" y="1278" class="minor red">肉<tspan x="586" dy="20">身</tspan><tspan x="586" dy="20">与</tspan><tspan x="586" dy="20">神</tspan><tspan x="586" dy="20">魂</tspan><tspan x="586" dy="20">的</tspan><tspan x="586" dy="20">分</tspan><tspan x="586" dy="20">界</tspan></text>
-        <use xlink:href="#hall" x="606" y="1214"/>
-        <text x="606" y="1241" class="name">玉真观</text>
+        <use xlink:href="#hall" x="592" y="1214"/>
+        <text x="592" y="1241" class="name">玉真观</text>
       </g>
       <g id="western-kingdoms">
         <title>昆仑山以西是灵鹫山外围，天竺国为西天诸国之一。</title>
         <path class="thin" d="M562 934Q606 909 658 933T726 924M585 942Q614 930 646 945M607 1373Q690 1328 777 1361M639 1383Q702 1357 730 1371"/>
         <use xlink:href="#grass" x="580" y="916"/>
-        <text x="636" y="994" class="minor">灵鹫山外围</text>
-        <text x="654" y="1040" class="major">西天诸国</text>
-        <path class="water coast" d="M562 1074Q588 1049 647 1060L681 1083L642 1106L582 1103Z"/>
-        <text x="620" y="1090" class="blue">西海</text>
-        <text x="585" y="1132" class="minor">金平府</text>
-        <use xlink:href="#hall" transform="translate(694 1145) scale(1.1)"/>
-        <path class="line" d="M664 1134H648V1145H664M724 1134H740V1145H724"/>
-        <text x="694" y="1175" class="name">天竺国</text>
-        <path class="branch" d="M800 1219Q764 1230 719 1208T642 1211"/>
+        <text x="612" y="986" class="minor">灵鹫山外围</text>
+        <text x="602" y="1024" class="major">西天诸国</text>
+        <path class="water" style="stroke:none" d="M615 1072Q652 1049 710 1061L726 1080L692 1090L635 1094Z"/>
+        <path class="coast" fill="none" d="M710 1061L726 1080L692 1090L635 1094L615 1072"/>
+        <path class="coast" fill="none" stroke-dasharray="4 5" d="M615 1072Q652 1049 710 1061"/>
+        <text x="675" y="1050" class="minor blue">北岸未详</text>
+        <text x="672" y="1081" class="blue">西海</text>
+        <path class="branch" d="M628 1145L637 1135L649 1111L662 1092"/>
+        <circle cx="649" cy="1111" r="3" fill="#913b2a"/>
+        <text x="689" y="1119" class="minor">青龙山</text>
+        <circle cx="637" cy="1135" r="3" fill="#913b2a"/>
+        <text x="677" y="1147" class="minor">金平府</text>
+        <use xlink:href="#hall" transform="translate(610 1148) scale(.85)"/>
+        <text x="610" y="1174" class="name">天竺国</text>
+        <path class="branch" d="M800 1219Q706 1199 637 1135M588 1146Q554 1158 580 1194M566 1211L556 1218"/>
         <use xlink:href="#canopy" transform="translate(670 1315) scale(.8)"/>
         <use xlink:href="#canopy" x="708" y="1309"/>
         <use xlink:href="#grass" x="743" y="1327"/>
@@ -460,7 +466,7 @@
       </g>
       <use xlink:href="#grove" x="538" y="1033"/>
       <text x="538" y="1061">东北山林</text>
-      <text x="538" y="1081" class="minor">青丘</text>
+      <text x="538" y="1086" class="minor">青丘</text>
       <text x="234" y="1104">大漠</text>
       <path class="thin" d="M187 1115Q216 1105 235 1117M243 1118Q269 1099 295 1110M268 1094Q287 1081 304 1096"/>
       <text x="414" y="1186" class="major">中土神州</text>

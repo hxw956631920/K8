@@ -10,27 +10,32 @@
 <text x="905" y="42" class="key">北 ↑　不等比</text>
 <svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
 <rect width="960" height="420" fill="#eeebd9"/>
-<path d="M300 0H509L486 65L380 94L316 67Z" fill="url(#sea)" stroke="#739697"/>
+<path d="M457 0H634L605 40L554 65L510 62L472 37Z" fill="url(#sea)" stroke="#739697"/>
 <path d="M715 0H960V420H785L687 285L809 156Z" fill="url(#hill)" stroke="#739697"/>
-<path d="M772 165L605 45Q486 158 570 320Z" fill="#eed79e" stroke="#739697"/>
+<path d="M772 165L618 55Q486 158 570 320Z" fill="#eed79e" stroke="#739697"/>
 <path d="M660 420L706 321L901 358L960 420Z" fill="#abcaa6" stroke="#739697"/>
 <path d="M186 0Q120 133 174 236T146 420" fill="none" stroke="#267992" stroke-width="12"/>
 <path d="M554 90q23 -15 44 4q-15 19 -44 -4M531 208q17 -17 41 2q-21 14 -41 -2M572 292q24 -12 40 0q-17 12 -40 0" fill="#a5cfd2" stroke="#739697"/>
-<path d="M960 158L777 168L555 181L404 199L279 263L174 236H0M279 263L190 315M0 236L168 315M404 199L311 161L346 80M555 181L582 118M555 181L560 317L718 369" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
-<path d="M168 315H195" fill="none" stroke="#315d71" stroke-width="4" stroke-dasharray="3 7"/>
-<text class="water" x="400" y="43">西海</text>
-<rect x="305" y="155" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
-<text class="poi" x="311" y="146">金平府</text>
-<text class="" x="246" y="123">玄英洞</text>
+<path d="M960 158L777 168L555 181L424 185L320 210L279 263L174 236H0M279 263L203 315M47 236L189 315M424 185L476 120L510 62M555 181L582 118M555 181L560 317L718 369" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<path d="M189 315H203" fill="none" stroke="#315d71" stroke-width="4" stroke-dasharray="3 7"/>
+<text class="water" x="551" y="37">西海</text>
+<rect x="418" y="179" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="424" y="215">金平府</text>
+<path d="M365 126L388 94L407 109L427 80L460 128Z" fill="#9bb5a6" stroke="#537e72"/>
+<circle cx="476" cy="120" r="5" fill="#943e2d"/>
+<text x="368" y="151">青龙山 · 玄英洞</text>
+<text x="341" y="53" class="water">西南砾岸</text>
+<path d="M393 50L455 60L510 62" fill="none" stroke="#47758c"/>
 <text class="" x="86" y="174">西岸仙林</text>
 <text class="water" x="215" y="78">凌云渡</text>
 <text class="" x="112" y="217">独木桥</text>
-<text class="" x="176" y="355">船埠</text>
+<g fill="#195775"><circle cx="189" cy="315" r="3"/><circle cx="203" cy="315" r="3"/></g>
+<text x="144" y="350">西埠</text><text x="243" y="350">东埠</text>
 <rect x="273" y="257" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
 <text class="poi" x="279" y="248">玉真观</text>
-<rect x="398" y="193" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
-<text class="poi" x="404" y="184">天竺国</text>
-<text class="" x="605" y="37">西天诸国</text>
+<rect x="314" y="204" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="311" y="195">天竺主城</text>
+<text class="" x="695" y="44">西天诸国</text>
 <text class="" x="640" y="248">扇脚泉带</text>
 <text class="" x="856" y="138">昆仑山口</text>
 <text class="" x="819" y="400">南荒边林</text>
