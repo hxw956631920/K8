@@ -16,10 +16,10 @@
 <path d="M362 420L422 287L760 229L960 235V420Z" fill="#eed79e" stroke="#739697"/>
 <path d="M327 153H620V295H327Z" fill="#eeebd9" stroke="#739697"/>
 <path d="M777 173Q855 140 913 185Q840 222 777 173Z" fill="#a5cfd2" stroke="#739697"/>
-<path d="M660 163L795 179" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
+<path d="M299 144Q365 110 470 120L580 133L660 163" fill="none" stroke="#176d8a" stroke-width="5" stroke-dasharray="none" stroke-linecap="round"/><circle cx="299" cy="144" r="5" fill="#156781" stroke="#fff9de" stroke-width="2"/><text x="374" y="99" style="text-anchor:middle;font-size:21px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">扇缘泉</text><path d="M660 163L795 179" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
 <path d="M430 420L464 295V228H620M464 228H327" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
 <text class="water" x="465" y="30">海底山脊↗钟山</text>
-<text class="" x="125" y="139">北支入海</text>
+<text class="" x="125" y="139">北支入海</text><text x="81" y="67" style="text-anchor:middle;font-size:16px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">西接北峡</text>
 <rect x="213" y="212" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
 <text class="poi" x="219" y="203">不周山断柱</text>
 <text class="" x="469" y="190">酆都城</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="924" viewBox="0 0 720 924" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">幽冥世界简图</title>
-  <desc id="desc">人间酆都城与幽冥隔鬼门关相接。罗酆山居北，森罗殿与十殿居中。地府一侧临奈河，另一侧隔背阴山与三重业海、铁围山相望。</desc>
+  <desc id="desc">黑水自不周山东麓绕酆都北城东去。人间酆都城与幽冥隔鬼门关相接。罗酆山居北，森罗殿与十殿居中。地府一侧临奈河，另一侧隔背阴山与三重业海、铁围山相望。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -57,7 +57,7 @@
     </g>
     <text x="360" y="146" class="name">酆都城</text>
     <path transform="translate(555 111) scale(1)" class="wave" d="M-23 0q6 -5 12 0t12 0t12 0t12 0 M-12 7q6 -5 12 0t12 0"/>
-    <text x="555" y="146" class="blue">黑水</text>
+    <path d="M215 104Q295 74 380 82T531 111" fill="none" stroke="#176d8a" stroke-width="2.5" stroke-dasharray="none" stroke-linecap="round"/><circle cx="215" cy="104" r="4" fill="#156781" stroke="#fff9de" stroke-width="2"/><text x="275" y="119" style="text-anchor:middle;font-size:15px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">扇缘泉</text><text x="555" y="146" class="blue">黑水</text>
     <path class="line" d="M226 132H312 M407 132H512 M360 153V173 M28 187H237 M483 187H692"/>
     <rect x="237" y="166" width="246" height="42" rx="3" class="paper"/>
     <rect x="237" y="166" width="246" height="42" rx="3" class="accent"/>

@@ -82,7 +82,7 @@
   <path d="M778 342Q790 426 786 485Q784 522 794 554" fill="none" stroke="#2d7f94" stroke-width="2.4" stroke-dasharray="6 5"/>
 
   <!-- 水系：黑水（酆都城东微脉） -->
-  <path d="M402 152Q432 146 462 156Q482 162 496 154" fill="none" stroke="#365763" stroke-width="2.6" stroke-dasharray="4 3"/>
+  <path d="M173 137Q219 102 304 117L402 152" fill="none" stroke="#365763" stroke-width="2.6" stroke-dasharray="none" stroke-linecap="round"/><circle cx="173" cy="137" r="4" fill="#156781" stroke="#fff9de" stroke-width="2"/><path d="M402 152Q432 146 462 156Q482 162 496 154" fill="none" stroke="#365763" stroke-width="2.6" stroke-dasharray="4 3"/>
 
   <!-- 水系：赤水（昆仑东南流入南荒） -->
   <path d="M158 648Q178 672 152 706Q134 734 118 772" fill="none" stroke="#a64838" stroke-width="3.4" stroke-linecap="round"/>

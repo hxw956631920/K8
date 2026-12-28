@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="1050" viewBox="0 0 720 1050" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">北方地理简图</title>
-  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。玄洲在西北，沧海岛在东，元洲偏南。章尾山即钟山，在赤水之北，西北天门与玄洲风山相对。终北国北面为北冥，海底有岱舆、员峤遗迹。</desc>
+  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。玄洲在西北，沧海岛在东，元洲偏南。章尾山即钟山，在赤水之北，西北天门与玄洲风山相对。西南经北峡接西海，终北国北面为北冥，海底有岱舆、员峤遗迹。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -103,9 +103,9 @@
       <use xlink:href="#peak" transform="translate(255 374) scale(.63)"/>
       <text x="249" y="399" class="name">钟山天庭</text>
       <text x="231" y="426" class="minor">章尾山 · 烛龙</text>
-      <path class="accent" d="M134 447L173 455 197 450 224 466"/>
+      <path class="accent" d="M134 447L173 455 197 450 224 466 222 499"/>
       <text x="173" y="479" class="red subtitle">赤水</text>
-      <text x="286" y="455" class="minor">入山洞口</text>
+      <circle cx="343" cy="436" r="4" fill="#156781" stroke="#fff9de" stroke-width="2"/><text x="399" y="437" style="text-anchor:middle;font-size:14px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">天河海泉</text><text x="286" y="455" class="minor">入山洞口</text>
       <path d="M133 353L151 379" stroke="#984637" stroke-width="2" stroke-dasharray="5 4"/>
       <text x="227" y="333" class="red subtitle" style="text-anchor:end">西北天门</text>
     </g>
@@ -135,7 +135,7 @@
     <g id="ice-field">
       <title>《淮南子·时则训》记北方之极北至令正之谷，颛顼、玄冥所司。治所位置为本图暂定。《神异经·北荒经》记层冰与石湖，石湖夏至前后解冻五六十日。</title>
       <path class="paper coast" d="M16 692L74 706L123 693L175 705L247 687L290 702L352 695L392 701L460 689L503 702L531 692L597 710L653 685L701 703V1040H16Z"/>
-      <text x="102" y="733" class="minor blue">北海南岸</text>
+      <path d="M26 740L49 718L44 695" fill="none" stroke="#527780" stroke-width="15" stroke-dasharray="none" stroke-linecap="butt"/><path d="M26 740L49 718L44 695" fill="none" stroke="#c2e3eb" stroke-width="12" stroke-dasharray="none" stroke-linecap="round"/><text x="75" y="737" style="text-anchor:middle;font-size:14px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">北峡</text><text x="137" y="718" class="minor blue">北海南岸</text>
       <g>
         <use xlink:href="#peak" transform="translate(68 777) scale(.76)"/>
         <use xlink:href="#peak" transform="translate(155 775) scale(.97)"/>

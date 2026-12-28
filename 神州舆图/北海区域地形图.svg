@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" lang="zh-CN">
 <title>北海 · 钟山外海与北冥冰缘</title>
-<desc>南岸以北是元洲，西北有钟山、玄洲，东有沧海岛。钟山东崖与终北国之间是深水。终北国北岸外先有浮冰，再是连冰。北冥四面围冰，黑海终年不冻，海底遗迹在终北国以北。</desc>
+<desc>北峡在昆仑北支入海处以西，连通西海。南岸以北是元洲，西北有钟山、玄洲，东有沧海岛。钟山东崖与终北国之间是深水。终北国北岸外先有浮冰，再是连冰。北冥四面围冰，黑海终年不冻，海底遗迹在终北国以北。</desc>
 <defs>
 <g id="ridge" fill="#afc6bf" stroke="#496963" stroke-width="1.6"><path d="M-46 0L-24 -22 -15 -15 0 -38 15 -17 22 -25 45 0"/><path d="M-26 0L-15 -15M-8 -6L0 -25 0 -38M15 -17L28 -3" fill="none"/></g>
 <g id="ice" fill="#f7fbfa" stroke="#76a9b6"><path d="M-28 6L-17 -4 -4 -2 3 -18 13 -7 26 8 0 12Z"/><path d="M3 -18L5 4 -4 11" fill="none"/></g>
@@ -41,11 +41,11 @@
 <text x="266" y="276" fill="#9b483b">隔海相望</text>
 <use href="#ridge" x="442" y="313"/><use href="#ridge" x="560" y="363"/>
 <path fill="#b98b49" d="M302 350v-24h12v24ZM327 350v-24h12v24Z"/>
-<text x="343" y="375" fill="#923627">西北天门</text>
+<text x="331" y="369" fill="#923627">西北天门</text>
 <text x="451" y="339">蛟龙山</text><text x="442" y="407" font-size="24">钟山（章尾山）</text>
 <text x="443" y="439">山巅天庭</text>
-<path d="M283 457Q351 479 412 488" fill="none" stroke="#ac4e3a" stroke-width="3"/>
-<text x="342" y="510" fill="#973f31">赤水</text><text x="340" y="447">烛龙</text>
+<path d="M283 457Q351 479 412 488L396 534" fill="none" stroke="#ac4e3a" stroke-width="3"/>
+<text x="335" y="508" fill="#973f31">赤水</text><text x="340" y="447">烛龙</text>
 <path d="M450 482q17 -32 34 0Z" fill="#294954"/>
 <text x="461" y="509">入山洞口</text><text x="584" y="526">建木</text>
 <path d="M505 495L538 432M525 461L515 442M530 446L558 439" stroke="#477366" stroke-width="6" fill="none"/>
@@ -60,12 +60,12 @@
 <text x="1055" y="516" font-weight="bold">沧海岛</text><text x="1055" y="545">九老仙都</text>
 <text x="770" y="570" font-weight="bold">元洲</text><text x="770" y="597">五芝玄涧</text>
 <ellipse cx="684" cy="455" rx="45" ry="16" stroke="#24687e" stroke-width="2" fill="#bedee0"/>
-<text x="688" y="504" fill="#206d84">北海龙宫 · 水下岩台</text>
+<path d="M498 426L546 416L584 421L613 434" fill="none" stroke="#126080" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/><circle cx="613" cy="434" r="5" fill="#156781" stroke="#fff9de" stroke-width="2"/><text x="667" y="414" style="text-anchor:middle;font-size:17px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">天河海泉</text><text x="705" y="492" style="text-anchor:middle;font-size:16px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">北海龙宫 · 水下岩台</text>
 <text x="442" y="590" fill="#206d84" transform="rotate(-58 442 590)">海底山脊</text>
 <use href="#wave" x="922" y="572"/><use href="#wave" x="1090" y="367"/>
 <use href="#ice" x="85" y="643"/><use href="#ice" x="208" y="651"/><use href="#ice" x="323" y="659"/><use href="#ice" x="858" y="661"/><use href="#ice" x="1070" y="641"/>
 <text x="653" y="663">近岸季冰 · 浮冰与岛群</text>
-<text x="263" y="741">北海南岸</text><text x="795" y="733" font-size="22">令正之谷</text><text x="795" y="758">往北荒 ↓</text>
+<path d="M120 769L132 720L119 672" fill="none" stroke="#527780" stroke-width="25" stroke-dasharray="none" stroke-linecap="butt"/><path d="M120 769L132 720L119 672" fill="none" stroke="#c2e3eb" stroke-width="22" stroke-dasharray="none" stroke-linecap="round"/><text x="69" y="748" style="text-anchor:middle;font-size:17px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">北峡</text><text x="178" y="757" style="text-anchor:middle;font-size:15px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">接西海</text><text x="263" y="741">北海南岸</text><text x="795" y="733" font-size="22">令正之谷</text><text x="795" y="763">往北荒 ↓</text>
 <text x="219" y="814" font-size="23">南北剖面 · 沿元洲一线展开</text>
 <path fill="#bbdce3" d="M120 875H1081V973H120Z"/>
 <path fill="#284b5b" d="M874 875H1081V973H874Z"/>

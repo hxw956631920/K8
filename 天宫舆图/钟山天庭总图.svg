@@ -152,12 +152,12 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <text x="1012" y="637" class="minor">苍</text>
 <text x="1012" y="661" class="minor">龙</text>
 </g>
-<g id="river"><title>天河自西北流向东南，至束木山麓潜入山下</title>
+<g id="river"><title>天河自西北流向东南，至束木山麓潜入山下，从东崖外浅棚出泉</title>
 <path class="water" d="M203 431C328 455 306 596 447 646S645 613 766 678S872 743 930 753L917 786C805 779 791 730 727 703S568 743 429 686S305 507 193 465Z"/>
 <path class="wave" d="M233 462Q272 483 296 532M408 664q27 13 88 18M666 676q10 -1 18 0M841 747q33 17 57 17"/>
 <text x="638" y="688" class="blue">天 河</text>
 <path class="ink" d="M912 781q0 -29 22 -31l-4 31Z"/>
-<text x="909" y="811" class="minor blue">伏流</text>
+<text x="909" y="811" class="minor blue">伏流入北海</text>
 </g>
 <g id="terraces"><title>三台由西向东逐级降低，上台接文昌，中台与御道相交，下台东边过水到太微平原</title>
 <path d="M559 516Q586 482 623 479L668 471Q691 484 676 520L674 559Q672 589 607 590L574 574Z" fill="#edf0dc" stroke="#93a58d" stroke-width="1.5"/>

@@ -14,7 +14,7 @@
 <path fill="#edf5f4" d="M22 131H1038V356L828 405 727 389 503 414 301 388 22 433Z"/>
 <path fill="#c5e1e9" stroke="#68939c" d="M22 68H1038V149L904 130 771 153 629 135 541 155 387 130 260 150 127 124 22 150Z"/>
 <path fill="white" stroke="#87b5be" d="M119 105l36-15 23 15 -44 9Z M350 98l28-18 23 17 -32 7Z M781 105l39-13 15 14 -31 7Z"/>
-<text x="650" y="95" class="sea">北海 · 北往元洲南渡</text><text x="925" y="112" class="sea">季节浮冰</text>
+<text x="94" y="86" style="text-anchor:middle;font-size:15px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">← 西接北峡</text><text x="650" y="95" class="sea">北海 · 北往元洲南渡</text><text x="925" y="112" class="sea">季节浮冰</text>
 <path fill="#b4c7be" d="M179 134L260 150 282 147 292 225 329 278 315 332 362 399 349 459 414 542 370 569 303 505 282 438 238 379 227 309 189 245Z"/>
 <path d="M179 134L260 68H348L282 147 260 150Z" fill="#b6d5df" stroke="#55879b" stroke-dasharray="6 5"/>
 <text x="264" y="113" class="sea s" transform="rotate(-38 264 113)">海底山脊</text>

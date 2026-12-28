@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1420" height="1860" viewBox="-700 -220 1420 1860" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">洪荒大地地理简图</title>
-  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。昆仑山脉北支潜入北海，在赤水以北隆起为章尾山（钟山）与四面群山。天庭坐落在钟山之巅的高盆地内，北为蛟龙山、西为劲草山、南为平邪山、东为束木山。西北天门正对玄洲风山，平邪山东南的入山洞口经山腹通南天门。建木根植于昆仑北支，树冠越过山脊伸入天庭。烛龙居钟山下。北海西北有玄洲，东有沧海岛，南有元洲。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中，金平府在天竺东界，东北经青龙山至西海西南岸，北岸未详。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。中土神州西倚昆仑、西北接不周山与酆都城，黄河、长江东入东海，秦岭横亘其间；大唐都城长安居秦岭北麓，东有泰山，东北山林有青丘，长江中游南岸有洞庭湖，东海近岸有花果山。昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
+  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。昆仑山脉北支潜入北海，在赤水以北隆起为章尾山（钟山）与四面群山。天庭坐落在钟山之巅的高盆地内，北为蛟龙山、西为劲草山、南为平邪山、东为束木山。西北天门正对玄洲风山，平邪山东南的入山洞口经山腹通南天门。建木根植于昆仑北支，树冠越过山脊伸入天庭。烛龙居钟山下。北海西北有玄洲，东有沧海岛，南有元洲。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中，金平府在天竺东界，东北经青龙山至西海西南岸，西海西北经北峡通北海。黑水出不周山东麓，北绕酆都入大漠。天河伏流从钟山东崖外海泉涌出。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。中土神州西倚昆仑、西北接不周山与酆都城，黄河、长江东入东海，秦岭横亘其间；大唐都城长安居秦岭北麓，东有泰山，东北山林有青丘，长江中游南岸有洞庭湖，东海近岸有花果山。昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -230,11 +230,11 @@
       </g>
       <g id="zhulong">
         <title>烛龙栖身钟山下，赤水自南麓流过。</title>
-        <path class="accent" d="M-253 112Q-211 100 -185 134T-133 166Q-95 171 -107 190T-40 202L0 211"/>
+        <path class="accent" d="M-253 112Q-211 100 -185 134T-133 166Q-95 171 -107 190T-40 202L0 211L-5 222"/>
         <text x="-172" y="126" class="red halo">烛龙</text>
-        <text x="-137" y="193" class="red subtitle">赤水</text>
+        <text x="-151" y="182" class="red subtitle">钟山赤水</text>
       </g>
-      <g id="jianmu" transform="translate(167 173)">
+      <circle cx="267" cy="76" r="5" fill="#156781" stroke="#fff9de" stroke-width="2"/><text x="325" y="85" style="text-anchor:middle;font-size:15px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">天河海泉</text><g id="jianmu" transform="translate(167 173)">
         <title>建木扎根于昆仑北支出海处，沿平邪山东麓生长，树冠越过山脊伸入天庭。</title>
         <path class="rock coast" d="M-50 -76C-77 -76 -78 -105 -57 -110C-64 -124 -39 -137 -27 -123C-7 -143 16 -118 9 -105C34 -103 33 -81 17 -78Q-10 -67 -21 -76Z"/>
         <path class="earth coast" d="M-11 0Q-1 -8 -14 -51L-30 -78L-51 -93L-33 -85L-40 -111L-21 -86L-9 -111L-15 -79L0 -91L-12 -68L-3 -49L9 -76L3 -42Q12 -8 17 0L2 -6Z"/>
@@ -401,12 +401,12 @@
         <title>昆仑山以西是灵鹫山外围，天竺国为西天诸国之一。</title>
         <path class="thin" d="M562 934Q606 909 658 933T726 924M585 942Q614 930 646 945M607 1373Q690 1328 777 1361M639 1383Q702 1357 730 1371"/>
         <use xlink:href="#grass" x="580" y="916"/>
-        <text x="612" y="986" class="minor">灵鹫山外围</text>
-        <text x="602" y="1024" class="major">西天诸国</text>
+        <text x="625" y="989" class="minor">灵鹫山外围</text>
+        <text x="657" y="1028" class="major">西天诸国</text>
         <path class="water" style="stroke:none" d="M615 1072Q652 1049 710 1061L726 1080L692 1090L635 1094Z"/>
         <path class="coast" fill="none" d="M710 1061L726 1080L692 1090L635 1094L615 1072"/>
-        <path class="coast" fill="none" stroke-dasharray="4 5" d="M615 1072Q652 1049 710 1061"/>
-        <text x="675" y="1050" class="minor blue">北岸未详</text>
+        <path class="coast" fill="none" d="M615 1072Q652 1049 710 1061"/>
+        <path d="M628 1072Q578 1050 568 1000T551 912Q506 881 478 833L462 790Q439 764 432 725L419 678" fill="none" stroke="#527780" stroke-width="18" stroke-dasharray="none" stroke-linecap="butt"/><path d="M628 1072Q578 1050 568 1000T551 912Q506 881 478 833L462 790Q439 764 432 725L419 678" fill="none" stroke="#c2e3eb" stroke-width="15" stroke-dasharray="none" stroke-linecap="round"/><text x="395" y="780" style="text-anchor:middle;font-size:17px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">北峡</text>
         <text x="672" y="1081" class="blue">西海</text>
         <path class="branch" d="M628 1145L637 1135L649 1111L662 1092"/>
         <circle cx="649" cy="1111" r="3" fill="#913b2a"/>
@@ -455,7 +455,7 @@
         <use xlink:href="#peak" transform="translate(123 1340) scale(.65 .66)"/>
         <text x="231" y="1176" class="name">昆<tspan x="231" dy="27">仑</tspan><tspan x="231" dy="27">山</tspan><tspan x="231" dy="27">脉</tspan></text>
       </g>
-      <g id="fengdu">
+      <g id="fengdu"><path d="M158 1000Q208 981 262 999L305 1020" fill="none" stroke="#365763" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/><circle cx="158" cy="1000" r="4" fill="#156781" stroke="#fff9de" stroke-width="2"/><ellipse cx="311" cy="1021" rx="13" ry="5" fill="#88afb9"/><text x="283" y="992" style="text-anchor:middle;font-size:15px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">黑水</text>
         <text x="104" y="1063" class="on-rock">不周山</text>
         <path class="line" d="M156 1032H196"/>
         <path class="rock coast" d="M210 1027H260L254 1019L235 1011L216 1019Z"/>
@@ -505,9 +505,9 @@
       <text x="290" y="1466">原始雨林、大泽</text>
       <path class="water coast" d="M162 1482Q186 1470 196 1481T227 1481Q218 1497 200 1494T162 1482Z"/>
       <g id="chishui-kunlun">
-        <title>昆仑东南的赤水向西南流入南海，与章尾山以南的赤水是否相通未定。</title>
+        <title>昆仑东南的赤水向西南流入南海，与章尾山以南的赤水同名异流。</title>
         <path class="accent" style="stroke-width:2.7" d="M152 1295Q191 1276 171 1307C131 1333 157 1356 123 1383S164 1433 123 1460Q92 1485 90 1513"/>
-        <text class="red" x="91" y="1425">赤水</text>
+        <text class="red" x="78" y="1425">昆仑赤水</text>
       </g>
       <g id="archipelago">
         <use xlink:href="#isle" transform="translate(591 1311) rotate(-16) scale(.64)"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812">
 <title>北海龙宫 · 钟山东外海</title>
-<desc>海底岩台南坡接三洲来客，北口沿终北国西侧往冰缘。西侧岩脊与钟山东崖之间隔着海槽。</desc>
+<desc>海底岩台南坡接三洲来客，北口沿终北国西侧往冰缘。西侧岩脊与钟山东崖之间隔着海槽。天河海泉在海槽西岸的浅棚。</desc>
 <style>text{font:19px "Noto Serif CJK SC",serif;fill:#21484a;text-anchor:middle}.big{font-size:27px;font-weight:bold}.s{font-size:16px}.sea{fill:#1e6075}.rock{fill:#553e5b}</style>
 <rect width="1060" height="812" fill="#faf8ef"/>
 <text x="210" y="44" class="big">北海龙宫 · 钟山东外海</text><text x="863" y="44" class="s">北 ↑　水下方位示意 · 不等比</text>
@@ -25,13 +25,13 @@
 <text x="237" y="92" style="fill:white">绕钟山北麓</text><text x="389" y="124">往玄洲风山</text>
 <text x="566" y="88" style="fill:white" class="s">往北冥南侧冰缘</text>
 <text x="615" y="152" style="fill:white">北槽</text>
-<text x="69" y="280">东南麓</text><text x="278" y="531">往北海南岸</text>
+<circle cx="136" cy="237" r="5" fill="#156781" stroke="#fff9de" stroke-width="2"/><text x="75" y="241" style="text-anchor:middle;font-size:17px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">天河海泉</text><text x="69" y="280">东南麓</text><text x="278" y="531">往北海南岸</text>
 <text x="470" y="513">元洲西侧</text><text x="864" y="388" style="fill:white">往沧海岛西湾</text>
 <text x="203" y="600">东西剖面　钟山东崖至宫东</text><text x="817" y="600" class="s">浅色虚线为水族往来方向</text>
 <rect x="22" y="635" width="1016" height="158" fill="#38687c"/>
-<path fill="#91aea2" stroke="#466863" d="M22 614H107L149 713 216 766 285 765 359 663 417 702H662L746 757 834 780 1038 753V793H22Z"/>
+<path fill="#91aea2" stroke="#466863" d="M22 614H107L117 655H158L164 713 216 766 285 765 359 663 417 702H662L746 757 834 780 1038 753V793H22Z"/>
 <path fill="#ffe6af" stroke="#936438" d="M461 701V679H438L480 665H527L545 655 563 665H610L648 679H625V701Z"/>
 <text x="544" y="737">宫址岩台</text><text x="354" y="737">岩脊</text>
-<text x="225" y="704" style="fill:white">海槽</text><text x="846" y="704" style="fill:white">宫东深水</text>
+<circle cx="136" cy="655" r="5" fill="#156781" stroke="#fff9de" stroke-width="2"/><path d="M136 649L136 640" fill="none" stroke="#b6ebef" stroke-width="3" stroke-dasharray="none" stroke-linecap="round"/><text x="72" y="673" style="text-anchor:middle;font-size:16px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">海泉</text><text x="225" y="704" style="fill:white">海槽</text><text x="846" y="704" style="fill:white">宫东深水</text>
 <text x="944" y="627" class="s">北海水面</text>
 </svg>

@@ -11,7 +11,7 @@
 <svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
 <rect width="960" height="420" fill="#eeebd9"/>
 <path d="M457 0H634L605 40L554 65L510 62L472 37Z" fill="url(#sea)" stroke="#739697"/>
-<path d="M715 0H960V420H785L687 285L809 156Z" fill="url(#hill)" stroke="#739697"/>
+<path d="M431 0L456 24L483 31" fill="none" stroke="#527780" stroke-width="19" stroke-dasharray="none" stroke-linecap="butt"/><path d="M431 0L456 24L483 31" fill="none" stroke="#c2e3eb" stroke-width="16" stroke-dasharray="none" stroke-linecap="round"/><text x="329" y="24" style="text-anchor:middle;font-size:17px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">北峡接北海</text><path d="M715 0H960V420H785L687 285L809 156Z" fill="url(#hill)" stroke="#739697"/>
 <path d="M772 165L618 55Q486 158 570 320Z" fill="#eed79e" stroke="#739697"/>
 <path d="M660 420L706 321L901 358L960 420Z" fill="#abcaa6" stroke="#739697"/>
 <path d="M186 0Q120 133 174 236T146 420" fill="none" stroke="#267992" stroke-width="12"/>

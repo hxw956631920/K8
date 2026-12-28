@@ -14,11 +14,11 @@
 <path d="M0 125L309 140L503 223L383 420H0Z" fill="#6594a8" stroke="#739697"/>
 <path d="M157 95L326 36L681 95L830 172L619 123L371 111L242 148ZM733 287L590 256L538 308L650 339ZM473 355L506 312L528 365Z" fill="#a5cfd2" stroke="#739697"/>
 <path d="M0 274L146 374L183 420H0Z" fill="#eeebd9" stroke="#739697"/>
-<path d="M950 202L684 208L450 183L370 199L253 254L426 325L453 420M253 254L126 360M370 199L311 106" fill="none" stroke="#315d71" stroke-width="4" stroke-dasharray="3 7"/>
+<path d="M103 0L118 84L253 254M950 202L684 208L450 183L370 199L253 254L426 325L453 420M253 254L126 360M370 199L311 106" fill="none" stroke="#315d71" stroke-width="4" stroke-dasharray="3 7"/>
 <rect x="305" y="100" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
 <text class="poi" x="311" y="91">西海水晶宫</text>
 <text class="" x="370" y="159">宫前石庭</text>
-<text class="" x="619" y="90">北脊</text>
+<text class="" x="619" y="90">北脊</text><text x="126" y="40" style="text-anchor:middle;font-size:21px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">北峡 · 通北海</text>
 <text class="" x="883" y="171">东侧边滩</text>
 <text class="" x="671" y="241">砂槽</text>
 <text class="" x="619" y="310">断礁</text>

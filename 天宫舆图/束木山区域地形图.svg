@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1060" viewBox="0 0 1080 1060" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1370" viewBox="0 0 1080 1370" lang="zh-CN">
 <title>束木山七宿与斗箕交界</title>
-<desc>北接蛟龙山，东临北海。泄洪沟在箕宿北侧转东。房宿西接三台道，天河在氐亢之间的山脚潜流。</desc>
-<rect width="1080" height="1060" fill="#faf8ef"/>
+<desc>北接蛟龙山，东临北海。泄洪沟在箕宿北侧转东。房宿西接三台道，天河在氐亢之间的山脚潜流，东崖外有海泉。</desc>
+<rect width="1080" height="1370" fill="#faf8ef"/>
 <g font-family="Noto Serif CJK SC,serif" text-anchor="middle" font-size="19" fill="#234541">
 <text x="208" y="48" font-size="29">束木山 · 东方七宿</text>
 <text x="887" y="46">北 ↑　区域示意 · 不等比</text>
@@ -48,11 +48,23 @@
 <circle cx="469" cy="489" r="10" fill="#ffe2ac" stroke="#92653d" stroke-width="3"/>
 <text x="114" y="628">天河东流 →</text><text x="411" y="734">伏流</text>
 <text x="232" y="775">建木枝梢</text><text x="548" y="815">往平邪山东肩、轸宿车场</text>
-<text x="968" y="681">东海方向 →</text>
+<path d="M414 690Q490 716 640 706L829 702L950 662" fill="none" stroke="#126080" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/><circle cx="950" cy="662" r="5" fill="#156781" stroke="#fff9de" stroke-width="2"/><text x="983" y="630" style="text-anchor:middle;font-size:18px;fill:#174f62;stroke:#faf8ed;stroke-width:3px;paint-order:stroke">天河海泉</text>
 <path stroke="#729085" d="M28 847H1052"/>
 <text x="207" y="887" font-size="23">斗箕交界 · 沿沟向东展开</text>
 <text x="838" y="887">沟南高台另设扬谷场</text>
 <path fill="#d5e1d4" d="M40 960L190 944 355 975 551 981 702 1000 730 1035 730 1040H40Z"/>
 <path fill="none" stroke="#37848b" stroke-width="6" d="M40 944H190L355 975 551 981 702 1000Q725 1004 730 1035H1032"/>
 <text x="107" y="928">库东溢口</text><text x="357" y="952">东南石沟</text><text x="560" y="962">岩峡</text><text x="723" y="976">断崖</text><text x="900" y="1019">北海</text>
+<rect x="0" y="1050" width="1080" height="320" fill="#faf9f4"/>
+<path stroke="#729085" d="M28 1062H1052"/>
+<text x="248" y="1101" font-size="23">氐亢之间 · 天河伏流东西剖面</text>
+<text x="842" y="1101">蓝虚线为地下水路 · 不等比</text>
+<path fill="#d5e1d4" d="M40 1196H195L385 1119L505 1156L565 1126L693 1180L753 1276L924 1292L1035 1354H40Z"/>
+<path fill="#b4dce4" d="M734 1246H1035V1354L924 1292L753 1276Z"/>
+<path fill="none" stroke="#37848b" stroke-width="7" d="M40 1196H195"/>
+<path d="M195 1196L234 1209L315 1210L354 1242H441L507 1275L633 1281L709 1302L792 1304L823 1283M792 1304L872 1287M792 1304L911 1291" fill="none" stroke="#126080" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/><g fill="#37848b"><ellipse cx="374" cy="1242" rx="29" ry="6"/><ellipse cx="537" cy="1276" rx="33" ry="6"/></g>
+<path d="M823 1283l-4 -20M872 1287v-24M911 1291l6 -24" stroke="#176d8a" stroke-width="4"/>
+<text x="116" y="1177">西麓潜入口</text><text x="473" y="1198">束木山主脊</text>
+<text x="383" y="1300">跌坎与地下潭</text><text x="680" y="1340">分隙出流</text>
+<text x="861" y="1227">东崖外浅棚 · 海泉</text><text x="984" y="1279">北海</text>
 </g></svg>
