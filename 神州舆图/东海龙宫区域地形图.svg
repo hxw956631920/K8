@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>东海龙宫区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="sea" width="92" height="56" patternUnits="userSpaceOnUse"><rect width="92" height="56" fill="#cce5e6"/><path d="M14 30q6 5 12 0t12 0" fill="none" stroke="#aed1d6"/></pattern>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c8d7c9"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#96b2a6"/><path d="M46 14l-4 28h26Z" fill="#769892"/></pattern>
+<style>text{font:21px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf7e9;stroke-width:5;stroke-linejoin:round}.key{font-size:17px}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}</style></defs>
+<rect width="1000" height="620" fill="#faf7e9"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">东海龙宫</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="url(#sea)"/>
+<path d="M0 163L231 55L544 20L836 253L761 420H0Z" fill="#88b7c6" stroke="#739697"/>
+<path d="M0 300L333 371L629 294L960 116V420H0Z" fill="#6594a8" stroke="#739697"/>
+<path d="M221 207L400 121L644 148L675 233L543 318L282 267Z" fill="#a5cfd2" stroke="#739697"/>
+<path d="M45 0L146 143L125 228L266 231L448 232L643 227L768 277L822 402M448 232L451 171M448 232L543 318" fill="none" stroke="#315d71" stroke-width="4" stroke-dasharray="3 7"/>
+<text class="" x="134" y="42">↖花果山</text>
+<text class="" x="108" y="193">斜槽</text>
+<text class="" x="440" y="87">宫后岩壁</text>
+<rect x="260" y="225" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="266" y="216">西门</text>
+<rect x="445" y="165" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="451" y="156">水晶宫正殿</text>
+<text class="" x="448" y="261">长庭</text>
+<rect x="637" y="221" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="643" y="212">侧门</text>
+<text class="" x="549" y="354">断台</text>
+<text class="" x="822" y="330">沟底</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/></svg>
+<text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　蓝点线为水下或隔水联系　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#bda578"/>
+<text x="500" y="588">西北向东南　岛坡　＼　宫后壁　｜　长庭　｜　深沟</text></svg>

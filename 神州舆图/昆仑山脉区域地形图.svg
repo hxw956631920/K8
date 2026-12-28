@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>昆仑山脉区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="sea" width="92" height="56" patternUnits="userSpaceOnUse"><rect width="92" height="56" fill="#cce5e6"/><path d="M14 30q6 5 12 0t12 0" fill="none" stroke="#aed1d6"/></pattern>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c8d7c9"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#96b2a6"/><path d="M46 14l-4 28h26Z" fill="#769892"/></pattern>
+<style>text{font:21px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf7e9;stroke-width:5;stroke-linejoin:round}.key{font-size:17px}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}</style></defs>
+<rect width="1000" height="620" fill="#faf7e9"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">昆仑山脉</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="#eeebd9"/>
+<path d="M180 0H590L720 132L600 210L780 420H290L180 290L260 180Z" fill="url(#hill)" stroke="#739697"/>
+<path d="M490 78Q640 45 950 96" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
+<path d="M630 310Q720 265 950 310" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
+<path d="M575 350Q495 340 380 409" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
+<path d="M0 213L200 166L400 151L650 180L960 170M400 151L450 259L320 316M450 259L580 235" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<text class="" x="378" y="36">↖不周山·北支</text>
+<text class="water" x="798" y="65">黄河→大漠南缘</text>
+<text class="" x="116" y="260">往西天诸国</text>
+<rect x="394" y="145" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="400" y="136">昆仑山口</text>
+<text class="" x="834" y="155">火焰山</text>
+<text class="" x="449" y="293">悬谷</text>
+<rect x="314" y="310" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="320" y="301">天墉城</text>
+<text class="" x="273" y="361">昆仑之丘·阆风巅</text>
+<rect x="574" y="229" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="580" y="220">麒麟崖·玉虚宫</text>
+<text class="water" x="839" y="270">长江→巴蜀</text>
+<text class="water" x="606" y="393">赤水往南荒</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/></svg>
+<text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　蓝点线为水下或隔水联系　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#bda578"/>
+<text x="500" y="588">东西横断　西麓扇地　／　山口低鞍　＼　炎脉隘口　＼　大漠南缘</text></svg>

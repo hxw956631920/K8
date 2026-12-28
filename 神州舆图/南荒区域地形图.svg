@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>南荒区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="sea" width="92" height="56" patternUnits="userSpaceOnUse"><rect width="92" height="56" fill="#cce5e6"/><path d="M14 30q6 5 12 0t12 0" fill="none" stroke="#aed1d6"/></pattern>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c8d7c9"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#96b2a6"/><path d="M46 14l-4 28h26Z" fill="#769892"/></pattern>
+<style>text{font:21px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf7e9;stroke-width:5;stroke-linejoin:round}.key{font-size:17px}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}</style></defs>
+<rect width="1000" height="620" fill="#faf7e9"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">南荒</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="#eeebd9"/>
+<path d="M0 144L960 114V420H0Z" fill="#abcaa6" stroke="#739697"/>
+<path d="M137 83L390 47L690 74L923 58L960 165L729 140L514 196L306 132L167 171Z" fill="url(#hill)" stroke="#739697"/>
+<path d="M186 180L258 202L236 328L181 314Z" fill="url(#hill)" stroke="#739697"/>
+<path d="M0 369L113 380L333 352L525 387L656 354L732 309L960 356V420H0Z" fill="url(#sea)" stroke="#739697"/>
+<path d="M271 0H437Q397 51 271 29Z" fill="#a5cfd2" stroke="#739697"/>
+<path d="M336 243Q464 185 554 243L452 283L361 262Z" fill="#a5cfd2" stroke="#739697"/>
+<path d="M177 0Q72 99 136 211T57 385" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
+<path d="M405 155L430 234" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
+<path d="M455 279L436 321L456 396" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
+<path d="M246 0L232 58L311 123L294 250L342 299L448 294L579 324L674 341M915 0L710 109L610 200L579 324M710 109L565 165L472 114" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<text class="" x="126" y="33">昆仑</text>
+<text class="water" x="379" y="28">巴蜀大泽</text>
+<rect x="226" y="52" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="232" y="43">南越河谷</text>
+<text class="" x="316" y="119">西南山口</text>
+<rect x="466" y="108" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="472" y="99">灵山祭坛</text>
+<rect x="559" y="159" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="565" y="150">药寨</text>
+<text class="" x="726" y="102">东南山口</text>
+<text class="" x="846" y="32">江南</text>
+<text class="" x="833" y="156">十万大山</text>
+<text class="water" x="112" y="268">赤水</text>
+<text class="water" x="442" y="255">山南大泽</text>
+<text class="" x="795" y="240">原始雨林</text>
+<text class="" x="433" y="334">过溪</text>
+<rect x="668" y="335" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="674" y="326">南越商港</text>
+<text class="water" x="518" y="410">南海</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/></svg>
+<text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　蓝点线为水下或隔水联系　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#bda578"/>
+<text x="500" y="588">北向南　巴蜀大泽　／　十万大山　＼　雨林　＼　山南大泽　＼　海岸</text></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>灵鹫山区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="sea" width="92" height="56" patternUnits="userSpaceOnUse"><rect width="92" height="56" fill="#cce5e6"/><path d="M14 30q6 5 12 0t12 0" fill="none" stroke="#aed1d6"/></pattern>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c8d7c9"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#96b2a6"/><path d="M46 14l-4 28h26Z" fill="#769892"/></pattern>
+<style>text{font:21px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf7e9;stroke-width:5;stroke-linejoin:round}.key{font-size:17px}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}</style></defs>
+<rect width="1000" height="620" fill="#faf7e9"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">灵鹫山</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="#eeebd9"/>
+<path d="M0 0H146L101 229L172 420H0Z" fill="#eed79e" stroke="#739697"/>
+<path d="M146 0H758L681 154L788 247L600 420H172L101 229Z" fill="url(#hill)" stroke="#739697"/>
+<path d="M323 54L492 33L691 176L538 218L462 354L284 372L351 211Z" fill="#eeebd9" stroke="#739697"/>
+<path d="M695 218L914 186L929 298L541 398L567 312Z" fill="#abcaa6" stroke="#739697"/>
+<path d="M579 191q46 -19 69 4q-34 26 -69 -4" fill="#a5cfd2" stroke="#739697"/>
+<path d="M942 0Q909 128 935 204T924 420" fill="none" stroke="#267992" stroke-width="12"/>
+<path d="M938 217L785 267L595 339L397 346L425 234L563 159L405 94M947 284L785 267" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<text class="" x="70" y="180">西望</text>
+<text class="" x="70" y="212">极乐</text>
+<rect x="399" y="88" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="405" y="79">大雷音寺</text>
+<rect x="557" y="153" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="563" y="144">护法堂</text>
+<text class="water" x="627" y="231">化龙池</text>
+<rect x="419" y="228" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="425" y="219">天王殿</text>
+<rect x="391" y="340" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="397" y="331">宝阁群</text>
+<text class="" x="397" y="382">译经宝阁</text>
+<text class="" x="774" y="294">仙林</text>
+<text class="" x="727" y="128">东崖</text>
+<text class="water" x="876" y="88">凌云渡</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/></svg>
+<text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　蓝点线为水下或隔水联系　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#bda578"/>
+<text x="500" y="588">沿山径升高　渡岸　／　仙林南肩　／　宝阁群　／　中台　／　东肩　／　山顶</text></svg>

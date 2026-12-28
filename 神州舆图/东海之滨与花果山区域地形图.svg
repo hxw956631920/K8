@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" lang="zh-CN">
 <title>东海之滨、花果山与东海龙宫</title>
-<desc>西接泰山南麓沿岸渡口与长江口，近海为花果山（西湾渡口与水帘洞），东南外海深水暂标东海龙宫，更东通海外仙山方向，南接东南海外群岛往南海。</desc>
+<desc>西接泰山南麓沿岸渡口与长江口，近海为花果山（西湾渡口与水帘洞），东南外海深水设有东海龙宫，更东通海外仙山方向，南接东南海外群岛往南海。</desc>
 <style>
   text{font:17px "Noto Serif CJK SC","Noto Sans CJK SC",serif;fill:#21484a;text-anchor:middle}
   .big{font-size:26px;font-weight:bold}
@@ -44,7 +44,7 @@
 <rect x="410" y="266" width="18" height="18" fill="#d9c6a3" stroke="#8a4c3b" stroke-width="1.5"/>
 <path d="M428 276Q468 272 508 276" fill="none" stroke="#9b483b" stroke-width="2.8" stroke-dasharray="5 4"/>
 
-<!-- 东海龙宫（水下暂位） -->
+<!-- 东海龙宫（水下岩台） -->
 <ellipse cx="798" cy="406" rx="84" ry="34" fill="#a2ceda" stroke="#1e6075" stroke-width="2" stroke-dasharray="6 5"/>
 <circle cx="798" cy="406" r="6" fill="#1e6075"/>
 
@@ -62,7 +62,7 @@
   <!-- 东海龙宫 -> 更东海外仙山方向 -->
   <path d="M884 406H1018"/>
 </g>
-<use href="#wave" x="786" y="168"/><use href="#wave" x="928" y="264"/><use href="#wave" x="626" y="518"/>
+<use href="#wave" x="786" y="168"/><text x="908" y="246" class="s sea">往金鳌岛 →</text><use href="#wave" x="626" y="518"/>
 
 <!-- 文字标注 -->
 <text x="116" y="202" class="red halo">← 往泰山南麓</text>
@@ -72,25 +72,25 @@
 <text x="536" y="316" class="s red halo">水帘洞飞瀑</text>
 <text x="366" y="302" class="s halo-sea">西湾渡口</text>
 <text x="798" y="358" font-size="20" font-weight="bold" class="sea">东海龙宫（水晶宫）</text>
-<text x="798" y="462" class="s sea">水下暂位 · 细节待绘</text>
+<text x="798" y="462" class="s sea">海沟西北壁岩台</text>
 <text x="954" y="392" class="s sea">往海外仙山 →</text>
-<text x="954" y="428" class="s sea">（金鳌岛方向待绘）</text>
+<text x="954" y="428" class="s sea">（瀛洲方向）</text>
 <text x="342" y="582" class="s sea halo-sea">东南海外群岛 · 往南海 ↓</text>
 <text x="866" y="124" font-size="26" font-weight="bold" class="sea">东　海</text>
 
 <!-- 东西海陆剖面 -->
 <text x="242" y="636" font-size="20" font-weight="bold">东西海陆剖面 · 东海之滨—花果山—东海龙宫</text>
-<text x="826" y="636" class="s">西（左）→ 东（右）　虚线为水下暂位</text>
+<text x="826" y="636" class="s">西（左）→ 东（右）　虚线为水下岩台</text>
 <path fill="#b6d6dc" d="M204 714H1018V786H204Z"/>
 <path fill="#95c2cf" d="M620 714H1018V786H620Z"/>
 <path fill="#d8e3d4" stroke="#476761" stroke-width="1.6" d="M40 704L142 706 204 714 298 746 376 742 446 664 516 688 576 742 686 764 812 772 952 768 1018 764V786H40Z"/>
 <!-- 水帘洞瀑布 -->
 <path d="M446 664L426 694 402 714" fill="none" stroke="#147797" stroke-width="3.2"/>
-<!-- 水晶宫暂位 -->
+<!-- 水晶宫岩台 -->
 <ellipse cx="812" cy="756" rx="54" ry="13" fill="#a2ceda" stroke="#1e6075" stroke-width="1.8" stroke-dasharray="5 4"/>
 <text x="116" y="694" font-weight="bold">东海之滨渡口</text>
 <text x="304" y="704" class="s sea">浅海航道</text>
 <text x="446" y="654" class="red" font-weight="bold">花果山 · 水帘洞</text>
 <text x="692" y="704" class="sea">东海深水</text>
-<text x="812" y="736" class="sea" font-weight="bold">东海龙宫暂位</text>
+<text x="812" y="736" class="sea" font-weight="bold">东海龙宫岩台</text>
 </svg>

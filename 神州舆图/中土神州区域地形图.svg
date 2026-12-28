@@ -206,7 +206,7 @@
 
   <text x="1084" y="218" font-size="30" font-weight="bold" fill="#206d84">东　海</text>
   <text x="1052" y="514" font-size="18" font-weight="bold" fill="#984637" class="halo-sea">花果山</text>
-  <text x="1095" y="622" font-size="15" fill="#206d84" class="halo-sea">东海龙宫 · 水下暂位</text>
+  <text x="1095" y="622" font-size="15" fill="#206d84" class="halo-sea">东海龙宫 · 水下岩台</text>
   <text x="1056" y="756" font-size="15" fill="#206d84" class="halo-sea">东南海外群岛 · 往南海 ↓</text>
 
   <!-- 东西地势剖面 -->
@@ -215,7 +215,7 @@
   <path fill="#e0e5d6" stroke="#577575" stroke-width="1.6" d="M40 894L92 852 148 864 218 896 302 900 368 924 472 926 530 912 580 932 692 934 756 930 804 882 846 916 882 936 958 956 1018 892 1062 954 1155 964V986H40Z"/>
   <!-- 剖面中黄河小凹槽与水体 -->
   <path fill="#87bcc9" d="M562 925H598L580 933Z"/>
-  <!-- 剖面中东海龙宫暂位 -->
+  <!-- 剖面中东海龙宫岩台 -->
   <ellipse cx="1108" cy="952" rx="34" ry="10" stroke="#24687e" stroke-dasharray="4 4" stroke-width="1.6" fill="#a8d3dc"/>
   <text x="110" y="844" font-size="15" font-weight="bold">昆仑山脉</text>
   <text x="242" y="886" font-size="15">西陲/五庄观</text>
@@ -225,6 +225,6 @@
   <text x="804" y="874" font-size="15" fill="#984637" font-weight="bold">泰山</text>
   <text x="928" y="906" font-size="15" fill="#196178">东海</text>
   <text x="1018" y="884" font-size="15" fill="#984637" font-weight="bold">花果山</text>
-  <text x="1108" y="934" font-size="13" fill="#196178">东海龙宫暂位</text>
+  <text x="1108" y="934" font-size="13" fill="#196178">东海龙宫岩台</text>
 </g>
 </svg>

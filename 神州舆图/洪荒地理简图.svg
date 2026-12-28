@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1420" height="1860" viewBox="-700 -220 1420 1860" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">洪荒大地地理简图</title>
-  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。昆仑山脉北支潜入北海，在赤水以北隆起为章尾山（钟山）与四面群山。天庭坐落在钟山之巅的高盆地内，北为蛟龙山、西为劲草山、南为平邪山、东为束木山。西北天门正对玄洲风山，平邪山东南的入山洞口经山腹通南天门。建木根植于昆仑北支，树冠越过山脊伸入天庭。烛龙居钟山下。北海西北有玄洲，东有沧海岛，南有元洲。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。中土神州西倚昆仑、西北接不周山与酆都城，黄河、长江东入东海，秦岭横亘其间；大唐都城长安居秦岭北麓，东有泰山，东北山林有青丘，长江中游南岸有洞庭湖，东海近岸有花果山。昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
+  <desc id="desc">从中土神州向北，越过北荒草原、寒带森林、石湖、冰原和令正之谷到达北海。昆仑山脉北支潜入北海，在赤水以北隆起为章尾山（钟山）与四面群山。天庭坐落在钟山之巅的高盆地内，北为蛟龙山、西为劲草山、南为平邪山、东为束木山。西北天门正对玄洲风山，平邪山东南的入山洞口经山腹通南天门。建木根植于昆仑北支，树冠越过山脊伸入天庭。烛龙居钟山下。北海西北有玄洲，东有沧海岛，南有元洲。终北国北面为北冥，海底有岱舆、员峤遗迹。翻过昆仑山向西，进入灵鹫山外围的西天诸国，天竺国在其中，西海在金平府东北。玉真观临凌云渡东岸，渡口是肉身与神魂的分界。过渡登灵鹫山，经仙林、宝阁群、天王殿和护法堂，至山顶大雷音寺。山西为西方极乐世界，无山无海，黄金平原上有宝树、莲池和佛国。中土神州西倚昆仑、西北接不周山与酆都城，黄河、长江东入东海，秦岭横亘其间；大唐都城长安居秦岭北麓，东有泰山，东北山林有青丘，长江中游南岸有洞庭湖，东海近岸有花果山。昆仑赤水向西南流入南海。南荒有十万大山、原始雨林与大泽，东南近海散布群岛。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -403,6 +403,9 @@
         <use xlink:href="#grass" x="580" y="916"/>
         <text x="636" y="994" class="minor">灵鹫山外围</text>
         <text x="654" y="1040" class="major">西天诸国</text>
+        <path class="water coast" d="M562 1074Q588 1049 647 1060L681 1083L642 1106L582 1103Z"/>
+        <text x="620" y="1090" class="blue">西海</text>
+        <text x="585" y="1132" class="minor">金平府</text>
         <use xlink:href="#hall" transform="translate(694 1145) scale(1.1)"/>
         <path class="line" d="M664 1134H648V1145H664M724 1134H740V1145H724"/>
         <text x="694" y="1175" class="name">天竺国</text>
@@ -511,6 +514,10 @@
         <use xlink:href="#isle" transform="translate(466 1513) scale(.57)"/>
         <text x="616" y="1401" class="blue">海外群岛</text>
       </g>
+      <path class="river" style="stroke:#377b91;stroke-width:2.5;fill:none" d="M210 1493L246 1501L270 1533"/>
+      <text x="310" y="1490" class="minor">南越商港</text>
+      <use xlink:href="#isle" transform="translate(419 1559) scale(.8)"/>
+      <text x="444" y="1594" class="minor">落伽山</text>
       <text x="361" y="1583" class="major blue">南海</text>
       <use xlink:href="#waves" x="187" y="1573" class="wave"/>
       <use xlink:href="#waves" x="541" y="1573" class="wave"/>

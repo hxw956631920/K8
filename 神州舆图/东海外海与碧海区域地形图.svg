@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>东海外海与碧海区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="sea" width="92" height="56" patternUnits="userSpaceOnUse"><rect width="92" height="56" fill="#cce5e6"/><path d="M14 30q6 5 12 0t12 0" fill="none" stroke="#aed1d6"/></pattern>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c8d7c9"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#96b2a6"/><path d="M46 14l-4 28h26Z" fill="#769892"/></pattern>
+<style>text{font:21px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf7e9;stroke-width:5;stroke-linejoin:round}.key{font-size:17px}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}</style></defs>
+<rect width="1000" height="620" fill="#faf7e9"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">东海外海与碧海</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="url(#sea)"/>
+<path d="M0 0H75L40 117L67 252L0 357Z" fill="#eeebd9" stroke="#739697"/>
+<path d="M177 248L298 182L422 372L329 409Z" fill="#88b7c6" stroke="#739697"/>
+<path d="M227 256L300 225L420 373L339 388Z" fill="#6594a8" stroke="#739697"/>
+<path d="M93 113L180 89L212 159L134 171Z" fill="#eeebd9" stroke="#739697"/>
+<path d="M350 128L440 91L473 164L369 193Z" fill="#eeebd9" stroke="#739697"/>
+<path d="M311 55L371 12L441 64L374 78ZM510 143L552 91L647 140L584 163L558 144ZM475 301L588 265L608 346L508 362Z" fill="#eeebd9" stroke="#739697"/>
+<path d="M746 127L862 90L926 242L796 291L726 228Z" fill="#eeebd9" stroke="#739697"/>
+<path d="M117 271l42 9 -26 24 -31 -9ZM70 351l31 -33 23 35 -21 13ZM25 405l26 -32 19 24Z" fill="#eeebd9" stroke="#739697"/>
+<path d="M360 148L390 117L424 145M744 207L843 186" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<text class="" x="152" y="138">花果山</text>
+<rect x="218" y="242" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="224" y="233">东海龙宫</text>
+<text class="water" x="343" y="344">海沟</text>
+<rect x="406" y="140" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="412" y="131">碧游宫</text>
+<text class="" x="436" y="213">金鳌岛·紫芝崖</text>
+<text class="" x="377" y="54">蓬莱</text>
+<text class="" x="577" y="135">方丈</text>
+<text class="" x="540" y="317">瀛洲</text>
+<text class="water" x="824" y="65">碧海</text>
+<rect x="837" y="180" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="843" y="171">太帝宫</text>
+<text class="" x="830" y="240">扶桑</text>
+<text class="" x="175" y="396">群岛↙南海</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/></svg>
+<text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　蓝点线为水下或隔水联系　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#bda578"/>
+<text x="500" y="588">近海至远海　花果山　·　外海诸岛　·　碧海扶桑　　　海沟在花果山东南</text></svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>西方极乐世界区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="sea" width="92" height="56" patternUnits="userSpaceOnUse"><rect width="92" height="56" fill="#cce5e6"/><path d="M14 30q6 5 12 0t12 0" fill="none" stroke="#aed1d6"/></pattern>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c8d7c9"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#96b2a6"/><path d="M46 14l-4 28h26Z" fill="#769892"/></pattern>
+<style>text{font:21px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf7e9;stroke-width:5;stroke-linejoin:round}.key{font-size:17px}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}</style></defs>
+<rect width="1000" height="620" fill="#faf7e9"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">西方极乐世界</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="#f3dfab"/>
+<path d="M66 54H791L732 87H74ZM88 108H703L651 137H98Z" fill="#abcaa6" stroke="#739697"/>
+<path d="M109 191Q246 138 261 219T109 191M341 169Q520 124 651 192Q621 252 518 211T341 169M732 196Q872 135 883 238Q727 262 732 196" fill="#a5cfd2" stroke="#739697"/>
+<path d="M320 319L634 306L689 398H281Z" fill="#eed79e" stroke="#739697"/>
+<path d="M929 278L685 269L479 248L290 272L125 294M479 248L482 353" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<text class="" x="367" y="85">宝树</text>
+<text class="" x="854" y="120">东望灵鹫山</text>
+<text class="water" x="485" y="193">莲池</text>
+<rect x="476" y="347" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="482" y="338">佛国台阁</text>
+<text class="" x="136" y="370">黄金平原</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/></svg>
+<text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　蓝点线为水下或隔水联系　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#bda578"/>
+<text x="500" y="588">平原地表　树行之间见池岸　·　长池南岸接前庭　·　东界以外才有山地</text></svg>

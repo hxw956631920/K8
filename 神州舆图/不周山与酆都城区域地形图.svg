@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>不周山与酆都城区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="sea" width="92" height="56" patternUnits="userSpaceOnUse"><rect width="92" height="56" fill="#cce5e6"/><path d="M14 30q6 5 12 0t12 0" fill="none" stroke="#aed1d6"/></pattern>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c8d7c9"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#96b2a6"/><path d="M46 14l-4 28h26Z" fill="#769892"/></pattern>
+<style>text{font:21px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf7e9;stroke-width:5;stroke-linejoin:round}.key{font-size:17px}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}</style></defs>
+<rect width="1000" height="620" fill="#faf7e9"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">不周山与酆都城</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="#eeebd9"/>
+<path d="M0 0H960V52L401 40L152 98L0 106Z" fill="url(#sea)" stroke="#739697"/>
+<path d="M0 95L147 84L390 175L322 420H118L182 225Z" fill="url(#hill)" stroke="#739697"/>
+<path d="M147 84L268 0" fill="none" stroke="#315d71" stroke-width="4" stroke-dasharray="3 7"/>
+<path d="M362 420L422 287L760 229L960 235V420Z" fill="#eed79e" stroke="#739697"/>
+<path d="M327 153H620V295H327Z" fill="#eeebd9" stroke="#739697"/>
+<path d="M777 173Q855 140 913 185Q840 222 777 173Z" fill="#a5cfd2" stroke="#739697"/>
+<path d="M660 163L795 179" fill="none" stroke="#267992" stroke-width="6" marker-end="url(#a)"/>
+<path d="M430 420L464 295V228H620M464 228H327" fill="none" stroke="#a35b3b" stroke-width="4" stroke-dasharray="10 5"/>
+<text class="water" x="465" y="30">海底山脊↗钟山</text>
+<text class="" x="125" y="139">北支入海</text>
+<rect x="213" y="212" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="219" y="203">不周山断柱</text>
+<text class="" x="469" y="190">酆都城</text>
+<rect x="614" y="222" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="620" y="213">鬼门关</text>
+<text class="" x="635" y="267">关下通黄泉路</text>
+<rect x="460" y="289" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="466" y="280">南门</text>
+<text class="water" x="842" y="138">黑水洼地</text>
+<text class="" x="206" y="382">南接昆仑</text>
+<text class="" x="621" y="381">大漠沙道往黄河渡处</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/></svg>
+<text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　蓝点线为水下或隔水联系　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#bda578"/>
+<text x="500" y="588">西东横断　断柱　＼　崩积扇　＼　城台与东关　＼　黑水洼地</text></svg>
