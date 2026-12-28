@@ -74,7 +74,7 @@
   <g clip-path="url(#bounds)">
     <rect x="26" y="86" width="668" height="940" class="sea"/>
     <g id="beiming">
-      <title>《庄子·逍遥游》记鲲鹏。《列子·汤问》记岱舆、员峤漂至北极而沉，图中暂置于北冥。</title>
+      <title>《庄子·逍遥游》记鲲鹏。《列子·汤问》记岱舆、员峤漂至北极而沉。本作将两山遗迹置于北冥海底，西为岱舆，东为员峤。</title>
       <path class="water" d="M26 90H694V300Q580 320 470 290T242 309T26 274Z"/>
       <path class="abyss" d="M26 86H694V277C578 316 492 250 354 270S158 312 26 246Z"/>
       <text x="360" y="116" class="white subtitle">天地极北</text>

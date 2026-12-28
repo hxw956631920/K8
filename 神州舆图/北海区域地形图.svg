@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" lang="zh-CN">
 <title>北海 · 钟山外海与北冥冰缘</title>
-<desc>南岸以北是元洲，西北有钟山、玄洲，东有沧海岛。钟山东崖与终北国之间是深水。北冥四面封冰，海底遗迹在终北国以北。</desc>
+<desc>南岸以北是元洲，西北有钟山、玄洲，东有沧海岛。钟山东崖与终北国之间是深水。终北国北岸外先有浮冰，再是连冰。北冥四面围冰，黑海终年不冻，海底遗迹在终北国以北。</desc>
 <defs>
 <g id="ridge" fill="#afc6bf" stroke="#496963" stroke-width="1.6"><path d="M-46 0L-24 -22 -15 -15 0 -38 15 -17 22 -25 45 0"/><path d="M-26 0L-15 -15M-8 -6L0 -25 0 -38M15 -17L28 -3" fill="none"/></g>
 <g id="ice" fill="#f7fbfa" stroke="#76a9b6"><path d="M-28 6L-17 -4 -4 -2 3 -18 13 -7 26 8 0 12Z"/><path d="M3 -18L5 4 -4 11" fill="none"/></g>
@@ -9,9 +9,11 @@
 <rect width="1200" height="1000" fill="#faf9f4"/>
 <g text-anchor="middle" font-family="Noto Serif CJK SC,serif" fill="#254442" font-size="18">
 <text x="258" y="48" font-size="30">北海 · 钟山外海与北冥冰缘</text>
+<path d="M574 42l16 -7 14 8 -18 6Z" fill="#fff" stroke="#699aa6"/><text x="631" y="48">浮冰</text>
+<rect x="690" y="33" width="34" height="15" fill="#b3d6df"/><text x="754" y="48">连冰</text>
 <text x="991" y="46">北 ↑　方位示意 · 不等比</text>
 <path fill="#dceff0" d="M24 75H1176V772H24Z"/>
-<path fill="#b3d6df" d="M24 75H1176V315Q1100 282 952 307T659 285L570 220 433 203 372 222 238 196 145 208 24 179Z"/>
+<path fill="#b3d6df" d="M24 75H1176V280Q1080 255 950 275T659 251L570 220 433 203 372 222 238 196 145 208 24 179Z"/>
 <path fill="#284b5b" d="M24 75H1176V235Q1068 221 956 243T689 218Q613 138 447 156T24 135Z"/>
 <g fill="#f4fcfa">
 <text x="395" y="123" font-size="25">北冥　·　鲲鹏栖息之地</text>
@@ -19,8 +21,11 @@
 <text x="775" y="201">岱舆遗迹</text><text x="1012" y="201">员峤遗迹</text>
 <path d="M731 171l21 -13 15 6 18 -21 33 28ZM967 171l26 -26 13 9 12 -7 36 24Z" stroke="#afced3" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
 </g>
-<use href="#ice" x="87" y="160"/><use href="#ice" x="342" y="186"/><use href="#ice" x="588" y="189"/><use href="#ice" x="692" y="248"/><use href="#ice" x="1109" y="267"/>
 <text x="470" y="188">北部连冰</text>
+<g fill="#fcffff" stroke="#699aa6" stroke-width="1.2">
+<path d="M653 267l18 -5 17 8 -25 5Z M715 287l16 -9 16 6 -9 8Z M775 290l21 -9 15 9 -25 5Z M910 295l14 -10 21 4 -13 8Z M992 279l18 -5 11 7 -17 6Z M1070 295l25 -12 17 9 -26 8Z"/>
+</g>
+<text x="860" y="304" fill="#206d84">浮冰带</text>
 <path fill="#aad1db" d="M24 588L170 625 278 602 448 631 618 612 837 646 988 622 1176 592V722H24Z"/>
 <path d="M345 728L456 527 524 495 464 695" stroke="#5f97a6" fill="#bddade" stroke-width="2" stroke-dasharray="7 6"/>
 <g fill="#e9eee3" stroke="#567673" stroke-width="2">
@@ -65,8 +70,8 @@
 <path fill="#bbdce3" d="M120 875H1081V973H120Z"/>
 <path fill="#284b5b" d="M874 875H1081V973H874Z"/>
 <path fill="#e0e5d6" stroke="#577575" d="M35 836L120 875 248 928 376 854 454 935 582 948 695 836 773 928 869 940 955 968 1081 968V985H35Z"/>
-<path d="M134 875h56m21 0h31m482 0h150" stroke="#87bcc9" stroke-width="12"/>
-<text x="105" y="843">南岸</text><text x="376" y="838">元洲</text><text x="695" y="823">终北国</text><text x="810" y="854">连冰</text><text x="978" y="852">北冥</text>
+<path d="M134 875h56m21 0h31M738 875h12m10 0h9m13 0h92" stroke="#87bcc9" stroke-width="12"/>
+<text x="105" y="843">南岸</text><text x="376" y="838">元洲</text><text x="695" y="823">终北国</text><text x="752" y="854">浮冰</text><text x="828" y="854">连冰</text><text x="978" y="852">北冥</text>
 <text x="977" y="919" fill="#fff">海底遗迹</text>
 <path d="M928 960l32 -27 19 16 23 -8 28 23" stroke="#c5e0e4" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
 </g></svg>
