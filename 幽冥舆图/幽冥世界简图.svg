@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="924" viewBox="0 0 720 924" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">幽冥世界简图</title>
-  <desc id="desc">黑水自不周山东麓绕酆都北城东去。人间酆都城与幽冥隔鬼门关相接。罗酆山居北，森罗殿与十殿居中。地府一侧临奈河，另一侧隔背阴山与三重业海、铁围山相望。</desc>
+  <desc id="desc">黑水自不周山东麓绕酆都北城东去。人间酆都城与幽冥隔鬼门关上下分层相接。全图上北下南、左西右东：罗酆山居西，森罗殿、判官司与一至九殿居中，南临奈河三桥与转轮殿、六道轮回，东隔背阴山与三重业海、铁围山相望。</desc>
   <style>
     text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
     .heading { text-anchor:start; font-size:25px; font-weight:bold }
@@ -41,7 +41,7 @@
     <rect x="26" y="20" width="32" height="32" class="seal" rx="3"/>
     <text x="42" y="42" class="stamp">壹</text>
     <text x="72" y="45" class="heading">幽冥世界简图</text>
-    <text x="692" y="43" class="legend">连线表示各地相通</text>
+    <text x="692" y="43" class="legend">上北下南 · 连线表示相通</text>
     <path class="thin" d="M26 70H694"/>
   </g>
   <g id="mortal-world">
@@ -71,8 +71,8 @@
     <rect x="243" y="280" width="234" height="134" rx="4" class="line"/>
     <text x="360" y="311" class="name">地 府</text>
     <path class="thin" d="M264 326H456"/>
-    <text x="360" y="356" class="name">森罗殿</text>
-    <text x="360" y="392">十殿阎罗</text>
+    <text x="360" y="356" class="name">森罗殿 · 判官司</text>
+    <text x="360" y="392">一至九殿阎罗</text>
     <path class="line" d="M194 348H243 M477 348H548 M286 414V436H122V468 M360 414V470 M435 414V436H581V454 M122 498V518"/>
     <g transform="translate(122 314) scale(1.22)">
       <path class="rock" d="M-54 0L-32 -26L-21 -19L-5 -43L14 -20L27 -30L54 0Z"/>

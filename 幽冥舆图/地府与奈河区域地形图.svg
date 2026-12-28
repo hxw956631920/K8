@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>地府与奈河区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c4d2c8"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#9badab"/><path d="M46 14l-4 28h26Z" fill="#7c9493"/></pattern>
+<style>text{font:19px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf9f4;stroke-width:5;stroke-linejoin:round}.key{font-size:16px}.minor{font-size:15px;fill:#476260}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}.blood{fill:#7d3a3a}</style>
+</defs>
+<rect width="1000" height="620" fill="#faf9f4"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">地府与奈河</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="#ecefe9"/>
+<!-- 北崖（上接人间酆都城） -->
+<path d="M0 0H960V44L524 42L506 22H454L436 42L0 46Z" fill="url(#hill)" stroke="#6c8584"/>
+<!-- 西麓（接罗酆山） -->
+<path d="M0 46H132L152 144L114 232H0Z" fill="url(#hill)" stroke="#6c8584"/>
+<!-- 东障（背阴山）与蒿里荒丘 -->
+<path d="M832 44H960V318L846 304L828 214L848 184L824 146Z" fill="url(#hill)" stroke="#6c8584"/>
+<path d="M680 76Q746 64 798 90Q808 136 760 150Q692 148 672 114Z" fill="#dde5dd" stroke="#859a97"/>
+<!-- 地府城郭 -->
+<rect x="318" y="98" width="312" height="96" rx="3" fill="#faf9f4" stroke="#456162" stroke-width="2.5"/>
+<rect x="324" y="104" width="300" height="84" rx="2" fill="none" stroke="#8ba19e" stroke-width="1"/>
+<!-- 枉死城 -->
+<rect x="152" y="212" width="104" height="32" rx="2" fill="#e5e8e2" stroke="#536b6b" stroke-width="2"/>
+<!-- 血污池与隔埂 -->
+<path id="blood-pool" d="M44 260Q95 240 168 250Q194 266 152 278Q80 282 44 260Z" fill="#cca9a9" stroke="#7d4a4a" stroke-width="1.5"/>
+<path d="M22 282L198 284L214 274" fill="none" stroke="#6d7f7c" stroke-width="5"/>
+<!-- 奈河（自西向东横流，南隔岩埂不接血污池，东沉暗渊不入业海） -->
+<path id="nai-river" d="M0 296H756Q806 296 842 336" fill="none" stroke="#8ec2ce" stroke-width="18"/>
+<path d="M0 296H756Q806 296 842 336" fill="none" stroke="#267992" stroke-width="2.5" marker-end="url(#a)"/>
+<ellipse cx="868" cy="354" rx="32" ry="18" fill="#a8cfd8" stroke="#537c89"/>
+<!-- 奈河三桥 -->
+<rect x="364" y="284" width="12" height="24" fill="#faf9f4" stroke="#547371" stroke-width="1.6"/>
+<rect x="474" y="284" width="12" height="24" fill="#faf9f4" stroke="#547371" stroke-width="1.6"/>
+<rect x="584" y="284" width="12" height="24" fill="#faf9f4" stroke="#547371" stroke-width="1.6"/>
+<!-- 陆路系统 -->
+<path id="roads" d="M480 32V98 M480 62L142 92 M480 62L736 104 M318 152H148 M630 174L792 200H868 M480 194V222 M480 222L592 244L792 200 M480 222V258 M370 258H590 M370 258V284 M480 258V284 M590 258V284 M350 194L256 228 M370 308L480 326 M480 308V326 M590 308L480 326 M480 326L350 356L480 384 M480 326L610 356L480 384" fill="none" stroke="#a35b3b" stroke-width="3.5" stroke-dasharray="9 5"/>
+<!-- 桥面实线（过河段，与陆路衔接） -->
+<path d="M370 284V308 M480 284V308 M590 284V308" fill="none" stroke="#a35b3b" stroke-width="3"/>
+<!-- 节点与标注 -->
+<text class="minor" x="188" y="28">北崖上接人间酆都城</text>
+<rect x="474" y="26" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="545" y="37">鬼门关</text>
+<text class="minor" x="424" y="58">黄泉路</text>
+<text class="minor" x="556" y="64">交割驿亭</text>
+<text class="minor" x="64" y="130">西接罗酆山</text>
+<text class="minor" x="64" y="154">南天门方向</text>
+<text class="minor" x="480" y="92">北门·幽冥界</text>
+<rect x="474" y="128" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="480" y="122">森罗殿</text>
+<rect x="574" y="128" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="580" y="122">判官司</text>
+<text class="minor" x="474" y="176">一至九殿分署（一殿居西）</text>
+<rect x="730" y="98" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="736" y="90">蒿里旧墟</text>
+<rect x="862" y="194" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="896" y="182">背阴山口</text>
+<text class="minor" x="902" y="228">东往业海↗</text>
+<rect x="198" y="222" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="204" y="206">枉死城</text>
+<text class="blood" x="108" y="266">血污池</text>
+<text class="minor" x="234" y="276">隔埂</text>
+<rect x="474" y="216" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="424" y="228">望乡台</text>
+<rect x="586" y="238" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="646" y="250">翠云宫</text>
+<text class="minor" x="730" y="242">度厄径</text>
+<text class="water" x="282" y="302">奈河 →</text>
+<text class="minor" x="336" y="292">金桥</text>
+<text class="minor" x="438" y="292">奈何桥</text>
+<text class="minor" x="626" y="292">银桥</text>
+<text class="water" x="868" y="388">暗渊沉槽</text>
+<rect x="474" y="320" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="480" y="352">转轮殿</text>
+<rect x="344" y="350" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="288" y="362">转劫所</text>
+<rect x="604" y="350" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="662" y="362">醧忘台</text>
+<rect x="474" y="378" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="480" y="408">六道轮回</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/>
+</svg>
+<text x="500" y="526" class="key">朱方为地点　赭虚线为陆路　桥段实线为过河通道　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#9badab"/>
+<text x="500" y="588">南北纵览　北崖鬼门关　＼　黄泉路　—　地府城郭　／　望乡台　＼　奈河三桥　—　转轮殿与六道轮回</text>
+</svg>

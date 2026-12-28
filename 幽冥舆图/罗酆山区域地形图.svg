@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>罗酆山区域地形图</title>
+<defs>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c4d2c8"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#9badab"/><path d="M46 14l-4 28h26Z" fill="#7c9493"/></pattern>
+<style>text{font:18px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf9f4;stroke-width:5;stroke-linejoin:round}.key{font-size:16px}.minor{font-size:15px;fill:#476260}.poi{fill:#943e2d;font-weight:bold}.cave{fill:#2c5666;font-weight:bold}</style>
+</defs>
+<rect width="1000" height="620" fill="#faf9f4"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">罗酆山</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="#ecefe9"/>
+<!-- 极北寒崖 -->
+<path d="M0 0H960V64L660 56L460 72L220 58L0 68Z" fill="#b4c3be" stroke="#6c8584"/>
+<!-- 罗酆山主体山脉（高二千六百里、周回三万里，东西延展） -->
+<path d="M24 276L56 122L168 82L460 72L728 96L796 196L760 288L540 310L248 314L94 302Z" fill="url(#hill)" stroke="#5b7574" stroke-width="2"/>
+<!-- 高脊外六宫台地 -->
+<path d="M74 166Q220 128 400 126Q580 128 730 166Q640 202 400 200Q160 202 74 166Z" fill="#e6ece6" stroke="#758f8d"/>
+<!-- 山下洞天内六宫投影范围（虚线示山腹下层） -->
+<path d="M126 246H706V282H126Z" fill="#dce5e6" fill-opacity="0.7" stroke="#2c5666" stroke-width="1.8" stroke-dasharray="5 5"/>
+<!-- 陆路与盘山道（东北支道贯通东麓大道，不再断头） -->
+<path id="roads" d="M115 166H690 M460 66V126 M262 320L178 294L115 166 M262 320L348 364H960 M960 124L834 252L834 364 M742 264L834 364" fill="none" stroke="#a35b3b" stroke-width="3.5" stroke-dasharray="9 5"/>
+<!-- 洞门入内六宫（蓝点线示山腹洞天联络） -->
+<path id="cave-links" d="M148 294V264 H706 L742 264" fill="none" stroke="#2c5666" stroke-width="3" stroke-dasharray="3 6"/>
+<!-- 北天门 -->
+<text class="minor" x="180" y="38">极北寒崖（北望幽晦）</text>
+<rect x="454" y="60" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="460" y="50">北天门</text>
+<!-- 山上外六宫（一至六自西向东） -->
+<rect x="109" y="160" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="115" y="138">一·纣绝阴天宫</text>
+<rect x="224" y="160" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="230" y="198">二·泰煞谅事宗天宫</text>
+<rect x="339" y="160" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="345" y="138">三·明晨耐犯武城天宫</text>
+<rect x="454" y="160" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="460" y="198">四·恬昭罪气天宫</text>
+<rect x="569" y="160" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="575" y="138">五·宗灵七非天宫</text>
+<rect x="684" y="160" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="690" y="198">六·敢司连宛屡天宫</text>
+<text class="minor" x="115" y="114">北帝治所·初死受事</text>
+<!-- 山下洞天内六宫 -->
+<text class="cave" x="424" y="270">山下洞天 · 内六宫（同名一一相对，住止考谪）</text>
+<rect x="142" y="288" width="12" height="12" fill="#2c5666" stroke="white" stroke-width="2"/>
+<text class="cave" x="116" y="330">南麓洞门</text>
+<rect x="736" y="258" width="12" height="12" fill="#2c5666" stroke="white" stroke-width="2"/>
+<text class="cave" x="782" y="286">东崖侧洞</text>
+<!-- 南天门与对外衔接 -->
+<rect x="256" y="314" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="262" y="346">南天门</text>
+<text class="minor" x="108" y="232">盘山石阶</text>
+<text class="minor" x="400" y="392">南麓外坪</text>
+<text class="minor" x="862" y="116">东北接黄泉路西岔</text>
+<text class="minor" x="854" y="392">东接地府西交割门</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/>
+</svg>
+<text x="500" y="526" class="key">朱方为地上宫门　青方与蓝点线为山下洞天入口及下层范围　赭虚线为山道与衔接大道</text>
+<path d="M60 549H940" stroke="#9badab"/>
+<text x="500" y="588">西东格局　山上外六宫（一至六自西向东）　／　山下洞天内六宫（上下相对）　＼　东麓接黄泉路与地府</text>
+</svg>

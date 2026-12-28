@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" lang="zh-CN">
+<title>背阴山与业海铁围山区域地形图</title>
+<defs>
+<marker id="a" orient="auto" markerWidth="5" markerHeight="5" refX="4" refY="2.5"><path d="M0 0L5 2.5L0 5Z" fill="#267992"/></marker>
+<pattern id="hill" width="86" height="58" patternUnits="userSpaceOnUse"><rect width="86" height="58" fill="#c4d2c8"/><path d="M12 42l17-21 7 9 10-16 22 28Z" fill="#9badab"/><path d="M46 14l-4 28h26Z" fill="#7c9493"/></pattern>
+<style>text{font:18px 'Noto Sans CJK SC',sans-serif;text-anchor:middle;fill:#233f40;paint-order:stroke;stroke:#faf9f4;stroke-width:5;stroke-linejoin:round}.key{font-size:16px}.minor{font-size:15px;fill:#476260}.poi{fill:#943e2d;font-weight:bold}.water{fill:#155b77}.hell{fill:#984637;font-weight:bold}</style>
+</defs>
+<rect width="1000" height="620" fill="#faf9f4"/>
+<text x="500" y="44" style="font-size:30px;font-weight:bold">背阴山、三重业海与铁围山</text>
+<text x="905" y="42" class="key">北 ↑　不等比</text>
+<svg x="20" y="70" width="960" height="420" viewBox="0 0 960 420">
+<!-- 东侧第一重业海基底 -->
+<rect x="308" y="0" width="652" height="420" fill="#e0eff0"/>
+<!-- 西侧陆地 -->
+<path d="M0 0H314L332 96L310 210L334 328L306 420H0Z" fill="#ecefe9" stroke="#5c8491" stroke-width="2"/>
+<!-- 蒿里荒丘与奈河沉槽（背阴山以西，不接业海） -->
+<path d="M16 28Q76 18 128 46Q134 94 84 106Q22 102 16 28Z" fill="#dde5dd" stroke="#859a97"/>
+<path d="M0 364Q64 366 106 380" fill="none" stroke="#8ec2ce" stroke-width="14"/>
+<path d="M0 364Q64 366 106 380" fill="none" stroke="#267992" stroke-width="2.5" marker-end="url(#a)"/>
+<ellipse cx="122" cy="386" rx="22" ry="14" fill="#a8cfd8" stroke="#537c89"/>
+<!-- 背阴山山障（南北纵贯，中开山口） -->
+<path d="M150 0H282L294 176L238 194H178L142 152Z M178 228H238L294 246L282 420H150L142 268Z" fill="url(#hill)" stroke="#5b7574" stroke-width="2"/>
+<!-- 第一重业海岛礁 -->
+<path d="M366 122l18-10 14 14-12 12-20-4Z M394 276l22-12 16 14-14 16-24-4Z M438 148l16-8 14 12-10 12-20-4Z M444 338l20-10 14 14-12 14-22-4Z" fill="#b7c8c2" stroke="#5c7d82"/>
+<!-- 第二、三重业海（同心环绕铁围山） -->
+<circle id="sea-2" cx="690" cy="210" r="186" fill="#b9dbe0" stroke="#34778a" stroke-width="2"/>
+<circle id="sea-3" cx="690" cy="210" r="134" fill="#87bdc8" stroke="#296478" stroke-width="2"/>
+<!-- 铁围山环形绝壁与西侧铁围关缺口 -->
+<circle cx="690" cy="210" r="84" fill="#a9bbb4" stroke="#455f60" stroke-width="2.5"/>
+<circle cx="690" cy="210" r="46" fill="#ecefe9" stroke="#455f60" stroke-width="2"/>
+<rect x="602" y="198" width="44" height="24" fill="#ecefe9"/>
+<path d="M604 198H646 M604 222H646" stroke="#455f60" stroke-width="2"/>
+<!-- 陆路（背阴山以西及铁围关内） -->
+<path id="land-roads" d="M0 172L134 210 M0 264L134 210 M134 210H306 M610 210H678" fill="none" stroke="#a35b3b" stroke-width="3.5" stroke-dasharray="9 5"/>
+<!-- 业海渡海路线（黑石渡至铁围关） -->
+<path id="sea-route" d="M316 210Q396 186 472 210T606 210" fill="none" stroke="#1e5c78" stroke-width="3.5" stroke-dasharray="4 6"/>
+<circle cx="308" cy="210" r="5" fill="#195775"/>
+<!-- 节点与标注 -->
+<text class="minor" x="74" y="72">蒿里旧墟</text>
+<text class="minor" x="78" y="158">西接地府东发配门</text>
+<text class="minor" x="82" y="292">西南接翠云宫度厄径</text>
+<text class="water" x="72" y="346">奈河沉槽</text>
+<text class="minor" x="218" y="96">背阴山</text>
+<rect x="204" y="204" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="210" y="186">背阴山口</text>
+<text class="minor" x="210" y="248">（镇狱关）</text>
+<text class="poi" x="348" y="242">黑石渡</text>
+<text class="water" x="406" y="44">第一重业海</text>
+<text class="minor" x="406" y="68">（岛礁外海）</text>
+<text class="water" x="690" y="48">第二重业海（深沟漩涡）</text>
+<text class="water" x="690" y="102">第三重业海（沸涌黑雾）</text>
+<text class="minor" x="690" y="146">铁围山</text>
+<rect x="606" y="204" width="12" height="12" fill="#973c29" stroke="white" stroke-width="2"/>
+<text class="poi" x="576" y="244">铁围关</text>
+<circle cx="690" cy="210" r="14" fill="#344e51"/>
+<text class="hell" x="690" y="190">地狱口</text>
+<text class="minor" x="690" y="240" style="font-size:13px">下十八层地狱</text>
+<rect width="960" height="420" fill="none" stroke="#4d6d6d" stroke-width="3"/>
+</svg>
+<text x="500" y="526" class="key">朱方为关口渡点　赭虚线为陆路　蓝点线为业海渡船航路　蓝箭头为水流</text>
+<path d="M60 549H940" stroke="#9badab"/>
+<text x="500" y="588">西东横断　地府东门　／　背阴山口　＼　黑石渡　～　三重业海　／　铁围关　＼　地狱口（下至阿鼻地狱）</text>
+</svg>
