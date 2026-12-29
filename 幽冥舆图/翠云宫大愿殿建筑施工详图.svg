@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1360" viewBox="0 0 1800 1360" role="img" aria-labelledby="t d" lang="zh-CN">
+<title id="t">YM-A02 翠云宫大愿殿建筑施工详图（1:50 揭顶平立剖 + 1:20 单件物件大样）</title>
+<desc id="d">翠云宫核心建筑大愿正殿 19.0×21.0 m 1:50 建筑施工图：逐毫米标出五开间五进深柱网轴线、墙体实厚、门窗开启、地藏莲花须弥座、谛听青石伏台、经案、铜香案、蒲团阵列、长明莲灯、十王议事榻、钟鼓架；附西正立面图、西→东剖面图（FadeGroup 切顶标高）及 1:20 四大核心施工物件节点大样。</desc>
+<style>
+text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#1e3538}
+.title{font-size:25px;font-weight:bold;text-anchor:start;fill:#1b3134}
+.seal{fill:#fffdf4;font-size:19px;font-weight:bold}
+.note{font-size:13.5px;fill:#435e5c;text-anchor:end}
+.sub{font-size:15.5px;font-weight:bold;fill:#1c3336;text-anchor:start}
+.lbl{font-size:12.5px;font-weight:bold;fill:#1e3538}
+.sm{font-size:11px;fill:#365052}
+.xs{font-size:9.8px;fill:#405a5c}
+.dim{font-size:9.8px;font-weight:bold;fill:#7a4d19}
+.axis{font-size:10.5px;font-weight:bold;fill:#8c3429}
+.tag{font-size:9.4px;font-weight:bold;fill:#164f69}
+.red{fill:#943428}
+.blue{fill:#165773}
+.ochre{fill:#7a4e1c}
+.green{fill:#195945}
+.left{text-anchor:start}
+.right{text-anchor:end}
+.halo{stroke:#faf8ef;stroke-width:3.4;paint-order:stroke;stroke-linejoin:round}
+path,rect,polygon,circle{stroke-linejoin:round}
+</style>
+<rect width="1800" height="100%" fill="#faf8ef"/><rect x="24" y="16" width="38" height="38" rx="3" fill="#943428"/><rect x="27" y="19" width="32" height="32" rx="2" fill="none" stroke="#f7e2b8" stroke-width="1.1"/><text x="43" y="42" class="seal">愿</text><text x="74" y="43" class="title">YM-A02 翠云宫大愿殿建筑施工详图（1:50 平立剖 · 1:20 物件大样）</text><text x="1776" y="42" class="note">北 ↑　殿内地面 ±0.000 = UE Z+3.60 m　净高 5.20 m　单件尺寸精确至 mm</text><path d="M24 64H1776" stroke="#7f9692" stroke-width="1.4"/>
+
+<rect x="34" y="78" width="844" height="922" rx="4" fill="#f7f4e9" stroke="#7f9692" stroke-width="1.4"/>
+<text x="50" y="104" class="sub">一、大愿正殿 1:50 揭顶施工平面（19,000 × 21,000 mm · 柱径 Ø520/Ø640 mm）</text>
+<rect x="91.2" y="121.2" width="727.6" height="795.6" fill="#e2d6bc" stroke="#7a5e38" stroke-width="1.4"/>
+<rect x="132.0" y="162.0" width="646.0" height="714.0" fill="#fbf2dc" stroke="#8c3b2b" stroke-width="1.6"/>
+<line x1="132.0" y1="134.0" x2="132.0" y2="888.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="132.0" cy="124.0" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="132.0" y="127.6" class="axis">1</text>
+<line x1="234.0" y1="134.0" x2="234.0" y2="888.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="234.0" cy="124.0" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="234.0" y="127.6" class="axis">2</text>
+<line x1="356.4" y1="134.0" x2="356.4" y2="888.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="356.4" cy="124.0" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="356.4" y="127.6" class="axis">3</text>
+<line x1="519.6" y1="134.0" x2="519.6" y2="888.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="519.6" cy="124.0" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="519.6" y="127.6" class="axis">4</text>
+<line x1="669.2" y1="134.0" x2="669.2" y2="888.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="669.2" cy="124.0" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="669.2" y="127.6" class="axis">5</text>
+<line x1="778.0" y1="134.0" x2="778.0" y2="888.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="778.0" cy="124.0" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="778.0" y="127.6" class="axis">6</text>
+<line x1="76.0" y1="162.0" x2="792.0" y2="162.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="66.0" cy="162.0" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="66.0" y="165.6" class="axis">A</text>
+<line x1="76.0" y1="284.4" x2="792.0" y2="284.4" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="66.0" cy="284.4" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="66.0" y="288.0" class="axis">B</text>
+<line x1="76.0" y1="427.2" x2="792.0" y2="427.2" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="66.0" cy="427.2" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="66.0" y="430.8" class="axis">C</text>
+<line x1="76.0" y1="610.8" x2="792.0" y2="610.8" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="66.0" cy="610.8" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="66.0" y="614.4" class="axis">D</text>
+<line x1="76.0" y1="753.6" x2="792.0" y2="753.6" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="66.0" cy="753.6" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="66.0" y="757.2" class="axis">E</text>
+<line x1="76.0" y1="876.0" x2="792.0" y2="876.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3" opacity="0.7"/><circle cx="66.0" cy="876.0" r="9.5" fill="#fffdf6" stroke="#8c3429" stroke-width="1.1"/><text x="66.0" y="879.6" class="axis">F</text>
+<rect x="77.6" y="410.2" width="47.6" height="217.6" fill="#efe3c6" stroke="#7a5e38" stroke-width="1.0"/><line x1="85.5" y1="410.2" x2="85.5" y2="627.8" stroke="#94784d" stroke-width="0.7"/><line x1="93.5" y1="410.2" x2="93.5" y2="627.8" stroke="#94784d" stroke-width="0.7"/><line x1="101.4" y1="410.2" x2="101.4" y2="627.8" stroke="#94784d" stroke-width="0.7"/><line x1="109.3" y1="410.2" x2="109.3" y2="627.8" stroke="#94784d" stroke-width="0.7"/><line x1="117.3" y1="410.2" x2="117.3" y2="627.8" stroke="#94784d" stroke-width="0.7"/>
+<rect x="77.6" y="488.4" width="47.6" height="61.2" fill="#d6c5a3" stroke="#7a582b" stroke-width="1.0"/>
+<rect x="132.0" y="162.0" width="646.0" height="16.3" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="132.0" y="859.7" width="646.0" height="16.3" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="761.7" y="162.0" width="16.3" height="105.4" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="761.7" y="328.6" width="16.3" height="380.8" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="761.7" y="770.6" width="16.3" height="105.4" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="766.3" y="267.4" width="7" height="61.2" fill="#faf5e6"/><line x1="769.8" y1="267.4" x2="739.2" y2="267.4" stroke="#943428" stroke-width="1.8"/><line x1="769.8" y1="328.6" x2="739.2" y2="328.6" stroke="#943428" stroke-width="1.8"/><path d="M739.2,267.4A30.6,30.6 0 0,0 769.8,298.0" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/><path d="M739.2,328.6A30.6,30.6 0 0,1 769.8,298.0" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+<rect x="766.3" y="709.4" width="7" height="61.2" fill="#faf5e6"/><line x1="769.8" y1="709.4" x2="739.2" y2="709.4" stroke="#943428" stroke-width="1.8"/><line x1="769.8" y1="770.6" x2="739.2" y2="770.6" stroke="#943428" stroke-width="1.8"/><path d="M739.2,709.4A30.6,30.6 0 0,0 769.8,740.0" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/><path d="M739.2,770.6A30.6,30.6 0 0,1 769.8,740.0" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+<rect x="225.8" y="162.0" width="16.3" height="153.0" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="225.8" y="396.6" width="16.3" height="61.2" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="225.8" y="580.2" width="16.3" height="61.2" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="225.8" y="723.0" width="16.3" height="153.0" fill="#4e5c59" stroke="#232e2c" stroke-width="0.9"/>
+<rect x="230.5" y="457.8" width="7" height="122.4" fill="#faf5e6"/><line x1="234.0" y1="457.8" x2="295.2" y2="457.8" stroke="#943428" stroke-width="1.8"/><line x1="234.0" y1="580.2" x2="295.2" y2="580.2" stroke="#943428" stroke-width="1.8"/><path d="M295.2,457.8A61.2,61.2 0 0,1 234.0,519.0" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/><path d="M295.2,580.2A61.2,61.2 0 0,0 234.0,519.0" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+<rect x="230.5" y="315.0" width="7" height="81.6" fill="#faf5e6"/><line x1="234.0" y1="315.0" x2="274.8" y2="315.0" stroke="#943428" stroke-width="1.8"/><line x1="234.0" y1="396.6" x2="274.8" y2="396.6" stroke="#943428" stroke-width="1.8"/><path d="M274.8,315.0A40.8,40.8 0 0,1 234.0,355.8" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/><path d="M274.8,396.6A40.8,40.8 0 0,0 234.0,355.8" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+<rect x="230.5" y="641.4" width="7" height="81.6" fill="#faf5e6"/><line x1="234.0" y1="641.4" x2="274.8" y2="641.4" stroke="#943428" stroke-width="1.8"/><line x1="234.0" y1="723.0" x2="274.8" y2="723.0" stroke="#943428" stroke-width="1.8"/><path d="M274.8,641.4A40.8,40.8 0 0,1 234.0,682.2" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/><path d="M274.8,723.0A40.8,40.8 0 0,0 234.0,682.2" fill="none" stroke="#943428" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+<rect x="231.5" y="199.4" width="5" height="68.0" fill="#d9edf2" stroke="#2c697a" stroke-width="0.9"/><line x1="234.0" y1="199.4" x2="234.0" y2="267.4" stroke="#2c697a" stroke-width="0.8"/>
+<rect x="231.5" y="770.6" width="5" height="68.0" fill="#d9edf2" stroke="#2c697a" stroke-width="0.9"/><line x1="234.0" y1="770.6" x2="234.0" y2="838.6" stroke="#2c697a" stroke-width="0.8"/>
+<rect x="356.4" y="427.2" width="163.2" height="183.6" fill="#fffaf0" stroke="#c49449" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="291.8" y="178.3" width="326.4" height="7.5" fill="#c9934b" stroke="#6e4414" stroke-width="0.9"/>
+<rect x="291.8" y="852.2" width="326.4" height="7.5" fill="#c9934b" stroke="#6e4414" stroke-width="0.9"/>
+<rect x="155.8" y="206.2" width="54.4" height="54.4" fill="#c49f6c" stroke="#593e18" stroke-width="1.1"/>
+<circle cx="183.0" cy="233.4" r="15.6" fill="#b3884c" stroke="#4f3312" stroke-width="1.1"/>
+<rect x="157.5" y="779.1" width="51.0" height="51.0" fill="#c49f6c" stroke="#593e18" stroke-width="1.1"/>
+<circle cx="183.0" cy="804.6" r="17.7" fill="#d6b282" stroke="#593e18" stroke-width="1.1"/>
+<circle cx="274.8" cy="471.4" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<circle cx="313.9" cy="471.4" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<circle cx="353.0" cy="471.4" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<circle cx="274.8" cy="519.0" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<circle cx="313.9" cy="519.0" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<circle cx="353.0" cy="519.0" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<circle cx="274.8" cy="566.6" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<circle cx="313.9" cy="566.6" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<circle cx="353.0" cy="566.6" r="14.4" fill="#e6cfa3" stroke="#856534" stroke-width="0.9"/>
+<rect x="375.1" y="478.2" width="32.3" height="81.6" fill="#a66c3c" stroke="#4f2d11" stroke-width="1.2"/>
+<circle cx="391.1" cy="519.0" r="11.6" fill="#cc8f3d" stroke="#59380c" stroke-width="1.0"/>
+<rect x="427.8" y="471.4" width="61.2" height="95.2" fill="#8aa6ad" stroke="#26454d" stroke-width="1.5"/>
+<rect x="434.6" y="478.2" width="47.6" height="81.6" fill="#a8c2c9" stroke="#3c5e66" stroke-width="0.9"/>
+<ellipse cx="458.4" cy="519.0" rx="16.3" ry="27.9" fill="#dde8eb" stroke="#26454d" stroke-width="1.0"/>
+<rect x="502.6" y="454.4" width="37.4" height="129.2" fill="#9c4832" stroke="#4f1c10" stroke-width="1.4"/>
+<rect x="511.1" y="498.6" width="20.4" height="40.8" fill="#f0c869" stroke="#7d4f10" stroke-width="0.9"/>
+<rect x="587.6" y="440.8" width="129.2" height="156.4" fill="#e6b655" stroke="#78460a" stroke-width="1.7"/>
+<rect x="601.2" y="454.4" width="102.0" height="129.2" fill="#f2cf7e" stroke="#8c540e" stroke-width="1.1"/>
+<circle cx="652.2" cy="519.0" r="47.6" fill="#fae199" stroke="#8c540e" stroke-width="1.3"/>
+<circle cx="652.2" cy="519.0" r="25.5" fill="#d99a26" stroke="#6e4208" stroke-width="1.1"/>
+<rect x="716.8" y="434.0" width="11.9" height="170.0" fill="#a65238" stroke="#4f1c10" stroke-width="1.1"/>
+<rect x="642.0" y="406.8" width="18.7" height="18.7" fill="#d99a26" stroke="#6e4208" stroke-width="1.0"/>
+<rect x="345.4" y="388.9" width="22.1" height="22.1" fill="#c4933b" stroke="#66440c" stroke-width="0.9"/>
+<circle cx="356.4" cy="400.0" r="4.5" fill="#ffcf54" stroke="#9e5a0e" stroke-width="0.9"/>
+<rect x="345.4" y="627.0" width="22.1" height="22.1" fill="#c4933b" stroke="#66440c" stroke-width="0.9"/>
+<circle cx="356.4" cy="638.0" r="4.5" fill="#ffcf54" stroke="#9e5a0e" stroke-width="0.9"/>
+<rect x="508.6" y="388.9" width="22.1" height="22.1" fill="#c4933b" stroke="#66440c" stroke-width="0.9"/>
+<circle cx="519.6" cy="400.0" r="4.5" fill="#ffcf54" stroke="#9e5a0e" stroke-width="0.9"/>
+<rect x="508.6" y="627.0" width="22.1" height="22.1" fill="#c4933b" stroke="#66440c" stroke-width="0.9"/>
+<circle cx="519.6" cy="638.0" r="4.5" fill="#ffcf54" stroke="#9e5a0e" stroke-width="0.9"/>
+<rect x="610.5" y="361.8" width="22.1" height="22.1" fill="#c4933b" stroke="#66440c" stroke-width="0.9"/>
+<circle cx="621.6" cy="372.8" r="4.5" fill="#ffcf54" stroke="#9e5a0e" stroke-width="0.9"/>
+<rect x="610.5" y="654.2" width="22.1" height="22.1" fill="#c4933b" stroke="#66440c" stroke-width="0.9"/>
+<circle cx="621.6" cy="665.2" r="4.5" fill="#ffcf54" stroke="#9e5a0e" stroke-width="0.9"/>
+<rect x="353.0" y="207.9" width="88.4" height="32.3" fill="#c49f6c" stroke="#5c3d18" stroke-width="1.0"/>
+<rect x="370.0" y="247.0" width="54.4" height="23.8" fill="#a66c3c" stroke="#4f2d11" stroke-width="1.0"/>
+<rect x="523.0" y="207.9" width="88.4" height="32.3" fill="#c49f6c" stroke="#5c3d18" stroke-width="1.0"/>
+<rect x="540.0" y="247.0" width="54.4" height="23.8" fill="#a66c3c" stroke="#4f2d11" stroke-width="1.0"/>
+<rect x="353.0" y="797.8" width="88.4" height="32.3" fill="#c49f6c" stroke="#5c3d18" stroke-width="1.0"/>
+<rect x="370.0" y="767.2" width="54.4" height="23.8" fill="#a66c3c" stroke="#4f2d11" stroke-width="1.0"/>
+<rect x="523.0" y="797.8" width="88.4" height="32.3" fill="#c49f6c" stroke="#5c3d18" stroke-width="1.0"/>
+<rect x="540.0" y="767.2" width="54.4" height="23.8" fill="#a66c3c" stroke="#4f2d11" stroke-width="1.0"/>
+<rect x="117.5" y="147.6" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="132.0" cy="162.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="117.5" y="269.9" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="132.0" cy="284.4" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="117.5" y="412.8" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="132.0" cy="427.2" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="117.5" y="596.3" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="132.0" cy="610.8" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="117.5" y="739.1" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="132.0" cy="753.6" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="117.5" y="861.5" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="132.0" cy="876.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="219.6" y="147.6" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="234.0" cy="162.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="219.6" y="269.9" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="234.0" cy="284.4" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="219.6" y="412.8" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="234.0" cy="427.2" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="219.6" y="596.3" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="234.0" cy="610.8" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="219.6" y="739.1" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="234.0" cy="753.6" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="219.6" y="861.5" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="234.0" cy="876.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="341.9" y="147.6" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="356.4" cy="162.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="338.5" y="409.3" width="35.7" height="35.7" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="356.4" cy="427.2" r="10.9" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="338.5" y="592.9" width="35.7" height="35.7" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="356.4" cy="610.8" r="10.9" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="341.9" y="861.5" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="356.4" cy="876.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="505.2" y="147.6" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="519.6" cy="162.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="501.8" y="409.3" width="35.7" height="35.7" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="519.6" cy="427.2" r="10.9" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="501.8" y="592.9" width="35.7" height="35.7" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="519.6" cy="610.8" r="10.9" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="505.2" y="861.5" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="519.6" cy="876.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="654.8" y="147.6" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="669.2" cy="162.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="654.8" y="861.5" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="669.2" cy="876.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="763.5" y="147.6" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="778.0" cy="162.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="763.5" y="269.9" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="778.0" cy="284.4" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="763.5" y="412.8" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="778.0" cy="427.2" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="763.5" y="596.3" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="778.0" cy="610.8" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="763.5" y="739.1" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="778.0" cy="753.6" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<rect x="763.5" y="861.5" width="28.9" height="28.9" fill="#d6cbb4" stroke="#6e5e46" stroke-width="0.8"/><circle cx="778.0" cy="876.0" r="8.8" fill="#943428" stroke="#fff7e2" stroke-width="0.8"/>
+<text x="652.2" y="631.2" class="lbl red halo">CY-10 地藏须弥座(3.8×4.6m)</text>
+<text x="652.2" y="386.4" class="tag halo">CY-10B锡杖</text>
+<text x="519.6" y="437.4" class="tag halo">CY-11经案</text>
+<text x="458.4" y="590.4" class="lbl blue halo">CY-12谛听伏台</text>
+<text x="390.4" y="457.8" class="tag halo">CY-13香案</text>
+<text x="312.2" y="597.2" class="tag halo">CY-14蒲团×9</text>
+<text x="482.2" y="304.8" class="tag halo">CY-17 十王议事坐榻×4</text>
+<text x="183.0" y="284.4" class="tag halo">CY-19A钟</text>
+<text x="183.0" y="760.4" class="tag halo">CY-19B鼓</text>
+<text x="455.0" y="199.4" class="xs ochre halo">CY-18A 北壁壁画龛 9600×180</text>
+<text x="455.0" y="838.6" class="xs ochre halo">CY-18B 南壁壁画龛 9600×180</text>
+<path d="M132.0,906.0V914.0M234.0,906.0V914.0M132.0,910.0H234.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M129.5,912.5L134.5,907.5M231.5,912.5L236.5,907.5" stroke="#7a4d19" stroke-width="1.4"/><text x="183.0" y="906.0" class="dim halo" style="fill:#7a4d19">3000</text>
+<path d="M234.0,906.0V914.0M356.4,906.0V914.0M234.0,910.0H356.4" stroke="#7a4d19" stroke-width="1.0"/><path d="M231.5,912.5L236.5,907.5M353.9,912.5L358.9,907.5" stroke="#7a4d19" stroke-width="1.4"/><text x="295.2" y="906.0" class="dim halo" style="fill:#7a4d19">3600</text>
+<path d="M356.4,906.0V914.0M519.6,906.0V914.0M356.4,910.0H519.6" stroke="#7a4d19" stroke-width="1.0"/><path d="M353.9,912.5L358.9,907.5M517.1,912.5L522.1,907.5" stroke="#7a4d19" stroke-width="1.4"/><text x="438.0" y="906.0" class="dim halo" style="fill:#7a4d19">4800</text>
+<path d="M519.6,906.0V914.0M669.2,906.0V914.0M519.6,910.0H669.2" stroke="#7a4d19" stroke-width="1.0"/><path d="M517.1,912.5L522.1,907.5M666.7,912.5L671.7,907.5" stroke="#7a4d19" stroke-width="1.4"/><text x="594.4" y="906.0" class="dim halo" style="fill:#7a4d19">4400</text>
+<path d="M669.2,906.0V914.0M778.0,906.0V914.0M669.2,910.0H778.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M666.7,912.5L671.7,907.5M775.5,912.5L780.5,907.5" stroke="#7a4d19" stroke-width="1.4"/><text x="723.6" y="906.0" class="dim halo" style="fill:#7a4d19">3200</text>
+<path d="M132.0,926.0V934.0M778.0,926.0V934.0M132.0,930.0H778.0" stroke="#195945" stroke-width="1.0"/><path d="M129.5,932.5L134.5,927.5M775.5,932.5L780.5,927.5" stroke="#195945" stroke-width="1.4"/><text x="455.0" y="926.0" class="dim halo" style="fill:#195945">大愿殿总进深 19,000 mm</text>
+<path d="M810.0,162.0H818.0M810.0,284.4H818.0M814.0,162.0V284.4" stroke="#7a4d19" stroke-width="1.0"/><path d="M811.5,164.5L816.5,159.5M811.5,286.9L816.5,281.9" stroke="#7a4d19" stroke-width="1.4"/><text x="818.0" y="226.7" class="dim halo" style="fill:#7a4d19;text-anchor:start">3600</text>
+<path d="M810.0,284.4H818.0M810.0,427.2H818.0M814.0,284.4V427.2" stroke="#7a4d19" stroke-width="1.0"/><path d="M811.5,286.9L816.5,281.9M811.5,429.7L816.5,424.7" stroke="#7a4d19" stroke-width="1.4"/><text x="818.0" y="359.3" class="dim halo" style="fill:#7a4d19;text-anchor:start">4200</text>
+<path d="M810.0,427.2H818.0M810.0,610.8H818.0M814.0,427.2V610.8" stroke="#7a4d19" stroke-width="1.0"/><path d="M811.5,429.7L816.5,424.7M811.5,613.3L816.5,608.3" stroke="#7a4d19" stroke-width="1.4"/><text x="818.0" y="522.5" class="dim halo" style="fill:#7a4d19;text-anchor:start">5400</text>
+<path d="M810.0,610.8H818.0M810.0,753.6H818.0M814.0,610.8V753.6" stroke="#7a4d19" stroke-width="1.0"/><path d="M811.5,613.3L816.5,608.3M811.5,756.1L816.5,751.1" stroke="#7a4d19" stroke-width="1.4"/><text x="818.0" y="685.7" class="dim halo" style="fill:#7a4d19;text-anchor:start">4200</text>
+<path d="M810.0,753.6H818.0M810.0,876.0H818.0M814.0,753.6V876.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M811.5,756.1L816.5,751.1M811.5,878.5L816.5,873.5" stroke="#7a4d19" stroke-width="1.4"/><text x="818.0" y="818.3" class="dim halo" style="fill:#7a4d19;text-anchor:start">3600</text>
+<path d="M838.0,162.0H846.0M838.0,876.0H846.0M842.0,162.0V876.0" stroke="#195945" stroke-width="1.0"/><path d="M839.5,164.5L844.5,159.5M839.5,878.5L844.5,873.5" stroke="#195945" stroke-width="1.4"/><text x="846.0" y="522.5" class="dim halo" style="fill:#195945;text-anchor:start">21000</text>
+<rect x="54.0" y="972.0" width="34.0" height="6" fill="#203a3c" stroke="#203a3c" stroke-width="0.9"/><rect x="88.0" y="972.0" width="34.0" height="6" fill="#faf8ef" stroke="#203a3c" stroke-width="0.9"/><rect x="122.0" y="972.0" width="34.0" height="6" fill="#203a3c" stroke="#203a3c" stroke-width="0.9"/><rect x="156.0" y="972.0" width="34.0" height="6" fill="#faf8ef" stroke="#203a3c" stroke-width="0.9"/><text x="54.0" y="990.0" class="xs">0</text><text x="122.0" y="990.0" class="xs">2</text><text x="190.0" y="990.0" class="xs">4 m</text>
+<rect x="896" y="78" width="880" height="392" rx="4" fill="#f7f4e9" stroke="#7f9692" stroke-width="1.4"/>
+<text x="912" y="104" class="sub">二、大愿正殿西正立面图（1:65 · 盛唐重檐歇山 · 挑檐 2,200 mm）</text>
+<line x1="920" y1="428.0" x2="1752" y2="428.0" stroke="#5c5242" stroke-width="1.8"/>
+<rect x="1008.4" y="402.2" width="655.2" height="25.8" fill="#d6cab2" stroke="#6e5a3b" stroke-width="1.3"/>
+<rect x="1246.4" y="402.2" width="179.2" height="25.8" fill="#efe3c6" stroke="#7a5e38" stroke-width="1.0"/><line x1="1246.4" y1="405.4" x2="1425.6" y2="405.4" stroke="#94784d" stroke-width="0.7"/><line x1="1246.4" y1="408.6" x2="1425.6" y2="408.6" stroke="#94784d" stroke-width="0.7"/><line x1="1246.4" y1="411.9" x2="1425.6" y2="411.9" stroke="#94784d" stroke-width="0.7"/><line x1="1246.4" y1="415.1" x2="1425.6" y2="415.1" stroke="#94784d" stroke-width="0.7"/><line x1="1246.4" y1="418.3" x2="1425.6" y2="418.3" stroke="#94784d" stroke-width="0.7"/><line x1="1246.4" y1="421.6" x2="1425.6" y2="421.6" stroke="#94784d" stroke-width="0.7"/><line x1="1246.4" y1="424.8" x2="1425.6" y2="424.8" stroke="#94784d" stroke-width="0.7"/>
+<rect x="1310.8" y="402.2" width="50.4" height="25.8" fill="#e6d6b5" stroke="#7a582b" stroke-width="1.1"/>
+<rect x="1042.0" y="290.4" width="588.0" height="111.8" fill="#f7ebd0" stroke="#7a5429" stroke-width="1.4"/>
+<rect x="1037.0" y="290.4" width="10" height="111.8" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1137.8" y="290.4" width="10" height="111.8" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1255.4" y="290.4" width="10" height="111.8" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1406.6" y="290.4" width="10" height="111.8" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1524.2" y="290.4" width="10" height="111.8" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1625.0" y="290.4" width="10" height="111.8" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1285.6" y="307.6" width="100.8" height="94.6" fill="#7d2b20" stroke="#3b110c" stroke-width="1.2"/>
+<line x1="1336.0" y1="307.6" x2="1336.0" y2="402.2" stroke="#d9a86c" stroke-width="1.2"/>
+<rect x="1168.0" y="320.5" width="67.2" height="81.7" fill="#8c3b2c" stroke="#471810" stroke-width="1.1"/>
+<rect x="1436.8" y="320.5" width="67.2" height="81.7" fill="#8c3b2c" stroke="#471810" stroke-width="1.1"/>
+<rect x="1072.8" y="331.2" width="56.0" height="47.3" fill="#cfe6ed" stroke="#2c6678" stroke-width="1.1"/>
+<rect x="1543.2" y="331.2" width="56.0" height="47.3" fill="#cfe6ed" stroke="#2c6678" stroke-width="1.1"/>
+<rect x="1288.4" y="275.4" width="95.2" height="19.4" fill="#36281c" stroke="#d9a038" stroke-width="1.4"/>
+<text x="1336.0" y="287.8" class="xs" style="fill:#f7d888;font-weight:bold">大愿宝殿</text>
+<path d="M980.4,299.0L1047.6,260.3H1624.4L1691.6,299.0Z" fill="#6f807d" stroke="#293634" stroke-width="1.4"/>
+<rect x="1086.8" y="221.6" width="498.4" height="38.7" fill="#ebd9b7" stroke="#7a5429" stroke-width="1.2"/>
+<path d="M1030.8,221.6L1154.0,144.2H1518.0L1641.2,221.6Z" fill="#596966" stroke="#212c2a" stroke-width="1.5"/>
+<rect x="1145.6" y="122.7" width="10" height="22" fill="#c9953c" stroke="#66440c" stroke-width="1.0"/>
+<rect x="1515.2" y="122.7" width="10" height="22" fill="#c9953c" stroke="#66440c" stroke-width="1.0"/>
+<line x1="920" y1="294.7" x2="1730" y2="294.7" stroke="#c0392b" stroke-width="1.3" stroke-dasharray="6 3"/>
+<path d="M1686.0,144.2H1694.0M1686.0,402.2H1694.0M1690.0,144.2V402.2" stroke="#943428" stroke-width="1.0"/><path d="M1687.5,146.7L1692.5,141.7M1687.5,404.7L1692.5,399.7" stroke="#943428" stroke-width="1.4"/><text x="1695.0" y="276.7" class="dim halo" style="fill:#943428;text-anchor:start">总高12.0m</text>
+<path d="M956.0,290.4H964.0M956.0,402.2H964.0M960.0,290.4V402.2" stroke="#195945" stroke-width="1.0"/><path d="M957.5,292.9L962.5,287.9M957.5,404.7L962.5,399.7" stroke="#195945" stroke-width="1.4"/><text x="955.0" y="349.8" class="dim halo" style="fill:#195945;text-anchor:end">净高5.2m</text>
+<text x="1672" y="243.1" class="xs red right halo" style="font-weight:bold">FadeGroup切顶面 +8.60m</text>
+<line x1="1620" y1="251.7" x2="1620" y2="292.6" stroke="#c0392b" stroke-width="1.0"/>
+<rect x="896" y="486" width="880" height="410" rx="4" fill="#f7f4e9" stroke="#7f9692" stroke-width="1.4"/>
+<text x="912" y="512" class="sub">三、大愿正殿西 → 东 1:65 建筑纵剖面（地藏法像、经案、谛听伏台与挑空梁架）</text>
+<path d="M930,852.0H1002.8L1040.0,825.6H1666.2V878H930Z" fill="#d4c7ae" stroke="#5c4b34" stroke-width="1.4"/>
+<rect x="1035.0" y="711.2" width="10" height="114.4" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1128.0" y="711.2" width="10" height="114.4" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1239.6" y="645.2" width="10" height="180.4" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1388.4" y="645.2" width="10" height="180.4" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1524.8" y="711.2" width="10" height="114.4" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1624.0" y="711.2" width="10" height="114.4" fill="#9c3f2f" stroke="#4f1d14" stroke-width="0.9"/>
+<rect x="1133.0" y="711.2" width="111.6" height="8" fill="#8a5a2b" stroke="#472a0e" stroke-width="1.0"/>
+<rect x="1393.4" y="711.2" width="235.6" height="8" fill="#8a5a2b" stroke="#472a0e" stroke-width="1.0"/>
+<path d="M971.8,724.4L1133.0,684.8L1244.6,645.2L1334.5,561.6L1424.4,645.2L1629.0,689.2L1697.2,724.4" fill="none" stroke="#445452" stroke-width="4.5"/>
+<rect x="1261.7" y="806.2" width="29.4" height="19.4" fill="#a66c3c" stroke="#4f2d11" stroke-width="1.0"/>
+<rect x="1309.7" y="817.2" width="55.8" height="8.4" fill="#8aa6ad" stroke="#26454d" stroke-width="1.2"/>
+<ellipse cx="1337.6" cy="806.9" rx="18" ry="10" fill="#d9e6e8" stroke="#26454d" stroke-width="1.1"/>
+<rect x="1377.9" y="805.4" width="34.1" height="20.2" fill="#9c4832" stroke="#4f1c10" stroke-width="1.1"/>
+<rect x="1455.4" y="786.0" width="117.8" height="39.6" fill="#d6a03c" stroke="#6e440c" stroke-width="1.2"/>
+<rect x="1474.0" y="767.3" width="80.6" height="18.7" fill="#f0c869" stroke="#7d4f10" stroke-width="1.1"/>
+<path d="M1489.5,767.3Q1514.3,711.2 1539.1,767.3Z" fill="#fae199" stroke="#8c540e" stroke-width="1.3"/>
+<ellipse cx="1514.3" cy="733.2" rx="12" ry="18" fill="none" stroke="#c98520" stroke-width="1.2" stroke-dasharray="3 2"/>
+<rect x="1573.2" y="698.0" width="7" height="127.6" fill="#a65238" stroke="#4f1c10" stroke-width="1.0"/>
+<line x1="924" y1="715.6" x2="1740" y2="715.6" stroke="#c0392b" stroke-width="1.3" stroke-dasharray="6 3"/>
+<text x="1319.0" y="742.0" class="lbl ochre halo">中央挑空（无平顶封死）</text>
+<text x="1511.2" y="682.6" class="xs red halo" style="font-weight:bold">地藏座像总高 5.2m / 背光 5.8m</text>
+<text x="1322.1" y="790.4" class="xs blue halo" style="font-weight:bold">谛听伏台高380</text>
+<text x="1427.5" y="790.4" class="xs halo" style="font-weight:bold">经案920</text>
+<line x1="1415.1" y1="794.8" x2="1398.0" y2="805.4" stroke="#7a4d19" stroke-width="0.9"/>
+<path d="M971.8,740.2V748.2M1040.0,740.2V748.2M971.8,744.2H1040.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M969.3,746.7L974.3,741.7M1037.5,746.7L1042.5,741.7" stroke="#7a4d19" stroke-width="1.4"/><text x="1005.9" y="740.2" class="dim halo" style="fill:#7a4d19">挑檐2200</text>
+<rect x="34" y="1016" width="1742" height="320" rx="4" fill="#fffdf6" stroke="#7f9692" stroke-width="1.4"/>
+<text x="50" y="1042" class="sub">四、大愿殿四大核心施工物件 1:20 建筑大样（直接供 3D 资产建模定尺 · 单位 mm）</text>
+<rect x="50" y="1056" width="415" height="264" rx="3" fill="#faf7ed" stroke="#c9bfa6" stroke-width="1.1"/>
+<text x="257" y="1076" class="lbl red">大样 1：CY-10 地藏莲花须弥座（侧立面 1:25）</text>
+<rect x="148" y="1244" width="148" height="24" fill="#c7b89c" stroke="#5c4b34" stroke-width="1.2"/>
+<rect x="160" y="1224" width="124" height="20" fill="#d9a646" stroke="#6e440c" stroke-width="1.2"/>
+<rect x="152" y="1210" width="140" height="14" fill="#e8be64" stroke="#6e440c" stroke-width="1.1"/>
+<path d="M172,1210L180,1184H264L272,1210Z" fill="#f7d674" stroke="#8c540e" stroke-width="1.2"/>
+<path d="M196,1184Q222,1104 248,1184Z" fill="#fae6a8" stroke="#8c540e" stroke-width="1.3"/>
+<ellipse cx="222" cy="1142" rx="38" ry="52" fill="none" stroke="#c47e1d" stroke-width="1.3" stroke-dasharray="4 3"/>
+<path d="M148.0,1280.0V1288.0M296.0,1280.0V1288.0M148.0,1284.0H296.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M145.5,1286.5L150.5,1281.5M293.5,1286.5L298.5,1281.5" stroke="#7a4d19" stroke-width="1.4"/><text x="222.0" y="1280.0" class="dim halo" style="fill:#7a4d19">宽4600 × 深3800 mm</text>
+<path d="M316.0,1210.0H324.0M316.0,1268.0H324.0M320.0,1210.0V1268.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M317.5,1212.5L322.5,1207.5M317.5,1270.5L322.5,1265.5" stroke="#7a4d19" stroke-width="1.4"/><text x="325.0" y="1242.5" class="dim halo" style="fill:#7a4d19;text-anchor:start">须弥1800</text>
+<path d="M316.0,1184.0H324.0M316.0,1210.0H324.0M320.0,1184.0V1210.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M317.5,1186.5L322.5,1181.5M317.5,1212.5L322.5,1207.5" stroke="#7a4d19" stroke-width="1.4"/><text x="325.0" y="1200.5" class="dim halo" style="fill:#7a4d19;text-anchor:start">莲座850</text>
+<path d="M392.0,1104.0H400.0M392.0,1268.0H400.0M396.0,1104.0V1268.0" stroke="#943428" stroke-width="1.0"/><path d="M393.5,1106.5L398.5,1101.5M393.5,1270.5L398.5,1265.5" stroke="#943428" stroke-width="1.4"/><text x="401.0" y="1189.5" class="dim halo" style="fill:#943428;text-anchor:start">像高5200</text>
+<text x="257" y="1308" class="xs">背光高5800 · 须弥座配鎏金铜饰与青石叠涩</text>
+<rect x="482" y="1056" width="415" height="264" rx="3" fill="#faf7ed" stroke="#c9bfa6" stroke-width="1.1"/>
+<text x="689" y="1076" class="lbl blue">大样 2：CY-12 谛听伏台 + CY-11 经案（1:20）</text>
+<rect x="526" y="1232" width="128" height="32" fill="#8aa6ad" stroke="#26454d" stroke-width="1.4"/>
+<rect x="534" y="1224" width="112" height="8" fill="#a8c2c9" stroke="#26454d" stroke-width="1.0"/>
+<ellipse cx="590" cy="1198" rx="44" ry="26" fill="#e1ecee" stroke="#26454d" stroke-width="1.2"/>
+<polygon points="562,1176 556,1158 572,1172" fill="#d9a038" stroke="#6e440c" stroke-width="1.0"/>
+<rect x="692" y="1174" width="96" height="14" fill="#9c4832" stroke="#4f1c10" stroke-width="1.3"/>
+<rect x="702" y="1188" width="12" height="76" fill="#7d3422" stroke="#4f1c10" stroke-width="1.1"/>
+<rect x="766" y="1188" width="12" height="76" fill="#7d3422" stroke="#4f1c10" stroke-width="1.1"/>
+<rect x="716" y="1156" width="48" height="18" fill="#f0c869" stroke="#7d4f10" stroke-width="1.0"/>
+<path d="M526.0,1278.0V1286.0M654.0,1278.0V1286.0M526.0,1282.0H654.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M523.5,1284.5L528.5,1279.5M651.5,1284.5L656.5,1279.5" stroke="#7a4d19" stroke-width="1.4"/><text x="590.0" y="1278.0" class="dim halo" style="fill:#7a4d19">伏台深1800(阔2800)</text>
+<path d="M692.0,1278.0V1286.0M788.0,1278.0V1286.0M692.0,1282.0H788.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M689.5,1284.5L694.5,1279.5M785.5,1284.5L790.5,1279.5" stroke="#7a4d19" stroke-width="1.4"/><text x="740.0" y="1278.0" class="dim halo" style="fill:#7a4d19">经案深1100(阔3800)</text>
+<path d="M510.0,1224.0H518.0M510.0,1264.0H518.0M514.0,1224.0V1264.0" stroke="#165773" stroke-width="1.0"/><path d="M511.5,1226.5L516.5,1221.5M511.5,1266.5L516.5,1261.5" stroke="#165773" stroke-width="1.4"/><text x="509.0" y="1247.5" class="dim halo" style="fill:#165773;text-anchor:end">380</text>
+<path d="M802.0,1174.0H810.0M802.0,1264.0H810.0M806.0,1174.0V1264.0" stroke="#943428" stroke-width="1.0"/><path d="M803.5,1176.5L808.5,1171.5M803.5,1266.5L808.5,1261.5" stroke="#943428" stroke-width="1.4"/><text x="811.0" y="1222.5" class="dim halo" style="fill:#943428;text-anchor:start">案高920</text>
+<text x="689" y="1308" class="xs">谛听伏地总高约1150mm · 与经案净距500mm</text>
+<rect x="914" y="1056" width="415" height="264" rx="3" fill="#faf7ed" stroke="#c9bfa6" stroke-width="1.1"/>
+<text x="1121" y="1076" class="lbl ochre">大样 3：CY-05 宝鼎香炉 + CY-15 莲灯架（1:20）</text>
+<rect x="962" y="1244" width="144" height="20" fill="#c7b89c" stroke="#5c4b34" stroke-width="1.2"/>
+<path d="M994,1244L1002,1196H1066L1074,1244M986,1196Q982,1150 1004,1138H1064Q1086,1150 1082,1196Z" fill="#b87e3c" stroke="#543310" stroke-width="1.4"/>
+<path d="M1004,1138V1114H1016V1138M1052,1138V1114H1064V1138" fill="#b87e3c" stroke="#543310" stroke-width="1.2"/>
+<rect x="1186" y="1248" width="44" height="16" fill="#9c6a3e" stroke="#4f2d11" stroke-width="1.1"/>
+<rect x="1203" y="1148" width="10" height="100" fill="#b3823e" stroke="#4f2d11" stroke-width="1.1"/>
+<path d="M1186,1148L1196,1130H1220L1230,1148Z" fill="#f7c84d" stroke="#8c540e" stroke-width="1.2"/>
+<circle cx="1208" cy="1122" r="9" fill="#ffe17d" stroke="#b86b14" stroke-width="1.0"/>
+<path d="M962.0,1278.0V1286.0M1106.0,1278.0V1286.0M962.0,1282.0H1106.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M959.5,1284.5L964.5,1279.5M1103.5,1284.5L1108.5,1279.5" stroke="#7a4d19" stroke-width="1.4"/><text x="1034.0" y="1278.0" class="dim halo" style="fill:#7a4d19">石座2400 · 鼎Ø1600</text>
+<path d="M1114.0,1114.0H1122.0M1114.0,1264.0H1122.0M1118.0,1114.0V1264.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M1115.5,1116.5L1120.5,1111.5M1115.5,1266.5L1120.5,1261.5" stroke="#7a4d19" stroke-width="1.4"/><text x="1123.0" y="1192.5" class="dim halo" style="fill:#7a4d19;text-anchor:start">总2450</text>
+<path d="M1240.0,1113.0H1248.0M1240.0,1264.0H1248.0M1244.0,1113.0V1264.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M1241.5,1115.5L1246.5,1110.5M1241.5,1266.5L1246.5,1261.5" stroke="#7a4d19" stroke-width="1.4"/><text x="1249.0" y="1192.0" class="dim halo" style="fill:#7a4d19;text-anchor:start">灯高2100</text>
+<text x="1121" y="1308" class="xs">铸铜绿锈材质 + 2700K暖金莲火(对抗冷青雾)</text>
+<rect x="1346" y="1056" width="414" height="264" rx="3" fill="#faf7ed" stroke="#c9bfa6" stroke-width="1.1"/>
+<text x="1553" y="1076" class="lbl green">大样 4：唐式金柱覆莲础 &amp; FadeGroup 切顶节点</text>
+<rect x="1428" y="1244" width="90" height="20" fill="#c7b89c" stroke="#5c4b34" stroke-width="1.2"/>
+<path d="M1436,1244L1444,1232H1502L1510,1244Z" fill="#ded2b8" stroke="#5c4b34" stroke-width="1.1"/>
+<rect x="1448" y="1142" width="50" height="90" fill="#9c3f2f" stroke="#4f1d14" stroke-width="1.2"/>
+<path d="M1422,1142L1434,1124H1512L1524,1142Z" fill="#b86b3a" stroke="#592d11" stroke-width="1.2"/>
+<path d="M1414,1124L1694,1164L1684,1176L1414,1136Z" fill="#637370" stroke="#24302e" stroke-width="1.2"/>
+<line x1="1376" y1="1152" x2="1736" y2="1152" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="1654" y="1116" class="xs red" style="font-weight:bold">入 Roof FadeGroup</text>
+<text x="1654" y="1206" class="xs green" style="font-weight:bold">留 1F 柱墙 + TopCap</text>
+<path d="M1428.0,1278.0V1286.0M1518.0,1278.0V1286.0M1428.0,1282.0H1518.0" stroke="#7a4d19" stroke-width="1.0"/><path d="M1425.5,1284.5L1430.5,1279.5M1515.5,1284.5L1520.5,1279.5" stroke="#7a4d19" stroke-width="1.4"/><text x="1473.0" y="1278.0" class="dim halo" style="fill:#7a4d19">础1050 / 柱Ø640</text>
+<path d="M1498.0,1096.0V1104.0M1694.0,1096.0V1104.0M1498.0,1100.0H1694.0" stroke="#195945" stroke-width="1.0"/><path d="M1495.5,1102.5L1500.5,1097.5M1691.5,1102.5L1696.5,1097.5" stroke="#195945" stroke-width="1.4"/><text x="1596.0" y="1096.0" class="dim halo" style="fill:#195945">出挑 2200 mm</text>
+<text x="1553" y="1308" class="xs">切顶切为 Cast Shadow Only，保留深檐投地阴影</text>
+</svg>

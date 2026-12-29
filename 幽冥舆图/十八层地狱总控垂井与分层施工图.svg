@@ -1,0 +1,433 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1360" viewBox="0 0 1800 1360" role="img" aria-labelledby="t d" lang="zh-CN">
+<title id="t">YM-H00/H01 十八层地狱总控垂井与地狱口螺旋阶施工图</title>
+<desc id="d">铁围山地狱口 Ø36m 螺旋石阶（120级×162.5×360mm，8座歇脚哨台）1:140 建筑施工平面、-24.0m 佛道双重玄铁封印门立剖大样、螺旋阶护栏 1:20 节点大样，及 1–18 层三段独立 SubLevel 全层工程参数、古经地貌骨架与施工分级总控剖面。</desc>
+<style>
+text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#1f3336}
+.title{font-size:25px;font-weight:bold;text-anchor:start;fill:#1b2c2e}
+.seal{fill:#fffdf4;font-size:19px;font-weight:bold}
+.note{font-size:13.5px;fill:#435c5a;text-anchor:end}
+.sub{font-size:15.5px;font-weight:bold;fill:#1c3033;text-anchor:start}
+.lbl{font-size:12.2px;font-weight:bold;fill:#1f3336}
+.sm{font-size:10.8px;fill:#344c4f}
+.xs{font-size:9.6px;fill:#3e5759}
+.dim{font-size:9.6px;font-weight:bold;fill:#7a4b16}
+.axis{font-size:10.2px;font-weight:bold;fill:#8c2f24}
+.tag{font-size:9.2px;font-weight:bold;fill:#174f69}
+.red{fill:#942e22}
+.blue{fill:#165773}
+.ochre{fill:#7a4e1c}
+.green{fill:#195945}
+.purple{fill:#5a3b78}
+.left{text-anchor:start}
+.right{text-anchor:end}
+.halo{stroke:#faf8ef;stroke-width:3.2;paint-order:stroke;stroke-linejoin:round}
+path,rect,polygon,circle{stroke-linejoin:round}
+</style>
+<rect width="1800" height="100%" fill="#faf8ef"/><rect x="24" y="16" width="38" height="38" rx="3" fill="#6e231c"/><rect x="27" y="19" width="32" height="32" rx="2" fill="none" stroke="#f7dbb8" stroke-width="1.1"/><text x="43" y="42" class="seal">狱</text><text x="74" y="43" class="title">YM-H00/H01 十八层地狱总控垂井、地狱口螺旋阶与全层施工参数图</text><text x="1776" y="42" class="note">UE5 井口中心 (694,-24,-4.5)m　1–18层古经骨架零重名　三段独立子关卡</text><path d="M24 64H1776" stroke="#7f9692" stroke-width="1.4"/>
+
+<rect x="34" y="78" width="746" height="702" rx="4" fill="#f7f4e9" stroke="#7f9692" stroke-width="1.4"/>
+<text x="50" y="104" class="sub">一、YM-H01 地狱口 Ø36 m 螺旋石阶与 -24 m 封印门施工平面（1:140）</text>
+<line x1="124.0" y1="444.0" x2="684.0" y2="444.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3"/>
+<line x1="404.0" y1="169.0" x2="404.0" y2="719.0" stroke="#c27a6e" stroke-width="0.7" stroke-dasharray="6 3 1.5 3"/>
+<circle cx="404.0" cy="444.0" r="265.0" fill="#c9c2b5" stroke="#4f4940" stroke-width="1.8"/>
+<circle cx="404.0" cy="444.0" r="238.5" fill="#dfd4be" stroke="#6e5430" stroke-width="1.5"/>
+<rect x="124.0" y="396.0" width="62" height="96" fill="#efe3c6" stroke="#7a5e38" stroke-width="1.3"/>
+<text x="155.0" y="436.0" class="xs ochre halo" style="font-weight:bold">港池引道</text>
+<text x="155.0" y="452.0" class="xs halo">Z=-4.50m</text>
+<line x1="213.2" y1="444.0" x2="165.5" y2="444.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="213.2" y1="440.6" x2="165.5" y2="439.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="213.3" y1="437.2" x2="165.7" y2="435.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="213.5" y1="433.8" x2="165.8" y2="431.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="213.7" y1="430.4" x2="166.1" y2="427.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="214.0" y1="427.1" x2="166.4" y2="422.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="214.3" y1="423.7" x2="166.9" y2="418.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="214.7" y1="420.3" x2="167.3" y2="414.4" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="215.1" y1="417.0" x2="167.9" y2="410.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="215.6" y1="413.6" x2="168.5" y2="406.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="216.2" y1="410.3" x2="169.3" y2="401.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="216.8" y1="406.9" x2="170.0" y2="397.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="217.5" y1="403.6" x2="170.9" y2="393.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="218.3" y1="400.3" x2="171.8" y2="389.4" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="219.1" y1="397.0" x2="172.8" y2="385.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="219.9" y1="393.7" x2="173.9" y2="381.2" stroke="#8c714d" stroke-width="0.75"/>
+<circle cx="204.5" cy="364.8" r="9.5" fill="#d9a646" stroke="#6e3d0c" stroke-width="1.1"/>
+<text x="204.5" y="368.0" class="xs" style="font-weight:bold;fill:#3b1c06">1</text>
+<text x="130.1" y="338.3" class="xs red halo" style="font-weight:bold">台1 -6.9m</text>
+<line x1="235.5" y1="354.4" x2="193.4" y2="332.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="237.2" y1="351.4" x2="195.5" y2="328.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="238.8" y1="348.5" x2="197.6" y2="324.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="240.6" y1="345.5" x2="199.7" y2="320.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="242.3" y1="342.7" x2="201.9" y2="317.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="244.2" y1="339.8" x2="204.2" y2="313.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="246.0" y1="337.0" x2="206.6" y2="310.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="248.0" y1="334.2" x2="209.0" y2="306.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="250.0" y1="331.4" x2="211.4" y2="303.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="252.0" y1="328.7" x2="214.0" y2="299.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="254.0" y1="326.0" x2="216.6" y2="296.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="256.2" y1="323.4" x2="219.2" y2="293.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="258.3" y1="320.8" x2="221.9" y2="290.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="260.6" y1="318.2" x2="224.7" y2="286.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="262.8" y1="315.7" x2="227.5" y2="283.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="265.1" y1="313.2" x2="230.4" y2="280.5" stroke="#8c714d" stroke-width="0.75"/>
+<circle cx="265.0" cy="280.4" r="9.5" fill="#d9a646" stroke="#6e3d0c" stroke-width="1.1"/>
+<text x="265.0" y="283.6" class="xs" style="font-weight:bold;fill:#3b1c06">2</text>
+<line x1="297.4" y1="285.8" x2="270.7" y2="246.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="300.2" y1="283.9" x2="274.2" y2="243.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="303.1" y1="282.1" x2="277.8" y2="241.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="305.9" y1="280.3" x2="281.4" y2="239.4" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="308.9" y1="278.6" x2="285.1" y2="237.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="311.8" y1="276.9" x2="288.8" y2="235.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="314.8" y1="275.3" x2="292.5" y2="233.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="317.8" y1="273.8" x2="296.3" y2="231.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="320.9" y1="272.3" x2="300.1" y2="229.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="323.9" y1="270.8" x2="303.9" y2="227.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="327.0" y1="269.4" x2="307.8" y2="225.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="330.1" y1="268.1" x2="311.7" y2="224.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="333.3" y1="266.8" x2="315.6" y2="222.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="336.4" y1="265.6" x2="319.5" y2="221.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="339.6" y1="264.4" x2="323.5" y2="219.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="342.8" y1="263.3" x2="327.5" y2="218.1" stroke="#8c714d" stroke-width="0.75"/>
+<circle cx="358.1" cy="234.3" r="9.5" fill="#d9a646" stroke="#6e3d0c" stroke-width="1.1"/>
+<text x="358.1" y="237.5" class="xs" style="font-weight:bold;fill:#3b1c06">3</text>
+<text x="341.0" y="159.1" class="xs red halo" style="font-weight:bold">台3 -11.8m</text>
+<line x1="384.2" y1="254.2" x2="379.2" y2="206.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="387.5" y1="253.9" x2="383.4" y2="206.4" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="390.9" y1="253.6" x2="387.6" y2="206.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="394.3" y1="253.4" x2="391.9" y2="205.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="397.7" y1="253.3" x2="396.1" y2="205.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="401.1" y1="253.2" x2="400.3" y2="205.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="404.5" y1="253.2" x2="404.6" y2="205.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="407.9" y1="253.2" x2="408.8" y2="205.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="411.3" y1="253.3" x2="413.1" y2="205.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="414.6" y1="253.5" x2="417.3" y2="205.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="418.0" y1="253.7" x2="421.5" y2="206.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="421.4" y1="254.0" x2="425.8" y2="206.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="424.8" y1="254.3" x2="430.0" y2="206.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="428.1" y1="254.7" x2="434.2" y2="207.4" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="431.5" y1="255.2" x2="438.4" y2="208.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="434.9" y1="255.7" x2="442.6" y2="208.6" stroke="#8c714d" stroke-width="0.75"/>
+<circle cx="462.0" cy="237.3" r="9.5" fill="#d9a646" stroke="#6e3d0c" stroke-width="1.1"/>
+<text x="462.0" y="240.5" class="xs" style="font-weight:bold;fill:#3b1c06">4</text>
+<line x1="475.6" y1="267.1" x2="493.5" y2="222.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="478.7" y1="268.4" x2="497.4" y2="224.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="481.8" y1="269.8" x2="501.3" y2="226.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="484.9" y1="271.2" x2="505.2" y2="228.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="488.0" y1="272.7" x2="509.0" y2="229.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="491.0" y1="274.2" x2="512.8" y2="231.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="494.0" y1="275.8" x2="516.5" y2="233.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="497.0" y1="277.4" x2="520.2" y2="235.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="499.9" y1="279.1" x2="523.9" y2="237.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="502.9" y1="280.8" x2="527.6" y2="240.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="505.7" y1="282.6" x2="531.2" y2="242.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="508.6" y1="284.4" x2="534.7" y2="244.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="511.4" y1="286.3" x2="538.3" y2="246.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="514.2" y1="288.2" x2="541.8" y2="249.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="517.0" y1="290.2" x2="545.2" y2="251.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="519.7" y1="292.3" x2="548.6" y2="254.3" stroke="#8c714d" stroke-width="0.75"/>
+<circle cx="552.3" cy="288.8" r="9.5" fill="#d9a646" stroke="#6e3d0c" stroke-width="1.1"/>
+<text x="552.3" y="292.0" class="xs" style="font-weight:bold;fill:#3b1c06">5</text>
+<text x="607.5" y="233.9" class="xs red halo" style="font-weight:bold">台5 -16.7m</text>
+<line x1="550.3" y1="321.5" x2="586.8" y2="290.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="552.4" y1="324.1" x2="589.5" y2="294.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="554.5" y1="326.8" x2="592.2" y2="297.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="556.6" y1="329.5" x2="594.7" y2="300.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="558.6" y1="332.2" x2="597.3" y2="304.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="560.6" y1="335.0" x2="599.7" y2="307.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="562.5" y1="337.8" x2="602.1" y2="311.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="564.3" y1="340.6" x2="604.4" y2="314.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="566.2" y1="343.5" x2="606.7" y2="318.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="567.9" y1="346.4" x2="608.9" y2="321.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="569.6" y1="349.3" x2="611.0" y2="325.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="571.3" y1="352.2" x2="613.1" y2="329.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="572.9" y1="355.2" x2="615.1" y2="333.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="574.4" y1="358.2" x2="617.1" y2="336.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="575.9" y1="361.3" x2="618.9" y2="340.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="577.4" y1="364.4" x2="620.7" y2="344.4" stroke="#8c714d" stroke-width="0.75"/>
+<circle cx="607.8" cy="376.6" r="9.5" fill="#d9a646" stroke="#6e3d0c" stroke-width="1.1"/>
+<text x="607.8" y="379.8" class="xs" style="font-weight:bold;fill:#3b1c06">6</text>
+<line x1="590.7" y1="404.5" x2="637.3" y2="394.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="591.3" y1="407.9" x2="638.2" y2="398.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="592.0" y1="411.2" x2="638.9" y2="403.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="592.5" y1="414.5" x2="639.6" y2="407.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="593.0" y1="417.9" x2="640.3" y2="411.4" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="593.4" y1="421.3" x2="640.8" y2="415.6" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="593.8" y1="424.6" x2="641.3" y2="419.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.1" y1="428.0" x2="641.7" y2="424.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.4" y1="431.4" x2="642.0" y2="428.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.6" y1="434.8" x2="642.2" y2="432.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.7" y1="438.2" x2="642.4" y2="436.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.8" y1="441.5" x2="642.5" y2="440.9" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.8" y1="444.9" x2="642.5" y2="445.2" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.8" y1="448.3" x2="642.4" y2="449.4" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.6" y1="451.7" x2="642.3" y2="453.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="594.5" y1="455.1" x2="642.1" y2="457.9" stroke="#8c714d" stroke-width="0.75"/>
+<circle cx="615.6" cy="480.2" r="9.5" fill="#d9a646" stroke="#6e3d0c" stroke-width="1.1"/>
+<text x="615.6" y="483.4" class="xs" style="font-weight:bold;fill:#3b1c06">7</text>
+<text x="694.5" y="496.7" class="xs red halo" style="font-weight:bold">台7 -21.6m</text>
+<line x1="587.3" y1="496.8" x2="633.2" y2="510.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="586.4" y1="500.1" x2="632.0" y2="514.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="585.4" y1="503.3" x2="630.7" y2="518.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="584.3" y1="506.5" x2="629.3" y2="522.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="583.1" y1="509.7" x2="627.9" y2="526.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="581.9" y1="512.9" x2="626.4" y2="530.1" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="580.7" y1="516.0" x2="624.8" y2="534.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="579.4" y1="519.2" x2="623.2" y2="538.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="578.0" y1="522.3" x2="621.5" y2="541.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="576.6" y1="525.3" x2="619.7" y2="545.7" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="575.1" y1="528.4" x2="617.9" y2="549.5" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="573.6" y1="531.4" x2="616.0" y2="553.3" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="572.0" y1="534.4" x2="614.0" y2="557.0" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="570.4" y1="537.4" x2="612.0" y2="560.8" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="568.7" y1="540.3" x2="609.9" y2="564.4" stroke="#8c714d" stroke-width="0.75"/>
+<line x1="566.9" y1="543.3" x2="607.7" y2="568.1" stroke="#8c714d" stroke-width="0.75"/>
+<circle cx="573.8" cy="575.3" r="9.5" fill="#d9a646" stroke="#6e3d0c" stroke-width="1.1"/>
+<text x="573.8" y="578.5" class="xs" style="font-weight:bold;fill:#3b1c06">8</text>
+<rect x="560.2" y="610.0" width="76" height="44" fill="#d8c0ba" stroke="#6e231c" stroke-width="1.8"/>
+<line x1="608.2" y1="610.0" x2="608.2" y2="654.0" stroke="#24292b" stroke-width="3.6" stroke-dasharray="5 3"/>
+<text x="598.2" y="630.0" class="xs red halo" style="font-weight:bold">HL-01封印门</text>
+<text x="598.2" y="644.0" class="xs halo">-24m 净5.2m</text>
+<circle cx="404.0" cy="444.0" r="190.8" fill="#4d2420" stroke="#240d0b" stroke-width="2.2"/>
+<circle cx="404.0" cy="444.0" r="194.5" fill="none" stroke="#c9853b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="404.0" cy="444.0" r="132.5" fill="#361613" stroke="#7a3228" stroke-width="1.1" stroke-dasharray="5 4"/>
+<text x="404.0" y="418.0" class="lbl" style="fill:#fffdf2;stroke:#240d0b;stroke-width:2.5;paint-order:stroke">地狱口主垂井 净径 Ø36,000 mm</text>
+<text x="404.0" y="440.0" class="xs" style="fill:#f7d5b2">外绕净宽 4,500 mm 螺旋石阶（R=18.0~22.5 m）</text>
+<text x="404.0" y="460.0" class="xs" style="fill:#f7d5b2">共 8 段 × 15 级 = 120 级（162.5×360 mm）· 绕井 224.1°</text>
+<text x="404.0" y="480.0" class="xs" style="fill:#f2b09b;font-weight:bold">俯视角无叠层遮挡 · 内缘设 HL-02 高1450mm铸铁栏</text>
+<path d="M213.2,512.0V520.0M594.8,512.0V520.0M213.2,516.0H594.8" stroke="#f7e0b5" stroke-width="1.2"/>
+<rect x="348.0" y="507.0" width="112" height="17" rx="3" fill="#4d2420"/>
+<text x="404.0" y="519.0" class="xs" style="fill:#fff4d4;font-weight:bold">井径 36,000 mm</text>
+<rect x="56.0" y="746.0" width="53.0" height="6" fill="#203638" stroke="#203638" stroke-width="0.9"/><rect x="109.0" y="746.0" width="53.0" height="6" fill="#faf8ef" stroke="#203638" stroke-width="0.9"/><text x="56.0" y="764.0" class="xs">0</text><text x="109.0" y="764.0" class="xs">5</text><text x="162.0" y="764.0" class="xs">10 m</text>
+<rect x="34" y="796" width="746" height="540" rx="4" fill="#fffdf6" stroke="#7f9692" stroke-width="1.4"/>
+<text x="50" y="822" class="sub">二、HL-01 -24 m 双重佛道封印闸门立面（1:55）与 HL-02 阶梯护栏大样（1:20）</text>
+<rect x="56" y="842" width="374" height="472" rx="3" fill="#faf7ed" stroke="#c9bfa6" stroke-width="1.1"/>
+<text x="243" y="864" class="lbl red">HL-01 佛道双重玄铁封印闸门（净 5200×5600 mm）</text>
+<rect x="74" y="904" width="292" height="352" fill="#70767a" stroke="#2c3033" stroke-width="1.6"/>
+<rect x="116" y="982" width="208" height="274" fill="#434a4f" stroke="#1b1f21" stroke-width="1.8"/>
+<line x1="220" y1="982" x2="220" y2="1256" stroke="#181c1e" stroke-width="2.4"/>
+<line x1="116" y1="1012" x2="324" y2="1012" stroke="#5f686e" stroke-width="1.2"/>
+<line x1="116" y1="1048" x2="324" y2="1048" stroke="#5f686e" stroke-width="1.2"/>
+<line x1="116" y1="1084" x2="324" y2="1084" stroke="#5f686e" stroke-width="1.2"/>
+<line x1="116" y1="1120" x2="324" y2="1120" stroke="#5f686e" stroke-width="1.2"/>
+<line x1="116" y1="1156" x2="324" y2="1156" stroke="#5f686e" stroke-width="1.2"/>
+<line x1="116" y1="1192" x2="324" y2="1192" stroke="#5f686e" stroke-width="1.2"/>
+<line x1="116" y1="1228" x2="324" y2="1228" stroke="#5f686e" stroke-width="1.2"/>
+<circle cx="220" cy="1126" r="34" fill="#c78e38" stroke="#59350a" stroke-width="1.8"/>
+<path d="M220,1092V1160" stroke="#59350a" stroke-width="1.5"/>
+<text x="202" y="1130" class="xs" style="fill:#fffdf2;font-weight:bold">佛印</text>
+<text x="238" y="1130" class="xs" style="fill:#fffdf2;font-weight:bold">阴印</text>
+<rect x="142" y="924" width="156" height="36" fill="#2c2420" stroke="#c78e38" stroke-width="1.4"/>
+<text x="220" y="947" class="lbl" style="fill:#f7d888">镇 狱 封 印 门</text>
+<path d="M116.0,1276.0V1284.0M324.0,1276.0V1284.0M116.0,1280.0H324.0" stroke="#942e22" stroke-width="1.0"/><text x="220.0" y="1276.0" class="dim halo" style="fill:#942e22">净宽 5200 mm（结构 6000）</text>
+<path d="M370.0,982.0H378.0M370.0,1256.0H378.0M374.0,982.0V1256.0" stroke="#942e22" stroke-width="1.0"/><text x="379.0" y="1122.5" class="dim halo" style="fill:#942e22;text-anchor:start">净高5600</text>
+<text x="243" y="1302" class="xs">单扇铁门厚450mm · 闸槽每侧400mm · 需翠云佛印+北阴/森罗阴印合启</text>
+<rect x="446" y="842" width="314" height="472" rx="3" fill="#faf7ed" stroke="#c9bfa6" stroke-width="1.1"/>
+<text x="603" y="864" class="lbl ochre">HL-02 螺旋阶踏步与铸铁护栏（1:20 剖面）</text>
+<path d="M466,1244 L516,1244 L516,1221 L566,1221 L566,1198 L616,1198 L616,1175 L690,1175 L690,1268 L466,1268Z" fill="#bfb8aa" stroke="#474238" stroke-width="1.4"/>
+<rect x="638" y="974" width="24" height="201" fill="#4f565c" stroke="#1f2326" stroke-width="1.4"/>
+<rect x="632" y="964" width="36" height="14" fill="#636b73" stroke="#1f2326" stroke-width="1.2"/>
+<path d="M498,1040Q568,1072 638,1022M498,1112Q568,1144 638,1094" fill="none" stroke="#363c40" stroke-width="3.2" stroke-dasharray="6 3"/>
+<rect x="486" y="1028" width="22" height="216" fill="#4f565c" stroke="#1f2326" stroke-width="1.3"/>
+<path d="M516.0,1180.0V1188.0M566.0,1180.0V1188.0M516.0,1184.0H566.0" stroke="#7a4b16" stroke-width="1.0"/><text x="541.0" y="1180.0" class="dim halo" style="fill:#7a4b16">踏深360</text>
+<path d="M574.0,1198.0H582.0M574.0,1221.0H582.0M578.0,1198.0V1221.0" stroke="#7a4b16" stroke-width="1.0"/><text x="582.0" y="1213.0" class="dim halo" style="fill:#7a4b16;text-anchor:start">162.5</text>
+<path d="M696.0,964.0H704.0M696.0,1175.0H704.0M700.0,964.0V1175.0" stroke="#942e22" stroke-width="1.0"/><text x="705.0" y="1073.0" class="dim halo" style="fill:#942e22;text-anchor:start">栏高1450</text>
+<path d="M497.0,940.0V948.0M650.0,940.0V948.0M497.0,944.0H650.0" stroke="#7a4b16" stroke-width="1.0"/><text x="573.5" y="940.0" class="dim halo" style="fill:#7a4b16">柱距 1800 mm · 粗铁链 Ø60</text>
+<text x="603" y="1296" class="xs">防滑凿槽玄岩阶面 · 内缘护栏开 SeeThrough 禁遮角色</text>
+<rect x="798" y="78" width="978" height="1258" rx="4" fill="#f7f4e9" stroke="#7f9692" stroke-width="1.4"/>
+<text x="816" y="104" class="sub">三、YM-H00 十八层地狱三段独立子关卡纵剖与全 1–18 层正式施工参数总表</text>
+<rect x="814" y="120" width="946" height="372" rx="4" fill="#efe7db" stroke="#8c5c34" stroke-width="1.4"/>
+<text x="828" y="139" class="lbl left" style="fill:#8c5c34">上段 L_YM_Hell_18_Upper (1–6层 · 铁壁外城与初刑廊 · Z=-24~-132m)</text>
+<rect x="814" y="526" width="946" height="372" rx="4" fill="#e6edf0" stroke="#185d7a" stroke-width="1.4"/>
+<text x="828" y="545" class="lbl left" style="fill:#185d7a">中段 L_YM_Hell_18_Mid (7–12层 · 剑林/寒冰裂谷/灰河/巨械 · Z=-144~-276m)</text>
+<rect x="814" y="932" width="946" height="390" rx="4" fill="#eee1e2" stroke="#7d2520" stroke-width="1.4"/>
+<text x="828" y="951" class="lbl left" style="fill:#7d2520">深段 L_YM_Hell_18_Deep (13–18层 · 黑暗/熔岩/铁网/阿鼻大铁城 · Z=-290~-430m)</text>
+<text x="844" y="156" class="xs" style="font-weight:bold">层序</text>
+<text x="932" y="156" class="xs left" style="font-weight:bold">正式定名(零重名)</text>
+<text x="1084" y="156" class="xs left" style="font-weight:bold">古经地貌骨架</text>
+<text x="1238" y="156" class="xs" style="font-weight:bold">层底Z / 净高</text>
+<text x="1332" y="156" class="xs" style="font-weight:bold">箱庭尺寸(m)</text>
+<text x="1416" y="156" class="xs" style="font-weight:bold">图册分级</text>
+<text x="1466" y="156" class="xs left" style="font-weight:bold">代表最终施工物件（*本批样板已出详图）</text>
+<line x1="824" y1="162" x2="1750" y2="162" stroke="#8fa39e" stroke-width="1.0"/>
+<text x="844" y="562" class="xs" style="font-weight:bold">层序</text>
+<text x="932" y="562" class="xs left" style="font-weight:bold">正式定名(零重名)</text>
+<text x="1084" y="562" class="xs left" style="font-weight:bold">古经地貌骨架</text>
+<text x="1238" y="562" class="xs" style="font-weight:bold">层底Z / 净高</text>
+<text x="1332" y="562" class="xs" style="font-weight:bold">箱庭尺寸(m)</text>
+<text x="1416" y="562" class="xs" style="font-weight:bold">图册分级</text>
+<text x="1466" y="562" class="xs left" style="font-weight:bold">代表最终施工物件（*本批样板已出详图）</text>
+<line x1="824" y1="568" x2="1750" y2="568" stroke="#8fa39e" stroke-width="1.0"/>
+<text x="844" y="968" class="xs" style="font-weight:bold">层序</text>
+<text x="932" y="968" class="xs left" style="font-weight:bold">正式定名(零重名)</text>
+<text x="1084" y="968" class="xs left" style="font-weight:bold">古经地貌骨架</text>
+<text x="1238" y="968" class="xs" style="font-weight:bold">层底Z / 净高</text>
+<text x="1332" y="968" class="xs" style="font-weight:bold">箱庭尺寸(m)</text>
+<text x="1416" y="968" class="xs" style="font-weight:bold">图册分级</text>
+<text x="1466" y="968" class="xs left" style="font-weight:bold">代表最终施工物件（*本批样板已出详图）</text>
+<line x1="824" y1="974" x2="1750" y2="974" stroke="#8fa39e" stroke-width="1.0"/>
+<rect x="824" y="164" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="874" y="164" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="190" class="lbl ">01</text>
+<text x="932" y="190" class="lbl left ">拔舌耕犁狱</text>
+<text x="1084" y="190" class="xs left">铁壁拱廊+石渠</text>
+<text x="1238" y="190" class="xs" style="font-weight:bold">-40m / H12m</text>
+<text x="1332" y="190" class="xs">56×40</text>
+<text x="1416" y="190" class="tag" style="fill:#174f69">核心①</text>
+<text x="1466" y="190" class="xs left" style="font-weight:normal">拔舌钳台/铁牛耕犁渠</text>
+<rect x="824" y="215" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="898" y="215" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="241" class="lbl ">02</text>
+<text x="932" y="241" class="lbl left ">吊筋铁桁狱</text>
+<text x="1084" y="241" class="xs left">高顶铸铁梁桁</text>
+<text x="1238" y="241" class="xs" style="font-weight:bold">-58m / H12m</text>
+<text x="1332" y="241" class="xs">48×36</text>
+<text x="1416" y="241" class="tag" style="fill:#174f69">模组A</text>
+<text x="1466" y="241" class="xs left" style="font-weight:normal">悬梁吊钩列/绞盘墩</text>
+<rect x="824" y="266" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="874" y="266" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="292" class="lbl ">03</text>
+<text x="932" y="292" class="lbl left ">黑绳铁剪狱</text>
+<text x="1084" y="292" class="xs left">墨铁绷绳柱阵</text>
+<text x="1238" y="292" class="xs" style="font-weight:bold">-76m / H11m</text>
+<text x="1332" y="292" class="xs">48×36</text>
+<text x="1416" y="292" class="tag" style="fill:#174f69">模组A</text>
+<text x="1466" y="292" class="xs left" style="font-weight:normal">墨绳双柱阵/悬铁剪</text>
+<rect x="824" y="317" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="898" y="317" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="343" class="lbl ">04</text>
+<text x="932" y="343" class="lbl left ">铁树铜钉狱</text>
+<text x="1084" y="343" class="xs left">铁壁围院+铁树</text>
+<text x="1238" y="343" class="xs" style="font-weight:bold">-94m / H12m</text>
+<text x="1332" y="343" class="xs">52×38</text>
+<text x="1416" y="343" class="tag" style="fill:#174f69">模组A</text>
+<text x="1466" y="343" class="xs left" style="font-weight:normal">铸铁刺树/长钉铁床</text>
+<rect x="824" y="368" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="874" y="368" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="394" class="lbl ">05</text>
+<text x="932" y="394" class="lbl left ">蒸笼铜釜狱</text>
+<text x="1084" y="394" class="xs left">炭火炉膛+拱廊</text>
+<text x="1238" y="394" class="xs" style="font-weight:bold">-112m / H11m</text>
+<text x="1332" y="394" class="xs">50×36</text>
+<text x="1416" y="394" class="tag" style="fill:#174f69">模组B</text>
+<text x="1466" y="394" class="xs left" style="font-weight:normal">叠层铜蒸笼/双铜釜</text>
+<rect x="824" y="419" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="898" y="419" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="445" class="lbl ">06</text>
+<text x="932" y="445" class="lbl left ">炮烙铜柱狱</text>
+<text x="1084" y="445" class="xs left">环形火槽铁城</text>
+<text x="1238" y="445" class="xs" style="font-weight:bold">-132m / H14m</text>
+<text x="1332" y="445" class="xs">62×56</text>
+<text x="1416" y="445" class="tag" style="fill:#174f69">核心②</text>
+<text x="1466" y="445" class="xs left" style="font-weight:normal">12根赤烧铜柱/鼓风炉</text>
+<rect x="824" y="570" width="926" height="43" rx="3" fill="#fff6de" stroke="#942e22" stroke-width="1.6"/>
+<rect x="874" y="570" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="596" class="lbl red">07</text>
+<text x="932" y="596" class="lbl left red">刀山剑树狱</text>
+<text x="1084" y="596" class="xs left">四门铁城+剑树林</text>
+<text x="1238" y="596" class="xs" style="font-weight:bold">-164m / H16m</text>
+<text x="1332" y="596" class="xs">68×48</text>
+<text x="1416" y="596" class="tag" style="fill:#942e22">核心③*</text>
+<text x="1466" y="596" class="xs left" style="font-weight:bold">阶梯刀坡/16株剑树/天网</text>
+<rect x="824" y="621" width="926" height="43" rx="3" fill="#fff6de" stroke="#942e22" stroke-width="1.6"/>
+<rect x="898" y="621" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="647" class="lbl red">08</text>
+<text x="932" y="647" class="lbl left red">寒冰裂谷狱</text>
+<text x="1084" y="647" class="xs left">玄冰断崖+深裂谷</text>
+<text x="1238" y="647" class="xs" style="font-weight:bold">-186m / H16m</text>
+<text x="1332" y="647" class="xs">72×44</text>
+<text x="1416" y="647" class="tag" style="fill:#942e22">核心④*</text>
+<text x="1466" y="647" class="xs left" style="font-weight:bold">吊索巡桥×2/冰井悬笼×6</text>
+<rect x="824" y="672" width="926" height="43" rx="3" fill="#fff6de" stroke="#942e22" stroke-width="1.6"/>
+<rect x="874" y="672" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="698" class="lbl red">09</text>
+<text x="932" y="698" class="lbl left red">灰河沸油狱</text>
+<text x="1084" y="698" class="xs left">滚烫碱灰河槽</text>
+<text x="1238" y="698" class="xs" style="font-weight:bold">-208m / H15m</text>
+<text x="1332" y="698" class="xs">72×48</text>
+<text x="1416" y="698" class="tag" style="fill:#942e22">核心⑤*</text>
+<text x="1466" y="698" class="xs left" style="font-weight:bold">沸油铜镬×6/压魂天桥</text>
+<rect x="824" y="723" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="898" y="723" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="749" class="lbl ">10</text>
+<text x="932" y="749" class="lbl left ">碓捣石磨狱</text>
+<text x="1084" y="749" class="xs left">暗渠巨械石窟</text>
+<text x="1238" y="749" class="xs" style="font-weight:bold">-228m / H14m</text>
+<text x="1332" y="749" class="xs">54×40</text>
+<text x="1416" y="749" class="tag" style="fill:#174f69">模组C</text>
+<text x="1466" y="749" class="xs left" style="font-weight:normal">黑石碾磨盘/悬梁铁碓</text>
+<rect x="824" y="774" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="874" y="774" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="800" class="lbl ">11</text>
+<text x="932" y="800" class="lbl left ">堆压石崖狱</text>
+<text x="1084" y="800" class="xs left">对合悬岩夹谷</text>
+<text x="1238" y="800" class="xs" style="font-weight:bold">-248m / H14m</text>
+<text x="1332" y="800" class="xs">56×38</text>
+<text x="1416" y="800" class="tag" style="fill:#174f69">模组C</text>
+<text x="1466" y="800" class="xs left" style="font-weight:normal">青石压碑/玄铁千斤楔</text>
+<rect x="824" y="825" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="898" y="825" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="851" class="lbl ">12</text>
+<text x="932" y="851" class="lbl left ">车崩秤杆狱</text>
+<text x="1084" y="851" class="xs left">铁轨裂车+悬秤</text>
+<text x="1238" y="851" class="xs" style="font-weight:bold">-276m / H16m</text>
+<text x="1332" y="851" class="xs">64×46</text>
+<text x="1416" y="851" class="tag" style="fill:#174f69">核心⑥</text>
+<text x="1466" y="851" class="xs left" style="font-weight:normal">铁轨裂车架/铸铁悬秤</text>
+<rect x="824" y="976" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="874" y="976" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="1002" class="lbl ">13</text>
+<text x="932" y="1002" class="lbl left ">黑暗铁丸狱</text>
+<text x="1084" y="1002" class="xs left">绝光黑曜迷壁</text>
+<text x="1238" y="1002" class="xs" style="font-weight:bold">-308m / H12m</text>
+<text x="1332" y="1002" class="xs">54×44</text>
+<text x="1416" y="1002" class="tag" style="fill:#174f69">模组B</text>
+<text x="1466" y="1002" class="xs left" style="font-weight:normal">黑曜阻光墙/灼铁丸槽</text>
+<rect x="824" y="1027" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="898" y="1027" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="1053" class="lbl ">14</text>
+<text x="932" y="1053" class="lbl left ">火山熔岩狱</text>
+<text x="1084" y="1053" class="xs left">焦炎熔坑+铁城</text>
+<text x="1238" y="1053" class="xs" style="font-weight:bold">-332m / H18m</text>
+<text x="1332" y="1053" class="xs">70×54</text>
+<text x="1416" y="1053" class="tag" style="fill:#174f69">核心⑦</text>
+<text x="1466" y="1053" class="xs left" style="font-weight:normal">玄岩火桥/铁链吊笼</text>
+<rect x="824" y="1078" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="874" y="1078" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="1104" class="lbl ">15</text>
+<text x="932" y="1104" class="lbl left ">剥皮抽肠狱</text>
+<text x="1084" y="1104" class="xs left">玄铁拱廊+水渠</text>
+<text x="1238" y="1104" class="xs" style="font-weight:bold">-352m / H12m</text>
+<text x="1332" y="1104" class="xs">50×36</text>
+<text x="1416" y="1104" class="tag" style="fill:#174f69">模组A</text>
+<text x="1466" y="1104" class="xs left" style="font-weight:normal">玄铁刑台列/悬钩铁架</text>
+<rect x="824" y="1129" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="898" y="1129" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="1155" class="lbl ">16</text>
+<text x="932" y="1155" class="lbl left ">铁蛇铁狗铁床狱</text>
+<text x="1084" y="1155" class="xs left">铁罗网廊+火床</text>
+<text x="1238" y="1155" class="xs" style="font-weight:bold">-376m / H15m</text>
+<text x="1332" y="1155" class="xs">64×48</text>
+<text x="1416" y="1155" class="tag" style="fill:#174f69">核心⑧</text>
+<text x="1466" y="1155" class="xs left" style="font-weight:normal">炽铁刑床阵/蛇狗兽槛</text>
+<rect x="824" y="1180" width="926" height="43" rx="3" fill="#fffdf7" stroke="#c9c0ad" stroke-width="0.9"/>
+<rect x="874" y="1180" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="1206" class="lbl ">17</text>
+<text x="932" y="1206" class="lbl left ">刀锯锉斩狱</text>
+<text x="1084" y="1206" class="xs left">重铁梁+末关前闸</text>
+<text x="1238" y="1206" class="xs" style="font-weight:bold">-398m / H14m</text>
+<text x="1332" y="1206" class="xs">56×42</text>
+<text x="1416" y="1206" class="tag" style="fill:#174f69">模组C</text>
+<text x="1466" y="1206" class="xs left" style="font-weight:normal">双框巨锯/佛道双封闸</text>
+<rect x="824" y="1231" width="926" height="43" rx="3" fill="#fff6de" stroke="#942e22" stroke-width="1.6"/>
+<rect x="898" y="1231" width="12" height="43" fill="#6e767a" opacity="0.35"/>
+<text x="844" y="1257" class="lbl red">18</text>
+<text x="932" y="1257" class="lbl left red">阿鼻大铁城</text>
+<text x="1084" y="1257" class="xs left">Ø110m盆地+纯铁城</text>
+<text x="1238" y="1257" class="xs" style="font-weight:bold">-430m / H26m</text>
+<text x="1332" y="1257" class="xs">Ø110</text>
+<text x="1416" y="1257" class="tag" style="fill:#942e22">终极核心*</text>
+<text x="1466" y="1257" class="xs left" style="font-weight:bold">8法柱/铁罗网/Ø32封阵台</text>
+<rect x="854" y="499" width="866" height="20" rx="4" fill="#efe9f7" stroke="#7a5b9c" stroke-width="1.0"/>
+<text x="1287" y="513" class="xs purple" style="font-weight:bold">▼ 换区垂井 P5-M（6层底 -132m 经独立玄铁降井门切换至 L_YM_Hell_18_Mid 第7层）▼</text>
+<rect x="854" y="905" width="866" height="20" rx="4" fill="#efe9f7" stroke="#7a5b9c" stroke-width="1.0"/>
+<text x="1287" y="919" class="xs purple" style="font-weight:bold">▼ 换区垂井 P5-D（12层底 -276m 经独立玄铁降井门切换至 L_YM_Hell_18_Deep 第13层）▼</text>
+</svg>

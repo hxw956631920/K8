@@ -1,0 +1,3058 @@
+{
+  "schema": "K8_UE5_Construction_Objects_SampleBatch_V1",
+  "standard": "建筑施工图级单件物件规格清册（盛唐官式/唐代依山佛寺/古经地狱玄岩铸铁，1 m = 100 uu，三围单位 mm）",
+  "blueprints": [
+    "幽冥舆图/翠云宫总平与台地纵剖施工图.svg",
+    "幽冥舆图/翠云宫大愿殿建筑施工详图.svg",
+    "幽冥舆图/十八层地狱总控垂井与分层施工图.svg",
+    "幽冥舆图/十八层地狱核心狱层与阿鼻封阵施工图.svg"
+  ],
+  "counts": {
+    "cuiyun_palace_objects": 62,
+    "hell_18_sample_objects": 31,
+    "total_objects": 93
+  },
+  "hell_18_layers_roster": [
+    {
+      "layer": 1,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "name": "拔舌耕犁狱",
+      "skeleton": "铁壁拱廊+石渠",
+      "z_top_m": -24,
+      "z_bottom_m": -40,
+      "clear_height_m": 12,
+      "footprint_m": "56×40",
+      "blueprint_tier": "核心①",
+      "key_objects": "拔舌钳台/铁牛耕犁渠"
+    },
+    {
+      "layer": 2,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "name": "吊筋铁桁狱",
+      "skeleton": "高顶铸铁梁桁",
+      "z_top_m": -42,
+      "z_bottom_m": -58,
+      "clear_height_m": 12,
+      "footprint_m": "48×36",
+      "blueprint_tier": "模组A",
+      "key_objects": "悬梁吊钩列/绞盘墩"
+    },
+    {
+      "layer": 3,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "name": "黑绳铁剪狱",
+      "skeleton": "墨铁绷绳柱阵",
+      "z_top_m": -60,
+      "z_bottom_m": -76,
+      "clear_height_m": 11,
+      "footprint_m": "48×36",
+      "blueprint_tier": "模组A",
+      "key_objects": "墨绳双柱阵/悬铁剪"
+    },
+    {
+      "layer": 4,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "name": "铁树铜钉狱",
+      "skeleton": "铁壁围院+铁树",
+      "z_top_m": -78,
+      "z_bottom_m": -94,
+      "clear_height_m": 12,
+      "footprint_m": "52×38",
+      "blueprint_tier": "模组A",
+      "key_objects": "铸铁刺树/长钉铁床"
+    },
+    {
+      "layer": 5,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "name": "蒸笼铜釜狱",
+      "skeleton": "炭火炉膛+拱廊",
+      "z_top_m": -96,
+      "z_bottom_m": -112,
+      "clear_height_m": 11,
+      "footprint_m": "50×36",
+      "blueprint_tier": "模组B",
+      "key_objects": "叠层铜蒸笼/双铜釜"
+    },
+    {
+      "layer": 6,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "name": "炮烙铜柱狱",
+      "skeleton": "环形火槽铁城",
+      "z_top_m": -114,
+      "z_bottom_m": -132,
+      "clear_height_m": 14,
+      "footprint_m": "62×56",
+      "blueprint_tier": "核心②",
+      "key_objects": "12根赤烧铜柱/鼓风炉"
+    },
+    {
+      "layer": 7,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "name": "刀山剑树狱",
+      "skeleton": "四门铁城+剑树林",
+      "z_top_m": -144,
+      "z_bottom_m": -164,
+      "clear_height_m": 16,
+      "footprint_m": "68×48",
+      "blueprint_tier": "核心③*",
+      "key_objects": "阶梯刀坡/16株剑树/天网"
+    },
+    {
+      "layer": 8,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "name": "寒冰裂谷狱",
+      "skeleton": "玄冰断崖+深裂谷",
+      "z_top_m": -166,
+      "z_bottom_m": -186,
+      "clear_height_m": 16,
+      "footprint_m": "72×44",
+      "blueprint_tier": "核心④*",
+      "key_objects": "吊索巡桥×2/冰井悬笼×6"
+    },
+    {
+      "layer": 9,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "name": "灰河沸油狱",
+      "skeleton": "滚烫碱灰河槽",
+      "z_top_m": -188,
+      "z_bottom_m": -208,
+      "clear_height_m": 15,
+      "footprint_m": "72×48",
+      "blueprint_tier": "核心⑤*",
+      "key_objects": "沸油铜镬×6/压魂天桥"
+    },
+    {
+      "layer": 10,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "name": "碓捣石磨狱",
+      "skeleton": "暗渠巨械石窟",
+      "z_top_m": -210,
+      "z_bottom_m": -228,
+      "clear_height_m": 14,
+      "footprint_m": "54×40",
+      "blueprint_tier": "模组C",
+      "key_objects": "黑石碾磨盘/悬梁铁碓"
+    },
+    {
+      "layer": 11,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "name": "堆压石崖狱",
+      "skeleton": "对合悬岩夹谷",
+      "z_top_m": -230,
+      "z_bottom_m": -248,
+      "clear_height_m": 14,
+      "footprint_m": "56×38",
+      "blueprint_tier": "模组C",
+      "key_objects": "青石压碑/玄铁千斤楔"
+    },
+    {
+      "layer": 12,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "name": "车崩秤杆狱",
+      "skeleton": "铁轨裂车+悬秤",
+      "z_top_m": -250,
+      "z_bottom_m": -276,
+      "clear_height_m": 16,
+      "footprint_m": "64×46",
+      "blueprint_tier": "核心⑥",
+      "key_objects": "铁轨裂车架/铸铁悬秤"
+    },
+    {
+      "layer": 13,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "name": "黑暗铁丸狱",
+      "skeleton": "绝光黑曜迷壁",
+      "z_top_m": -290,
+      "z_bottom_m": -308,
+      "clear_height_m": 12,
+      "footprint_m": "54×44",
+      "blueprint_tier": "模组B",
+      "key_objects": "黑曜阻光墙/灼铁丸槽"
+    },
+    {
+      "layer": 14,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "name": "火山熔岩狱",
+      "skeleton": "焦炎熔坑+铁城",
+      "z_top_m": -310,
+      "z_bottom_m": -332,
+      "clear_height_m": 18,
+      "footprint_m": "70×54",
+      "blueprint_tier": "核心⑦",
+      "key_objects": "玄岩火桥/铁链吊笼"
+    },
+    {
+      "layer": 15,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "name": "剥皮抽肠狱",
+      "skeleton": "玄铁拱廊+水渠",
+      "z_top_m": -334,
+      "z_bottom_m": -352,
+      "clear_height_m": 12,
+      "footprint_m": "50×36",
+      "blueprint_tier": "模组A",
+      "key_objects": "玄铁刑台列/悬钩铁架"
+    },
+    {
+      "layer": 16,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "name": "铁蛇铁狗铁床狱",
+      "skeleton": "铁罗网廊+火床",
+      "z_top_m": -354,
+      "z_bottom_m": -376,
+      "clear_height_m": 15,
+      "footprint_m": "64×48",
+      "blueprint_tier": "核心⑧",
+      "key_objects": "炽铁刑床阵/蛇狗兽槛"
+    },
+    {
+      "layer": 17,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "name": "刀锯锉斩狱",
+      "skeleton": "重铁梁+末关前闸",
+      "z_top_m": -378,
+      "z_bottom_m": -398,
+      "clear_height_m": 14,
+      "footprint_m": "56×42",
+      "blueprint_tier": "模组C",
+      "key_objects": "双框巨锯/佛道双封闸"
+    },
+    {
+      "layer": 18,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "name": "阿鼻大铁城",
+      "skeleton": "Ø110m盆地+纯铁城",
+      "z_top_m": -400,
+      "z_bottom_m": -430,
+      "clear_height_m": 26,
+      "footprint_m": "Ø110",
+      "blueprint_tier": "终极核心*",
+      "key_objects": "8法柱/铁罗网/Ø32封阵台"
+    }
+  ],
+  "cuiyun_palace_objects": [
+    {
+      "id": "CY-01A",
+      "name": "北镇门石狮与莲柱灯座",
+      "zone": "山门西坪",
+      "local_m": [
+        -1.4,
+        20.8,
+        1.8
+      ],
+      "ue5_center_uu": [
+        2860,
+        8880,
+        180
+      ],
+      "size_mm": [
+        1200,
+        900,
+        2200
+      ],
+      "size_uu": [
+        120.0,
+        90.0,
+        220.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GhostStone_Carved",
+      "notes": "山门前北侧青石镇门狮座"
+    },
+    {
+      "id": "CY-01B",
+      "name": "南镇门石狮与莲柱灯座",
+      "zone": "山门西坪",
+      "local_m": [
+        -1.4,
+        27.2,
+        1.8
+      ],
+      "ue5_center_uu": [
+        2860,
+        9520,
+        180
+      ],
+      "size_mm": [
+        1200,
+        900,
+        2200
+      ],
+      "size_uu": [
+        120.0,
+        90.0,
+        220.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GhostStone_Carved",
+      "notes": "山门前南侧青石镇门狮座"
+    },
+    {
+      "id": "CY-02",
+      "name": "值门度厄僧香案与签筒",
+      "zone": "山门殿北耳间",
+      "local_m": [
+        3.6,
+        20.6,
+        2.4
+      ],
+      "ue5_center_uu": [
+        3360,
+        8860,
+        240
+      ],
+      "size_mm": [
+        1800,
+        750,
+        850
+      ],
+      "size_uu": [
+        180.0,
+        75.0,
+        85.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Gate_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "notes": "登记访客与十王来谒通禀案"
+    },
+    {
+      "id": "CY-03",
+      "name": "渡心三孔青石平桥",
+      "zone": "放生莲灯池中轴",
+      "local_m": [
+        11.5,
+        24.0,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4150,
+        9200,
+        240
+      ],
+      "size_mm": [
+        7600,
+        3600,
+        1500
+      ],
+      "size_uu": [
+        760.0,
+        360.0,
+        150.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GhostStone_Carved",
+      "notes": "净宽3.6m，桥栏高900mm，下设两座600mm石墩"
+    },
+    {
+      "id": "CY-04-1",
+      "name": "放生池须弥长明莲灯柱#1",
+      "zone": "放生莲灯池",
+      "local_m": [
+        10.0,
+        16.5,
+        0.9
+      ],
+      "ue5_center_uu": [
+        4000,
+        8450,
+        90
+      ],
+      "size_mm": [
+        1100,
+        1100,
+        2400
+      ],
+      "size_uu": [
+        110.0,
+        110.0,
+        240.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+WarmLotusFire",
+      "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+    },
+    {
+      "id": "CY-04-2",
+      "name": "放生池须弥长明莲灯柱#2",
+      "zone": "放生莲灯池",
+      "local_m": [
+        13.0,
+        18.5,
+        0.9
+      ],
+      "ue5_center_uu": [
+        4300,
+        8650,
+        90
+      ],
+      "size_mm": [
+        1100,
+        1100,
+        2400
+      ],
+      "size_uu": [
+        110.0,
+        110.0,
+        240.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+WarmLotusFire",
+      "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+    },
+    {
+      "id": "CY-04-3",
+      "name": "放生池须弥长明莲灯柱#3",
+      "zone": "放生莲灯池",
+      "local_m": [
+        10.5,
+        20.5,
+        0.9
+      ],
+      "ue5_center_uu": [
+        4050,
+        8850,
+        90
+      ],
+      "size_mm": [
+        1100,
+        1100,
+        2400
+      ],
+      "size_uu": [
+        110.0,
+        110.0,
+        240.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+WarmLotusFire",
+      "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+    },
+    {
+      "id": "CY-04-4",
+      "name": "放生池须弥长明莲灯柱#4",
+      "zone": "放生莲灯池",
+      "local_m": [
+        10.5,
+        27.5,
+        0.9
+      ],
+      "ue5_center_uu": [
+        4050,
+        9550,
+        90
+      ],
+      "size_mm": [
+        1100,
+        1100,
+        2400
+      ],
+      "size_uu": [
+        110.0,
+        110.0,
+        240.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+WarmLotusFire",
+      "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+    },
+    {
+      "id": "CY-04-5",
+      "name": "放生池须弥长明莲灯柱#5",
+      "zone": "放生莲灯池",
+      "local_m": [
+        13.0,
+        29.5,
+        0.9
+      ],
+      "ue5_center_uu": [
+        4300,
+        9750,
+        90
+      ],
+      "size_mm": [
+        1100,
+        1100,
+        2400
+      ],
+      "size_uu": [
+        110.0,
+        110.0,
+        240.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+WarmLotusFire",
+      "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+    },
+    {
+      "id": "CY-04-6",
+      "name": "放生池须弥长明莲灯柱#6",
+      "zone": "放生莲灯池",
+      "local_m": [
+        10.0,
+        31.5,
+        0.9
+      ],
+      "ue5_center_uu": [
+        4000,
+        9950,
+        90
+      ],
+      "size_mm": [
+        1100,
+        1100,
+        2400
+      ],
+      "size_uu": [
+        110.0,
+        110.0,
+        240.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+WarmLotusFire",
+      "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+    },
+    {
+      "id": "CY-05",
+      "name": "前院三足铸铜宝鼎香炉",
+      "zone": "大愿殿前丹墀",
+      "local_m": [
+        16.8,
+        24.0,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4680,
+        9200,
+        240
+      ],
+      "size_mm": [
+        2400,
+        2400,
+        2450
+      ],
+      "size_uu": [
+        240.0,
+        240.0,
+        245.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze_Patina",
+      "notes": "2400×2400×300mm青石炉座 + Ø1600×2150mm铸铜宝鼎"
+    },
+    {
+      "id": "CY-06A",
+      "name": "北八角《地藏本愿经》石经幢",
+      "zone": "前院北丹墀",
+      "local_m": [
+        16.8,
+        17.6,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4680,
+        8560,
+        240
+      ],
+      "size_mm": [
+        1500,
+        1500,
+        4800
+      ],
+      "size_uu": [
+        150.0,
+        150.0,
+        480.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "GhostStone_Carved",
+      "notes": "1500mm方座 + Ø960mm八角唐风石经幢"
+    },
+    {
+      "id": "CY-06B",
+      "name": "南八角《地藏本愿经》石经幢",
+      "zone": "前院南丹墀",
+      "local_m": [
+        16.8,
+        30.4,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4680,
+        9840,
+        240
+      ],
+      "size_mm": [
+        1500,
+        1500,
+        4800
+      ],
+      "size_uu": [
+        150.0,
+        150.0,
+        480.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "GhostStone_Carved",
+      "notes": "与北经幢对称，刻度厄镇狱愿文"
+    },
+    {
+      "id": "CY-07",
+      "name": "中轴8级青石御阶与莲花丹陛",
+      "zone": "一进→二进台地",
+      "local_m": [
+        19.8,
+        24.0,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4980,
+        9200,
+        240
+      ],
+      "size_mm": [
+        2560,
+        6400,
+        1200
+      ],
+      "size_uu": [
+        256.0,
+        640.0,
+        120.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GhostStone_Carved",
+      "notes": "8级×150×320mm，中嵌1800mm宽莲花雕石御路"
+    },
+    {
+      "id": "CY-10",
+      "name": "地藏王菩萨莲花须弥座与法像背光",
+      "zone": "大愿正殿·佛坛间",
+      "local_m": [
+        34.4,
+        24.0,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6440,
+        9200,
+        360
+      ],
+      "size_mm": [
+        3800,
+        4600,
+        5800
+      ],
+      "size_uu": [
+        380.0,
+        460.0,
+        580.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GildedStone+Bronze",
+      "notes": "三层须弥座4600×3800×1800mm + 仰覆莲座Ø2800 + 法像总高5200mm + 背光5800mm"
+    },
+    {
+      "id": "CY-10B",
+      "name": "九环锡杖青铜立座",
+      "zone": "大愿正殿·佛坛北侧",
+      "local_m": [
+        34.2,
+        21.1,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6420,
+        8910,
+        360
+      ],
+      "size_mm": [
+        550,
+        550,
+        2400
+      ],
+      "size_uu": [
+        55.0,
+        55.0,
+        240.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze_GoldTrim",
+      "notes": "地藏九环锡杖专置铜莲座"
+    },
+    {
+      "id": "CY-11",
+      "name": "大漆束腰长方经案（供案）",
+      "zone": "大愿正殿·佛坛西缘",
+      "local_m": [
+        30.8,
+        24.0,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6080,
+        9200,
+        360
+      ],
+      "size_mm": [
+        1100,
+        3800,
+        920
+      ],
+      "size_uu": [
+        110.0,
+        380.0,
+        92.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_RedLacquer",
+      "notes": "置摩尼宝珠匣、木鱼、铜磬与《地藏本愿经》函匣"
+    },
+    {
+      "id": "CY-12",
+      "name": "谛听青石雕莲伏台",
+      "zone": "大愿正殿·经案前下方",
+      "local_m": [
+        28.6,
+        24.0,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5860,
+        9200,
+        360
+      ],
+      "size_mm": [
+        1800,
+        2800,
+        380
+      ],
+      "size_uu": [
+        180.0,
+        280.0,
+        38.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "DarkJadeStone",
+      "notes": "呼应《西游》58回经案下伏兽，台高380mm利俯视辨识，四周净道≥2.2m"
+    },
+    {
+      "id": "CY-13",
+      "name": "殿内大铜香案与五供",
+      "zone": "大愿正殿·明间中轴",
+      "local_m": [
+        26.2,
+        24.0,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5620,
+        9200,
+        360
+      ],
+      "size_mm": [
+        950,
+        2400,
+        1830
+      ],
+      "size_uu": [
+        95.0,
+        240.0,
+        183.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood+Bronze",
+      "notes": "案950×2400×880mm + 中置铜莲炉Ø680×950mm与烛台花瓶"
+    },
+    {
+      "id": "CY-14-1",
+      "name": "拜堂礼佛蒲团#1",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        23.0,
+        22.6,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5300,
+        9060,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-14-2",
+      "name": "拜堂礼佛蒲团#2",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        24.15,
+        22.6,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5415,
+        9060,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-14-3",
+      "name": "拜堂礼佛蒲团#3",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        25.3,
+        22.6,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5530,
+        9060,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-14-4",
+      "name": "拜堂礼佛蒲团#4",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        23.0,
+        24.0,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5300,
+        9200,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-14-5",
+      "name": "拜堂礼佛蒲团#5",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        24.15,
+        24.0,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5415,
+        9200,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-14-6",
+      "name": "拜堂礼佛蒲团#6",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        25.3,
+        24.0,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5530,
+        9200,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-14-7",
+      "name": "拜堂礼佛蒲团#7",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        23.0,
+        25.4,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5300,
+        9340,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-14-8",
+      "name": "拜堂礼佛蒲团#8",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        24.15,
+        25.4,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5415,
+        9340,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-14-9",
+      "name": "拜堂礼佛蒲团#9",
+      "zone": "大愿正殿·中央挑空拜堂",
+      "local_m": [
+        25.3,
+        25.4,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5530,
+        9340,
+        360
+      ],
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "size_uu": [
+        85.0,
+        85.0,
+        16.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "notes": "3×3整齐拜垫阵列"
+    },
+    {
+      "id": "CY-15-1",
+      "name": "殿内长明莲花灯架#1",
+      "zone": "大愿正殿·金柱与佛坛侧",
+      "local_m": [
+        27.6,
+        21.3,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5760,
+        8930,
+        360
+      ],
+      "size_mm": [
+        650,
+        650,
+        2100
+      ],
+      "size_uu": [
+        65.0,
+        65.0,
+        210.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+WarmLotusFire",
+      "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+    },
+    {
+      "id": "CY-15-2",
+      "name": "殿内长明莲花灯架#2",
+      "zone": "大愿正殿·金柱与佛坛侧",
+      "local_m": [
+        27.6,
+        26.7,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5760,
+        9470,
+        360
+      ],
+      "size_mm": [
+        650,
+        650,
+        2100
+      ],
+      "size_uu": [
+        65.0,
+        65.0,
+        210.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+WarmLotusFire",
+      "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+    },
+    {
+      "id": "CY-15-3",
+      "name": "殿内长明莲花灯架#3",
+      "zone": "大愿正殿·金柱与佛坛侧",
+      "local_m": [
+        32.4,
+        21.3,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6240,
+        8930,
+        360
+      ],
+      "size_mm": [
+        650,
+        650,
+        2100
+      ],
+      "size_uu": [
+        65.0,
+        65.0,
+        210.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+WarmLotusFire",
+      "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+    },
+    {
+      "id": "CY-15-4",
+      "name": "殿内长明莲花灯架#4",
+      "zone": "大愿正殿·金柱与佛坛侧",
+      "local_m": [
+        32.4,
+        26.7,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6240,
+        9470,
+        360
+      ],
+      "size_mm": [
+        650,
+        650,
+        2100
+      ],
+      "size_uu": [
+        65.0,
+        65.0,
+        210.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+WarmLotusFire",
+      "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+    },
+    {
+      "id": "CY-15-5",
+      "name": "殿内长明莲花灯架#5",
+      "zone": "大愿正殿·金柱与佛坛侧",
+      "local_m": [
+        34.4,
+        19.5,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6440,
+        8750,
+        360
+      ],
+      "size_mm": [
+        650,
+        650,
+        2100
+      ],
+      "size_uu": [
+        65.0,
+        65.0,
+        210.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+WarmLotusFire",
+      "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+    },
+    {
+      "id": "CY-15-6",
+      "name": "殿内长明莲花灯架#6",
+      "zone": "大愿正殿·金柱与佛坛侧",
+      "local_m": [
+        34.4,
+        28.5,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6440,
+        9650,
+        360
+      ],
+      "size_mm": [
+        650,
+        650,
+        2100
+      ],
+      "size_uu": [
+        65.0,
+        65.0,
+        210.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+WarmLotusFire",
+      "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+    },
+    {
+      "id": "CY-16-1",
+      "name": "唐式悬垂佛幢经幡#1",
+      "zone": "大愿正殿·金柱梁下",
+      "local_m": [
+        28.2,
+        19.0,
+        6.0
+      ],
+      "ue5_center_uu": [
+        5820,
+        8700,
+        600
+      ],
+      "size_mm": [
+        720,
+        720,
+        3400
+      ],
+      "size_uu": [
+        72.0,
+        72.0,
+        340.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_Roof",
+      "camera_collision": "NoCamCollision",
+      "material_group": "SilkBrocade_Gold",
+      "notes": "底距地面2.4m，随屋顶FadeGroup同步隐藏防遮俯视角"
+    },
+    {
+      "id": "CY-16-2",
+      "name": "唐式悬垂佛幢经幡#2",
+      "zone": "大愿正殿·金柱梁下",
+      "local_m": [
+        28.2,
+        29.0,
+        6.0
+      ],
+      "ue5_center_uu": [
+        5820,
+        9700,
+        600
+      ],
+      "size_mm": [
+        720,
+        720,
+        3400
+      ],
+      "size_uu": [
+        72.0,
+        72.0,
+        340.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_Roof",
+      "camera_collision": "NoCamCollision",
+      "material_group": "SilkBrocade_Gold",
+      "notes": "底距地面2.4m，随屋顶FadeGroup同步隐藏防遮俯视角"
+    },
+    {
+      "id": "CY-16-3",
+      "name": "唐式悬垂佛幢经幡#3",
+      "zone": "大愿正殿·金柱梁下",
+      "local_m": [
+        32.0,
+        19.0,
+        6.0
+      ],
+      "ue5_center_uu": [
+        6200,
+        8700,
+        600
+      ],
+      "size_mm": [
+        720,
+        720,
+        3400
+      ],
+      "size_uu": [
+        72.0,
+        72.0,
+        340.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_Roof",
+      "camera_collision": "NoCamCollision",
+      "material_group": "SilkBrocade_Gold",
+      "notes": "底距地面2.4m，随屋顶FadeGroup同步隐藏防遮俯视角"
+    },
+    {
+      "id": "CY-16-4",
+      "name": "唐式悬垂佛幢经幡#4",
+      "zone": "大愿正殿·金柱梁下",
+      "local_m": [
+        32.0,
+        29.0,
+        6.0
+      ],
+      "ue5_center_uu": [
+        6200,
+        9700,
+        600
+      ],
+      "size_mm": [
+        720,
+        720,
+        3400
+      ],
+      "size_uu": [
+        72.0,
+        72.0,
+        340.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_Roof",
+      "camera_collision": "NoCamCollision",
+      "material_group": "SilkBrocade_Gold",
+      "notes": "底距地面2.4m，随屋顶FadeGroup同步隐藏防遮俯视角"
+    },
+    {
+      "id": "CY-17-1",
+      "name": "十王来谒议事坐榻与案几(北次间西)",
+      "zone": "大愿正殿·南北次间",
+      "local_m": [
+        29.0,
+        15.8,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5900,
+        8380,
+        360
+      ],
+      "size_mm": [
+        2600,
+        1750,
+        820
+      ],
+      "size_uu": [
+        260.0,
+        175.0,
+        82.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "notes": "2600×950×480mm坐榻 + 1600×700×820mm议事案几"
+    },
+    {
+      "id": "CY-17-2",
+      "name": "十王来谒议事坐榻与案几(北次间东)",
+      "zone": "大愿正殿·南北次间",
+      "local_m": [
+        33.6,
+        15.8,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6360,
+        8380,
+        360
+      ],
+      "size_mm": [
+        2600,
+        1750,
+        820
+      ],
+      "size_uu": [
+        260.0,
+        175.0,
+        82.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "notes": "2600×950×480mm坐榻 + 1600×700×820mm议事案几"
+    },
+    {
+      "id": "CY-17-3",
+      "name": "十王来谒议事坐榻与案几(南次间西)",
+      "zone": "大愿正殿·南北次间",
+      "local_m": [
+        29.0,
+        32.2,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5900,
+        10020,
+        360
+      ],
+      "size_mm": [
+        2600,
+        1750,
+        820
+      ],
+      "size_uu": [
+        260.0,
+        175.0,
+        82.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "notes": "2600×950×480mm坐榻 + 1600×700×820mm议事案几"
+    },
+    {
+      "id": "CY-17-4",
+      "name": "十王来谒议事坐榻与案几(南次间东)",
+      "zone": "大愿正殿·南北次间",
+      "local_m": [
+        33.6,
+        32.2,
+        3.6
+      ],
+      "ue5_center_uu": [
+        6360,
+        10020,
+        360
+      ],
+      "size_mm": [
+        2600,
+        1750,
+        820
+      ],
+      "size_uu": [
+        260.0,
+        175.0,
+        82.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "notes": "2600×950×480mm坐榻 + 1600×700×820mm议事案几"
+    },
+    {
+      "id": "CY-18A",
+      "name": "北壁《地藏本愿》石龛壁画框",
+      "zone": "大愿正殿·北内墙",
+      "local_m": [
+        30.5,
+        14.0,
+        4.4
+      ],
+      "ue5_center_uu": [
+        6050,
+        8200,
+        440
+      ],
+      "size_mm": [
+        9600,
+        180,
+        3600
+      ],
+      "size_uu": [
+        960.0,
+        18.0,
+        360.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "SeeThrough",
+      "material_group": "MuralPlaster_Gold",
+      "notes": "嵌于北墙内侧，底距地800mm"
+    },
+    {
+      "id": "CY-18B",
+      "name": "南壁《铁围救度》石龛壁画框",
+      "zone": "大愿正殿·南内墙",
+      "local_m": [
+        30.5,
+        34.0,
+        4.4
+      ],
+      "ue5_center_uu": [
+        6050,
+        10200,
+        440
+      ],
+      "size_mm": [
+        9600,
+        180,
+        3600
+      ],
+      "size_uu": [
+        960.0,
+        18.0,
+        360.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "SeeThrough",
+      "material_group": "MuralPlaster_Gold",
+      "notes": "嵌于南墙内侧，底距地800mm"
+    },
+    {
+      "id": "CY-19A",
+      "name": "前廊幽冥警钟与木钟架",
+      "zone": "大愿正殿·西前廊北端",
+      "local_m": [
+        22.5,
+        15.6,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5250,
+        8360,
+        360
+      ],
+      "size_mm": [
+        1600,
+        1600,
+        2800
+      ],
+      "size_uu": [
+        160.0,
+        160.0,
+        280.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+TangWood",
+      "notes": "青铜钟口Ø920mm，遇铁围异变鸣钟警院"
+    },
+    {
+      "id": "CY-19B",
+      "name": "前廊法鼓与鼓架",
+      "zone": "大愿正殿·西前廊南端",
+      "local_m": [
+        22.5,
+        32.4,
+        3.6
+      ],
+      "ue5_center_uu": [
+        5250,
+        10040,
+        360
+      ],
+      "size_mm": [
+        1500,
+        1500,
+        2200
+      ],
+      "size_uu": [
+        150.0,
+        150.0,
+        220.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Leather+TangWood",
+      "notes": "鼓面Ø1050mm，与北警钟对称"
+    },
+    {
+      "id": "CY-20",
+      "name": "度厄巡护器械架（锡杖/莲灯）",
+      "zone": "北僧寮西端器械室",
+      "local_m": [
+        12.6,
+        5.2,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4260,
+        7320,
+        240
+      ],
+      "size_mm": [
+        2800,
+        650,
+        2200
+      ],
+      "size_uu": [
+        280.0,
+        65.0,
+        220.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood+Bronze",
+      "notes": "度厄僧与镇狱侍者出巡备装"
+    },
+    {
+      "id": "CY-21-1",
+      "name": "北僧寮双人禅床与经桌组#1",
+      "zone": "北僧寮第1僧房",
+      "local_m": [
+        18.2,
+        5.5,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4820,
+        7350,
+        240
+      ],
+      "size_mm": [
+        4000,
+        2600,
+        800
+      ],
+      "size_uu": [
+        400.0,
+        260.0,
+        80.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Plain",
+      "notes": "含2张2100×950×520mm禅床 + 1200×650×800mm经桌"
+    },
+    {
+      "id": "CY-21-2",
+      "name": "北僧寮双人禅床与经桌组#2",
+      "zone": "北僧寮第2僧房",
+      "local_m": [
+        22.8,
+        5.5,
+        2.4
+      ],
+      "ue5_center_uu": [
+        5280,
+        7350,
+        240
+      ],
+      "size_mm": [
+        4000,
+        2600,
+        800
+      ],
+      "size_uu": [
+        400.0,
+        260.0,
+        80.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Plain",
+      "notes": "含2张2100×950×520mm禅床 + 1200×650×800mm经桌"
+    },
+    {
+      "id": "CY-21-3",
+      "name": "北僧寮双人禅床与经桌组#3",
+      "zone": "北僧寮第3僧房",
+      "local_m": [
+        27.4,
+        5.5,
+        2.4
+      ],
+      "ue5_center_uu": [
+        5740,
+        7350,
+        240
+      ],
+      "size_mm": [
+        4000,
+        2600,
+        800
+      ],
+      "size_uu": [
+        400.0,
+        260.0,
+        80.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Plain",
+      "notes": "含2张2100×950×520mm禅床 + 1200×650×800mm经桌"
+    },
+    {
+      "id": "CY-21-4",
+      "name": "北僧寮双人禅床与经桌组#4",
+      "zone": "北僧寮第4僧房",
+      "local_m": [
+        32.0,
+        5.5,
+        2.4
+      ],
+      "ue5_center_uu": [
+        6200,
+        7350,
+        240
+      ],
+      "size_mm": [
+        4000,
+        2600,
+        800
+      ],
+      "size_uu": [
+        400.0,
+        260.0,
+        80.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Plain",
+      "notes": "含2张2100×950×520mm禅床 + 1200×650×800mm经桌"
+    },
+    {
+      "id": "CY-22",
+      "name": "斋堂青石素灶与长条斋案",
+      "zone": "北僧寮东端斋堂",
+      "local_m": [
+        38.6,
+        5.6,
+        2.4
+      ],
+      "ue5_center_uu": [
+        6860,
+        7360,
+        240
+      ],
+      "size_mm": [
+        4800,
+        2200,
+        860
+      ],
+      "size_uu": [
+        480.0,
+        220.0,
+        86.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+TangWood",
+      "notes": "青石双釜灶台2400×1000×860mm + 两张2400×800×780mm斋案"
+    },
+    {
+      "id": "CY-23-1",
+      "name": "善缘经藏双面经柜#1",
+      "zone": "南翼·善缘经藏阁",
+      "local_m": [
+        13.0,
+        42.2,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4300,
+        11020,
+        240
+      ],
+      "size_mm": [
+        2400,
+        550,
+        2600
+      ],
+      "size_uu": [
+        240.0,
+        55.0,
+        260.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Cedar",
+      "notes": "实厚550mm双面经架，藏善缘簿与佛经"
+    },
+    {
+      "id": "CY-23-2",
+      "name": "善缘经藏双面经柜#2",
+      "zone": "南翼·善缘经藏阁",
+      "local_m": [
+        15.8,
+        42.2,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4580,
+        11020,
+        240
+      ],
+      "size_mm": [
+        2400,
+        550,
+        2600
+      ],
+      "size_uu": [
+        240.0,
+        55.0,
+        260.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Cedar",
+      "notes": "实厚550mm双面经架，藏善缘簿与佛经"
+    },
+    {
+      "id": "CY-23-3",
+      "name": "善缘经藏双面经柜#3",
+      "zone": "南翼·善缘经藏阁",
+      "local_m": [
+        18.6,
+        42.2,
+        2.4
+      ],
+      "ue5_center_uu": [
+        4860,
+        11020,
+        240
+      ],
+      "size_mm": [
+        2400,
+        550,
+        2600
+      ],
+      "size_uu": [
+        240.0,
+        55.0,
+        260.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Cedar",
+      "notes": "实厚550mm双面经架，藏善缘簿与佛经"
+    },
+    {
+      "id": "CY-23-4",
+      "name": "善缘经藏双面经柜#4",
+      "zone": "南翼·善缘经藏阁",
+      "local_m": [
+        21.4,
+        42.2,
+        2.4
+      ],
+      "ue5_center_uu": [
+        5140,
+        11020,
+        240
+      ],
+      "size_mm": [
+        2400,
+        550,
+        2600
+      ],
+      "size_uu": [
+        240.0,
+        55.0,
+        260.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Cedar",
+      "notes": "实厚550mm双面经架，藏善缘簿与佛经"
+    },
+    {
+      "id": "CY-24",
+      "name": "善缘簿写经长案组（4张）",
+      "zone": "南翼·善缘簿司房",
+      "local_m": [
+        26.8,
+        42.2,
+        2.4
+      ],
+      "ue5_center_uu": [
+        5680,
+        11020,
+        240
+      ],
+      "size_mm": [
+        6200,
+        3200,
+        820
+      ],
+      "size_uu": [
+        620.0,
+        320.0,
+        82.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "notes": "4张2400×900×820mm抄经案，呼应《西游》97回善缘簿案长"
+    },
+    {
+      "id": "CY-25",
+      "name": "镇狱罗汉侍者值房榻架组",
+      "zone": "南翼东段值房",
+      "local_m": [
+        36.8,
+        42.2,
+        2.4
+      ],
+      "ue5_center_uu": [
+        6680,
+        11020,
+        240
+      ],
+      "size_mm": [
+        6800,
+        3400,
+        2100
+      ],
+      "size_uu": [
+        680.0,
+        340.0,
+        210.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood+Iron",
+      "notes": "侍者榻位与佛门法器兵器架"
+    },
+    {
+      "id": "CY-26",
+      "name": "佛印密室翠云佛印石匣案",
+      "zone": "后院禅堂北密室",
+      "local_m": [
+        47.4,
+        17.5,
+        3.6
+      ],
+      "ue5_center_uu": [
+        7740,
+        8550,
+        360
+      ],
+      "size_mm": [
+        1500,
+        800,
+        900
+      ],
+      "size_uu": [
+        150.0,
+        80.0,
+        90.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_BackHall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "DarkJadeStone+Gold",
+      "notes": "存放镇狱关佛道双验合符所用翠云宫佛印"
+    },
+    {
+      "id": "CY-27",
+      "name": "地藏禅堂主禅床与经案",
+      "zone": "后院禅堂中静室",
+      "local_m": [
+        47.4,
+        24.8,
+        3.6
+      ],
+      "ue5_center_uu": [
+        7740,
+        9280,
+        360
+      ],
+      "size_mm": [
+        2200,
+        1400,
+        520
+      ],
+      "size_uu": [
+        220.0,
+        140.0,
+        52.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "FG_Cuiyun_BackHall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Plain",
+      "notes": "地藏静修禅榻与矮经案、长明莲灯"
+    },
+    {
+      "id": "CY-28",
+      "name": "度厄门楼合符验牌台与巡灯架",
+      "zone": "东北度厄门楼",
+      "local_m": [
+        49.4,
+        5.2,
+        3.6
+      ],
+      "ue5_center_uu": [
+        7940,
+        7320,
+        360
+      ],
+      "size_mm": [
+        2200,
+        850,
+        900
+      ],
+      "size_uu": [
+        220.0,
+        85.0,
+        90.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Cuiyun_DuE_Gate",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood+Bronze",
+      "notes": "度厄僧出入背阴山通道登记验符台"
+    },
+    {
+      "id": "CY-29",
+      "name": "度厄径石碑坊（东门外）",
+      "zone": "东北度厄门外",
+      "local_m": [
+        55.6,
+        7.6,
+        3.6
+      ],
+      "ue5_center_uu": [
+        8560,
+        7560,
+        360
+      ],
+      "size_mm": [
+        1100,
+        4400,
+        4800
+      ],
+      "size_uu": [
+        110.0,
+        440.0,
+        480.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "GhostStone_Carved",
+      "notes": "二柱三楼唐式青石牌坊，净跨3.4m、净高3.9m"
+    }
+  ],
+  "hell_18_objects": [
+    {
+      "id": "HL-01",
+      "name": "地狱口-24m双重佛道玄铁封印闸门",
+      "sublevel": "L_YM_YeHai_TieWei",
+      "zone": "地狱口井底前厅",
+      "local_m": [
+        694.0,
+        -45.0,
+        -24.0
+      ],
+      "ue5_center_uu": [
+        69400,
+        -4500,
+        -2400
+      ],
+      "size_mm": [
+        6000,
+        1600,
+        6200
+      ],
+      "size_uu": [
+        600.0,
+        160.0,
+        620.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "CollidesWithCamera(Cliff)",
+      "material_group": "CastIron+BronzeSeal",
+      "notes": "结构宽6.0m/净宽5.2m/净高5.6m，厚450mm双闸板+Ø1400mm佛道合符铜锁盘"
+    },
+    {
+      "id": "HL-02",
+      "name": "地狱口Ø36m螺旋阶铸铁护栏段(标准模组×44)",
+      "sublevel": "L_YM_YeHai_TieWei",
+      "zone": "地狱口螺旋阶内缘",
+      "local_m": [
+        694.0,
+        -24.0,
+        -4.5
+      ],
+      "ue5_center_uu": [
+        69400,
+        -2400,
+        -450
+      ],
+      "size_mm": [
+        1800,
+        220,
+        1450
+      ],
+      "size_uu": [
+        180.0,
+        22.0,
+        145.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "CastIron_Weathered",
+      "notes": "每1800mm立200×200×1450mm铸铁柱+双道粗铁链，防玩家误坠深井"
+    },
+    {
+      "id": "HL-03",
+      "name": "地狱口螺旋阶歇脚镇狱铁哨台(×8)",
+      "sublevel": "L_YM_YeHai_TieWei",
+      "zone": "螺旋阶八处拐点",
+      "local_m": [
+        694.0,
+        -24.0,
+        -6.9
+      ],
+      "ue5_center_uu": [
+        69400,
+        -2400,
+        -690
+      ],
+      "size_mm": [
+        4500,
+        4500,
+        3200
+      ],
+      "size_uu": [
+        450.0,
+        450.0,
+        320.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "BasaltStone+Iron",
+      "notes": "每降2.44m设一座，配幽冥火盆Ø900×1400mm与夜叉值岗"
+    },
+    {
+      "id": "HL-06-01",
+      "name": "赤烧中空炮烙铸铜火柱(标准件×12)",
+      "sublevel": "L_YM_Hell_18_Upper",
+      "zone": "第六层·炮烙铜柱狱",
+      "local_m": [
+        0.0,
+        0.0,
+        -132.0
+      ],
+      "ue5_center_uu": [
+        0,
+        0,
+        -13200
+      ],
+      "size_mm": [
+        1400,
+        1400,
+        4800
+      ],
+      "size_uu": [
+        140.0,
+        140.0,
+        480.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "GlowingBronze+Ember",
+      "notes": "基座1400×1400×600mm + 中空铜柱Ø850×4200mm + 内炭火槽与铁链环"
+    },
+    {
+      "id": "HL-07-01",
+      "name": "铸铁剑叶树与玄岩树座(×16)",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第七层·刀山剑树狱南区",
+      "local_m": [
+        -12.0,
+        10.0,
+        -164.0
+      ],
+      "ue5_center_uu": [
+        -1200,
+        1000,
+        -16400
+      ],
+      "size_mm": [
+        2200,
+        2200,
+        6800
+      ],
+      "size_uu": [
+        220.0,
+        220.0,
+        680.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "DarkCastIron_Blades",
+      "notes": "树座Ø2200×900mm + 树干Ø680mm + 三层铸铁剑叶冠幅Ø4200mm"
+    },
+    {
+      "id": "HL-07-02",
+      "name": "阶梯嵌刃玄铁刀山台(12级)",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第七层·刀山剑树狱北区",
+      "local_m": [
+        0.0,
+        -12.0,
+        -164.0
+      ],
+      "ue5_center_uu": [
+        0,
+        -1200,
+        -16400
+      ],
+      "size_mm": [
+        26000,
+        14000,
+        6400
+      ],
+      "size_uu": [
+        2600.0,
+        1400.0,
+        640.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "CollidesWithCamera(Rock)",
+      "material_group": "Basalt+SharpIron",
+      "notes": "12级阶梯玄岩坡，每级嵌高750mm铸铁倒刺刃排"
+    },
+    {
+      "id": "HL-07-03",
+      "name": "刀山中轴高架玄铁镇狱巡栈",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第七层·中轴通道",
+      "local_m": [
+        0.0,
+        0.0,
+        -161.2
+      ],
+      "ue5_center_uu": [
+        0,
+        0,
+        -16120
+      ],
+      "size_mm": [
+        56000,
+        3200,
+        3800
+      ],
+      "size_uu": [
+        5600.0,
+        320.0,
+        380.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "CastIron_Grate",
+      "notes": "净宽3.2m高架铁栈道，架高+2.8m，两侧高1100mm防坠栏"
+    },
+    {
+      "id": "HL-07-04",
+      "name": "刀山铁城穹顶铁罗网天棚模块",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第七层·铁城顶棚",
+      "local_m": [
+        0.0,
+        0.0,
+        -152.0
+      ],
+      "ue5_center_uu": [
+        0,
+        0,
+        -15200
+      ],
+      "size_mm": [
+        62000,
+        42000,
+        800
+      ],
+      "size_uu": [
+        6200.0,
+        4200.0,
+        80.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_H07_IronNet",
+      "camera_collision": "NoCamCollision",
+      "material_group": "CastIron_ChainNet",
+      "notes": "网眼1800mm，切顶投射网状阴影"
+    },
+    {
+      "id": "HL-08-01",
+      "name": "寒冰裂谷玄铁吊索巡桥(×2)",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第八层·寒冰裂谷",
+      "local_m": [
+        -12.0,
+        0.0,
+        -180.0
+      ],
+      "ue5_center_uu": [
+        -1200,
+        0,
+        -18000
+      ],
+      "size_mm": [
+        18400,
+        3200,
+        3600
+      ],
+      "size_uu": [
+        1840.0,
+        320.0,
+        360.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "FrostedIron+Chain",
+      "notes": "净跨18.0m、净宽3.2m、双侧Ø120mm铁索吊桥，桥面铺防滑玄铁板"
+    },
+    {
+      "id": "HL-08-02",
+      "name": "冰崖悬链寒冰铁牢笼(×6)",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第八层·裂谷悬崖壁",
+      "local_m": [
+        8.0,
+        0.0,
+        -182.0
+      ],
+      "ue5_center_uu": [
+        800,
+        0,
+        -18200
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        3800
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        380.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "FrostedCastIron",
+      "notes": "柱距180mm重铁栅笼，悬链挂于崖壁铁锚臂，笼顶配冰锥"
+    },
+    {
+      "id": "HL-08-03",
+      "name": "玄岩冻风风道铁闸门",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第八层·西风口",
+      "local_m": [
+        -32.0,
+        0.0,
+        -180.0
+      ],
+      "ue5_center_uu": [
+        -3200,
+        0,
+        -18000
+      ],
+      "size_mm": [
+        5600,
+        1400,
+        5400
+      ],
+      "size_uu": [
+        560.0,
+        140.0,
+        540.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "None",
+      "camera_collision": "CollidesWithCamera(Cliff)",
+      "material_group": "Basalt+FrostedIron",
+      "notes": "调控寒风喷流开关，可交互机关锚点"
+    },
+    {
+      "id": "HL-09-01",
+      "name": "巨型沸油铜镬与阶梯石炭灶(×6)",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第九层·北岸刑场",
+      "local_m": [
+        -18.0,
+        -13.0,
+        -208.0
+      ],
+      "ue5_center_uu": [
+        -1800,
+        -1300,
+        -20800
+      ],
+      "size_mm": [
+        4200,
+        4200,
+        3800
+      ],
+      "size_uu": [
+        420.0,
+        420.0,
+        380.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Basalt+BoilingOilBronze",
+      "notes": "4200×4200×1400mm阶梯石灶 + Ø3000×2400mm铸铜油镬 + 炭火口"
+    },
+    {
+      "id": "HL-09-02",
+      "name": "跨灰河玄铁压魂天桥(×2)",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第九层·碱灰河上空",
+      "local_m": [
+        0.0,
+        0.0,
+        -204.5
+      ],
+      "ue5_center_uu": [
+        0,
+        0,
+        -20450
+      ],
+      "size_mm": [
+        16000,
+        3400,
+        3200
+      ],
+      "size_uu": [
+        1600.0,
+        340.0,
+        320.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "DarkIron+Basalt",
+      "notes": "跨14m碱灰沸河，净宽3.4m，桥侧设铁叉挂架"
+    },
+    {
+      "id": "HL-09-03",
+      "name": "岸边捞魂铸铁吊臂绞车(×3)",
+      "sublevel": "L_YM_Hell_18_Mid",
+      "zone": "第九层·南岸栈道",
+      "local_m": [
+        -14.0,
+        12.0,
+        -206.0
+      ],
+      "ue5_center_uu": [
+        -1400,
+        1200,
+        -20600
+      ],
+      "size_mm": [
+        2400,
+        2400,
+        5200
+      ],
+      "size_uu": [
+        240.0,
+        240.0,
+        520.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "CastIron_Chain",
+      "notes": "回转半径4.5m铁吊臂，向灰河探出"
+    },
+    {
+      "id": "HL-18-01",
+      "name": "阿鼻中央佛道合印镇煞封阵台",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·盆地正中",
+      "local_m": [
+        0.0,
+        0.0,
+        -430.0
+      ],
+      "ue5_center_uu": [
+        0,
+        0,
+        -43000
+      ],
+      "size_mm": [
+        32000,
+        32000,
+        1800
+      ],
+      "size_uu": [
+        3200.0,
+        3200.0,
+        180.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Basalt+GoldInlay",
+      "notes": "Ø32m八角玄岩台基(高1.8m) + 中心Ø16m凶煞深坑(-4.5m) + 佛道双印地纹"
+    },
+    {
+      "id": "HL-18-02-1",
+      "name": "佛道镇狱锁链法柱#1(地藏梵印)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·封阵台八角",
+      "local_m": [
+        13.858,
+        5.74,
+        -428.2
+      ],
+      "ue5_center_uu": [
+        1386,
+        574,
+        -42820
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        18000
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        1800.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "BronzeInlaidIron",
+      "notes": "基座3200×3200×1600mm + Ø1800×16400mm八角法柱 + Ø280mm粗锁链入坑"
+    },
+    {
+      "id": "HL-18-02-2",
+      "name": "佛道镇狱锁链法柱#2(北阴/森罗道篆)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·封阵台八角",
+      "local_m": [
+        5.74,
+        13.858,
+        -428.2
+      ],
+      "ue5_center_uu": [
+        574,
+        1386,
+        -42820
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        18000
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        1800.0
+      ],
+      "yaw_deg": 45,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "BronzeInlaidIron",
+      "notes": "基座3200×3200×1600mm + Ø1800×16400mm八角法柱 + Ø280mm粗锁链入坑"
+    },
+    {
+      "id": "HL-18-02-3",
+      "name": "佛道镇狱锁链法柱#3(地藏梵印)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·封阵台八角",
+      "local_m": [
+        -5.74,
+        13.858,
+        -428.2
+      ],
+      "ue5_center_uu": [
+        -574,
+        1386,
+        -42820
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        18000
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        1800.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "BronzeInlaidIron",
+      "notes": "基座3200×3200×1600mm + Ø1800×16400mm八角法柱 + Ø280mm粗锁链入坑"
+    },
+    {
+      "id": "HL-18-02-4",
+      "name": "佛道镇狱锁链法柱#4(北阴/森罗道篆)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·封阵台八角",
+      "local_m": [
+        -13.858,
+        5.74,
+        -428.2
+      ],
+      "ue5_center_uu": [
+        -1386,
+        574,
+        -42820
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        18000
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        1800.0
+      ],
+      "yaw_deg": 135,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "BronzeInlaidIron",
+      "notes": "基座3200×3200×1600mm + Ø1800×16400mm八角法柱 + Ø280mm粗锁链入坑"
+    },
+    {
+      "id": "HL-18-02-5",
+      "name": "佛道镇狱锁链法柱#5(地藏梵印)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·封阵台八角",
+      "local_m": [
+        -13.858,
+        -5.74,
+        -428.2
+      ],
+      "ue5_center_uu": [
+        -1386,
+        -574,
+        -42820
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        18000
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        1800.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "BronzeInlaidIron",
+      "notes": "基座3200×3200×1600mm + Ø1800×16400mm八角法柱 + Ø280mm粗锁链入坑"
+    },
+    {
+      "id": "HL-18-02-6",
+      "name": "佛道镇狱锁链法柱#6(北阴/森罗道篆)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·封阵台八角",
+      "local_m": [
+        -5.74,
+        -13.858,
+        -428.2
+      ],
+      "ue5_center_uu": [
+        -574,
+        -1386,
+        -42820
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        18000
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        1800.0
+      ],
+      "yaw_deg": 225,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "BronzeInlaidIron",
+      "notes": "基座3200×3200×1600mm + Ø1800×16400mm八角法柱 + Ø280mm粗锁链入坑"
+    },
+    {
+      "id": "HL-18-02-7",
+      "name": "佛道镇狱锁链法柱#7(地藏梵印)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·封阵台八角",
+      "local_m": [
+        5.74,
+        -13.858,
+        -428.2
+      ],
+      "ue5_center_uu": [
+        574,
+        -1386,
+        -42820
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        18000
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        1800.0
+      ],
+      "yaw_deg": 270,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "BronzeInlaidIron",
+      "notes": "基座3200×3200×1600mm + Ø1800×16400mm八角法柱 + Ø280mm粗锁链入坑"
+    },
+    {
+      "id": "HL-18-02-8",
+      "name": "佛道镇狱锁链法柱#8(北阴/森罗道篆)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·封阵台八角",
+      "local_m": [
+        13.858,
+        -5.74,
+        -428.2
+      ],
+      "ue5_center_uu": [
+        1386,
+        -574,
+        -42820
+      ],
+      "size_mm": [
+        3200,
+        3200,
+        18000
+      ],
+      "size_uu": [
+        320.0,
+        320.0,
+        1800.0
+      ],
+      "yaw_deg": 315,
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "BronzeInlaidIron",
+      "notes": "基座3200×3200×1600mm + Ø1800×16400mm八角法柱 + Ø280mm粗锁链入坑"
+    },
+    {
+      "id": "HL-18-03",
+      "name": "穹顶阿鼻玄铁罗网天幕与锚墩(×12)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·城顶+18m",
+      "local_m": [
+        0.0,
+        0.0,
+        -412.0
+      ],
+      "ue5_center_uu": [
+        0,
+        0,
+        -41200
+      ],
+      "size_mm": [
+        86000,
+        86000,
+        3200
+      ],
+      "size_uu": [
+        8600.0,
+        8600.0,
+        320.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Abhi_IronNet_Ceiling",
+      "camera_collision": "NoCamCollision",
+      "material_group": "CastIron_MegaNet",
+      "notes": "12座2600×2600×3200mm铁锚墩拉起86×86m铁网(网眼2.0m)，切顶保影"
+    },
+    {
+      "id": "HL-18-04-1",
+      "name": "业火深沟可升降玄铁断桥(南向)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·环台业火沟",
+      "local_m": [
+        0,
+        19.0,
+        -430.0
+      ],
+      "ue5_center_uu": [
+        0,
+        1900,
+        -43000
+      ],
+      "size_mm": [
+        6400,
+        4200,
+        1200
+      ],
+      "size_uu": [
+        640.0,
+        420.0,
+        120.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "CastIron_Heavy",
+      "notes": "跨6.0m业火沟，净宽4.2m，连同4000×4000mm铁绞盘室"
+    },
+    {
+      "id": "HL-18-04-2",
+      "name": "业火深沟可升降玄铁断桥(北向)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·环台业火沟",
+      "local_m": [
+        0,
+        -19.0,
+        -430.0
+      ],
+      "ue5_center_uu": [
+        0,
+        -1900,
+        -43000
+      ],
+      "size_mm": [
+        6400,
+        4200,
+        1200
+      ],
+      "size_uu": [
+        640.0,
+        420.0,
+        120.0
+      ],
+      "yaw_deg": 180,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "CastIron_Heavy",
+      "notes": "跨6.0m业火沟，净宽4.2m，连同4000×4000mm铁绞盘室"
+    },
+    {
+      "id": "HL-18-04-3",
+      "name": "业火深沟可升降玄铁断桥(西向)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·环台业火沟",
+      "local_m": [
+        -19.0,
+        0,
+        -430.0
+      ],
+      "ue5_center_uu": [
+        -1900,
+        0,
+        -43000
+      ],
+      "size_mm": [
+        6400,
+        4200,
+        1200
+      ],
+      "size_uu": [
+        640.0,
+        420.0,
+        120.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "CastIron_Heavy",
+      "notes": "跨6.0m业火沟，净宽4.2m，连同4000×4000mm铁绞盘室"
+    },
+    {
+      "id": "HL-18-04-4",
+      "name": "业火深沟可升降玄铁断桥(东向)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·环台业火沟",
+      "local_m": [
+        19.0,
+        0,
+        -430.0
+      ],
+      "ue5_center_uu": [
+        1900,
+        0,
+        -43000
+      ],
+      "size_mm": [
+        6400,
+        4200,
+        1200
+      ],
+      "size_uu": [
+        640.0,
+        420.0,
+        120.0
+      ],
+      "yaw_deg": 270,
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "CastIron_Heavy",
+      "notes": "跨6.0m业火沟，净宽4.2m，连同4000×4000mm铁绞盘室"
+    },
+    {
+      "id": "HL-18-05",
+      "name": "阿鼻大铁城纯铁城垣与顶火槽(86×86m)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·环城主体",
+      "local_m": [
+        0.0,
+        0.0,
+        -430.0
+      ],
+      "ue5_center_uu": [
+        0,
+        0,
+        -43000
+      ],
+      "size_mm": [
+        86000,
+        86000,
+        16000
+      ],
+      "size_uu": [
+        8600.0,
+        8600.0,
+        1600.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Abhi_WallTop_Fire",
+      "camera_collision": "CollidesWithCamera(Wall)",
+      "material_group": "PureCastIron+Hellfire",
+      "notes": "壁厚4500mm纯铁城墙，墙顶1800mm火槽+2200mm铁蛇铁狗巡道"
+    },
+    {
+      "id": "HL-18-06",
+      "name": "南铁城验印镇狱主关楼",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·南城门(接17层)",
+      "local_m": [
+        0.0,
+        41.0,
+        -430.0
+      ],
+      "ue5_center_uu": [
+        0,
+        4100,
+        -43000
+      ],
+      "size_mm": [
+        20000,
+        12000,
+        18000
+      ],
+      "size_uu": [
+        2000.0,
+        1200.0,
+        1800.0
+      ],
+      "yaw_deg": 0,
+      "fade_group": "FG_Abhi_SouthGate_Roof",
+      "camera_collision": "CollidesWithCamera(Gate)",
+      "material_group": "CastIron+Basalt",
+      "notes": "净宽5200mm双玄铁闸门 + 佛道双印核验厅 + 守关兵舍"
+    },
+    {
+      "id": "HL-18-07",
+      "name": "重囚玄铁监房组(东/西/北壁×3)",
+      "sublevel": "L_YM_Hell_18_Deep",
+      "zone": "第十八层·城内三壁",
+      "local_m": [
+        -34.0,
+        0.0,
+        -430.0
+      ],
+      "ue5_center_uu": [
+        -3400,
+        0,
+        -43000
+      ],
+      "size_mm": [
+        28000,
+        8500,
+        7200
+      ],
+      "size_uu": [
+        2800.0,
+        850.0,
+        720.0
+      ],
+      "yaw_deg": 90,
+      "fade_group": "FG_Abhi_Cells_Roof",
+      "camera_collision": "SeeThrough",
+      "material_group": "CastIron_Bars",
+      "notes": "每侧6间4000×6500mm极重刑玄铁牢房，铁栅间距160mm"
+    }
+  ]
+}
