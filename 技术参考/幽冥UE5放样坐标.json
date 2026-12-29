@@ -1,0 +1,841 @@
+{
+  "schema": "K8_UE5_Blockout_V1",
+  "coordinate_system": {
+    "unit": "1 m = 100 uu (UE5 cm)",
+    "axes": "+X East, +Y South, +Z Up (North = -Y)",
+    "origin": "森罗殿基准中轴 (0, 0, 0)"
+  },
+  "verification_summary": {
+    "A1_cart_north_to_east_safe_gap_m": 1.3161,
+    "A2_cart_west_gate_safe_gap_m": 1.3161,
+    "B_dike_margin_naihe_flood_m": 3.3,
+    "B_dike_margin_xuewu_surge_m": 3.8,
+    "B_naihe_bridge_width_m": 2.8,
+    "B_naihe_bridge_slope_pct": 16.0,
+    "C1_luofeng_stair_safe_gap_m": 0.8838,
+    "C_luofeng_rock_isolation_m": 26.0,
+    "C_vestibule_leaked_rays": 0,
+    "D1_zhenyu_gate_safe_gap_m": 1.3661,
+    "D1_heishi_slope_pct": 8.38,
+    "D2_boat_yehai_safe_gap_m": 2.2333,
+    "D2_boat_ukc_m": 2.0,
+    "D2_tiewei_headroom_m": 2.6
+  },
+  "recommended_art_benchmark_slice": {
+    "name": "望乡台东南坡—翠云宫前院—奈河三桥北岸—血污池隔埂接口",
+    "bounds_m": {
+      "x": [
+        -68,
+        86
+      ],
+      "y": [
+        66,
+        174
+      ],
+      "z": [
+        -8.5,
+        14.0
+      ]
+    },
+    "size_m": [
+      154,
+      108,
+      22.5
+    ],
+    "beauty_corner_55x55_m": {
+      "x": [
+        -34,
+        21
+      ],
+      "y": [
+        118,
+        173
+      ]
+    },
+    "reason": "单切片同时包含地府石岸建筑、三桥材质分化（金/石/银）、奈河流水、血污池与玄岩隔埂反差及佛门翠云宫灯火，且零改动冻结总图。"
+  },
+  "landmarks": [
+    {
+      "id": "YM_GuiMenGuan",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        0.0,
+        -194.0,
+        10.0
+      ],
+      "center_uu": [
+        0,
+        -19400,
+        1000
+      ],
+      "size_m": [
+        48,
+        24,
+        9.0
+      ],
+      "size_uu": [
+        4800,
+        2400,
+        900
+      ],
+      "fade_groups": [
+        "FG_GMG_Roof",
+        "FG_GMG_GateHouse"
+      ],
+      "camera_collision": "CollidesWithCamera(Cliff)",
+      "notes": "北崖验引关楼与收魂坪，北侧设换区门上接人间酆都东城岩坎"
+    },
+    {
+      "id": "YM_JiaoGeYiTing",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        0.0,
+        -132.0,
+        5.4
+      ],
+      "center_uu": [
+        0,
+        -13200,
+        540
+      ],
+      "size_m": [
+        32,
+        20,
+        6.2
+      ],
+      "size_uu": [
+        3200,
+        2000,
+        620
+      ],
+      "fade_groups": [
+        "FG_YiTing_Roof"
+      ],
+      "camera_collision": "SeeThrough(Pavilion)",
+      "notes": "黄泉路中段三岔坪，西岔罗酆东北坡，东岔蒿里旧墟"
+    },
+    {
+      "id": "YM_DiFu_Wall",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        0.0,
+        -9.0,
+        0.0
+      ],
+      "center_uu": [
+        0,
+        -900,
+        0
+      ],
+      "size_m": [
+        152,
+        130,
+        8.5
+      ],
+      "size_uu": [
+        15200,
+        13000,
+        850
+      ],
+      "fade_groups": [
+        "FG_CityGate_Roofs"
+      ],
+      "camera_collision": "SeeThrough(Wall)+GateCollision",
+      "notes": "地府城郭 152×130 m，四正门(北/南净5.9m，东/西净5.1m)+西南押解侧门(净3.9m)"
+    },
+    {
+      "id": "YM_Hall01_QinGuang",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        -46.0,
+        -47.0,
+        0.6
+      ],
+      "center_uu": [
+        -4600,
+        -4700,
+        60
+      ],
+      "size_m": [
+        36,
+        30,
+        8.0
+      ],
+      "size_uu": [
+        3600,
+        3000,
+        800
+      ],
+      "fade_groups": [
+        "FG_Hall01_Roof",
+        "FG_Hall01_1F"
+      ],
+      "camera_collision": "SeeThrough(Walls)",
+      "notes": "前院西侧一殿秦广王殿，含孽镜台与补经所"
+    },
+    {
+      "id": "YM_SenLuoDian",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        0.0,
+        -1.0,
+        1.8
+      ],
+      "center_uu": [
+        0,
+        -100,
+        180
+      ],
+      "size_m": [
+        40,
+        26,
+        14.0
+      ],
+      "size_uu": [
+        4000,
+        2600,
+        1400
+      ],
+      "fade_groups": [
+        "FG_Senluo_Roof",
+        "FG_Senluo_UpperEave",
+        "FG_Senluo_1F"
+      ],
+      "camera_collision": "SeeThrough(Pillars)",
+      "notes": "森罗总殿 34×20 m，重檐穿堂+四周回廊中空挑空，切顶留 ShadowOnly"
+    },
+    {
+      "id": "YM_PanGuanSi",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        46.0,
+        -1.0,
+        0.6
+      ],
+      "center_uu": [
+        4600,
+        -100,
+        60
+      ],
+      "size_m": [
+        36,
+        30,
+        8.2
+      ],
+      "size_uu": [
+        3600,
+        3000,
+        820
+      ],
+      "fade_groups": [
+        "FG_Panguan_Roof",
+        "FG_Panguan_1F"
+      ],
+      "camera_collision": "SeeThrough(Walls)",
+      "notes": "东厢判官司（崔珏），北生死簿司房、南阴司寄库"
+    },
+    {
+      "id": "YM_Halls_2_4",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        -46.0,
+        -1.0,
+        0.6
+      ],
+      "center_uu": [
+        -4600,
+        -100,
+        60
+      ],
+      "size_m": [
+        36,
+        30,
+        7.6
+      ],
+      "size_uu": [
+        3600,
+        3000,
+        760
+      ],
+      "fade_groups": [
+        "FG_Hall24_Roof"
+      ],
+      "camera_collision": "SeeThrough(Walls)",
+      "notes": "西厢二殿楚江王、四殿五官王分署"
+    },
+    {
+      "id": "YM_Halls_6_8",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        -46.0,
+        32.0,
+        0.6
+      ],
+      "center_uu": [
+        -4600,
+        3200,
+        60
+      ],
+      "size_m": [
+        36,
+        28,
+        7.6
+      ],
+      "size_uu": [
+        3600,
+        2800,
+        760
+      ],
+      "fade_groups": [
+        "FG_Hall68_Roof"
+      ],
+      "camera_collision": "SeeThrough(Walls)",
+      "notes": "西翼南六殿卞城王（核枉死城）、八殿都市王分署"
+    },
+    {
+      "id": "YM_Halls_3_5_7_9",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        46.0,
+        32.0,
+        0.6
+      ],
+      "center_uu": [
+        4600,
+        3200,
+        60
+      ],
+      "size_m": [
+        36,
+        28,
+        7.6
+      ],
+      "size_uu": [
+        3600,
+        2800,
+        760
+      ],
+      "fade_groups": [
+        "FG_Hall3579_Roof"
+      ],
+      "camera_collision": "SeeThrough(Walls)",
+      "notes": "东翼南三/五/七/九殿分署（五管望乡、九核血污与阿鼻重案）"
+    },
+    {
+      "id": "YM_WangSiCheng",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        -112.0,
+        64.0,
+        -1.5
+      ],
+      "center_uu": [
+        -11200,
+        6400,
+        -150
+      ],
+      "size_m": [
+        60,
+        80,
+        6.5
+      ],
+      "size_uu": [
+        6000,
+        8000,
+        650
+      ],
+      "fade_groups": [
+        "FG_Wangsi_BlockA_Roof",
+        "FG_Wangsi_BlockB_Roof"
+      ],
+      "camera_collision": "SeeThrough(GrilleWalls)",
+      "notes": "高墙铁栅围合，鬼市与横死冤魂聚居区"
+    },
+    {
+      "id": "YM_XueWuChi",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        -102.0,
+        118.0,
+        -6.0
+      ],
+      "center_uu": [
+        -10200,
+        11800,
+        -600
+      ],
+      "size_m": [
+        76,
+        24,
+        4.8
+      ],
+      "size_uu": [
+        7600,
+        2400,
+        480
+      ],
+      "fade_groups": [],
+      "camera_collision": "NoCamCollision",
+      "notes": "水面 Z=-6.0 m，南侧由 10 m 玄岩隔埂（顶 -1.2 m）彻底阻隔奈河"
+    },
+    {
+      "id": "YM_WangXiangTai",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        0.0,
+        85.0,
+        6.0
+      ],
+      "center_uu": [
+        0,
+        8500,
+        600
+      ],
+      "size_m": [
+        28,
+        26,
+        4.5
+      ],
+      "size_uu": [
+        2800,
+        2600,
+        450
+      ],
+      "fade_groups": [
+        "FG_WXT_PavilionRoof"
+      ],
+      "camera_collision": "CollidesWithCamera(Base)",
+      "notes": "城南高台 Z=+6.0 m，双侧环绕缓阶登台"
+    },
+    {
+      "id": "YM_CuiYunGong",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        57.0,
+        92.0,
+        2.4
+      ],
+      "center_uu": [
+        5700,
+        9200,
+        240
+      ],
+      "size_m": [
+        54,
+        48,
+        9.5
+      ],
+      "size_uu": [
+        5400,
+        4800,
+        950
+      ],
+      "fade_groups": [
+        "FG_Cuiyun_Roof",
+        "FG_Cuiyun_Hall"
+      ],
+      "camera_collision": "SeeThrough(Walls)",
+      "notes": "佛门两进台地（+2.4/+3.6 m），东北门出度厄径直通镇狱关"
+    },
+    {
+      "id": "YM_NaiHe_ThreeBridges",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        0.0,
+        153.0,
+        -5.5
+      ],
+      "center_uu": [
+        0,
+        15300,
+        -550
+      ],
+      "size_m": [
+        64,
+        34,
+        6.5
+      ],
+      "size_uu": [
+        6400,
+        3400,
+        650
+      ],
+      "fade_groups": [],
+      "camera_collision": "NoCamCollision",
+      "notes": "金桥(-28,4.8m)、奈何桥(0,2.8m,坡16%)、银桥(+28,4.8m)，水面 -5.5 m"
+    },
+    {
+      "id": "YM_Hall10_ZhuanLun",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        0.0,
+        195.0,
+        0.0
+      ],
+      "center_uu": [
+        0,
+        19500,
+        0
+      ],
+      "size_m": [
+        40,
+        26,
+        9.0
+      ],
+      "size_uu": [
+        4000,
+        2600,
+        900
+      ],
+      "fade_groups": [
+        "FG_Hall10_Roof"
+      ],
+      "camera_collision": "SeeThrough(Walls)",
+      "notes": "奈河南岸第十殿转轮殿，收三桥来魂"
+    },
+    {
+      "id": "YM_ZhuanJieSuo",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        -58.0,
+        212.0,
+        -1.2
+      ],
+      "center_uu": [
+        -5800,
+        21200,
+        -120
+      ],
+      "size_m": [
+        60,
+        56,
+        5.5
+      ],
+      "size_uu": [
+        6000,
+        5600,
+        550
+      ],
+      "fade_groups": [
+        "FG_ZJS_GalleryRoofs"
+      ],
+      "camera_collision": "SeeThrough(Grille)",
+      "notes": "58×56 m 铁栅庭院，9×9=81 模块化亭位矩阵"
+    },
+    {
+      "id": "YM_QuWangTai",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        55.0,
+        208.0,
+        -1.2
+      ],
+      "center_uu": [
+        5500,
+        20800,
+        -120
+      ],
+      "size_m": [
+        54,
+        48,
+        6.8
+      ],
+      "size_uu": [
+        5400,
+        4800,
+        680
+      ],
+      "fade_groups": [
+        "FG_QWT_PavilionRoof",
+        "FG_QWT_Corridor"
+      ],
+      "camera_collision": "SeeThrough(Walls)",
+      "notes": "孟婆煮汤大鼎亭与廊道队列，南出 6.0 m 狭道赴轮回"
+    },
+    {
+      "id": "YM_LiuDaoLunHui",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        0.0,
+        260.0,
+        -3.0
+      ],
+      "center_uu": [
+        0,
+        26000,
+        -300
+      ],
+      "size_m": [
+        48,
+        32,
+        12.0
+      ],
+      "size_uu": [
+        4800,
+        3200,
+        1200
+      ],
+      "fade_groups": [],
+      "camera_collision": "NoCamCollision",
+      "notes": "下沉环坛 Z=-3.0 m，转劫所与醧忘台两路汇合终点"
+    },
+    {
+      "id": "YM_HaoLi",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        150.0,
+        -73.0,
+        1.5
+      ],
+      "center_uu": [
+        15000,
+        -7300,
+        150
+      ],
+      "size_m": [
+        104,
+        74,
+        6.5
+      ],
+      "size_uu": [
+        10400,
+        7400,
+        650
+      ],
+      "fade_groups": [],
+      "camera_collision": "NoCamCollision",
+      "notes": "地府东郊荒丘旧墟，无通泰山暗道"
+    },
+    {
+      "id": "YM_AnYuanChenCao",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        188.5,
+        170.5,
+        -14.0
+      ],
+      "center_uu": [
+        18850,
+        17050,
+        -1400
+      ],
+      "size_m": [
+        47,
+        51,
+        12.0
+      ],
+      "size_uu": [
+        4700,
+        5100,
+        1200
+      ],
+      "fade_groups": [],
+      "camera_collision": "CollidesWithCamera(Cliff)",
+      "notes": "奈河东端终点沉槽，背阴山体截断水脉"
+    },
+    {
+      "id": "YM_ZhenYuGuan",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        255.0,
+        -24.5,
+        1.2
+      ],
+      "center_uu": [
+        25500,
+        -2450,
+        120
+      ],
+      "size_m": [
+        46,
+        21,
+        11.0
+      ],
+      "size_uu": [
+        4600,
+        2100,
+        1100
+      ],
+      "fade_groups": [
+        "FG_ZYG_Roof",
+        "FG_ZYG_CheckRoom"
+      ],
+      "camera_collision": "CollidesWithCamera(Gorge)",
+      "notes": "46 m 石峡双闸门（净宽 5.2 m、净高 5.4 m）+ 佛道双印验卡房"
+    },
+    {
+      "id": "YM_HeiShiDu",
+      "sublevel": "L_YM_Core",
+      "center_m": [
+        359.0,
+        -24.0,
+        -4.5
+      ],
+      "center_uu": [
+        35900,
+        -2400,
+        -450
+      ],
+      "size_m": [
+        26,
+        48,
+        6.0
+      ],
+      "size_uu": [
+        2600,
+        4800,
+        600
+      ],
+      "fade_groups": [
+        "FG_HSD_ShedRoof"
+      ],
+      "camera_collision": "NoCamCollision",
+      "notes": "黑石渡双泊位突堤码头，岸坪 -4.5 m、业海水面 -6.0 m"
+    },
+    {
+      "id": "YM_LuoFeng_NanTianMen",
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [
+        -304.0,
+        -13.0,
+        16.0
+      ],
+      "center_uu": [
+        -30400,
+        -1300,
+        1600
+      ],
+      "size_m": [
+        20,
+        18,
+        9.0
+      ],
+      "size_uu": [
+        2000,
+        1800,
+        900
+      ],
+      "fade_groups": [
+        "FG_LF_NTM_Roof"
+      ],
+      "camera_collision": "CollidesWithCamera(Cliff)",
+      "notes": "山腰南天门（净宽 4.5 m、净高 5.2 m），接之字盘山石阶"
+    },
+    {
+      "id": "YM_LuoFeng_Outer6",
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [
+        -293.5,
+        -134.0,
+        36.0
+      ],
+      "center_uu": [
+        -29350,
+        -13400,
+        3600
+      ],
+      "size_m": [
+        257,
+        28,
+        11.0
+      ],
+      "size_uu": [
+        25700,
+        2800,
+        1100
+      ],
+      "fade_groups": [
+        "FG_LF_Out01..06_Roof"
+      ],
+      "camera_collision": "SeeThrough(Corridor)",
+      "notes": "山脊外六宫自西向东 6 组 32×28 m 院落，4.8 m 高廊贯通"
+    },
+    {
+      "id": "YM_LuoFeng_Inner6",
+      "sublevel": "L_YM_LuoFeng_Inner",
+      "center_m": [
+        -293.5,
+        -74.0,
+        -12.0
+      ],
+      "center_uu": [
+        -29350,
+        -7400,
+        -1200
+      ],
+      "size_m": [
+        257,
+        52,
+        22.0
+      ],
+      "size_uu": [
+        25700,
+        5200,
+        2200
+      ],
+      "fade_groups": [
+        "FG_LF_In01..06_Roof"
+      ],
+      "camera_collision": "SubLevel(GenBlack)",
+      "notes": "山下洞天内六宫独立子空间，与外宫隔 26.0 m 岩层，P2/P3 双 L 型洞口进入"
+    },
+    {
+      "id": "YM_TieWeiGuan_Basin",
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [
+        688.0,
+        -24.0,
+        -6.0
+      ],
+      "center_uu": [
+        68800,
+        -2400,
+        -600
+      ],
+      "size_m": [
+        164,
+        152,
+        50.0
+      ],
+      "size_uu": [
+        16400,
+        15200,
+        5000
+      ],
+      "fade_groups": [
+        "FG_TWG_GateHouse"
+      ],
+      "camera_collision": "CollidesWithCamera(RingWall)",
+      "notes": "铁围关水门（净宽 9.0 m、拱高 7.2 m）→ 港池 → 环山盆地 → Ø36 m 地狱口"
+    },
+    {
+      "id": "YM_Hell18_Portals",
+      "sublevel": "L_YM_Hell_18_Upper/Mid/Deep",
+      "center_m": [
+        694.0,
+        -24.0,
+        -24.0
+      ],
+      "center_uu": [
+        69400,
+        -2400,
+        -2400
+      ],
+      "size_m": [
+        36,
+        36,
+        18.0
+      ],
+      "size_uu": [
+        3600,
+        3600,
+        1800
+      ],
+      "fade_groups": [
+        "SubLevel_Isolated"
+      ],
+      "camera_collision": "SubLevel(GenBlack)",
+      "notes": "地狱口分三段独立子空间（1-6/7-12/13-18 阿鼻 Ø110 m 封阵）"
+    }
+  ]
+}
