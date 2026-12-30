@@ -1,0 +1,3496 @@
+{
+  "schema": "K8.Cuiyun.ReferenceCatalog.1",
+  "as_of": "2026-12-29",
+  "baseline": "b37651bbc729cfec319e73862fbdff918851561e",
+  "source": "技术参考/幽冥施工物件清册_样板批.json",
+  "source_key": "cuiyun_palace_objects",
+  "input_sha256": {
+    "技术参考/幽冥施工物件清册_样板批.json": "ce4ddd37cb0bb8de60b2232edf62165f53e99e34664b1d04c5c70aa653a3cd10",
+    "幽冥舆图/翠云宫建筑施工说明与物件清册.md": "d748f214a4ee102222f739385d1db10201eec56c5989532285f9e6b46d7094ba",
+    "幽冥舆图/翠云宫大愿殿建筑施工详图.svg": "b96ea76bf0d2c0a64e7fbbf7d1c6133a38c198a9faf0927613e6c50d95f641fc",
+    "幽冥舆图/翠云宫总平与台地纵剖施工图.svg": "40a39f98a2785df84c5d61d002ad4e7d344a9629bd9abdac89ddc487e92304ad"
+  },
+  "counts": {
+    "source_instance_count": 62,
+    "prototype_count": 31,
+    "route_counts": {
+      "Route_A_Tripo": 10,
+      "Route_B_Procedural": 21
+    },
+    "downloaded": 42,
+    "decoded": 42,
+    "images_ge_1200_long_edge": 35,
+    "failed": 0
+  },
+  "scope": [
+    "读取 62 行 cuiyun_palace_objects。按实例编号去末尾短横线加序数，合并同形的 CY-01A、01B。保留 10B 独立，06A/B 按铭文、18A/B 按画题、19A/B 按器种分开。原始 27 个两位数主号中没有 08、09。得到 31 种交付原型，未补号或删除实例。",
+    "原说明标题沿用 29 类。本清册的 31 是本轮区分题文与画面的工作口径。06A/B 共享同一 CY-06 基体，配独立字面。尺寸、材质组、朝向、相机和摆位继承 JSON。分组不改变源档。",
+    "任务单对经幢同时指定图生终稿及程序化样板。06A/B 生产路线记 A，样板路线记 B，模型只出一套。04 的莲瓣和灯格可重复放样，依专项要求走 B。",
+    "制式目标是盛唐山寺台院。现存晚唐木构、近域奈良时代实物、后代同类器各用所长。器名、年代和出处依馆藏或文件页。文献只能证明文中所述，不能给原创设计背书。",
+    "默认三围为清册局部 X × Y × Z，单位 mm。诸如案面前后、柱身对径的取法均是本批施工假设。数字未标“馆藏”“实物”时指游戏放样，未作结构承载或通行结论。"
+  ],
+  "review_notes": [
+    "CY-11 和 CY-12 同向且共中线。清册 X 中心 6080 与 5860 cm，扣去 550 与 900 mm 半深，外廓间隔 750 mm。YM-A02 大样 2 写 500 mm，正文又记伏台四周净道 ≥ 2200 mm。这里只报告数字差异，未重排、未验净道。",
+    "CY-03 的名义总宽与净宽相同，栏脚内占待详图。CY-14 实例 X 间距 1150、Y 间距 1400 mm，正文只列 1400。CY-19B 用 JSON 的 1500 × 1500 × 2200，不沿用正文钟架合并行。",
+    "本次为物件建模与参考研究。未更改任何地理、动线、人物及职权，未据单件验尺判定关卡、投影遮挡或 UE5 实玩通过。"
+  ],
+  "source_to_prototype": {
+    "CY-01A": "CY-01",
+    "CY-01B": "CY-01",
+    "CY-02": "CY-02",
+    "CY-03": "CY-03",
+    "CY-04-1": "CY-04",
+    "CY-04-2": "CY-04",
+    "CY-04-3": "CY-04",
+    "CY-04-4": "CY-04",
+    "CY-04-5": "CY-04",
+    "CY-04-6": "CY-04",
+    "CY-05": "CY-05",
+    "CY-06A": "CY-06A",
+    "CY-06B": "CY-06B",
+    "CY-07": "CY-07",
+    "CY-10": "CY-10",
+    "CY-10B": "CY-10B",
+    "CY-11": "CY-11",
+    "CY-12": "CY-12",
+    "CY-13": "CY-13",
+    "CY-14-1": "CY-14",
+    "CY-14-2": "CY-14",
+    "CY-14-3": "CY-14",
+    "CY-14-4": "CY-14",
+    "CY-14-5": "CY-14",
+    "CY-14-6": "CY-14",
+    "CY-14-7": "CY-14",
+    "CY-14-8": "CY-14",
+    "CY-14-9": "CY-14",
+    "CY-15-1": "CY-15",
+    "CY-15-2": "CY-15",
+    "CY-15-3": "CY-15",
+    "CY-15-4": "CY-15",
+    "CY-15-5": "CY-15",
+    "CY-15-6": "CY-15",
+    "CY-16-1": "CY-16",
+    "CY-16-2": "CY-16",
+    "CY-16-3": "CY-16",
+    "CY-16-4": "CY-16",
+    "CY-17-1": "CY-17",
+    "CY-17-2": "CY-17",
+    "CY-17-3": "CY-17",
+    "CY-17-4": "CY-17",
+    "CY-18A": "CY-18A",
+    "CY-18B": "CY-18B",
+    "CY-19A": "CY-19A",
+    "CY-19B": "CY-19B",
+    "CY-20": "CY-20",
+    "CY-21-1": "CY-21",
+    "CY-21-2": "CY-21",
+    "CY-21-3": "CY-21",
+    "CY-21-4": "CY-21",
+    "CY-22": "CY-22",
+    "CY-23-1": "CY-23",
+    "CY-23-2": "CY-23",
+    "CY-23-3": "CY-23",
+    "CY-23-4": "CY-23",
+    "CY-24": "CY-24",
+    "CY-25": "CY-25",
+    "CY-26": "CY-26",
+    "CY-27": "CY-27",
+    "CY-28": "CY-28",
+    "CY-29": "CY-29"
+  },
+  "prototypes": [
+    {
+      "id": "CY-01",
+      "name": "镇门石狮与莲柱灯座",
+      "instance_ids": [
+        "CY-01A",
+        "CY-01B"
+      ],
+      "count": 2,
+      "size_mm": [
+        1200,
+        900,
+        2200
+      ],
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GhostStone_Carved",
+      "route": "Route_A_Tripo",
+      "route_reason": "胸背、唇齿与卷鬃决定剪影，两处只换坐标。",
+      "sample_route": null,
+      "mesh_family": "CY-01",
+      "text_sources": [
+        "good8",
+        "yin"
+      ],
+      "text_scope": "门外成对立兽与供灯各有出处，狮灯同座为翠云宫设计。",
+      "prototype": "唐·乾陵蹲狮与上海博物馆石狮。灯口借河南博物院唐白陶莲花座。",
+      "reference_ids": [
+        "L3",
+        "L2",
+        "L1",
+        "A2"
+      ],
+      "shape_mm": "纵深 1200、面阔 900。前爪分开压台，灯柱在后胯侧起，鬃、灯口均不得越 2200。",
+      "material_notes": "青石錾出胸背大面，耳根卷毛收短，踏面磨亮，鬃缝存暗灰。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-01A",
+          "name": "北镇门石狮与莲柱灯座",
+          "zone": "山门西坪",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            2860,
+            8880,
+            180
+          ],
+          "notes": "山门前北侧青石镇门狮座"
+        },
+        {
+          "id": "CY-01B",
+          "name": "南镇门石狮与莲柱灯座",
+          "zone": "山门西坪",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            2860,
+            9520,
+            180
+          ],
+          "notes": "山门前南侧青石镇门狮座"
+        }
+      ]
+    },
+    {
+      "id": "CY-02",
+      "name": "值门度厄僧香案与签筒",
+      "instance_ids": [
+        "CY-02"
+      ],
+      "count": 1,
+      "size_mm": [
+        1800,
+        750,
+        850
+      ],
+      "fade_group": "FG_Cuiyun_Gate_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "route": "Route_B_Procedural",
+      "route_reason": "矩形框板、车旋筒、重复签条，可调筒深。",
+      "sample_route": null,
+      "mesh_family": "CY-02",
+      "text_sources": [
+        "good3",
+        "good6"
+      ],
+      "text_scope": "十王来谒给出接待需求。知客条旁证职责，签筒和案高从项目。",
+      "prototype": "日本奈良时代·正仓院中仓 202 礼仪几，唐风框板。附看台北故宫传唐《宫乐图》案角。",
+      "reference_ids": [
+        "W3",
+        "P5"
+      ],
+      "shape_mm": "案长为进深的 2.4 倍。案面内嵌圆孔承签筒，筒与签顶计入 850 的整组上限。",
+      "material_notes": "深褐薄漆保留框板交线，铜包角微哑。筒内木签不加可领取朱印。",
+      "catalog_sources": [
+        "retray",
+        "np"
+      ],
+      "instances": [
+        {
+          "id": "CY-02",
+          "name": "值门度厄僧香案与签筒",
+          "zone": "山门殿北耳间",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            3360,
+            8860,
+            240
+          ],
+          "notes": "登记访客与十王来谒通禀案"
+        }
+      ]
+    },
+    {
+      "id": "CY-03",
+      "name": "渡心三孔青石平桥",
+      "instance_ids": [
+        "CY-03"
+      ],
+      "count": 1,
+      "size_mm": [
+        7600,
+        3600,
+        1500
+      ],
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GhostStone_Carved",
+      "route": "Route_B_Procedural",
+      "route_reason": "分墩、梁、栏三组参数，禁透视。净宽未据包围盒判通过。",
+      "sample_route": null,
+      "mesh_family": "CY-03",
+      "text_sources": [
+        "txt9"
+      ],
+      "text_scope": "借石梁架孔之法。三孔小桥、池壁及两墩均以本作给定。",
+      "prototype": "北宋始建·泉州洛阳桥石梁、栏柱和桥墩。",
+      "reference_ids": [
+        "Q1",
+        "Q2"
+      ],
+      "shape_mm": "桥长 7600，桥栏高 900，双墩各厚 600。若两墩顺跨、等孔且不计桥台，净跨均值约 2133。总宽与标称净宽同为 3600，栏脚占宽待验。",
+      "material_notes": "石梁纵缝跨墩断开，踩踏面磨平，水侧粗凿。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-03",
+          "name": "渡心三孔青石平桥",
+          "zone": "放生莲灯池中轴",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4150,
+            9200,
+            240
+          ],
+          "notes": "净宽3.6m，桥栏高900mm，下设两座600mm石墩"
+        }
+      ]
+    },
+    {
+      "id": "CY-04",
+      "name": "放生池须弥长明莲灯柱",
+      "instance_ids": [
+        "CY-04-1",
+        "CY-04-2",
+        "CY-04-3",
+        "CY-04-4",
+        "CY-04-5",
+        "CY-04-6"
+      ],
+      "count": 6,
+      "size_mm": [
+        1100,
+        1100,
+        2400
+      ],
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+WarmLotusFire",
+      "route": "Route_B_Procedural",
+      "route_reason": "六处同尺。以八向旋转、分瓣曲面和实孔菱格控制透光。",
+      "sample_route": "Route_B_Procedural",
+      "mesh_family": "CY-04",
+      "text_sources": [
+        "yin"
+      ],
+      "text_scope": "燃灯与放生同段见经。六柱、灯色、半淹水高度从池图。",
+      "prototype": "唐·佛光寺覆莲柱础、河南博物院白陶莲花座。日本奈良时代·东大寺金铜八角灯笼。",
+      "reference_ids": [
+        "P4",
+        "A1",
+        "A2",
+        "N1",
+        "N2"
+      ],
+      "shape_mm": "方足 1100，池底 0.90 m 起算，局部 1200 为水线。上半 1200 内排仰莲、八角透格、笠与宝珠。",
+      "material_notes": "下部青石随水线压暗，灯盘老铜，芯部暖色。2700 K 为灯光锚点，不烘入整柱。",
+      "catalog_sources": [
+        "retoda"
+      ],
+      "instances": [
+        {
+          "id": "CY-04-1",
+          "name": "放生池须弥长明莲灯柱#1",
+          "zone": "放生莲灯池",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4000,
+            8450,
+            90
+          ],
+          "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+        },
+        {
+          "id": "CY-04-2",
+          "name": "放生池须弥长明莲灯柱#2",
+          "zone": "放生莲灯池",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4300,
+            8650,
+            90
+          ],
+          "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+        },
+        {
+          "id": "CY-04-3",
+          "name": "放生池须弥长明莲灯柱#3",
+          "zone": "放生莲灯池",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4050,
+            8850,
+            90
+          ],
+          "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+        },
+        {
+          "id": "CY-04-4",
+          "name": "放生池须弥长明莲灯柱#4",
+          "zone": "放生莲灯池",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4050,
+            9550,
+            90
+          ],
+          "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+        },
+        {
+          "id": "CY-04-5",
+          "name": "放生池须弥长明莲灯柱#5",
+          "zone": "放生莲灯池",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4300,
+            9750,
+            90
+          ],
+          "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+        },
+        {
+          "id": "CY-04-6",
+          "name": "放生池须弥长明莲灯柱#6",
+          "zone": "放生莲灯池",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4000,
+            9950,
+            90
+          ],
+          "notes": "水底基础起算高2.4m，水面以上1.2m，2700K暖光锚点"
+        }
+      ]
+    },
+    {
+      "id": "CY-05",
+      "name": "前院三足铸铜宝鼎香炉（含石座）",
+      "instance_ids": [
+        "CY-05"
+      ],
+      "count": 1,
+      "size_mm": [
+        2400,
+        2400,
+        2450
+      ],
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze_Patina",
+      "route": "Route_A_Tripo",
+      "route_reason": "先保三足穿空、双耳与起伏腹带，再单查石座高度。",
+      "sample_route": null,
+      "mesh_family": "CY-05",
+      "text_sources": [
+        "lotussutra"
+      ],
+      "text_scope": "经文只证烧香。鼎式与具体供法取清册。",
+      "prototype": "唐·河南博物院黄冶窑三彩三足炉、纽约大都会唐镂盖香炉。双立耳另比该馆 14 世纪 2020.123。",
+      "reference_ids": [
+        "D2",
+        "D1",
+        "D4"
+      ],
+      "shape_mm": "下方座 2400 见方、高 300。上炉外径 1600、高 2150。三足呈 120°，双耳竖穿，开口留空。",
+      "material_notes": "棕黑铸铜，腹带浅浮雕，耳根局部铜绿，座石低反射。不开全身亮金。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-05",
+          "name": "前院三足铸铜宝鼎香炉",
+          "zone": "大愿殿前丹墀",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4680,
+            9200,
+            240
+          ],
+          "notes": "2400×2400×300mm青石炉座 + Ø1600×2150mm铸铜宝鼎"
+        }
+      ]
+    },
+    {
+      "id": "CY-06A",
+      "name": "北八角《地藏本愿经》石经幢",
+      "instance_ids": [
+        "CY-06A"
+      ],
+      "count": 1,
+      "size_mm": [
+        1500,
+        1500,
+        4800
+      ],
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "GhostStone_Carved",
+      "route": "Route_A_Tripo",
+      "route_reason": "终稿以图生雕饰。样板用共享 B 基体，北面经文只作分层试刻。",
+      "sample_route": "Route_B_Procedural",
+      "mesh_family": "CY-06",
+      "text_sources": [
+        "sutra",
+        "dizang"
+      ],
+      "text_scope": "高幢置经有据。佛光寺原题为陀罗尼，改地藏题由项目指定。",
+      "prototype": "唐·五台佛光寺东大殿前大中十一年幢（857），顶饰对读前院乾符四年幢（877）。",
+      "reference_ids": [
+        "P7",
+        "P3",
+        "P2",
+        "P8",
+        "P6"
+      ],
+      "shape_mm": "方座 1500，八角长身按外接圆直径 960 理解，故对边约 887。幢身与宝盖分材，珠顶止于 4800。",
+      "material_notes": "青灰石浅刻竖行，凹龛阴面压深。覆莲边、连珠与垂饰保留厚度。",
+      "catalog_sources": [
+        "refog",
+        "wt",
+        "cx"
+      ],
+      "instances": [
+        {
+          "id": "CY-06A",
+          "name": "北八角《地藏本愿经》石经幢",
+          "zone": "前院北丹墀",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4680,
+            8560,
+            240
+          ],
+          "notes": "1500mm方座 + Ø960mm八角唐风石经幢"
+        }
+      ]
+    },
+    {
+      "id": "CY-06B",
+      "name": "南八角石经幢·度厄镇狱愿文版",
+      "instance_ids": [
+        "CY-06B"
+      ],
+      "count": 1,
+      "size_mm": [
+        1500,
+        1500,
+        4800
+      ],
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "GhostStone_Carved",
+      "route": "Route_A_Tripo",
+      "route_reason": "与北幢共用 B 样板。高雕饰按 A 走，复用幢身，只换题版。",
+      "sample_route": "Route_B_Procedural",
+      "mesh_family": "CY-06",
+      "text_sources": [
+        "sutra",
+        "dc"
+      ],
+      "text_scope": "参照高幢置经与铁围叙事。愿文题意来自 JSON 南幢备注，未擅拟碑文。",
+      "prototype": "唐·佛光寺乾符四年幢（877）题记排布与大中幢八角座。",
+      "reference_ids": [
+        "P6",
+        "P1",
+        "P3",
+        "P2",
+        "P7"
+      ],
+      "shape_mm": "与北幢同轴比例 1500∶960∶4800，沿八楞留刻边，预留独立题版。南幢不镜翻文字。",
+      "material_notes": "石色和磨耗方向沿用北幢，字槽单独控制，空版不压伪字。",
+      "catalog_sources": [
+        "refog",
+        "cx"
+      ],
+      "instances": [
+        {
+          "id": "CY-06B",
+          "name": "南八角《地藏本愿经》石经幢",
+          "zone": "前院南丹墀",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4680,
+            9840,
+            240
+          ],
+          "notes": "与北经幢对称，刻度厄镇狱愿文"
+        }
+      ]
+    },
+    {
+      "id": "CY-07",
+      "name": "中轴八级青石御阶与莲花丹陛",
+      "instance_ids": [
+        "CY-07"
+      ],
+      "count": 1,
+      "size_mm": [
+        2560,
+        6400,
+        1200
+      ],
+      "fade_group": "None",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GhostStone_Carved",
+      "route": "Route_B_Procedural",
+      "route_reason": "离散踏步和连续丹陛分件，禁止用斜板替代可见踏步。",
+      "sample_route": null,
+      "mesh_family": "CY-07",
+      "text_sources": [
+        "step"
+      ],
+      "text_scope": "古礼可分阶而升。轴中雕带和两侧通行由本作定，未套主人方位。",
+      "prototype": "唐·西安大明宫含元殿台基遗址与五台南禅寺殿前登台现状，覆莲取佛光寺柱础。",
+      "reference_ids": [
+        "Q3",
+        "W2",
+        "P4"
+      ],
+      "shape_mm": "8 步各踏 320、升 150。中央 1800 斜板，两侧毛宽各 2300，合 6400。",
+      "material_notes": "中带低浮雕，踏鼻小圆棱，横向斧凿与上行磨耗分开。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-07",
+          "name": "中轴8级青石御阶与莲花丹陛",
+          "zone": "一进→二进台地",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4980,
+            9200,
+            240
+          ],
+          "notes": "8级×150×320mm，中嵌1800mm宽莲花雕石御路"
+        }
+      ]
+    },
+    {
+      "id": "CY-10",
+      "name": "地藏王菩萨莲花须弥座与法像背光",
+      "instance_ids": [
+        "CY-10"
+      ],
+      "count": 1,
+      "size_mm": [
+        3800,
+        4600,
+        5800
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "GildedStone+Bronze",
+      "route": "Route_A_Tripo",
+      "route_reason": "先保面相、衣褶、掌珠和光背轮廓。严禁把 5200 再加座高。",
+      "sample_route": null,
+      "mesh_family": "CY-10",
+      "text_sources": [
+        "dizang",
+        "good3"
+      ],
+      "text_scope": "造像救度与翠云宫会谒分别有据。坐姿、光背与须弥座为本作组合。",
+      "prototype": "敦煌地藏十王图（约晚唐至五代之际，大英博物馆）取主尊与光背，南禅寺唐塑取体量。",
+      "reference_ids": [
+        "K2",
+        "A4",
+        "P3",
+        "K1"
+      ],
+      "shape_mm": "深 3800、阔 4600，座高 1800，莲座直径 2800、高 850。像顶标高 5200，背光顶 5800，二者均从底起算。",
+      "material_notes": "青石叠涩配局部旧金，法衣暗赭与灰青，光背有实体厚度。摩尼珠贴掌，锡杖另件。",
+      "catalog_sources": [
+        "smith",
+        "dun"
+      ],
+      "instances": [
+        {
+          "id": "CY-10",
+          "name": "地藏王菩萨莲花须弥座与法像背光",
+          "zone": "大愿正殿·佛坛间",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            6440,
+            9200,
+            360
+          ],
+          "notes": "三层须弥座4600×3800×1800mm + 仰覆莲座Ø2800 + 法像总高5200mm + 背光5800mm"
+        }
+      ]
+    },
+    {
+      "id": "CY-10B",
+      "name": "九环锡杖青铜立座",
+      "instance_ids": [
+        "CY-10B"
+      ],
+      "count": 1,
+      "size_mm": [
+        550,
+        550,
+        2400
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze_GoldTrim",
+      "route": "Route_A_Tripo",
+      "route_reason": "图生负责轮首雕件与莲座。小环须逐枚查穿套，禁止从十二环照片直接定数。",
+      "sample_route": null,
+      "mesh_family": "CY-10B",
+      "text_sources": [
+        "txt10",
+        "good7"
+      ],
+      "text_scope": "经典、实物和小说环数各有语境。地藏九环遵人物分册，立座及插杖外廓从本案。",
+      "prototype": "唐·法门寺博物馆咸通十四年迎真身银金花双轮十二环锡杖，陶莲座对看河南博物院。",
+      "reference_ids": [
+        "S1",
+        "A2"
+      ],
+      "shape_mm": "座外径不超 550，连杖总高 2400。轮股、宝珠、九枚游环与插孔分开核数。",
+      "material_notes": "底盘青铜覆莲，杖身细金属，轮股边局部鎏金。哑暗槽底保持圆环可辨。",
+      "catalog_sources": [
+        "refam"
+      ],
+      "instances": [
+        {
+          "id": "CY-10B",
+          "name": "九环锡杖青铜立座",
+          "zone": "大愿正殿·佛坛北侧",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6420,
+            8910,
+            360
+          ],
+          "notes": "地藏九环锡杖专置铜莲座"
+        }
+      ]
+    },
+    {
+      "id": "CY-11",
+      "name": "大漆束腰长方经案（供案）",
+      "instance_ids": [
+        "CY-11"
+      ],
+      "count": 1,
+      "size_mm": [
+        1100,
+        3800,
+        920
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_RedLacquer",
+      "route": "Route_B_Procedural",
+      "route_reason": "框、束腰、牙板、托泥的厚度需要可调。与器物分离，空案验尺。",
+      "sample_route": "Route_B_Procedural",
+      "mesh_family": "CY-11",
+      "text_sources": [
+        "xijing",
+        "lotussutra"
+      ],
+      "text_scope": "经案确见小说。供器落案面，独立附件不计入 920 高木作。",
+      "prototype": "传唐·台北故宫《宫乐图》壶门案、托泥及铜包角。奈良正仓院中仓 202 几取框板和地摺。",
+      "reference_ids": [
+        "W3",
+        "P5",
+        "P4"
+      ],
+      "shape_mm": "正面 3800、深 1100，面长深比 3.45。上承攒框，束腰退入，牙板多孔壶门，下设托泥。",
+      "material_notes": "大漆暗朱，侧缘黑褐，薄金线与旧铜角件分层，案心沿长向显木理。",
+      "catalog_sources": [
+        "np",
+        "retray",
+        "shoso"
+      ],
+      "instances": [
+        {
+          "id": "CY-11",
+          "name": "大漆束腰长方经案（供案）",
+          "zone": "大愿正殿·佛坛西缘",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            6080,
+            9200,
+            360
+          ],
+          "notes": "置摩尼宝珠匣、木鱼、铜磬与《地藏本愿经》函匣"
+        }
+      ]
+    },
+    {
+      "id": "CY-12",
+      "name": "谛听青石雕莲伏台",
+      "instance_ids": [
+        "CY-12"
+      ],
+      "count": 1,
+      "size_mm": [
+        1800,
+        2800,
+        380
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "DarkJadeStone",
+      "route": "Route_A_Tripo",
+      "route_reason": "四角转折的肉瓣和双卷端走图生。空台单独量尺，角色独立。",
+      "sample_route": null,
+      "mesh_family": "CY-12",
+      "text_sources": [
+        "xijing"
+      ],
+      "text_scope": "原文说的是经案下伏兽。另置低平台为游戏转译，台上不固化谛听。",
+      "prototype": "唐·佛光寺覆盆莲花柱础取双瓣卷端，南禅寺唐塑文殊组只看兽与台的承托。",
+      "reference_ids": [
+        "P4",
+        "A5",
+        "P3"
+      ],
+      "shape_mm": "深 1800、阔 2800、高 380。平顶留伏卧面，侧缘雕覆莲。图上约 1150 为连兽示意，不纳入台高。",
+      "material_notes": "青黑细石，顶微磨、外沿凿纹深，低浮雕不顶起足面。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-12",
+          "name": "谛听青石雕莲伏台",
+          "zone": "大愿正殿·经案前下方",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            5860,
+            9200,
+            360
+          ],
+          "notes": "呼应《西游》58回经案下伏兽，台高380mm利俯视辨识，四周净道≥2.2m"
+        }
+      ]
+    },
+    {
+      "id": "CY-13",
+      "name": "殿内大铜香案与五供",
+      "instance_ids": [
+        "CY-13"
+      ],
+      "count": 1,
+      "size_mm": [
+        950,
+        2400,
+        1830
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood+Bronze",
+      "route": "Route_A_Tripo",
+      "route_reason": "主要难点在五件铜器的识别和穿孔。先图生供组，再按框架复核器底接触。",
+      "sample_route": null,
+      "mesh_family": "CY-13",
+      "text_sources": [
+        "dizang",
+        "lotussutra"
+      ],
+      "text_scope": "华香供养可据经文。二瓶二烛台一炉仅为清册指定陈设，不据此统称唐代五供定制。",
+      "prototype": "唐·纽约大都会藏镂盖香炉，河南博物院白陶莲花座。案架另比传唐《宫乐图》。",
+      "reference_ids": [
+        "D1",
+        "A2",
+        "W3"
+      ],
+      "shape_mm": "案体 950 × 2400 × 880，中炉直径 680、高 950。两侧按瓶、烛对列，最高点 1830。",
+      "material_notes": "深朱木胎、旧铜套边，炉盖镂孔，细环暗部留灰。",
+      "catalog_sources": [
+        "np"
+      ],
+      "instances": [
+        {
+          "id": "CY-13",
+          "name": "殿内大铜香案与五供",
+          "zone": "大愿正殿·明间中轴",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            5620,
+            9200,
+            360
+          ],
+          "notes": "案950×2400×880mm + 中置铜莲炉Ø680×950mm与烛台花瓶"
+        }
+      ]
+    },
+    {
+      "id": "CY-14",
+      "name": "拜堂礼佛蒲团",
+      "instance_ids": [
+        "CY-14-1",
+        "CY-14-2",
+        "CY-14-3",
+        "CY-14-4",
+        "CY-14-5",
+        "CY-14-6",
+        "CY-14-7",
+        "CY-14-8",
+        "CY-14-9"
+      ],
+      "count": 9,
+      "size_mm": [
+        850,
+        850,
+        160
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "WovenRush",
+      "route": "Route_B_Procedural",
+      "route_reason": "一副回转剖面加定向编纹，九处复用。",
+      "sample_route": null,
+      "mesh_family": "CY-14",
+      "text_sources": [
+        "good5",
+        "dizang"
+      ],
+      "text_scope": "礼拜见经，蒲团位另据后世清规。唐代原典未规定九席。",
+      "prototype": "日本奈良时代·正仓院南仓 151 蔺筵与 152 蔺筵褥心取织法，敦煌唐《金刚经》卷首取礼拜姿态。",
+      "reference_ids": [
+        "T2",
+        "W3"
+      ],
+      "shape_mm": "直径 850，厚 160，缘低心微陷。九席分三排。清册坐标相邻 X 差 1150、Y 差 1400，不能两向均按正文 1400 布点。",
+      "material_notes": "蒲草编心、蔺纹外包、压扁的收口圈。浅褐漫反射，边缘少量断纤维。",
+      "catalog_sources": [
+        "mat",
+        "shmat"
+      ],
+      "instances": [
+        {
+          "id": "CY-14-1",
+          "name": "拜堂礼佛蒲团#1",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5300,
+            9060,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        },
+        {
+          "id": "CY-14-2",
+          "name": "拜堂礼佛蒲团#2",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5415,
+            9060,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        },
+        {
+          "id": "CY-14-3",
+          "name": "拜堂礼佛蒲团#3",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5530,
+            9060,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        },
+        {
+          "id": "CY-14-4",
+          "name": "拜堂礼佛蒲团#4",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5300,
+            9200,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        },
+        {
+          "id": "CY-14-5",
+          "name": "拜堂礼佛蒲团#5",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5415,
+            9200,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        },
+        {
+          "id": "CY-14-6",
+          "name": "拜堂礼佛蒲团#6",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5530,
+            9200,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        },
+        {
+          "id": "CY-14-7",
+          "name": "拜堂礼佛蒲团#7",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5300,
+            9340,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        },
+        {
+          "id": "CY-14-8",
+          "name": "拜堂礼佛蒲团#8",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5415,
+            9340,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        },
+        {
+          "id": "CY-14-9",
+          "name": "拜堂礼佛蒲团#9",
+          "zone": "大愿正殿·中央挑空拜堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5530,
+            9340,
+            360
+          ],
+          "notes": "3×3整齐拜垫阵列"
+        }
+      ]
+    },
+    {
+      "id": "CY-15",
+      "name": "殿内长明莲花灯架",
+      "instance_ids": [
+        "CY-15-1",
+        "CY-15-2",
+        "CY-15-3",
+        "CY-15-4",
+        "CY-15-5",
+        "CY-15-6"
+      ],
+      "count": 6,
+      "size_mm": [
+        650,
+        650,
+        2100
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+WarmLotusFire",
+      "route": "Route_A_Tripo",
+      "route_reason": "错瓣与兽首小耳决定上部剪影。六处复用一件雕花灯。",
+      "sample_route": null,
+      "mesh_family": "CY-15",
+      "text_sources": [
+        "yin",
+        "dizang"
+      ],
+      "text_scope": "借灯明供养，室内件取长杆开放式莲盏，区别池中有笠灯。",
+      "prototype": "唐·河南博物院白陶莲花座与巩义博物馆彩绘莲花器座。",
+      "reference_ids": [
+        "A2",
+        "A1",
+        "A5"
+      ],
+      "shape_mm": "底径与瓣口均不超 650，柱、束节、仰莲与油盏合高 2100。2700 K 光锚落在盏心。",
+      "material_notes": "旧铜立杆、花尖少量鎏金，瓣内壁积烟，灯焰不铸进铜体。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-15-1",
+          "name": "殿内长明莲花灯架#1",
+          "zone": "大愿正殿·金柱与佛坛侧",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5760,
+            8930,
+            360
+          ],
+          "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+        },
+        {
+          "id": "CY-15-2",
+          "name": "殿内长明莲花灯架#2",
+          "zone": "大愿正殿·金柱与佛坛侧",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5760,
+            9470,
+            360
+          ],
+          "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+        },
+        {
+          "id": "CY-15-3",
+          "name": "殿内长明莲花灯架#3",
+          "zone": "大愿正殿·金柱与佛坛侧",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6240,
+            8930,
+            360
+          ],
+          "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+        },
+        {
+          "id": "CY-15-4",
+          "name": "殿内长明莲花灯架#4",
+          "zone": "大愿正殿·金柱与佛坛侧",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6240,
+            9470,
+            360
+          ],
+          "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+        },
+        {
+          "id": "CY-15-5",
+          "name": "殿内长明莲花灯架#5",
+          "zone": "大愿正殿·金柱与佛坛侧",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6440,
+            8750,
+            360
+          ],
+          "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+        },
+        {
+          "id": "CY-15-6",
+          "name": "殿内长明莲花灯架#6",
+          "zone": "大愿正殿·金柱与佛坛侧",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6440,
+            9650,
+            360
+          ],
+          "notes": "2700K暖金莲灯，照亮大愿殿挑空金柱"
+        }
+      ]
+    },
+    {
+      "id": "CY-16",
+      "name": "唐式悬垂佛幢经幡",
+      "instance_ids": [
+        "CY-16-1",
+        "CY-16-2",
+        "CY-16-3",
+        "CY-16-4"
+      ],
+      "count": 4,
+      "size_mm": [
+        720,
+        720,
+        3400
+      ],
+      "fade_group": "FG_Cuiyun_Hall_Roof",
+      "camera_collision": "NoCamCollision",
+      "material_group": "SilkBrocade_Gold",
+      "route": "Route_B_Procedural",
+      "route_reason": "布面剖线和垂带可控，保留双面与屋顶分组，画心另制。",
+      "sample_route": null,
+      "mesh_family": "CY-16",
+      "text_sources": [
+        "lotussutra",
+        "dizang"
+      ],
+      "text_scope": "经中有幢幡供养。四处悬挂与屋顶同步隐去是相机安排。",
+      "prototype": "唐末至五代范围·纽约大都会藏敦煌地区菩萨绢幡 2007.294a,b。",
+      "reference_ids": [
+        "T1",
+        "K2"
+      ],
+      "shape_mm": "720 方包络内做幡头和分片垂带，高 3400。底标高 +6.00 m，顶 +9.40 m，底离殿地 2400。",
+      "material_notes": "低光泽丝地，间断织金与暗红包边，纤维在褶峰微亮。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-16-1",
+          "name": "唐式悬垂佛幢经幡#1",
+          "zone": "大愿正殿·金柱梁下",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5820,
+            8700,
+            600
+          ],
+          "notes": "底距地面2.4m，随屋顶FadeGroup同步隐藏防遮俯视角"
+        },
+        {
+          "id": "CY-16-2",
+          "name": "唐式悬垂佛幢经幡#2",
+          "zone": "大愿正殿·金柱梁下",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5820,
+            9700,
+            600
+          ],
+          "notes": "底距地面2.4m，随屋顶FadeGroup同步隐藏防遮俯视角"
+        },
+        {
+          "id": "CY-16-3",
+          "name": "唐式悬垂佛幢经幡#3",
+          "zone": "大愿正殿·金柱梁下",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6200,
+            8700,
+            600
+          ],
+          "notes": "底距地面2.4m，随屋顶FadeGroup同步隐藏防遮俯视角"
+        },
+        {
+          "id": "CY-16-4",
+          "name": "唐式悬垂佛幢经幡#4",
+          "zone": "大愿正殿·金柱梁下",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6200,
+            9700,
+            600
+          ],
+          "notes": "底距地面2.4m，随屋顶FadeGroup同步隐藏防遮俯视角"
+        }
+      ]
+    },
+    {
+      "id": "CY-17",
+      "name": "十王来谒议事坐榻与案几",
+      "instance_ids": [
+        "CY-17-1",
+        "CY-17-2",
+        "CY-17-3",
+        "CY-17-4"
+      ],
+      "count": 4,
+      "size_mm": [
+        2600,
+        1750,
+        820
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "route": "Route_B_Procedural",
+      "route_reason": "一榻一几保持可分拆，南北四组按各自行向复用。",
+      "sample_route": null,
+      "mesh_family": "CY-17",
+      "text_sources": [
+        "good3",
+        "tang"
+      ],
+      "text_scope": "会谒有据。榻案相对与南北对坐从本作，不用印度食坐礼推汉地议事。",
+      "prototype": "日本奈良时代·正仓院北仓 49 御床第 2 号取床框，敦煌地藏十王图和传唐《宫乐图》取人案关系。",
+      "reference_ids": [
+        "K2",
+        "W3"
+      ],
+      "shape_mm": "坐榻 2600 × 950 × 480，案几 1600 × 700 × 820。若顺深并排仅余 100，留作组界余量，不当过道。",
+      "material_notes": "深色薄漆，坐面席纹，横框铜护端，木榫收于内侧。",
+      "catalog_sources": [
+        "sj",
+        "np"
+      ],
+      "instances": [
+        {
+          "id": "CY-17-1",
+          "name": "十王来谒议事坐榻与案几(北次间西)",
+          "zone": "大愿正殿·南北次间",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5900,
+            8380,
+            360
+          ],
+          "notes": "2600×950×480mm坐榻 + 1600×700×820mm议事案几"
+        },
+        {
+          "id": "CY-17-2",
+          "name": "十王来谒议事坐榻与案几(北次间东)",
+          "zone": "大愿正殿·南北次间",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6360,
+            8380,
+            360
+          ],
+          "notes": "2600×950×480mm坐榻 + 1600×700×820mm议事案几"
+        },
+        {
+          "id": "CY-17-3",
+          "name": "十王来谒议事坐榻与案几(南次间西)",
+          "zone": "大愿正殿·南北次间",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            5900,
+            10020,
+            360
+          ],
+          "notes": "2600×950×480mm坐榻 + 1600×700×820mm议事案几"
+        },
+        {
+          "id": "CY-17-4",
+          "name": "十王来谒议事坐榻与案几(南次间东)",
+          "zone": "大愿正殿·南北次间",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            6360,
+            10020,
+            360
+          ],
+          "notes": "2600×950×480mm坐榻 + 1600×700×820mm议事案几"
+        }
+      ]
+    },
+    {
+      "id": "CY-18A",
+      "name": "北壁《地藏本愿》石龛壁画框",
+      "instance_ids": [
+        "CY-18A"
+      ],
+      "count": 1,
+      "size_mm": [
+        9600,
+        180,
+        3600
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "SeeThrough",
+      "material_group": "MuralPlaster_Gold",
+      "route": "Route_B_Procedural",
+      "route_reason": "薄龛几何与画心分件，换画不换轮廓。",
+      "sample_route": null,
+      "mesh_family": "CY-18A",
+      "text_sources": [
+        "dizang"
+      ],
+      "text_scope": "彩画地藏有据，额题及北壁构图从施工清册。",
+      "prototype": "敦煌地藏十王图（约 9 世纪末至 10 世纪初，大英博物馆）与五台南禅寺唐塑背屏。",
+      "reference_ids": [
+        "K2",
+        "A4",
+        "T1"
+      ],
+      "shape_mm": "长高比 8∶3，总厚 180。下口离地 800、局部顶高 4400。长卷用中央光背统一左右分栏。",
+      "material_notes": "薄石沿、灰泥画心、土红石绿与间断贴金。仅参考分栏，不复制绢画裂损。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-18A",
+          "name": "北壁《地藏本愿》石龛壁画框",
+          "zone": "大愿正殿·北内墙",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6050,
+            8200,
+            440
+          ],
+          "notes": "嵌于北墙内侧，底距地800mm"
+        }
+      ]
+    },
+    {
+      "id": "CY-18B",
+      "name": "南壁《铁围救度》石龛壁画框",
+      "instance_ids": [
+        "CY-18B"
+      ],
+      "count": 1,
+      "size_mm": [
+        9600,
+        180,
+        3600
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "SeeThrough",
+      "material_group": "MuralPlaster_Gold",
+      "route": "Route_B_Procedural",
+      "route_reason": "与北框同剖面，画面、朝向和内容验收分别列项。",
+      "sample_route": null,
+      "mesh_family": "CY-18B",
+      "text_sources": [
+        "dc",
+        "dizang"
+      ],
+      "text_scope": "铁围山及狱城出于经中，救度图将其压入横幅下带，场景并非原有唐画。",
+      "prototype": "北宋·963 年大英博物馆藏敦煌地藏与六道图作叙事对照，唐·868 年《金刚经》卷首取线描层次。",
+      "reference_ids": [
+        "K1",
+        "T2",
+        "K2"
+      ],
+      "shape_mm": "同北壁 9600 × 180 × 3600，绕竖轴转 180°，叙事纹理独立展开，不反字。",
+      "material_notes": "灰泥上压低铁灰色，光背留少量泥金，石边与北壁共材。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-18B",
+          "name": "南壁《铁围救度》石龛壁画框",
+          "zone": "大愿正殿·南内墙",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            6050,
+            10200,
+            440
+          ],
+          "notes": "嵌于南墙内侧，底距地800mm"
+        }
+      ]
+    },
+    {
+      "id": "CY-19A",
+      "name": "前廊幽冥警钟与木钟架",
+      "instance_ids": [
+        "CY-19A"
+      ],
+      "count": 1,
+      "size_mm": [
+        1600,
+        1600,
+        2800
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Bronze+TangWood",
+      "route": "Route_A_Tripo",
+      "route_reason": "钟钮、乳钉、浮雕与曲口圈走图生，木架不挤进钟口。",
+      "sample_route": null,
+      "mesh_family": "CY-19A",
+      "text_sources": [
+        "dian"
+      ],
+      "text_scope": "钟可警众有后世清规旁证。警报对象及具体声号不从文献代拟。",
+      "prototype": "唐·景云二年（711）西安碑林景云钟。原钟与钟楼展示物分开。",
+      "reference_ids": [
+        "B3",
+        "B4",
+        "B1",
+        "W2"
+      ],
+      "shape_mm": "钟口 920。参考原钟 2470∶1650，高约 1377，余高给悬钮和木架，组高 2800。",
+      "material_notes": "铜壁铸乳、分带浅浮雕、下格留铭板。木梁暗赤，锻铁吊环受力面磨亮。",
+      "catalog_sources": [
+        "rebel"
+      ],
+      "instances": [
+        {
+          "id": "CY-19A",
+          "name": "前廊幽冥警钟与木钟架",
+          "zone": "大愿正殿·西前廊北端",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5250,
+            8360,
+            360
+          ],
+          "notes": "青铜钟口Ø920mm，遇铁围异变鸣钟警院"
+        }
+      ]
+    },
+    {
+      "id": "CY-19B",
+      "name": "前廊法鼓与鼓架",
+      "instance_ids": [
+        "CY-19B"
+      ],
+      "count": 1,
+      "size_mm": [
+        1500,
+        1500,
+        2200
+      ],
+      "fade_group": "FG_Cuiyun_Hall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Leather+TangWood",
+      "route": "Route_B_Procedural",
+      "route_reason": "鼓体用旋面、绷皮和环列铆钉，鼓架独立。",
+      "sample_route": null,
+      "mesh_family": "CY-19B",
+      "text_sources": [
+        "dian"
+      ],
+      "text_scope": "击鼓集众见清规，左右配位和尺寸取 JSON 鼓条目。",
+      "prototype": "敦煌地藏十王图下部立鼓。奈良正仓院南仓 115 漆鼓仅借鼓胴漆工，悬挂方式另看中坜圆光禅寺现状。",
+      "reference_ids": [
+        "K2",
+        "R1"
+      ],
+      "shape_mm": "鼓面直径 1050，1500 宽架两侧各余毛宽 225。总高 2200，不套警钟 2800。",
+      "material_notes": "分片漆木鼓腔、两面皮革、重复铜钉，击打区去亮。",
+      "catalog_sources": [
+        "drumcase"
+      ],
+      "instances": [
+        {
+          "id": "CY-19B",
+          "name": "前廊法鼓与鼓架",
+          "zone": "大愿正殿·西前廊南端",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5250,
+            10040,
+            360
+          ],
+          "notes": "鼓面Ø1050mm，与北警钟对称"
+        }
+      ]
+    },
+    {
+      "id": "CY-20",
+      "name": "度厄巡护器械架（锡杖、莲灯）",
+      "instance_ids": [
+        "CY-20"
+      ],
+      "count": 1,
+      "size_mm": [
+        2800,
+        650,
+        2200
+      ],
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood+Bronze",
+      "route": "Route_B_Procedural",
+      "route_reason": "排架按槽距阵列。法器可取下，架体不重复图生。",
+      "sample_route": null,
+      "mesh_family": "CY-20",
+      "text_sources": [
+        "txt10",
+        "yin"
+      ],
+      "text_scope": "锡杖、灯各有依据。巡护取放和架身为本作收纳解。",
+      "prototype": "唐·法门寺博物馆银金花双轮十二环锡杖取长杆尺度，巩义唐莲花器座取灯口外撇。",
+      "reference_ids": [
+        "S1",
+        "A1",
+        "W2"
+      ],
+      "shape_mm": "架长 2800、深 650、高 2200。下槽承尾，上排叉口避环。CY-10B 连座高 2400，不整件塞入本架。",
+      "material_notes": "榉木立框，磨深握持处，叉口包暗铜，避免碰亮面法器。",
+      "catalog_sources": [
+        "refam"
+      ],
+      "instances": [
+        {
+          "id": "CY-20",
+          "name": "度厄巡护器械架（锡杖/莲灯）",
+          "zone": "北僧寮西端器械室",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4260,
+            7320,
+            240
+          ],
+          "notes": "度厄僧与镇狱侍者出巡备装"
+        }
+      ]
+    },
+    {
+      "id": "CY-21",
+      "name": "北僧寮双人禅床与经桌组",
+      "instance_ids": [
+        "CY-21-1",
+        "CY-21-2",
+        "CY-21-3",
+        "CY-21-4"
+      ],
+      "count": 4,
+      "size_mm": [
+        4000,
+        2600,
+        800
+      ],
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Plain",
+      "route": "Route_B_Procedural",
+      "route_reason": "三件分模组装，四间复用。组界不能当床间净道。",
+      "sample_route": null,
+      "mesh_family": "CY-21",
+      "text_sources": [
+        "tang",
+        "good6"
+      ],
+      "text_scope": "分置坐卧器具是类比，四间双人房与经桌布局遵北翼图。",
+      "prototype": "日本奈良时代·正仓院御床第 2 号与蔺筵褥心第 1 号，另对照传唐《宫乐图》框板。",
+      "reference_ids": [
+        "W3",
+        "W2"
+      ],
+      "shape_mm": "双床各 2100 × 950 × 520，经桌 1200 × 650 × 800，组界 4000 × 2600。床桌分别锚定。",
+      "material_notes": "素木刨面、框板顺纹，床心蔺席，少铜饰。",
+      "catalog_sources": [
+        "sj",
+        "shmat"
+      ],
+      "instances": [
+        {
+          "id": "CY-21-1",
+          "name": "北僧寮双人禅床与经桌组#1",
+          "zone": "北僧寮第1僧房",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            4820,
+            7350,
+            240
+          ],
+          "notes": "含2张2100×950×520mm禅床 + 1200×650×800mm经桌"
+        },
+        {
+          "id": "CY-21-2",
+          "name": "北僧寮双人禅床与经桌组#2",
+          "zone": "北僧寮第2僧房",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5280,
+            7350,
+            240
+          ],
+          "notes": "含2张2100×950×520mm禅床 + 1200×650×800mm经桌"
+        },
+        {
+          "id": "CY-21-3",
+          "name": "北僧寮双人禅床与经桌组#3",
+          "zone": "北僧寮第3僧房",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5740,
+            7350,
+            240
+          ],
+          "notes": "含2张2100×950×520mm禅床 + 1200×650×800mm经桌"
+        },
+        {
+          "id": "CY-21-4",
+          "name": "北僧寮双人禅床与经桌组#4",
+          "zone": "北僧寮第4僧房",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6200,
+            7350,
+            240
+          ],
+          "notes": "含2张2100×950×520mm禅床 + 1200×650×800mm经桌"
+        }
+      ]
+    },
+    {
+      "id": "CY-22",
+      "name": "斋堂青石素灶与长条斋案",
+      "instance_ids": [
+        "CY-22"
+      ],
+      "count": 1,
+      "size_mm": [
+        4800,
+        2200,
+        860
+      ],
+      "fade_group": "FG_Cuiyun_NorthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "Stone+TangWood",
+      "route": "Route_B_Procedural",
+      "route_reason": "釜口、灶身和两案各自放样，保留可调整的组合。",
+      "sample_route": null,
+      "mesh_family": "CY-22",
+      "text_sources": [
+        "tang",
+        "good6"
+      ],
+      "text_scope": "典座与分食见文，双釜灶和两案为炊事转用。",
+      "prototype": "东汉·河南博物院展出陶灶、洛阳博物馆汉陶灶。案的围坐关系另看传唐《宫乐图》。",
+      "reference_ids": [
+        "U2",
+        "U1",
+        "W3"
+      ],
+      "shape_mm": "灶台 2400 × 1000 × 860，开双釜口。两案各 2400 × 800 × 780。组界仅深 2200，不把三排横向摞加。",
+      "material_notes": "青石剁面、釜沿烟黑、案面油磨木色。水渍顺灶边下行。",
+      "catalog_sources": [],
+      "instances": [
+        {
+          "id": "CY-22",
+          "name": "斋堂青石素灶与长条斋案",
+          "zone": "北僧寮东端斋堂",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6860,
+            7360,
+            240
+          ],
+          "notes": "青石双釜灶台2400×1000×860mm + 两张2400×800×780mm斋案"
+        }
+      ]
+    },
+    {
+      "id": "CY-23",
+      "name": "善缘经藏双面经柜",
+      "instance_ids": [
+        "CY-23-1",
+        "CY-23-2",
+        "CY-23-3",
+        "CY-23-4"
+      ],
+      "count": 4,
+      "size_mm": [
+        2400,
+        550,
+        2600
+      ],
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Cedar",
+      "route": "Route_B_Procedural",
+      "route_reason": "两面必须共享总厚，按每列 90° 落位，四列同源。",
+      "sample_route": null,
+      "mesh_family": "CY-23",
+      "text_sources": [
+        "xijing2",
+        "lotussutra"
+      ],
+      "text_scope": "经卷与善缘簿分别需要收纳。双面取用由经藏阁图规定。",
+      "prototype": "日本正仓院北仓 183 古柜第 52 号取包缘。韩国海印寺高丽经板架 1915 年旧影只取连续排格。",
+      "reference_ids": [
+        "X7",
+        "T2"
+      ],
+      "shape_mm": "长 2400、总厚 550、高 2600。设芯板厚 t 时每面理论上限为 (550−t)/2，另扣挡边。",
+      "material_notes": "杉木浅黄褐，立板竖纹，层板前缘抛暗，薄铜签框。",
+      "catalog_sources": [
+        "shoso"
+      ],
+      "instances": [
+        {
+          "id": "CY-23-1",
+          "name": "善缘经藏双面经柜#1",
+          "zone": "南翼·善缘经藏阁",
+          "yaw_deg": 90,
+          "ue5_center_uu": [
+            4300,
+            11020,
+            240
+          ],
+          "notes": "实厚550mm双面经架，藏善缘簿与佛经"
+        },
+        {
+          "id": "CY-23-2",
+          "name": "善缘经藏双面经柜#2",
+          "zone": "南翼·善缘经藏阁",
+          "yaw_deg": 90,
+          "ue5_center_uu": [
+            4580,
+            11020,
+            240
+          ],
+          "notes": "实厚550mm双面经架，藏善缘簿与佛经"
+        },
+        {
+          "id": "CY-23-3",
+          "name": "善缘经藏双面经柜#3",
+          "zone": "南翼·善缘经藏阁",
+          "yaw_deg": 90,
+          "ue5_center_uu": [
+            4860,
+            11020,
+            240
+          ],
+          "notes": "实厚550mm双面经架，藏善缘簿与佛经"
+        },
+        {
+          "id": "CY-23-4",
+          "name": "善缘经藏双面经柜#4",
+          "zone": "南翼·善缘经藏阁",
+          "yaw_deg": 90,
+          "ue5_center_uu": [
+            5140,
+            11020,
+            240
+          ],
+          "notes": "实厚550mm双面经架，藏善缘簿与佛经"
+        }
+      ]
+    },
+    {
+      "id": "CY-24",
+      "name": "善缘簿写经长案组（四张）",
+      "instance_ids": [
+        "CY-24"
+      ],
+      "count": 1,
+      "size_mm": [
+        6200,
+        3200,
+        820
+      ],
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_DarkLacquer",
+      "route": "Route_B_Procedural",
+      "route_reason": "一件 JSON 对应四张同型子案，重复时不要再乘四。",
+      "sample_route": null,
+      "mesh_family": "CY-24",
+      "text_sources": [
+        "xijing2",
+        "lotussutra"
+      ],
+      "text_scope": "善缘簿案长与书写经卷分属两条依据，不把抄经等同冥籍改判。",
+      "prototype": "奈良正仓院中仓 202 框板仪几与台北故宫传唐《宫乐图》，卷式对照唐咸通九年木版经卷。",
+      "reference_ids": [
+        "W3",
+        "T2",
+        "K2"
+      ],
+      "shape_mm": "单案 2400 × 900 × 820。两列两行置于 6200 × 3200 组界，扣外缘前两向各余 1400。",
+      "material_notes": "褐漆面平整，框缝避书写中段，墨磨集中手边，铜角压薄。",
+      "catalog_sources": [
+        "retray",
+        "np"
+      ],
+      "instances": [
+        {
+          "id": "CY-24",
+          "name": "善缘簿写经长案组（4张）",
+          "zone": "南翼·善缘簿司房",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            5680,
+            11020,
+            240
+          ],
+          "notes": "4张2400×900×820mm抄经案，呼应《西游》97回善缘簿案长"
+        }
+      ]
+    },
+    {
+      "id": "CY-25",
+      "name": "镇狱罗汉侍者值房榻架组",
+      "instance_ids": [
+        "CY-25"
+      ],
+      "count": 1,
+      "size_mm": [
+        6800,
+        3400,
+        2100
+      ],
+      "fade_group": "FG_Cuiyun_SouthWing_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood+Iron",
+      "route": "Route_B_Procedural",
+      "route_reason": "独立榻与器械架组合，不把整排做实心。",
+      "sample_route": null,
+      "mesh_family": "CY-25",
+      "text_sources": [
+        "good6",
+        "tang"
+      ],
+      "text_scope": "以僧众分职、器座分用作生活旁证。镇狱值守由 K8 设定。",
+      "prototype": "奈良正仓院北仓 49 御床取榻框，唐法门寺锡杖取长器端部避让。",
+      "reference_ids": [
+        "S1",
+        "W3"
+      ],
+      "shape_mm": "6800 × 3400 × 2100 是房内组合外廓。低榻与高架分列，杆尾落槽，杖首在高架顶内。",
+      "material_notes": "榻沿深褐磨痕，架端发黑铁箍。金属钩避开卧面。",
+      "catalog_sources": [
+        "sj",
+        "refam"
+      ],
+      "instances": [
+        {
+          "id": "CY-25",
+          "name": "镇狱罗汉侍者值房榻架组",
+          "zone": "南翼东段值房",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            6680,
+            11020,
+            240
+          ],
+          "notes": "侍者榻位与佛门法器兵器架"
+        }
+      ]
+    },
+    {
+      "id": "CY-26",
+      "name": "佛印密室翠云佛印石匣案",
+      "instance_ids": [
+        "CY-26"
+      ],
+      "count": 1,
+      "size_mm": [
+        1500,
+        800,
+        900
+      ],
+      "fade_group": "FG_Cuiyun_BackHall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "DarkJadeStone+Gold",
+      "route": "Route_B_Procedural",
+      "route_reason": "函盖、函体与案各立枢轴，后续接交互。",
+      "sample_route": null,
+      "mesh_family": "CY-26",
+      "text_sources": [
+        "txt7"
+      ],
+      "text_scope": "只类比符验与保管。佛印职权和双验关系沿现制，未设计印文。",
+      "prototype": "辽·首都博物馆藏云居寺舍利石函（1117）取盖缝。唐法门寺八重宝函取护角。",
+      "reference_ids": [
+        "X2",
+        "X1",
+        "F1"
+      ],
+      "shape_mm": "长 1500、深 800，含匣高 900。先分匣与案，再用 900 减匣体高度确定承面，不重复累加。",
+      "material_notes": "青黑石匣，盖边错台可见，暗金包角，印面不外露。",
+      "catalog_sources": [
+        "good1"
+      ],
+      "instances": [
+        {
+          "id": "CY-26",
+          "name": "佛印密室翠云佛印石匣案",
+          "zone": "后院禅堂北密室",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            7740,
+            8550,
+            360
+          ],
+          "notes": "存放镇狱关佛道双验合符所用翠云宫佛印"
+        }
+      ]
+    },
+    {
+      "id": "CY-27",
+      "name": "地藏禅堂主禅床与经案",
+      "instance_ids": [
+        "CY-27"
+      ],
+      "count": 1,
+      "size_mm": [
+        2200,
+        1400,
+        520
+      ],
+      "fade_group": "FG_Cuiyun_BackHall_1F",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood_Plain",
+      "route": "Route_B_Procedural",
+      "route_reason": "床、低几和低灯按同一底面分排，保留相对高度。",
+      "sample_route": null,
+      "mesh_family": "CY-27",
+      "text_sources": [
+        "xijing",
+        "tang"
+      ],
+      "text_scope": "经案是人物用物。寝居组合另由后院需求推得，不把正殿伏兽关系移入禅堂。",
+      "prototype": "日本奈良时代·正仓院御床第 2 号与粉地彩绘几第 9 号，唐白陶莲花座取盏盘。",
+      "reference_ids": [
+        "A2",
+        "W3",
+        "T2"
+      ],
+      "shape_mm": "组界 2200 × 1400 × 520。矮几和灯盏纳入限高，不能叠放 CY-11 或 CY-15。",
+      "material_notes": "素木留温灰，床沿经磨，几脚避金饰，另置低矮铜盏。",
+      "catalog_sources": [
+        "sj",
+        "sp"
+      ],
+      "instances": [
+        {
+          "id": "CY-27",
+          "name": "地藏禅堂主禅床与经案",
+          "zone": "后院禅堂中静室",
+          "yaw_deg": 180,
+          "ue5_center_uu": [
+            7740,
+            9280,
+            360
+          ],
+          "notes": "地藏静修禅榻与矮经案、长明莲灯"
+        }
+      ]
+    },
+    {
+      "id": "CY-28",
+      "name": "度厄门楼合符验牌台与巡灯架",
+      "instance_ids": [
+        "CY-28"
+      ],
+      "count": 1,
+      "size_mm": [
+        2200,
+        850,
+        900
+      ],
+      "fade_group": "FG_Cuiyun_DuE_Gate",
+      "camera_collision": "NoCamCollision",
+      "material_group": "TangWood+Bronze",
+      "route": "Route_B_Procedural",
+      "route_reason": "验面、槽孔与低支架依尺寸生成，不自创符字。",
+      "sample_route": null,
+      "mesh_family": "CY-28",
+      "text_sources": [
+        "txt7",
+        "good6"
+      ],
+      "text_scope": "关符、接待可作类比，门楼验牌不等于镇狱关改判。",
+      "prototype": "秦·陕西历史博物馆错金杜虎符取合验动作。奈良正仓院古柜第 52 号取铜件，唐陶莲座取小灯杯。",
+      "reference_ids": [
+        "F1",
+        "W3",
+        "A1"
+      ],
+      "shape_mm": "2200 × 850 × 900 为全组。平面上验牌面与灯孔错开，低灯架在组高内，非 2100 高殿灯。",
+      "material_notes": "木面留平，触碰处暗铜嵌边，灯架顶沿防烟黑。",
+      "catalog_sources": [
+        "good1",
+        "shoso"
+      ],
+      "instances": [
+        {
+          "id": "CY-28",
+          "name": "度厄门楼合符验牌台与巡灯架",
+          "zone": "东北度厄门楼",
+          "yaw_deg": 0,
+          "ue5_center_uu": [
+            7940,
+            7320,
+            360
+          ],
+          "notes": "度厄僧出入背阴山通道登记验符台"
+        }
+      ]
+    },
+    {
+      "id": "CY-29",
+      "name": "度厄径石碑坊（东门外）",
+      "instance_ids": [
+        "CY-29"
+      ],
+      "count": 1,
+      "size_mm": [
+        1100,
+        4400,
+        4800
+      ],
+      "fade_group": "None",
+      "camera_collision": "SeeThrough",
+      "material_group": "GhostStone_Carved",
+      "route": "Route_B_Procedural",
+      "route_reason": "先锁门洞和二柱，三楼出挑纳入外框。90° 朝向须结合关卡复核。",
+      "sample_route": null,
+      "mesh_family": "CY-29",
+      "text_sources": [
+        "txt7",
+        "step"
+      ],
+      "text_scope": "借关门出入与礼仪分流。二柱三楼为项目的唐风石构组合。",
+      "prototype": "唐·五台南禅寺大殿檐角与佛光寺东大殿取横出轻重，明十三陵神道石牌坊仅作石仿木工艺对照。",
+      "reference_ids": [
+        "W2",
+        "W1",
+        "P5",
+        "X4"
+      ],
+      "shape_mm": "总厚 1100、总宽 4400、高 4800。中央净跨 3400、净高 3900，左右各 500 为柱与饰带毛宽，顶余 900。",
+      "material_notes": "青石分段，横额减地，转角凿面略亮，拒绝满铺晚期彩绘。",
+      "catalog_sources": [
+        "refog2"
+      ],
+      "instances": [
+        {
+          "id": "CY-29",
+          "name": "度厄径石碑坊（东门外）",
+          "zone": "东北度厄门外",
+          "yaw_deg": 90,
+          "ue5_center_uu": [
+            8560,
+            7560,
+            360
+          ],
+          "notes": "二柱三楼唐式青石牌坊，净跨3.4m、净高3.9m"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "P5",
+      "artifact": "东大殿西立面",
+      "dynasty": "唐·大中十一年（857）",
+      "location": "山西五台佛光寺",
+      "study": "深檐、红褐木骨与台基交界。只取用材轻重，不照搬开间。",
+      "file": "refs/P5.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foguang_Temple_8.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Foguang_Temple_8.JPG/1280px-Foguang_Temple_8.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Foguang_Temple_8.JPG",
+      "file_title": "Foguang Temple 8.JPG",
+      "author": "Angus Cepka",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://m.thepaper.cn/baijiahao_13478440",
+        "https://www.dpm.org.cn/Uploads/pdf/5075/T00028_00.pdf#page=1"
+      ],
+      "width": 1280,
+      "height": 960,
+      "format": "JPEG",
+      "bytes": 291575,
+      "sha256": "b41ab9e0121dd9ae4b1293cf68dfe5a30307d7b67fc8bd452788d59762d00139",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-02",
+        "CY-11",
+        "CY-29"
+      ]
+    },
+    {
+      "ref_id": "P4",
+      "artifact": "东大殿覆盆莲花柱础",
+      "dynasty": "唐·857",
+      "location": "山西五台佛光寺",
+      "study": "柱脚收口、饱满双瓣与相对回卷的瓣尖。",
+      "file": "refs/P4.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E5%85%89%E5%AF%BA%E4%B8%9C%E5%A4%A7%E6%AE%BF%E5%94%90%E4%BB%A3%E8%A6%86%E7%9B%86%E8%8E%B2%E8%8A%B1%E6%9F%B1%E7%A1%80.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/%E4%BD%9B%E5%85%89%E5%AF%BA%E4%B8%9C%E5%A4%A7%E6%AE%BF%E5%94%90%E4%BB%A3%E8%A6%86%E7%9B%86%E8%8E%B2%E8%8A%B1%E6%9F%B1%E7%A1%80.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/%E4%BD%9B%E5%85%89%E5%AF%BA%E4%B8%9C%E5%A4%A7%E6%AE%BF%E5%94%90%E4%BB%A3%E8%A6%86%E7%9B%86%E8%8E%B2%E8%8A%B1%E6%9F%B1%E7%A1%80.jpg",
+      "file_title": "佛光寺东大殿唐代覆盆莲花柱础.jpg",
+      "author": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://m.thepaper.cn/baijiahao_13478440"
+      ],
+      "width": 1178,
+      "height": 1400,
+      "format": "JPEG",
+      "bytes": 723115,
+      "sha256": "344383460c259f3b80ebe3161cde2cf530ce72e14c2579ce556edb36a172f016",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-04",
+        "CY-07",
+        "CY-11",
+        "CY-12"
+      ]
+    },
+    {
+      "ref_id": "P7",
+      "artifact": "大中十一年石经幢全身",
+      "dynasty": "唐·857",
+      "location": "山西五台佛光寺东大殿前",
+      "study": "方衬石转八角座、承托组、仰莲、刻经长身与幢盖。",
+      "file": "refs/P7.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wutai_Foguang_Si_2013.08.28_11-14-02.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Wutai_Foguang_Si_2013.08.28_11-14-02.jpg/1920px-Wutai_Foguang_Si_2013.08.28_11-14-02.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Wutai_Foguang_Si_2013.08.28_11-14-02.jpg",
+      "file_title": "Wutai Foguang Si 2013.08.28 11-14-02.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://m.thepaper.cn/baijiahao_13478440",
+        "https://www.zgs.org.tw/ebook/book21/book21.pdf#page=245"
+      ],
+      "width": 1920,
+      "height": 2880,
+      "format": "JPEG",
+      "bytes": 1552098,
+      "sha256": "36765e52c13d266e298a1ea9df218811d3bfaa923c244acee60286cd9f406667",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-06A",
+        "CY-06B"
+      ]
+    },
+    {
+      "ref_id": "P3",
+      "artifact": "大中幢下座与仰莲",
+      "dynasty": "唐·857",
+      "location": "山西五台佛光寺",
+      "study": "八角凹龛、承托形象与上层肥厚仰莲，现代围绳排除。",
+      "file": "refs/P3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E5%BA%95%E9%83%A8%E5%8F%B3%E9%9D%A2.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E5%BA%95%E9%83%A8%E5%8F%B3%E9%9D%A2.jpg/960px-%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E5%BA%95%E9%83%A8%E5%8F%B3%E9%9D%A2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E5%BA%95%E9%83%A8%E5%8F%B3%E9%9D%A2.jpg",
+      "file_title": "佛光寺唐大中十一年经幢底部右面.jpg",
+      "author": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://m.thepaper.cn/baijiahao_13478440"
+      ],
+      "width": 960,
+      "height": 1268,
+      "format": "JPEG",
+      "bytes": 472675,
+      "sha256": "63417225803919a2b41cf9bb59cc4498ebee242713ff9044da89c530b5dfcd62",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-06A",
+        "CY-06B",
+        "CY-10",
+        "CY-12"
+      ]
+    },
+    {
+      "ref_id": "P2",
+      "artifact": "大中幢宝盖西面与龛柱",
+      "dynasty": "唐·857",
+      "location": "山西五台佛光寺",
+      "study": "璎珞是石刻垂饰，转角应连续。龛柱上部残况不补作唐代实测。",
+      "file": "refs/P2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E9%A1%B6%E9%83%A8%E8%A5%BF%E9%9D%A2.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E9%A1%B6%E9%83%A8%E8%A5%BF%E9%9D%A2.jpg/1920px-%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E9%A1%B6%E9%83%A8%E8%A5%BF%E9%9D%A2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E9%A1%B6%E9%83%A8%E8%A5%BF%E9%9D%A2.jpg",
+      "file_title": "佛光寺唐大中十一年经幢顶部西面.jpg",
+      "author": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://m.thepaper.cn/baijiahao_13478440"
+      ],
+      "width": 1920,
+      "height": 2560,
+      "format": "JPEG",
+      "bytes": 1067413,
+      "sha256": "4f99ee58daa55d618e0d039dbc29c02401a3b3224257b7fd53b6993b6984c5e4",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-06A",
+        "CY-06B"
+      ]
+    },
+    {
+      "ref_id": "P8",
+      "artifact": "大中幢刻经面",
+      "dynasty": "唐·857",
+      "location": "山西五台佛光寺",
+      "study": "窄面竖列浅刻、字口阴影与边棱磨耗，仅取行款。",
+      "file": "refs/P8.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E7%89%B9%E5%86%99.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E7%89%B9%E5%86%99.jpg/1920px-%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E7%89%B9%E5%86%99.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/%E4%BD%9B%E5%85%89%E5%AF%BA%E5%94%90%E5%A4%A7%E4%B8%AD%E5%8D%81%E4%B8%80%E5%B9%B4%E7%BB%8F%E5%B9%A2%E7%89%B9%E5%86%99.jpg",
+      "file_title": "佛光寺唐大中十一年经幢特写.jpg",
+      "author": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://m.thepaper.cn/baijiahao_13478440"
+      ],
+      "width": 1920,
+      "height": 2560,
+      "format": "JPEG",
+      "bytes": 1903701,
+      "sha256": "c9299acdeec55a6c98913de17b8bb0169d11ce166cb9aaa54f52656cc76db4ee",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-06A"
+      ]
+    },
+    {
+      "ref_id": "P6",
+      "artifact": "乾符四年经幢全身",
+      "dynasty": "唐·877",
+      "location": "山西五台佛光寺前院",
+      "study": "第二种幢顶与仰莲比例，和大中幢分图对读。",
+      "file": "refs/P6.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wutai_Foguang_Si_2013.08.28_10-47-12.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Wutai_Foguang_Si_2013.08.28_10-47-12.jpg/1920px-Wutai_Foguang_Si_2013.08.28_10-47-12.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wutai_Foguang_Si_2013.08.28_10-47-12.jpg",
+      "file_title": "Wutai Foguang Si 2013.08.28 10-47-12.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://wtwly.chaoxing.com/show/live/detail?id=8274&nodeId=",
+        "https://www.zgs.org.tw/ebook/book21/book21.pdf#page=245"
+      ],
+      "width": 1920,
+      "height": 2880,
+      "format": "JPEG",
+      "bytes": 1752150,
+      "sha256": "fbd025d510fa1b027435c5d07049e8070d60649dcc8a85e430d2b280eada0e6a",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-06A",
+        "CY-06B"
+      ]
+    },
+    {
+      "ref_id": "P1",
+      "artifact": "乾符幢刻字近照",
+      "dynasty": "唐·877",
+      "location": "山西五台佛光寺",
+      "study": "近看石粒、阴刻深浅和竖列密度，不描摹原咒。",
+      "file": "refs/P1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wutai_Foguang_Si_2013.08.28_10-54-50.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Wutai_Foguang_Si_2013.08.28_10-54-50.jpg/1920px-Wutai_Foguang_Si_2013.08.28_10-54-50.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Wutai_Foguang_Si_2013.08.28_10-54-50.jpg",
+      "file_title": "Wutai Foguang Si 2013.08.28 10-54-50.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1920,
+      "height": 2880,
+      "format": "JPEG",
+      "bytes": 2857306,
+      "sha256": "19509759f23a4d7828dd2482cd64a7ffbfe5cc9e8facb1e4c88d37185f089742",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-06B"
+      ]
+    },
+    {
+      "ref_id": "W2",
+      "artifact": "大殿正面与阶前",
+      "dynasty": "唐·建中三年（782）木构，阶面为现状",
+      "location": "山西五台南禅寺大殿",
+      "study": "柱列、檐下阴影与正中登台关系。阶石不据此断代。",
+      "file": "refs/W2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E7%A6%85%E5%AF%BA%E5%A4%A7%E6%AE%BF%E6%AD%A3%E9%9D%A2.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%E5%8D%97%E7%A6%85%E5%AF%BA%E5%A4%A7%E6%AE%BF%E6%AD%A3%E9%9D%A2.jpg/1280px-%E5%8D%97%E7%A6%85%E5%AF%BA%E5%A4%A7%E6%AE%BF%E6%AD%A3%E9%9D%A2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E5%8D%97%E7%A6%85%E5%AF%BA%E5%A4%A7%E6%AE%BF%E6%AD%A3%E9%9D%A2.jpg",
+      "file_title": "南禅寺大殿正面.jpg",
+      "author": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 960,
+      "format": "JPEG",
+      "bytes": 407032,
+      "sha256": "4cf0e46d495f4ccde440408c984e09eb881c17b25fefbb1a221a1bc91b6003c2",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-07",
+        "CY-19A",
+        "CY-20",
+        "CY-21",
+        "CY-29"
+      ]
+    },
+    {
+      "ref_id": "W1",
+      "artifact": "大殿转角斗栱",
+      "dynasty": "唐·782 木构",
+      "location": "山西五台南禅寺大殿",
+      "study": "横材出跳、转角承托与檐下明暗。辅图，原文件较小。",
+      "file": "refs/W1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%8F%B0%E5%8E%BF%E5%8D%97%E7%A6%85%E5%AF%BA%E5%A4%A7%E6%AE%BF%E6%96%97%E6%8B%B1%EF%BC%88%E5%94%90%E4%BB%A3%E5%8E%9F%E6%9E%84%EF%BC%89.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E4%BA%94%E5%8F%B0%E5%8E%BF%E5%8D%97%E7%A6%85%E5%AF%BA%E5%A4%A7%E6%AE%BF%E6%96%97%E6%8B%B1%EF%BC%88%E5%94%90%E4%BB%A3%E5%8E%9F%E6%9E%84%EF%BC%89.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E4%BA%94%E5%8F%B0%E5%8E%BF%E5%8D%97%E7%A6%85%E5%AF%BA%E5%A4%A7%E6%AE%BF%E6%96%97%E6%8B%B1%EF%BC%88%E5%94%90%E4%BB%A3%E5%8E%9F%E6%9E%84%EF%BC%89.jpg",
+      "file_title": "五台县南禅寺大殿斗拱（唐代原构）.jpg",
+      "author": "Haier7917",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 760,
+      "height": 519,
+      "format": "JPEG",
+      "bytes": 373959,
+      "sha256": "2b50df71f5bbc7dd89e31172ee296bbd66a1b52964fc0feb32fceb82e881227b",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-29"
+      ]
+    },
+    {
+      "ref_id": "A4",
+      "artifact": "释迦牟尼坐像与背屏、台座",
+      "dynasty": "唐塑，彩饰见今貌",
+      "location": "山西五台南禅寺大殿",
+      "study": "取背屏实厚、坐姿体量与分层承托，不用释迦头相代替地藏。",
+      "file": "refs/A4.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%8D%97%E7%A6%85%E5%AF%BA%E5%94%90%E4%BB%A3%E9%87%8A%E8%BF%A6%E6%91%A9%E5%B0%BC%E4%BD%9B%E9%80%A0%E5%83%8F%E7%BB%84.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%8D%97%E7%A6%85%E5%AF%BA%E5%94%90%E4%BB%A3%E9%87%8A%E8%BF%A6%E6%91%A9%E5%B0%BC%E4%BD%9B%E9%80%A0%E5%83%8F%E7%BB%84.jpg/1920px-%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%8D%97%E7%A6%85%E5%AF%BA%E5%94%90%E4%BB%A3%E9%87%8A%E8%BF%A6%E6%91%A9%E5%B0%BC%E4%BD%9B%E9%80%A0%E5%83%8F%E7%BB%84.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%8D%97%E7%A6%85%E5%AF%BA%E5%94%90%E4%BB%A3%E9%87%8A%E8%BF%A6%E6%91%A9%E5%B0%BC%E4%BD%9B%E9%80%A0%E5%83%8F%E7%BB%84.jpg",
+      "file_title": "五台山南禅寺唐代释迦摩尼佛造像组.jpg",
+      "author": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1920,
+      "height": 2560,
+      "format": "JPEG",
+      "bytes": 1828698,
+      "sha256": "959963a64eea527b45c795b6380fb0a9cf16bb439ed546ebca2ba566bac46f9f",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-10",
+        "CY-18A"
+      ]
+    },
+    {
+      "ref_id": "A5",
+      "artifact": "文殊菩萨造像组侧面",
+      "dynasty": "唐塑，彩饰见今貌",
+      "location": "山西五台南禅寺大殿",
+      "study": "取狮、莲花、座三层承重关系，前景莲具只作现场形态观察。",
+      "file": "refs/A5.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%8D%97%E7%A6%85%E5%AF%BA%E5%94%90%E4%BB%A3%E6%96%87%E6%AE%8A%E8%8F%A9%E8%90%A8%E9%80%A0%E5%83%8F%E7%BB%84%E4%BE%A7%E9%9D%A2.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%8D%97%E7%A6%85%E5%AF%BA%E5%94%90%E4%BB%A3%E6%96%87%E6%AE%8A%E8%8F%A9%E8%90%A8%E9%80%A0%E5%83%8F%E7%BB%84%E4%BE%A7%E9%9D%A2.jpg/1920px-%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%8D%97%E7%A6%85%E5%AF%BA%E5%94%90%E4%BB%A3%E6%96%87%E6%AE%8A%E8%8F%A9%E8%90%A8%E9%80%A0%E5%83%8F%E7%BB%84%E4%BE%A7%E9%9D%A2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%8D%97%E7%A6%85%E5%AF%BA%E5%94%90%E4%BB%A3%E6%96%87%E6%AE%8A%E8%8F%A9%E8%90%A8%E9%80%A0%E5%83%8F%E7%BB%84%E4%BE%A7%E9%9D%A2.jpg",
+      "file_title": "五台山南禅寺唐代文殊菩萨造像组侧面.jpg",
+      "author": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1920,
+      "height": 2560,
+      "format": "JPEG",
+      "bytes": 1398648,
+      "sha256": "0b9a703802aa522ede09fbdd7c4c5e75f98a48270520b2a4788c7af0635c7bcb",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-12",
+        "CY-15"
+      ]
+    },
+    {
+      "ref_id": "L3",
+      "artifact": "乾陵蹲狮全身",
+      "dynasty": "唐",
+      "location": "陕西乾县乾陵",
+      "study": "前肢撑地、后腿收拢、胸背起伏。排除围栏与游人。",
+      "file": "refs/L3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stone_Lion_(9907885574).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Stone_Lion_%289907885574%29.jpg/1280px-Stone_Lion_%289907885574%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stone_Lion_%289907885574%29.jpg",
+      "file_title": "Stone Lion (9907885574).jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 853,
+      "format": "JPEG",
+      "bytes": 355372,
+      "sha256": "0f0495815abc99f20b16ebc7f2a1d6f01687225a97e74532964d4fc5f3fe28e4",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-01"
+      ]
+    },
+    {
+      "ref_id": "L2",
+      "artifact": "乾陵石狮头颈",
+      "dynasty": "唐",
+      "location": "陕西乾县乾陵",
+      "study": "鼻梁、翻唇与从耳根向下排列的卷鬃。",
+      "file": "refs/L2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stone_Lion_(9906638163).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Stone_Lion_%289906638163%29.jpg/1280px-Stone_Lion_%289906638163%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Stone_Lion_%289906638163%29.jpg",
+      "file_title": "Stone Lion (9906638163).jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 853,
+      "format": "JPEG",
+      "bytes": 163293,
+      "sha256": "afb7e189d5a15ba72ce0c6b85619951f28002c976f4b6bf30551e7178ddad1c0",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-01"
+      ]
+    },
+    {
+      "ref_id": "L1",
+      "artifact": "石狮",
+      "dynasty": "唐",
+      "location": "上海博物馆",
+      "study": "与乾陵巨雕对看伏踞和留石，大小不等比转用。",
+      "file": "refs/L1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_stone_figure_of_lion.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_stone_figure_of_lion.jpg/1280px-The_stone_figure_of_lion.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_stone_figure_of_lion.jpg",
+      "file_title": "The stone figure of lion.jpg",
+      "author": "Yuzhouren",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 960,
+      "format": "JPEG",
+      "bytes": 287673,
+      "sha256": "2678b74ae652c46621ac6a99b5344ee79dc7c6ac5c3c5f88eedcbe50c13d1489",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-01"
+      ]
+    },
+    {
+      "ref_id": "N1",
+      "artifact": "大佛殿前金铜八角灯笼",
+      "dynasty": "日本奈良时代·8 世纪",
+      "location": "奈良东大寺",
+      "study": "八面火袋、斜网、笠、竿与基坛。只取唐风工艺参照。",
+      "file": "refs/N1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Octagonal_Lantern_in_front_of_Daibutsuden_of_Todaiji_Temple.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Octagonal_Lantern_in_front_of_Daibutsuden_of_Todaiji_Temple.jpg/960px-Octagonal_Lantern_in_front_of_Daibutsuden_of_Todaiji_Temple.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Octagonal_Lantern_in_front_of_Daibutsuden_of_Todaiji_Temple.jpg",
+      "file_title": "Octagonal Lantern in front of Daibutsuden of Todaiji Temple.jpg",
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://www.todaiji.or.jp/information/daibutsuden/"
+      ],
+      "width": 960,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 375298,
+      "sha256": "934a9b61fa84acbd1a95ce5d836069188b671f30ba0f38c01661ab96bd0a2aaf",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-04"
+      ]
+    },
+    {
+      "ref_id": "N2",
+      "artifact": "八角灯笼音声菩萨透雕图版",
+      "dynasty": "日本奈良时代·8 世纪，1929 年图版",
+      "location": "奈良东大寺",
+      "study": "菱格作底，浮雕压在格前。按日文图注和寺方介绍核对，文件英文注地名有误。",
+      "file": "refs/N2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ONJYO_BOSATSU_Todaiji.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/ONJYO_BOSATSU_Todaiji.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/ONJYO_BOSATSU_Todaiji.JPG",
+      "file_title": "ONJYO BOSATSU Todaiji.JPG",
+      "author": "飞鸟园编《東洋美術》第 2 号，1929",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://www.todaiji.or.jp/information/daibutsuden/"
+      ],
+      "width": 619,
+      "height": 900,
+      "format": "JPEG",
+      "bytes": 120505,
+      "sha256": "646e1b1d3c85a3b19cbad7ea0203314038e4ae5e2f5bf185f64a8d456451ed87",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-04"
+      ]
+    },
+    {
+      "ref_id": "A1",
+      "artifact": "彩绘莲花器座",
+      "dynasty": "唐",
+      "location": "河南巩义博物馆",
+      "study": "上部瓣缘翻起，下接短颈、兽首和外撇高足。器座只证形。",
+      "file": "refs/A1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250809_Gongyi_Museum_-_Painted_Pottery_Pedestal_in_Lotus_Shape.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/20250809_Gongyi_Museum_-_Painted_Pottery_Pedestal_in_Lotus_Shape.jpg/960px-20250809_Gongyi_Museum_-_Painted_Pottery_Pedestal_in_Lotus_Shape.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/20250809_Gongyi_Museum_-_Painted_Pottery_Pedestal_in_Lotus_Shape.jpg",
+      "file_title": "20250809 Gongyi Museum - Painted Pottery Pedestal in Lotus Shape.jpg",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 960,
+      "height": 1440,
+      "format": "JPEG",
+      "bytes": 188762,
+      "sha256": "5332ac5cf4959a1931930de104a6c15b575f38bc47b6bcbce0b20c22c32d1398",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-04",
+        "CY-15",
+        "CY-20",
+        "CY-28"
+      ]
+    },
+    {
+      "ref_id": "A2",
+      "artifact": "白陶莲花座",
+      "dynasty": "唐",
+      "location": "河南博物院",
+      "study": "三层错瓣、托腹与兽首小耳。由陶转铸铜属项目改造。",
+      "file": "refs/A2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260520_White_Pottery_Pedestal_in_the_Shape_of_Lotus.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/20260520_White_Pottery_Pedestal_in_the_Shape_of_Lotus.jpg/960px-20260520_White_Pottery_Pedestal_in_the_Shape_of_Lotus.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/20260520_White_Pottery_Pedestal_in_the_Shape_of_Lotus.jpg",
+      "file_title": "20260520 White Pottery Pedestal in the Shape of Lotus.jpg",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 960,
+      "height": 1440,
+      "format": "JPEG",
+      "bytes": 247941,
+      "sha256": "7213f1a59045813de18b0df9a2f48549cd22011f3afb4792e832d24aa9397794",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-01",
+        "CY-04",
+        "CY-10B",
+        "CY-13",
+        "CY-15",
+        "CY-27"
+      ]
+    },
+    {
+      "ref_id": "D2",
+      "artifact": "黄冶窑三彩三足炉",
+      "dynasty": "唐",
+      "location": "河南博物院",
+      "study": "2003 年巩义黄冶窑址出土，取三足落点与炉腹，不沿用釉色。",
+      "file": "refs/D2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260520_Tri-Color_Glazed_Pottery_Censer_with_Three_Feet.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20260520_Tri-Color_Glazed_Pottery_Censer_with_Three_Feet.jpg/1280px-20260520_Tri-Color_Glazed_Pottery_Censer_with_Three_Feet.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/20260520_Tri-Color_Glazed_Pottery_Censer_with_Three_Feet.jpg",
+      "file_title": "20260520 Tri-Color Glazed Pottery Censer with Three Feet.jpg",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 853,
+      "format": "JPEG",
+      "bytes": 223298,
+      "sha256": "ba1cfba280b863dc361c36b627007ae574333c258cd49e974ca1c791bc194106",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-05"
+      ]
+    },
+    {
+      "ref_id": "D1",
+      "artifact": "鎏金铜镂盖香炉",
+      "dynasty": "唐·8 世纪初（文件页断代）",
+      "location": "纽约大都会艺术博物馆",
+      "study": "穿孔盖、盖钮与金属垂环。照片焦点偏软，只作轮廓参考。",
+      "file": "refs/D1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Incense_burner,_gilt_bronze,_Tang_Dynasty.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Incense_burner%2C_gilt_bronze%2C_Tang_Dynasty.JPG/1280px-Incense_burner%2C_gilt_bronze%2C_Tang_Dynasty.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Incense_burner%2C_gilt_bronze%2C_Tang_Dynasty.JPG",
+      "file_title": "Incense burner, gilt bronze, Tang Dynasty.JPG",
+      "author": "PericlesofAthens",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 960,
+      "format": "JPEG",
+      "bytes": 140383,
+      "sha256": "72941e4dfeb086015e98710b883f6b3f2a6e0cc5a04c954ed448206472faf955",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-05",
+        "CY-13"
+      ]
+    },
+    {
+      "ref_id": "D4",
+      "artifact": "三足铸铜香炉 2020.123",
+      "dynasty": "14 世纪",
+      "location": "纽约大都会艺术博物馆",
+      "study": "高 16.2 cm。取双耳、三足和铸造分带，绝不据此称唐炉。",
+      "file": "refs/D4.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tripod_incense_burner_MET_DP-20782-003.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tripod_incense_burner_MET_DP-20782-003.jpg/1280px-Tripod_incense_burner_MET_DP-20782-003.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Tripod_incense_burner_MET_DP-20782-003.jpg",
+      "file_title": "Tripod incense burner MET DP-20782-003.jpg",
+      "author": "The Metropolitan Museum of Art，Open Access",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://www.metmuseum.org/art/collection/search/839091"
+      ],
+      "width": 1280,
+      "height": 959,
+      "format": "JPEG",
+      "bytes": 112061,
+      "sha256": "bd18424bd7328b2e442602a9389b63d5a5a21bdaeb4e7068865d14c84e795ec0",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-05"
+      ]
+    },
+    {
+      "ref_id": "K2",
+      "artifact": "敦煌地藏十王图",
+      "dynasty": "约 9 世纪末至 10 世纪初（文件页断代）",
+      "location": "伦敦大英博物馆",
+      "study": "中央坐像、身光与两侧十王案列。下方兽不直接指认为谛听。",
+      "file": "refs/K2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kshitigarbha_with_the_Ten_Kings_of_Hell._From_Dunhuang._Late_9th_-_early_10th_century_AD,_British_Museum.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kshitigarbha_with_the_Ten_Kings_of_Hell._From_Dunhuang._Late_9th_-_early_10th_century_AD%2C_British_Museum.jpg/960px-Kshitigarbha_with_the_Ten_Kings_of_Hell._From_Dunhuang._Late_9th_-_early_10th_century_AD%2C_British_Museum.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kshitigarbha_with_the_Ten_Kings_of_Hell._From_Dunhuang._Late_9th_-_early_10th_century_AD%2C_British_Museum.jpg",
+      "file_title": "Kshitigarbha with the Ten Kings of Hell. From Dunhuang. Late 9th - early 10th century AD, British Museum.jpg",
+      "author": "佚名，大英博物馆图源",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 960,
+      "height": 1344,
+      "format": "JPEG",
+      "bytes": 469274,
+      "sha256": "959ebd4a0633a7b442a536926a26f8e51018dd7839c680b0a1f923118d348713",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-10",
+        "CY-16",
+        "CY-17",
+        "CY-18A",
+        "CY-18B",
+        "CY-19B",
+        "CY-24"
+      ]
+    },
+    {
+      "ref_id": "K1",
+      "artifact": "地藏与六道图，Stein Painting 19",
+      "dynasty": "北宋·建隆四年（963）",
+      "location": "伦敦大英博物馆",
+      "study": "后世对照。画心 56.1 × 51.5 cm，取主从层次与下部救度叙事。",
+      "file": "refs/K1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%E1%B9%A3itigarbha_as_Lord_of_the_Six_Ways_(Stein_Painting_19).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/K%E1%B9%A3itigarbha_as_Lord_of_the_Six_Ways_%28Stein_Painting_19%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/K%E1%B9%A3itigarbha_as_Lord_of_the_Six_Ways_%28Stein_Painting_19%29.jpg",
+      "file_title": "Kṣitigarbha as Lord of the Six Ways (Stein Painting 19).jpg",
+      "author": "佚名，大英博物馆图源",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 750,
+      "height": 946,
+      "format": "JPEG",
+      "bytes": 141795,
+      "sha256": "9e53502b3f4d51f389e6bc646014e82b6f88829075765a8efa2cd050601c58c4",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-10",
+        "CY-18B"
+      ]
+    },
+    {
+      "ref_id": "T1",
+      "artifact": "敦煌地区菩萨绢幡 2007.294a,b",
+      "dynasty": "唐末至五代范围·9 至 10 世纪",
+      "location": "纽约大都会艺术博物馆",
+      "study": "绢本设色，57 × 28 cm。取边幅和图地层次，不定为地藏像。",
+      "file": "refs/T1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%94%90-%E4%BA%94%E4%BB%A3_%E8%8F%A9%E8%96%A9%E5%9C%96_%E8%BB%B8-Banner_with_Bodhisattva,_possibly_Mahamayuri_MET_DP161529.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%E5%94%90-%E4%BA%94%E4%BB%A3_%E8%8F%A9%E8%96%A9%E5%9C%96_%E8%BB%B8-Banner_with_Bodhisattva%2C_possibly_Mahamayuri_MET_DP161529.jpg/960px-%E5%94%90-%E4%BA%94%E4%BB%A3_%E8%8F%A9%E8%96%A9%E5%9C%96_%E8%BB%B8-Banner_with_Bodhisattva%2C_possibly_Mahamayuri_MET_DP161529.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E5%94%90-%E4%BA%94%E4%BB%A3_%E8%8F%A9%E8%96%A9%E5%9C%96_%E8%BB%B8-Banner_with_Bodhisattva%2C_possibly_Mahamayuri_MET_DP161529.jpg",
+      "file_title": "唐-五代 菩薩圖 軸-Banner with Bodhisattva, possibly Mahamayuri MET DP161529.jpg",
+      "author": "The Metropolitan Museum of Art，Open Access",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://www.metmuseum.org/art/collection/search/73823"
+      ],
+      "width": 960,
+      "height": 1888,
+      "format": "JPEG",
+      "bytes": 602805,
+      "sha256": "0d33aecc850d73c3bf8c2a84ecb621f1eecda4d93372eceee3e45603884b09c0",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-16",
+        "CY-18A"
+      ]
+    },
+    {
+      "ref_id": "T2",
+      "artifact": "咸通九年《金刚经》卷首版画 Or.8210/P.2",
+      "dynasty": "唐·868",
+      "location": "英国国家图书馆",
+      "study": "取佛座、跪礼关系及经卷版面。卷首局部不作《地藏经》原版。",
+      "file": "refs/T2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_Sutra_of_868_AD_-_The_Diamond_Sutra_(868),_frontispiece_and_text_-_BL_Or._8210-P.2_(cropped).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Diamond_Sutra_of_868_AD_-_The_Diamond_Sutra_%28868%29%2C_frontispiece_and_text_-_BL_Or._8210-P.2_%28cropped%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Diamond_Sutra_of_868_AD_-_The_Diamond_Sutra_%28868%29%2C_frontispiece_and_text_-_BL_Or._8210-P.2_%28cropped%29.jpg",
+      "file_title": "Diamond Sutra of 868 AD - The Diamond Sutra (868), frontispiece and text - BL Or. 8210-P.2 (cropped).jpg",
+      "author": "British Library，数字馆藏，文件页裁本",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 993,
+      "height": 843,
+      "format": "JPEG",
+      "bytes": 626252,
+      "sha256": "8f2bdf53e8d860babf2a0f42acaa0ab35dcf8a3a09da3139de58abb3912cdb58",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-14",
+        "CY-18B",
+        "CY-23",
+        "CY-24",
+        "CY-27"
+      ]
+    },
+    {
+      "ref_id": "S1",
+      "artifact": "鎏金迎真身银金花双轮十二环锡杖",
+      "dynasty": "唐·咸通十四年（873）",
+      "location": "陕西扶风法门寺博物馆",
+      "study": "取杖首弧股和垂环的穿套点。实物横陈，展柜倒影、衬布排除。",
+      "file": "refs/S1.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Famen_Temple_Staff.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Famen_Temple_Staff.png/1280px-Famen_Temple_Staff.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Famen_Temple_Staff.png",
+      "file_title": "Famen Temple Staff.png",
+      "author": "Nobodyworthy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://wwj.baoji.gov.cn/zzzb/wbwy/202505/t20250522_1150874.html"
+      ],
+      "width": 1280,
+      "height": 960,
+      "format": "PNG",
+      "bytes": 1475997,
+      "sha256": "54dfcab01610462af8b48bd5648fff5137bbe38ed12f94304f241f764835e4c4",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-10B",
+        "CY-20",
+        "CY-25"
+      ]
+    },
+    {
+      "ref_id": "B3",
+      "artifact": "景云钟全身",
+      "dynasty": "唐·景云二年（711）",
+      "location": "西安碑林博物馆",
+      "study": "钟肩、钟乳、三段分格和波口。馆方记高 2470、口径 1650 mm。",
+      "file": "refs/B3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E4%BA%91%E9%92%9F-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97_2023-09-29_01.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E6%99%AF%E4%BA%91%E9%92%9F-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97_2023-09-29_01.jpg/1920px-%E6%99%AF%E4%BA%91%E9%92%9F-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97_2023-09-29_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E6%99%AF%E4%BA%91%E9%92%9F-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97_2023-09-29_01.jpg",
+      "file_title": "景云钟-西安碑林 2023-09-29 01.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://www.beilin-museum.com/index.php?a=index&aid=153&c=View&m=home"
+      ],
+      "width": 1920,
+      "height": 2557,
+      "format": "JPEG",
+      "bytes": 1266640,
+      "sha256": "2fa65c04dc211c13a1119c28c5015e6d460c84439ac03fb2fdc68b6944ecc824",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-19A"
+      ]
+    },
+    {
+      "ref_id": "B4",
+      "artifact": "景云钟下层铭文框",
+      "dynasty": "唐·711",
+      "location": "西安碑林博物馆",
+      "study": "留一格平铭面，与周围浅浮雕分开，不照搬睿宗道教铭文。",
+      "file": "refs/B4.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E4%BA%91%E9%92%9F-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97_2023-09-29_03.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%E6%99%AF%E4%BA%91%E9%92%9F-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97_2023-09-29_03.jpg/1280px-%E6%99%AF%E4%BA%91%E9%92%9F-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97_2023-09-29_03.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%E6%99%AF%E4%BA%91%E9%92%9F-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97_2023-09-29_03.jpg",
+      "file_title": "景云钟-西安碑林 2023-09-29 03.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://www.beilin-museum.com/index.php?a=index&aid=153&c=View&m=home"
+      ],
+      "width": 1280,
+      "height": 961,
+      "format": "JPEG",
+      "bytes": 513342,
+      "sha256": "46774e1edf36252ba41e8156458d2e19d77c49b978f789227966052c8b96851a",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-19A"
+      ]
+    },
+    {
+      "ref_id": "B1",
+      "artifact": "景云钟另一面",
+      "dynasty": "唐·711",
+      "location": "西安碑林博物馆",
+      "study": "辅图偏小，仅辅助看口沿折角。辨细节用 B3、B4。",
+      "file": "refs/B1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jingyun_bell.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jingyun_bell.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jingyun_bell.jpg",
+      "file_title": "Jingyun bell.jpg",
+      "author": "Greg kf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://www.beilin-museum.com/index.php?a=index&aid=153&c=View&m=home"
+      ],
+      "width": 365,
+      "height": 550,
+      "format": "JPEG",
+      "bytes": 52443,
+      "sha256": "2cec3d45b15f5ce3967fca400d0418e1ff69539c94427dc4be675fcc5d29aaec",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-19A"
+      ]
+    },
+    {
+      "ref_id": "W3",
+      "artifact": "《唐人宫乐图》轴，带色标馆图",
+      "dynasty": "传唐",
+      "location": "台北故宫博物院",
+      "study": "取长案席面、壶门、托泥、包角及人案位置。画幅比例不作实测。",
+      "file": "refs/W3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E4%BA%BA%E5%AE%AE%E6%A8%82%E5%9C%96_%E8%BB%B8.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%E5%94%90%E4%BA%BA%E5%AE%AE%E6%A8%82%E5%9C%96_%E8%BB%B8.jpg/960px-%E5%94%90%E4%BA%BA%E5%AE%AE%E6%A8%82%E5%9C%96_%E8%BB%B8.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%E5%94%90%E4%BA%BA%E5%AE%AE%E6%A8%82%E5%9C%96_%E8%BB%B8.jpg",
+      "file_title": "唐人宮樂圖 軸.jpg",
+      "author": "國立故宮博物院",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://digitalarchive.npm.gov.tw/Collection/Detail/5?dep=P"
+      ],
+      "width": 960,
+      "height": 1282,
+      "format": "JPEG",
+      "bytes": 228553,
+      "sha256": "3f114234bc02de0911e3fe9def739a8ec7dcdf7763f372b1cb1074207a9a4797",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-02",
+        "CY-11",
+        "CY-13",
+        "CY-14",
+        "CY-17",
+        "CY-21",
+        "CY-22",
+        "CY-24",
+        "CY-25",
+        "CY-27",
+        "CY-28"
+      ]
+    },
+    {
+      "ref_id": "Q1",
+      "artifact": "洛阳桥桥面与栏板",
+      "dynasty": "北宋始建，历代修葺",
+      "location": "福建泉州洛阳桥",
+      "study": "用石梁平铺、石栏收边和纵缝，现状不作唐制。",
+      "file": "refs/Q1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Luoyang_Bridge_(Quanzhou)_20170727.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Luoyang_Bridge_%28Quanzhou%29_20170727.jpg/1280px-Luoyang_Bridge_%28Quanzhou%29_20170727.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Luoyang_Bridge_%28Quanzhou%29_20170727.jpg",
+      "file_title": "Luoyang Bridge (Quanzhou) 20170727.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 853,
+      "format": "JPEG",
+      "bytes": 274277,
+      "sha256": "ee2729465a980e275079ce89bf75b2ed68c3ddc39fc83011c8dd5c45f6be6a5b",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-03"
+      ]
+    },
+    {
+      "ref_id": "Q2",
+      "artifact": "洛阳桥桥墩分水角",
+      "dynasty": "北宋始建，现状",
+      "location": "福建泉州洛阳桥",
+      "study": "只看墩、梁和过水分孔，池中不照搬海桥筏基。",
+      "file": "refs/Q2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cutwater_be_found_in_the_upstream_of_Luoyang_Bridge_pier_20170727.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cutwater_be_found_in_the_upstream_of_Luoyang_Bridge_pier_20170727.jpg/1280px-Cutwater_be_found_in_the_upstream_of_Luoyang_Bridge_pier_20170727.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Cutwater_be_found_in_the_upstream_of_Luoyang_Bridge_pier_20170727.jpg",
+      "file_title": "Cutwater be found in the upstream of Luoyang Bridge pier 20170727.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 853,
+      "format": "JPEG",
+      "bytes": 272890,
+      "sha256": "f047a6ddf2aa83c3813f480651f80eda07774a6bb4e7eb657ef3aa59cf4459aa",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-03"
+      ]
+    },
+    {
+      "ref_id": "Q3",
+      "artifact": "含元殿遗址台基与登临面",
+      "dynasty": "唐遗址，现代保护展示",
+      "location": "陕西西安大明宫国家遗址公园",
+      "study": "取台地正面与侧向登台层次。图示铺装、踏步不得直接断为唐构。",
+      "file": "refs/Q3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_Hanyuan_Hall.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Site_of_Hanyuan_Hall.jpg/1280px-Site_of_Hanyuan_Hall.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Site_of_Hanyuan_Hall.jpg",
+      "file_title": "Site of Hanyuan Hall.jpg",
+      "author": "(Ride alone for 1,000s of miles.) 千里走单骑",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 720,
+      "format": "JPEG",
+      "bytes": 199266,
+      "sha256": "782401b13ae3c101dd0a7f26742ee9997f00a2822a3536e236a674a35d20e3f4",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-07"
+      ]
+    },
+    {
+      "ref_id": "U1",
+      "artifact": "陶灶明器",
+      "dynasty": "汉",
+      "location": "洛阳博物馆",
+      "study": "取长灶台上两处器口及排烟构件。低分辨率辅图，不推定火道。",
+      "file": "refs/U1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Han_Dynasty_pottery_stove.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Han_Dynasty_pottery_stove.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Han_Dynasty_pottery_stove.JPG",
+      "file_title": "Han Dynasty pottery stove.JPG",
+      "author": "Gary Lee Todd",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 720,
+      "height": 480,
+      "format": "JPEG",
+      "bytes": 33088,
+      "sha256": "198262ea2497640c0ad85be55fcb6c2b8df8b9018578847092a9eeadbd5e683d",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-22"
+      ]
+    },
+    {
+      "ref_id": "X2",
+      "artifact": "云居寺塔下出土舍利石函",
+      "dynasty": "辽·天庆七年（1117）",
+      "location": "北京首都博物馆",
+      "study": "厚壁、盖檐与压合线。函内圣物及年代不移植。",
+      "file": "refs/X2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liao_dynasty_stone_relics_box.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Liao_dynasty_stone_relics_box.jpg/1280px-Liao_dynasty_stone_relics_box.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Liao_dynasty_stone_relics_box.jpg",
+      "file_title": "Liao dynasty stone relics box.jpg",
+      "author": "BabelStone",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 1062,
+      "format": "JPEG",
+      "bytes": 243340,
+      "sha256": "a2f89512b595f5b54d86351da5cd52d361d58fd17a6af8352a9ae610068d282f",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-26"
+      ]
+    },
+    {
+      "ref_id": "X1",
+      "artifact": "法门寺地宫嵌套舍利宝函",
+      "dynasty": "唐",
+      "location": "陕西扶风法门寺博物馆",
+      "study": "取层层护持和包角。辅图不能证明本作佛印形状。",
+      "file": "refs/X1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Famen_Si_May_2007_052.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Famen_Si_May_2007_052.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Famen_Si_May_2007_052.jpg",
+      "file_title": "Famen Si May 2007 052.jpg",
+      "author": "G41rn8",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 594,
+      "height": 788,
+      "format": "JPEG",
+      "bytes": 174459,
+      "sha256": "d53fc8cfb8f06fe18ed2b80df47ba8a89268190ce434dff003ac4387b65d9987",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-26"
+      ]
+    },
+    {
+      "ref_id": "X7",
+      "artifact": "海印寺藏经板架旧影",
+      "dynasty": "高丽经板，1915 年摄影",
+      "location": "韩国陕川海印寺藏经板殿",
+      "study": "看木立柱、连续横搁和分格。版架不能代证唐代经柜。",
+      "file": "refs/X7.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TripitakaKoreana1915.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/TripitakaKoreana1915.jpg/1280px-TripitakaKoreana1915.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/TripitakaKoreana1915.jpg",
+      "file_title": "TripitakaKoreana1915.jpg",
+      "author": "Government-General of Chosen，1915 Annual Report，Seoul Museum of History Archives",
+      "license": "KOGL Type 1",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 1022,
+      "format": "JPEG",
+      "bytes": 407922,
+      "sha256": "0b67d4a5854dabb44230d77967a80e0b26c237d7caca87cf12863956b5b8abf3",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-23"
+      ]
+    },
+    {
+      "ref_id": "F1",
+      "artifact": "错金杜虎符",
+      "dynasty": "秦（藏馆定名）",
+      "location": "陕西历史博物馆",
+      "study": "只借两半相验、错金入槽的物理关系，不借秦军权。",
+      "file": "refs/F1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%9C%E8%99%8E%E7%AC%A6.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/%E6%9D%9C%E8%99%8E%E7%AC%A6.jpg/1280px-%E6%9D%9C%E8%99%8E%E7%AC%A6.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E6%9D%9C%E8%99%8E%E7%AC%A6.jpg",
+      "file_title": "杜虎符.jpg",
+      "author": "Antolavoasio",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [
+        "https://www.sxhm.com/collections/detail/518.html"
+      ],
+      "width": 1280,
+      "height": 830,
+      "format": "JPEG",
+      "bytes": 135342,
+      "sha256": "51a9d06698e37460d68da08a26826c443612ee4685c998ad9e4a9b62b4b73c11",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-26",
+        "CY-28"
+      ]
+    },
+    {
+      "ref_id": "X4",
+      "artifact": "明十三陵神道石牌坊",
+      "dynasty": "明代",
+      "location": "北京昌平明十三陵",
+      "study": "只借石构仿木的穿插关系，开间和檐头另按任务单。",
+      "file": "refs/X4.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E5%8D%81%E4%B8%89%E9%99%B5%E7%9F%B3%E7%89%8C%E5%9D%8A.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%E6%98%8E%E5%8D%81%E4%B8%89%E9%99%B5%E7%9F%B3%E7%89%8C%E5%9D%8A.jpg/1280px-%E6%98%8E%E5%8D%81%E4%B8%89%E9%99%B5%E7%9F%B3%E7%89%8C%E5%9D%8A.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/%E6%98%8E%E5%8D%81%E4%B8%89%E9%99%B5%E7%9F%B3%E7%89%8C%E5%9D%8A.jpg",
+      "file_title": "明十三陵石牌坊.jpg",
+      "author": "历史研究",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 960,
+      "format": "JPEG",
+      "bytes": 548242,
+      "sha256": "8eb4762d8ff40f528b5fad5be66c7a97e0f4052cf9f72d4e683a639519217530",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-29"
+      ]
+    },
+    {
+      "ref_id": "U2",
+      "artifact": "东汉陶灶模型",
+      "dynasty": "东汉",
+      "location": "河南博物院，2010 年专题展所见",
+      "study": "平案双口、上坐器和端头构件。只取开口与火眼分离。",
+      "file": "refs/U2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eastern_Han_Pottery_Stove_(10327259196).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Eastern_Han_Pottery_Stove_%2810327259196%29.jpg/1280px-Eastern_Han_Pottery_Stove_%2810327259196%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eastern_Han_Pottery_Stove_%2810327259196%29.jpg",
+      "file_title": "Eastern Han Pottery Stove (10327259196).jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1280,
+      "height": 853,
+      "format": "JPEG",
+      "bytes": 152410,
+      "sha256": "5e4db659aaf4ddb55dc761509bec506a38983e263c6414d8d93291533d43d5b0",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-22"
+      ]
+    },
+    {
+      "ref_id": "R1",
+      "artifact": "大雄宝殿悬鼓",
+      "dynasty": "当代现场，鼓本体年代未考",
+      "location": "桃园中坜圆光禅寺",
+      "study": "只观察鼓面、鼓腔和挂点，不用现架断代。古制旁证见漆鼓与敦煌图。",
+      "file": "refs/R1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_drum_in_the_Mahavira_Hall_of_Yuanguang_Temple_20250622.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Chinese_drum_in_the_Mahavira_Hall_of_Yuanguang_Temple_20250622.jpg/1920px-Chinese_drum_in_the_Mahavira_Hall_of_Yuanguang_Temple_20250622.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Chinese_drum_in_the_Mahavira_Hall_of_Yuanguang_Temple_20250622.jpg",
+      "file_title": "Chinese drum in the Mahavira Hall of Yuanguang Temple 20250622.jpg",
+      "author": "阿道",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit_note": "Wikimedia Commons 所载版本，按文件页标示选用。仅作参照，下载后未改图。",
+      "catalog_urls": [],
+      "width": 1920,
+      "height": 2739,
+      "format": "JPEG",
+      "bytes": 607103,
+      "sha256": "ed91d1101d0ba471979c11e92f784b448f5608c8e0bf8b116fe2e2a7cea17c79",
+      "decode_ok": true,
+      "visual_review": "已核画面与取用部位",
+      "prototype_ids": [
+        "CY-19B"
+      ]
+    }
+  ],
+  "bibliography": {
+    "good3": {
+      "title": "《西游记》第三回",
+      "quote": "都去翠雲宮，同拜地藏王菩薩",
+      "use": "十王来谒和商议有据。门案、坐次和家具数量由项目安排。",
+      "url": "https://zh.wikisource.org/zh-hant/西遊記/第003回"
+    },
+    "xijing": {
+      "title": "《西游记》第五十八回",
+      "quote": "地藏菩薩經案下伏的一個獸",
+      "use": "经案与伏兽有据。前下方另设空台，方便角色离开。",
+      "url": "https://zh.wikisource.org/zh-hant/西遊記/第058回"
+    },
+    "xijing2": {
+      "title": "《西游记》第九十七回",
+      "quote": "掌善緣簿子的案長",
+      "use": "只证簿务，不能把小说人物直接排进值班表。",
+      "url": "https://zh.wikisource.org/zh-hant/西遊記/第097回"
+    },
+    "good7": {
+      "title": "《西游记》第十二回",
+      "quote": "九環錫杖一條",
+      "use": "原回是赠予取经人的宝物。地藏用九环从 K8 人物分册，不从该回推定。",
+      "url": "https://zh.wikisource.org/zh-hant/西遊記/第012回"
+    },
+    "dizang": {
+      "title": "《地藏菩萨本愿经》卷中〈如来赞叹品〉",
+      "quote": "或彩畫形像，或土石膠漆",
+      "use": "造像、礼拜及华香幢旛供养。材质组合与供具件数另定。",
+      "url": "https://zh.wikisource.org/zh-hant/地藏菩薩本願經/卷中"
+    },
+    "dc": {
+      "title": "《地藏菩萨本愿经》卷上〈观众生业缘品〉",
+      "quote": "諸有地獄，在大鐵圍山之內",
+      "use": "校看救度及地狱题材。",
+      "url": "https://zh.wikisource.org/zh-hant/地藏菩薩本願經/卷上"
+    },
+    "yin": {
+      "title": "玄奘译《药师琉璃光如来本愿功德经》",
+      "quote": "然四十九燈",
+      "use": "同段兼言续明和放生。借事义，数量与时长均不套入。",
+      "url": "https://zh.wikisource.org/zh-hant/藥師琉璃光如來本願功德經"
+    },
+    "lotussutra": {
+      "title": "《妙法莲华经》〈法师品第十〉",
+      "quote": "燒香，繒蓋、幢幡",
+      "use": "经卷与供具并见。承案形制与幡的展开方式由项目选择。",
+      "url": "https://zh.wikisource.org/wiki/妙法蓮華經/10"
+    },
+    "sutra": {
+      "title": "《佛顶尊胜陀罗尼经》T967",
+      "quote": "安高幢上",
+      "use": "只证高幢置经的做法。翠云宫改用地藏题材。",
+      "url": "https://www.lapislazuli.org/tw/download/20200201/Sutra.pdf#page=4"
+    },
+    "txt10": {
+      "title": "《得道梯橙锡杖经》",
+      "quote": "四鈷十二環",
+      "use": "据文区别杖首形制与环数。游戏不用十二环。",
+      "url": "https://zh.wikisource.org/zh-hant/得道梯橙錫杖經"
+    },
+    "dian": {
+      "title": "元《敕修百丈清规》卷八〈法器章〉",
+      "quote": "若鐘磬鐃鼓椎板螺唄",
+      "use": "后世丛林鸣器用途类比，未证唐代已有本作警报制度。",
+      "url": "https://zh.wikisource.org/zh-hant/敕修百丈清规/第八卷"
+    },
+    "good6": {
+      "title": "元《敕修百丈清规》卷六〈龟镜文〉",
+      "quote": "非典座所以奉众也",
+      "use": "兼记知客、典座等职分。取日用与接待的需求，不追认唐制。",
+      "url": "https://zh.wikisource.org/zh-hans/敕修百丈清规/第六卷"
+    },
+    "tang": {
+      "title": "唐义净《南海寄归内法传》卷一〈受斋轨则〉",
+      "quote": "座乃各別小牀",
+      "use": "记西方、南海受斋，注意器座分置。不能直接推出中土僧房尺寸。",
+      "url": "https://zh.wikisource.org/zh-hant/南海寄歸內法傳/卷第一"
+    },
+    "good5": {
+      "title": "《百丈清规证义记》",
+      "quote": "大殿送蒲團位",
+      "use": "晚出仪轨只作大殿置蒲团的旁证。",
+      "url": "https://zh.wikisource.org/zh-hant/百丈清規證義記"
+    },
+    "good8": {
+      "title": "《闻见偶录》",
+      "quote": "或峙於門外兩傍",
+      "use": "取兽像对门陈设，石狮与灯柱合座属于本作。",
+      "url": "https://zh.wikisource.org/zh-hant/聞見偶錄"
+    },
+    "txt7": {
+      "title": "《周礼》〈地官司徒·掌节〉",
+      "quote": "門關用符節",
+      "use": "仅借核符的实物动作，阴司职权以本作定稿为准。",
+      "url": "https://zh.wikisource.org/zh-hant/周禮/地官司徒"
+    },
+    "txt9": {
+      "title": "蔡襄《万安桥记》，见《古今图书集成》考工典卷三十四",
+      "quote": "梁空以行",
+      "use": "取桥墩分水及石梁跨孔。海桥年代、尺度与池桥分开。",
+      "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/經濟彙編/考工典/第034卷"
+    },
+    "step": {
+      "title": "《礼记》〈曲礼上〉",
+      "quote": "主人就東階，客就西階",
+      "use": "只证阶道可分用，不指定本作进退礼制或方位。",
+      "url": "https://zh.wikisource.org/zh-hant/禮記/曲禮上"
+    },
+    "refog": {
+      "title": "梁思成《记五台山佛光寺建筑》",
+      "quote": "",
+      "use": "方土衬石、八角座、仰莲、幢身、幢盖与短柱龛的先后有据。作者指出上方曾有近代补置，勿把补件当唐构。",
+      "url": "https://m.thepaper.cn/baijiahao_13478440"
+    },
+    "refog2": {
+      "title": "故宫博物院所刊佛光寺东大殿测量研究",
+      "quote": "",
+      "use": "研究推定材宽七寸、用尺 298 mm。这里借分材和出跳的构造思路，不把建筑用尺换算成经案实测值。",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/5075/T00028_00.pdf#page=1"
+    },
+    "wt": {
+      "title": "《五台山佛光寺祖师塔与经幢》图录页 243",
+      "quote": "",
+      "use": "大中幢图录记高约 3.2 m。施工件高 4.8 m，不能声称是原幢原大复刻。",
+      "url": "https://www.zgs.org.tw/ebook/book21/book21.pdf#page=245"
+    },
+    "cx": {
+      "title": "佛光寺古建与现存经幢资料",
+      "quote": "",
+      "use": "两幢的龛柱、盖和顶饰完整程度不同。施工经幢组合两例。",
+      "url": "https://wtwly.chaoxing.com/show/live/detail?id=8274&nodeId="
+    },
+    "retoda": {
+      "title": "东大寺《大佛殿》八角灯笼条",
+      "quote": "",
+      "use": "笠、火袋、竿、台、宝珠及菱格关系。制作莲灯时舍去佛像浮雕，改成可辨识的莲瓣与透格。",
+      "url": "https://www.todaiji.or.jp/information/daibutsuden/"
+    },
+    "refam": {
+      "title": "宝鸡市文物局《唐银花双轮十二环锡杖》",
+      "quote": "",
+      "use": "馆物长约 1.96 m，与本作连座高 2.4 m 分列。照片说明 196.5 cm，正文取文物局约数。",
+      "url": "https://wwj.baoji.gov.cn/zzzb/wbwy/202505/t20250522_1150874.html"
+    },
+    "rebel": {
+      "title": "西安碑林博物馆《景云钟》",
+      "quote": "",
+      "use": "钟身三段、32 枚乳钉和下段中格铭文。可参考高径比，项目铭文不借用原钟。",
+      "url": "https://www.beilin-museum.com/index.php?a=index&aid=153&c=View&m=home"
+    },
+    "retray": {
+      "title": "宫内厅正仓院中仓 202·黑柿金银绘廿八足几第 13 号",
+      "quote": "",
+      "use": "日本奈良时代礼仪陈设，1120 × 585 × 1010 mm，杉板围黑柿框，金银泥画，细足下设地摺。借框板与托地构造，不照搬二十八足。",
+      "url": "https://shosoin.kunaicho.go.jp/treasures/?id=0000013752&index=18"
+    },
+    "sj": {
+      "title": "宫内厅正仓院北仓 49·御床第 2 号",
+      "quote": "",
+      "use": "日本奈良时代寝台，桧木，2370 × 1190 × 385 mm，局部留白色颜料。坐榻、禅床均另定高度。",
+      "url": "https://shosoin.kunaicho.go.jp/treasures/?id=0000010166&index=3"
+    },
+    "mat": {
+      "title": "宫内厅正仓院南仓 151·蔺筵第 1 号",
+      "quote": "",
+      "use": "日本奈良时代传世蔺编长筵，2610 × 290 mm，绿绢缘与系带。只证编织和包边。",
+      "url": "https://shosoin.kunaicho.go.jp/treasures/?id=0000015783&index=4"
+    },
+    "shmat": {
+      "title": "宫内厅正仓院南仓 152·蔺筵褥心第 1 号",
+      "quote": "",
+      "use": "日本奈良时代传世褥心，2400 × 1030 mm。取编心和收头，原件不是圆蒲团。",
+      "url": "https://shosoin.kunaicho.go.jp/treasures/?id=0000015793&index=0"
+    },
+    "shoso": {
+      "title": "宫内厅正仓院北仓 183·古柜第 52 号",
+      "quote": "",
+      "use": "奈良正仓院传世箱柜，杉胎，695 × 1025 × 490 mm，赤漆身、黑漆脚缘、金铜件。只借分色与包护。",
+      "url": "https://shosoin.kunaicho.go.jp/treasures/?id=0000010657&index=9"
+    },
+    "drumcase": {
+      "title": "宫内厅正仓院南仓 115·漆鼓第 20 号",
+      "quote": "",
+      "use": "日本奈良时代伎乐腰鼓身，长 408、口径 145、腰径 95 mm，榉木旋制、黑漆彩绘。只借鼓胴工艺。",
+      "url": "https://shosoin.kunaicho.go.jp/treasures/?id=0000014846&index=1112"
+    },
+    "sp": {
+      "title": "宫内厅正仓院·粉地彩绘几第 9 号",
+      "quote": "",
+      "use": "日本奈良时代小几，385 × 450 × 127 mm。取矮案体态和边框，不采用原彩。",
+      "url": "https://shosoin.kunaicho.go.jp/treasures/?id=0000012237"
+    },
+    "np": {
+      "title": "台北故宫博物院《唐人宫乐图》轴",
+      "quote": "",
+      "use": "图像证壶门大案、托泥和铜包角。束腰高度、壶门数量均属本作放样。",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/5?dep=P"
+    },
+    "good1": {
+      "title": "陕西历史博物馆《错金杜虎符》",
+      "quote": "",
+      "use": "左半符背有槽，核合动作可参。只参考金属触面，图案不移用。",
+      "url": "https://www.sxhm.com/collections/detail/518.html"
+    },
+    "smith": {
+      "title": "史密森尼国立亚洲艺术博物馆 F1935.11",
+      "quote": "",
+      "use": "馆方定在 10 世纪末至 11 世纪初。与下列文章定年不同，保留异说，未收入唐代确年图。",
+      "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1935.11/"
+    },
+    "dun": {
+      "title": "中国敦煌石窟保护研究基金会《敦煌藏经洞布帛画的流散、内容与价值》图 12",
+      "quote": "",
+      "use": "文中将同一 F1935.11 系于晚唐。与 K2 为不同画件。",
+      "url": "https://www.dhafund.cn/cms/whhy/349.html"
+    }
+  },
+  "downloads": {
+    "status": "verified",
+    "failed": [],
+    "recovered": {
+      "A5": "读入服务器提供的 JPEG/MPO 主帧并复核画面",
+      "W2": "初取连接中断，重试成功"
+    },
+    "rule": "按入选图计。失败数不含未采用的候选、网络预览和网页检索。"
+  },
+  "limitations": [
+    "资料库只含下载原图或来源页提供的衍生分辨率版本。无生成图、无二次调色、无三维贴图。",
+    "版权字段转记来源页。原作年代和摄影授权分别核对，沿用图像时保留署名、许可链接及改动说明。"
+  ]
+}
