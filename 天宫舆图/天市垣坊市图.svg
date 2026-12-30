@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="1630" viewBox="0 0 1360 1630" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">天市垣坊市图</title>
-<desc id="desc">西渡下游，天河在北埠折向东。南北大街以西、以东各十一坊，北段东侧为东北市，南段西侧为南市。天市南门偏西，正对市楼。北埠西侧的贯索北开牢户，沿河路接东侧天纪的西门。</desc>
+<desc id="desc">西渡下游，天河在北埠折向东。南北大街以西、以东各十一坊，北段东侧为东北市，南段西侧为南市。天市南门偏西，正对市楼。玄坛正署在宋楼与南海楼之间，北门临南门内街东段，隔街对宋坊，不另标星点。北埠西侧的贯索北开牢户，沿河路接东侧天纪的西门。</desc>
 <style>
 text{font:21px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#203f40}
 .title{font-size:34px;font-weight:bold;text-anchor:start}.seal{fill:#fff9eb;font-size:29px;font-weight:bold}
@@ -469,6 +469,11 @@ path,rect{stroke-linejoin:round}
 <use xlink:href="#marketGate" transform="translate(627 1129) rotate(90) scale(1)"/>
 <rect x="428" y="928" width="80" height="34" fill="#9e472d" stroke="none" stroke-width="1"/>
 <text x="468" y="953" class="seal" style="font-size:23px">南 市</text>
+</g>
+<g id="tg-cai"><title>玄坛正署，宋坊南对街，署后留垣内通道</title>
+<path d="M696 1281H656V1311H750V1281H712" fill="#ecf1e3" stroke="#315652" stroke-width="2.4"/>
+<path d="M696 1279V1282M712 1279V1282" stroke="#9b4835" stroke-width="3.5"/>
+<text x="703" y="1303.5" class="small bold">玄坛正署</text>
 </g>
 <g id="enclosure"><title>两垣各十一星，南门对市楼，北门接北埠</title>
 <path d="M445 1333L405,1333L237,1258L122,1122L65,969L47,812L66,659L102,519L139,369L213,243L356,247L511,300L639 313M681 315L815,319L1090,310L1180,444L1214,585L1259,745L1277,905L1236,1069L1140,1216L976,1292L761,1320L532,1333L491 1333" fill="none" stroke="#315652" stroke-width="11"/>

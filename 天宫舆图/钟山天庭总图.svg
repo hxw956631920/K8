@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="1230" viewBox="0 0 1120 1230" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">钟山天庭总图</title>
-<desc id="desc">西北驿道两侧分列传舍和御马监，蟠桃园在瑶池北，瑶池宫北廊经阁道通紫微。蛟龙山支脉从北面伸入紫微宫。文昌至太微宫之间有三层天然台地，由西向东逐级降低。瑶池西南的瀑布汇入西渡下游。天河干流绕城而过，分出一支从西垣入城成湖，东垣出水，在天津下游汇回。太微垣居东，垣内自北向南设凌霄殿与穿堂前殿通明殿；天市垣居西南。外圈为四山二十八宿的分界。</desc>
+<desc id="desc">西北驿道两侧分列传舍和御马监，蟠桃园在瑶池北，瑶池宫北廊经阁道通紫微。蛟龙山支脉从北面伸入紫微宫。文昌至太微宫之间有三层天然台地，由西向东逐级降低。瑶池西南的瀑布汇入西渡下游。天河干流绕城而过，分出一支从西垣入城成湖，东垣出水，在天津下游汇回。太微垣居东，垣内自北向南设凌霄殿与穿堂前殿通明殿；天市垣居西南。九天应元府在太微东垣外北段，玄坛正署在天市南门内街东段南侧。西磴中段折向云门（通兜率宫）。三处不另标星点。外圈为四山二十八宿的分界。</desc>
 <style>
 text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:25px;font-weight:bold;letter-spacing:3px}
@@ -398,6 +398,22 @@ text{font-size:20px;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK S
 <text x="305" y="620" class="minor blue">北埠</text>
 <path class="branch" d="M348 677Q371 689 410 693L474 709L492 745L552 751"/>
 </g>
+</g>
+<g id="tg-sites"><title>两署与云门，均不另标星点</title>
+ <g id="tg-lei"><title>太微东垣外北段，西门向东太阴门</title>
+  <path class="thin" d="M862 466L872 476H891L906 493"/>
+  <rect x="850" y="456" width="12" height="10" class="yard"/>
+  <text x="954" y="499" class="minor red">九天应元府</text>
+ </g>
+ <g id="tg-cai"><title>天市南门内街东段南侧，北门临街</title>
+  <path class="thin" d="M385 836L362 856"/>
+  <rect x="354" y="856" width="16" height="9" class="yard"/>
+  <text x="392" y="830" class="minor red">玄坛正署</text>
+ </g>
+ <g id="tg-cloud"><title>西磴中段折返向上，云门（通兜率宫）</title>
+  <path class="branch" d="M239 417H224L211 404H205"/>
+  <text x="186.5" y="408" class="minor red" style="font-size:15px;font-weight:bold">云门<tspan x="182.5" y="425.5" style="font-size:11px;font-weight:normal" textLength="47" lengthAdjust="spacingAndGlyphs">（通兜率宫）</tspan></text>
+ </g>
 </g>
 <path class="thin" d="M27 1168H1093"/>
 <circle cx="58" cy="1198" r="6" class="star"/>

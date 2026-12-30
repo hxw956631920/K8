@@ -1,0 +1,5336 @@
+{
+  "contract_version": "TG-1.0",
+  "coordinate_system": {
+    "unit": "m",
+    "uu_per_m": 100,
+    "axis": ["+X 东", "+Y 南", "+Z 上"],
+    "origin_m": [0, 0, 0],
+    "anchor": "天津第五段中心线 × 御道中轴，常水工况桥面",
+    "yaw": "俯视从东向南为正，度",
+    "core_bounds_m": [[-1320, -1210, -90], [1320, 1150, 160]],
+    "pivot": "地标为水平包络中心、基面 Z。单件为底面几何中心，L 沿局部 X，W 沿局部 Y。各层无旋转、无缩放。",
+    "vista": "三万里高脊只作远景，不开行走、碰撞、交互、航路或水力连接。"
+  },
+  "sublevels": {
+    "L_TG_ZiWei": {
+      "zone": "TG-A",
+      "origin_m": [0, -510, 0],
+      "bounds_m": [[-280, -900, -16], [240, -340, 110]],
+      "mode": "stream",
+      "rects_xy_m": [[-280, -900, 240, -340]]
+    },
+    "L_TG_TaiWei": {
+      "zone": "TG-B",
+      "origin_m": [600, -200, 0],
+      "bounds_m": [[-500, -900, -20], [920, 84, 100]],
+      "mode": "stream",
+      "rects_xy_m": [[-500, -340, -60, 24], [-60, -340, 240, 84], [240, -900, 920, 84]]
+    },
+    "L_TG_TianShi": {
+      "zone": "TG-C",
+      "origin_m": [-360, 340, 0],
+      "bounds_m": [[-1060, -160, -20], [-60, 760, 68]],
+      "mode": "stream",
+      "rects_xy_m": [[-1060, -160, -500, 24], [-1060, 24, -60, 760]]
+    },
+    "L_TG_XiBei": {
+      "zone": "TG-D",
+      "origin_m": [-560, -810, 26],
+      "bounds_m": [[-1060, -900, -12], [-280, -340, 120]],
+      "mode": "stream",
+      "rects_xy_m": [[-1060, -900, -935, -810], [-732, -900, -280, -810], [-1060, -810, -280, -610], [-500, -610, -280, -340]]
+    },
+    "L_TG_YaoChi": {
+      "zone": "TG-E",
+      "origin_m": [-700, -320, 9],
+      "bounds_m": [[-1060, -610, -18], [-500, -160, 105]],
+      "mode": "stream",
+      "rects_xy_m": [[-1060, -610, -500, -160]]
+    },
+    "L_TG_DouShuai": {
+      "zone": "TG-E",
+      "origin_m": [-1756, -1340, 160],
+      "bounds_m": [[-1920, -1440, 130], [-1600, -1160, 220]],
+      "mode": "isolated",
+      "rects_xy_m": [[-1920, -1440, -1600, -1160]]
+    },
+    "L_TG_SiShan": {
+      "zone": "TG-F",
+      "origin_m": [340, 840, 0],
+      "bounds_m": [[-1320, -1210, -90], [1320, 1150, 160]],
+      "mode": "stream",
+      "rects_xy_m": [
+        [-1320, -1210, 1320, -900],
+        [-935, -900, -732, -810],
+        [-1320, -900, -1060, 760],
+        [920, -900, 1320, 760],
+        [-60, 84, 920, 760],
+        [-1320, 760, 1320, 1150]
+      ]
+    }
+  },
+  "zones": {
+    "TG-A": {
+      "name": "紫微宫与内湖",
+      "sublevels": ["L_TG_ZiWei"],
+      "arch_style": "PAL",
+      "sheet_prefix": "TG-A-",
+      "script": "技术参考/天宫施工图_TG-A.py",
+      "objects": "技术参考/天宫施工物件清册_TG-A.json",
+      "svg_dir": "天宫舆图/TG-A/",
+      "manual": "天宫舆图/TG-A建筑施工说明与物件清册.md"
+    },
+    "TG-B": {
+      "name": "太微垣、三台、北斗、九天应元府与两桥",
+      "sublevels": ["L_TG_TaiWei"],
+      "arch_style": "PAL",
+      "sheet_prefix": "TG-B-",
+      "script": "技术参考/天宫施工图_TG-B.py",
+      "objects": "技术参考/天宫施工物件清册_TG-B.json",
+      "svg_dir": "天宫舆图/TG-B/",
+      "manual": "天宫舆图/TG-B建筑施工说明与物件清册.md"
+    },
+    "TG-C": {
+      "name": "天市垣、梁坊、玄坛正署、贯索与天纪",
+      "sublevels": ["L_TG_TianShi"],
+      "arch_style": "CIV",
+      "sheet_prefix": "TG-C-",
+      "script": "技术参考/天宫施工图_TG-C.py",
+      "objects": "技术参考/天宫施工物件清册_TG-C.json",
+      "svg_dir": "天宫舆图/TG-C/",
+      "manual": "天宫舆图/TG-C建筑施工说明与物件清册.md"
+    },
+    "TG-D": {
+      "name": "西北双阙、驿监、文昌与阁道",
+      "sublevels": ["L_TG_XiBei"],
+      "arch_style": "CIV",
+      "sheet_prefix": "TG-D-",
+      "script": "技术参考/天宫施工图_TG-D.py",
+      "objects": "技术参考/天宫施工物件清册_TG-D.json",
+      "svg_dir": "天宫舆图/TG-D/",
+      "manual": "天宫舆图/TG-D建筑施工说明与物件清册.md"
+    },
+    "TG-E": {
+      "name": "瑶池别宫、蟠桃园、西磴与离恨天",
+      "sublevels": ["L_TG_YaoChi", "L_TG_DouShuai"],
+      "arch_style": "GAR",
+      "sheet_prefix": "TG-E-",
+      "script": "技术参考/天宫施工图_TG-E.py",
+      "objects": "技术参考/天宫施工物件清册_TG-E.json",
+      "svg_dir": "天宫舆图/TG-E/",
+      "manual": "天宫舆图/TG-E建筑施工说明与物件清册.md"
+    },
+    "TG-F": {
+      "name": "四山二十八宿、南天门与建木",
+      "sublevels": ["L_TG_SiShan"],
+      "arch_style": "ROC",
+      "sheet_prefix": "TG-F-",
+      "script": "技术参考/天宫施工图_TG-F.py",
+      "objects": "技术参考/天宫施工物件清册_TG-F.json",
+      "svg_dir": "天宫舆图/TG-F/",
+      "manual": "天宫舆图/TG-F建筑施工说明与物件清册.md"
+    }
+  },
+  "architecture": {
+    "PAL": {"model": "盛唐大明宫高台木构", "clear_m": [5, 6], "rule": "四周回廊、中央挑空，切顶保影。通明殿另守穿堂硬尺。"},
+    "GAR": {"model": "唐皇家仙苑阁榭、高崖道观", "clear_m": [4.6, 5.4], "rule": "水榭、曲廊分组。丹台高阁按层拆，独立关卡限镜。"},
+    "CIV": {"model": "盛唐长安东西市、里坊、衙署与狱垣", "clear_m": [4.6, 5], "rule": "临街铺、正署、会馆、两监分院控顶，保留闭市通路。"},
+    "ROC": {"model": "石崖凿道、木栈、汉唐关隘水工", "clear_m": [4.6, 5.2], "rule": "洞口分段遮黑，崖背禁穿。车门、桥下及洞道另按交通限界。"}
+  },
+  "object_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name",
+      "zone",
+      "sheet",
+      "sublevel",
+      "building",
+      "world_cm",
+      "local_m",
+      "size_mm",
+      "yaw_deg",
+      "fade_group",
+      "camera_rule",
+      "material_group",
+      "arch_style",
+      "note"
+    ],
+    "properties": {
+      "id": {"type": "string", "pattern": "^TG-[A-F]-[A-Z0-9_]+-[0-9]{4,}$"},
+      "name": {"type": "string", "minLength": 1},
+      "zone": {"enum": ["TG-A", "TG-B", "TG-C", "TG-D", "TG-E", "TG-F"]},
+      "sheet": {"type": "string", "pattern": "^TG-[A-F]-[0-9]{3}(-[A-Z0-9]+)?$"},
+      "sublevel": {"enum": ["L_TG_ZiWei", "L_TG_TaiWei", "L_TG_TianShi", "L_TG_XiBei", "L_TG_YaoChi", "L_TG_DouShuai", "L_TG_SiShan"]},
+      "building": {"type": "string", "pattern": "^[A-F]_[A-Z0-9_]+$"},
+      "world_cm": {"type": "array", "items": {"type": "number", "multipleOf": 0.1}, "minItems": 3, "maxItems": 3},
+      "local_m": {"type": "array", "items": {"type": "number", "multipleOf": 0.001}, "minItems": 3, "maxItems": 3},
+      "size_mm": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 3, "maxItems": 3},
+      "yaw_deg": {"type": "number", "minimum": 0, "exclusiveMaximum": 360},
+      "fade_group": {"type": "string", "pattern": "^FG_TG_[A-F]_[A-Z0-9_]+$"},
+      "camera_rule": {"enum": ["Solid", "Cutout", "RoofShadow", "FloorMask", "VisionBlocker", "CameraBounds", "GenBlack", "Open"]},
+      "material_group": {"type": "string", "minLength": 1},
+      "arch_style": {"enum": ["PAL", "GAR", "CIV", "ROC"]},
+      "note": {"type": "string", "minLength": 1}
+    }
+  },
+  "object_convention": {
+    "file": "JSON 数组，每行一件，不含批量实例。building 引地标 ID，新增楼栋须先登记父基点。",
+    "formula": "world_cm * 10 = building.world_cm * 10 + local_m * 1000，不重复加关卡偏移",
+    "fade": "地标前缀 + _层号_部件，如 _01_ROOF。开放场地保留分组名，camera_rule=Open。"
+  },
+  "control_points": {
+    "TJ_S": [0, 43, 0],
+    "TJ_N": [0, -43, 0],
+    "TJ_HIGH": [0, -123, 4],
+    "WEN_FORK": [-470, -300, 8],
+    "POST_E": [-560, -810, 26],
+    "GUEST_R": [-524, -300, 8],
+    "GAL_R": [-470, -452, 14],
+    "GAL_TOP": [-560, -412, 24],
+    "SLOPE_BR": [-560, -445, 12.74],
+    "CARR_LOW": [-560, -360, 9],
+    "BR_W": [600, -84, 0],
+    "BEND_T": [600, -118, 0],
+    "S_CORNER": [-146, 742, 0],
+    "A_FLAT": [0, -399, 4],
+    "GAL_W": [-470, -452, 25],
+    "LEI_IN": [797, -516, 0],
+    "TURN_SE": [780, -118, 0],
+    "TURN_LAW": [578, -118, 0],
+    "YEMEN": [532, -118, 0],
+    "TURN_M": [382, -118, 0],
+    "OTHER": [-1740, -1220, 145],
+    "RIVER_C": [-712, -100, 2],
+    "ROUTE_W": [-360, 48, 0],
+    "WEST_AISLE": [-639, 340, 0],
+    "CAI_ST": [-306, 620, 0],
+    "CAI_IN": [-306, 633, 0]
+  },
+  "landmarks": {
+    "A_HOME": {
+      "name": "帝居",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [0, -82900, 5500],
+      "size_m": [78, 46, 23],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_HOME",
+      "people": ["玉皇大帝"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_FIVE": {
+      "name": "五帝内座",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [0, -75900, 4000],
+      "size_m": [48, 28, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_FIVE",
+      "people": ["玉皇大帝"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_FU": {
+      "name": "四辅",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-10800, -77600, 4000],
+      "size_m": [56, 40, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_FU",
+      "people": ["四辅"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_JIA": {
+      "name": "六甲",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [10000, -77600, 4000],
+      "size_m": [60, 36, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_JIA",
+      "people": ["六甲"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_GARDEN": {
+      "name": "北极五星宫苑",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-14600, -65000, 1900],
+      "size_m": [106, 100, 19],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_GARDEN",
+      "people": ["紫微大帝"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "A_NV": {
+      "name": "女史值所",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-5000, -68300, 2400],
+      "size_m": [30, 20, 10],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_NV",
+      "people": ["女史"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_ZHU": {
+      "name": "柱史值所",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-5000, -63500, 1600],
+      "size_m": [30, 20, 10],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_ZHU",
+      "people": ["柱史"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_ARMY": {
+      "name": "勾陈六军",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [10400, -65000, 1800],
+      "size_m": [104, 112, 15],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_ARMY",
+      "people": ["勾陈大帝"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "A_PILLAR": {
+      "name": "天柱",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [18000, -64800, 1700],
+      "size_m": [12, 12, 27],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_PILLAR",
+      "people": ["勾陈大帝"],
+      "kind": "work",
+      "star_marker": false
+    },
+    "A_BR": {
+      "name": "湖桥",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [0, -51000, 500],
+      "size_m": [10, 116, 2],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_BR",
+      "people": [],
+      "kind": "bridge",
+      "star_marker": false
+    },
+    "A_YIN": {
+      "name": "阴德库",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-12500, -41700, 400],
+      "size_m": [66, 42, 13],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_YIN",
+      "people": ["阴德库司库"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_SHU": {
+      "name": "尚书院",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [9900, -44300, 400],
+      "size_m": [70, 30, 12],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_SHU",
+      "people": ["尚书令"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_LAW": {
+      "name": "大理院",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [8800, -40200, 400],
+      "size_m": [60, 36, 13],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_LAW",
+      "people": ["大理卿"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_GATE": {
+      "name": "阊阖门",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [0, -38000, 400],
+      "size_m": [30, 9, 17],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_GATE",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "A_BED": {
+      "name": "天床",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-6200, -35700, 400],
+      "size_m": [36, 14, 5],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_BED",
+      "people": [],
+      "kind": "work",
+      "star_marker": false
+    },
+    "A_IN": {
+      "name": "内厨",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-19500, -36000, 700],
+      "size_m": [50, 32, 10],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_IN",
+      "people": ["内厨主事"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_CHEF": {
+      "name": "天厨",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [22200, -77500, 3500],
+      "size_m": [28, 62, 12],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_CHEF",
+      "people": ["天厨监正"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "A_GAL": {
+      "name": "西垣廊门",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-23600, -47400, 2500],
+      "size_m": [10, 8, 9],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_GAL",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "A_W1": {
+      "name": "西垣上丞楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-23600, -83600, 4300],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_W1",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_W2": {
+      "name": "西垣少卫楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-23600, -73000, 3200],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_W2",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_W3": {
+      "name": "西垣上卫楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-23600, -64000, 2300],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_W3",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_W4": {
+      "name": "西垣少辅楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-23600, -54900, 1400],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_W4",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_W5": {
+      "name": "西垣上辅楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-23600, -44700, 400],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_W5",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_W6": {
+      "name": "西垣少尉楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-23600, -40500, 400],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_W6",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_W7": {
+      "name": "西垣右枢楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [-2500, -38000, 400],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_W7",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_E1": {
+      "name": "东垣少丞楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [20600, -83600, 4300],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_E1",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_E2": {
+      "name": "东垣少卫楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [20600, -71300, 3000],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_E2",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_E3": {
+      "name": "东垣上卫楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [20600, -64200, 2300],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_E3",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_E4": {
+      "name": "东垣少弼楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [20600, -59300, 1800],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_E4",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_E5": {
+      "name": "东垣上弼楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [20600, -54500, 1400],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_E5",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_E6": {
+      "name": "东垣少宰楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [20600, -47600, 700],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_E6",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_E7": {
+      "name": "东垣上宰楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [20600, -41900, 400],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_E7",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "A_E8": {
+      "name": "东垣左枢楼",
+      "zone": "TG-A",
+      "sublevel": "L_TG_ZiWei",
+      "world_cm": [2500, -38000, 400],
+      "size_m": [12, 10, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_A_E8",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "B_TOP": {
+      "name": "上台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [-21200, -30000, 800],
+      "size_m": [112, 48, 2],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_TOP",
+      "people": [],
+      "kind": "terrain",
+      "star_marker": false
+    },
+    "B_MID": {
+      "name": "中台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [0, -30000, 400],
+      "size_m": [86, 48, 2],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_MID",
+      "people": [],
+      "kind": "terrain",
+      "star_marker": false
+    },
+    "B_LOW": {
+      "name": "下台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [15100, -30000, 200],
+      "size_m": [112, 48, 2],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_LOW",
+      "people": [],
+      "kind": "terrain",
+      "star_marker": false
+    },
+    "B_INBR": {
+      "name": "文昌南引水桥",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [-39200, -30000, 800],
+      "size_m": [30, 9, 2],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_INBR",
+      "people": [],
+      "kind": "bridge",
+      "star_marker": false
+    },
+    "B_OUTBR": {
+      "name": "下台东桥",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [28000, -30000, 0],
+      "size_m": [28, 9, 1],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_OUTBR",
+      "people": [],
+      "kind": "bridge",
+      "star_marker": false
+    },
+    "B_HUBEN": {
+      "name": "虎贲",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [39500, -54000, 0],
+      "size_m": [42, 44, 13],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_HUBEN",
+      "people": ["虎贲"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "B_DRILL": {
+      "name": "北斗校场",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, -76400, 800],
+      "size_m": [92, 70, 1],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DRILL",
+      "people": ["李靖", "哪吒", "巨灵神"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "B_DIP1": {
+      "name": "天枢台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [53000, -82000, 1100],
+      "size_m": [34, 31, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DIP1",
+      "people": ["贪狼"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_DIP2": {
+      "name": "天璇台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [54200, -70800, 1000],
+      "size_m": [34, 31, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DIP2",
+      "people": ["巨门"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_DIP3": {
+      "name": "天玑台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [66300, -70800, 1000],
+      "size_m": [34, 31, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DIP3",
+      "people": ["禄存"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_DIP4": {
+      "name": "天权台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [67200, -81300, 1100],
+      "size_m": [34, 31, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DIP4",
+      "people": ["文曲"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_DIP5": {
+      "name": "玉衡台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [73800, -82000, 1300],
+      "size_m": [34, 31, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DIP5",
+      "people": ["廉贞"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_DIP6": {
+      "name": "开阳台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [80100, -77600, 1500],
+      "size_m": [34, 31, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DIP6",
+      "people": ["武曲"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_DIP7": {
+      "name": "摇光台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [86600, -78100, 1800],
+      "size_m": [34, 31, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DIP7",
+      "people": ["破军"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_NG": {
+      "name": "太微北门",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, -62000, 0],
+      "size_m": [28, 10, 17],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_NG",
+      "people": ["李靖"],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "B_CAMPW": {
+      "name": "常陈西营",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [51500, -56200, 0],
+      "size_m": [82, 64, 11],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_CAMPW",
+      "people": ["李靖"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "B_CAMPE": {
+      "name": "常陈东营",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [68500, -56200, 0],
+      "size_m": [82, 64, 11],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_CAMPE",
+      "people": ["李靖"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "B_REAR": {
+      "name": "后殿",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, -48000, 300],
+      "size_m": [66, 38, 14],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_REAR",
+      "people": ["玉皇大帝"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_ARCH": {
+      "name": "文书库",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [50700, -45500, 200],
+      "size_m": [44, 44, 12],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_ARCH",
+      "people": [],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_LANG": {
+      "name": "郎署十五庐",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [69500, -44400, 200],
+      "size_m": [68, 58, 10],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_LANG",
+      "people": ["太微郎将"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "B_WATCH": {
+      "name": "郎将望楼",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [69600, -49100, 200],
+      "size_m": [18, 14, 19],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WATCH",
+      "people": ["太微郎将"],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "B_LING": {
+      "name": "凌霄殿",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, -40000, 300],
+      "size_m": [106, 70, 24],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_LING",
+      "people": ["玉皇大帝", "五方五帝", "三公", "九卿", "内五诸侯"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_DAIS": {
+      "name": "凌霄月台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, -35100, 300],
+      "size_m": [90, 24, 1],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DAIS",
+      "people": [],
+      "kind": "work",
+      "star_marker": false
+    },
+    "B_COURT": {
+      "name": "露天朝庭",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, -27000, 0],
+      "size_m": [78, 96, 1],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_COURT",
+      "people": ["太微谒者"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "B_WYIN": {
+      "name": "西太阴门",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [44800, -51600, 0],
+      "size_m": [10, 14, 10],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WYIN",
+      "people": ["宿卫"],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "B_WHUA": {
+      "name": "中华西门",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [44800, -32500, 0],
+      "size_m": [10, 14, 12],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WHUA",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "B_WYANG": {
+      "name": "西太阳门封墙",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [44800, -23100, 0],
+      "size_m": [5, 16, 7],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WYANG",
+      "people": [],
+      "kind": "wall",
+      "star_marker": false
+    },
+    "B_WOFF": {
+      "name": "西官署",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [50200, -27900, 0],
+      "size_m": [63, 56, 12],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WOFF",
+      "people": [],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_WWU": {
+      "name": "西庑",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [54700, -26900, 0],
+      "size_m": [13, 98, 10],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WWU",
+      "people": [],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_WYE": {
+      "name": "右掖门",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [53200, -14050.0, 0],
+      "size_m": [14, 5, 13],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WYE",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "B_WLAW": {
+      "name": "右执法楼",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [57800, -14050.0, 0],
+      "size_m": [12, 10, 17],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WLAW",
+      "people": ["闻仲"],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "B_EYIN": {
+      "name": "东太阴门",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [75200, -51600, 0],
+      "size_m": [10, 14, 10],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_EYIN",
+      "people": ["宿卫"],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "B_EHUA": {
+      "name": "中华东门",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [75200, -32500, 0],
+      "size_m": [10, 14, 12],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_EHUA",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "B_EYANG": {
+      "name": "东太阳门封墙",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [75200, -23100, 0],
+      "size_m": [5, 16, 7],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_EYANG",
+      "people": [],
+      "kind": "wall",
+      "star_marker": false
+    },
+    "B_EOFF": {
+      "name": "东官署",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [69800, -27900, 0],
+      "size_m": [63, 56, 12],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_EOFF",
+      "people": ["太白金星"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_EWU": {
+      "name": "东庑",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [65300, -26900, 0],
+      "size_m": [13, 98, 10],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_EWU",
+      "people": ["太微谒者"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_EYE": {
+      "name": "左掖门",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [66800, -14050.0, 0],
+      "size_m": [14, 5, 13],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_EYE",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "B_ELAW": {
+      "name": "左执法楼",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [62200, -14050.0, 0],
+      "size_m": [12, 10, 17],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_ELAW",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "B_GUARD": {
+      "name": "仪仗场",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [49000, -20800, 0],
+      "size_m": [62, 64, 1],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_GUARD",
+      "people": [],
+      "kind": "court",
+      "star_marker": false
+    },
+    "B_COUNCIL": {
+      "name": "议事厅",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [71000, -20800, 0],
+      "size_m": [62, 40, 13],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_COUNCIL",
+      "people": ["太白金星"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_TONG": {
+      "name": "通明殿",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, -20000, 0],
+      "size_m": [56, 20, 13.5],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_TONG",
+      "people": ["张道陵", "许逊", "葛玄", "丘弘济", "轮值执殿灵官"],
+      "kind": "building",
+      "clear_m": 6,
+      "star_marker": false
+    },
+    "B_SCREEN": {
+      "name": "内屏四扇",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [59400, -16450.0, 0],
+      "size_m": [20, 2, 3.8],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_SCREEN",
+      "people": [],
+      "kind": "wall",
+      "star_marker": false
+    },
+    "B_DUAN": {
+      "name": "端门",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, -14050.0, 0],
+      "size_m": [24, 3, 16],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_DUAN",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "B_WAIT": {
+      "name": "候朝院",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [49100, -10100, 0],
+      "size_m": [58, 26, 11],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_WAIT",
+      "people": [],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_GUEST": {
+      "name": "来使馆",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [70300, -10100, 0],
+      "size_m": [58, 26, 11],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_GUEST",
+      "people": [],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_MING": {
+      "name": "明堂",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [38200, -14600, 100],
+      "size_m": [68, 44, 19],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_MING",
+      "people": ["明堂太常卿", "五方五帝"],
+      "kind": "building",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_OBS": {
+      "name": "灵台",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [30900, -14600, 500],
+      "size_m": [36, 32, 8],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_OBS",
+      "people": ["灵台司天正"],
+      "kind": "work",
+      "star_marker": false
+    },
+    "B_LEI": {
+      "name": "九天应元府",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [83700, -51600, 0],
+      "size_m": [80, 64, 17],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_LEI",
+      "people": ["闻仲", "雷门使者", "纠录典者", "廉访典者"],
+      "kind": "site",
+      "clear_m": 5.6,
+      "star_marker": false
+    },
+    "B_TJ": {
+      "name": "天津九段浮桥",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [0, 0, 0],
+      "size_m": [9, 54, 2],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_TJ",
+      "people": [],
+      "kind": "bridge",
+      "star_marker": false
+    },
+    "B_CT": {
+      "name": "朝天桥",
+      "zone": "TG-B",
+      "sublevel": "L_TG_TaiWei",
+      "world_cm": [60000, 0, 320.0],
+      "size_m": [10, 160, 8],
+      "arch_style": "PAL",
+      "fade_group": "FG_TG_B_CT",
+      "people": [],
+      "kind": "bridge",
+      "star_marker": false
+    },
+    "C_PIER": {
+      "name": "天市北埠",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-36000, 3600, 0],
+      "size_m": [92, 18, 3],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_PIER",
+      "people": [],
+      "kind": "work",
+      "star_marker": false
+    },
+    "C_PRISON": {
+      "name": "贯索监院",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-53100, 8200, 200],
+      "size_m": [130, 93, 14],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_PRISON",
+      "people": ["贯索典狱官"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "C_COURT": {
+      "name": "天纪官署",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-20400, 9400, 100],
+      "size_m": [154, 82, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_COURT",
+      "people": ["天纪主审官", "辞曹受诉官", "录事参军"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "C_NG": {
+      "name": "天市北门",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-36000, 14900, 0],
+      "size_m": [22, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_NG",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "C_WG": {
+      "name": "天市西门",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-65700, 34000, 0],
+      "size_m": [10, 22, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_WG",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "C_SG": {
+      "name": "天市南门",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-45000, 70000, 0],
+      "size_m": [24, 10, 14],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_SG",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "C_SOUTH": {
+      "name": "南市",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-45000, 52000, 0],
+      "size_m": [170, 170, 14],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_SOUTH",
+      "people": ["天市市令"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "C_NORTH": {
+      "name": "东北市",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-27000, 25000, 0],
+      "size_m": [170, 170, 14],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_NORTH",
+      "people": ["天市市令"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "C_BUREAU": {
+      "name": "市楼与市署",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-45000, 57600, 0],
+      "size_m": [32, 32, 14],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_BUREAU",
+      "people": ["天市市令"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "C_DOU": {
+      "name": "斗校量场",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-45000, 46400, 0],
+      "size_m": [32, 32, 4],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_DOU",
+      "people": ["校量小吏"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "C_HU": {
+      "name": "斛校量场",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-45000, 52000, 0],
+      "size_m": [32, 32, 4],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_HU",
+      "people": ["校量小吏"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "C_LIE": {
+      "name": "列肆",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-50600, 46400, 0],
+      "size_m": [36, 34, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_LIE",
+      "people": ["赵公明"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "C_CAR": {
+      "name": "车肆",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-39400, 57600, 0],
+      "size_m": [38, 32, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_CAR",
+      "people": ["赵公明"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "C_SILK": {
+      "name": "帛度",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-32600, 30600, 0],
+      "size_m": [38, 32, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_SILK",
+      "people": [],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "C_BUTCHER": {
+      "name": "屠肆",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-21400, 19400, 0],
+      "size_m": [38, 32, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_BUTCHER",
+      "people": [],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "C_LIANG": {
+      "name": "梁会馆",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-38300, 36300, 0],
+      "size_m": [27, 27, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_LIANG",
+      "people": ["梁掌柜"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "C_CAI": {
+      "name": "玄坛正署",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-30600, 65400, 0],
+      "size_m": [72, 42, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_CAI",
+      "people": ["赵公明", "萧升", "曹宝", "陈九公", "姚少司"],
+      "kind": "site",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "C_W1": {
+      "name": "西垣韩楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-48100, 70000, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W1",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W2": {
+      "name": "西垣楚楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-59400, 68100, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W2",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W3": {
+      "name": "西垣梁楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-64800, 61500, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W3",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W4": {
+      "name": "西垣巴楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-65600, 53800, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W4",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W5": {
+      "name": "西垣蜀楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-66400, 45200, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W5",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W6": {
+      "name": "西垣秦楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-66800, 37900, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W6",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W7": {
+      "name": "西垣周楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-66300, 29300, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W7",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W8": {
+      "name": "西垣郑楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-65500, 21300, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W8",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W9": {
+      "name": "西垣晋楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-63500, 14800, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W9",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W10": {
+      "name": "西垣河间楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-56000, 14300, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W10",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_W11": {
+      "name": "西垣河中楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-45400, 14000, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_W11",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E1": {
+      "name": "东垣宋楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-41400, 70000, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E1",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E2": {
+      "name": "东垣南海楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-21000, 69200, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E2",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E3": {
+      "name": "东垣燕楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-10600, 64100, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E3",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E4": {
+      "name": "东垣东海楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-8400, 56800, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E4",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E5": {
+      "name": "东垣徐楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-7700, 49200, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E5",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E6": {
+      "name": "东垣吴越楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-7300, 42400, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E6",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E7": {
+      "name": "东垣齐楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-7200, 36500, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E7",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E8": {
+      "name": "东垣中山楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-7600, 29500, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E8",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E9": {
+      "name": "东垣九河楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-8200, 20800, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E9",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E10": {
+      "name": "东垣赵楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-11100, 15100, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E10",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "C_E11": {
+      "name": "东垣魏楼",
+      "zone": "TG-C",
+      "sublevel": "L_TG_TianShi",
+      "world_cm": [-24300, 14900, 0],
+      "size_m": [10, 10, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_C_E11",
+      "people": [],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "D_SW": {
+      "name": "西南金阙",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-102400, -80600, 2600],
+      "size_m": [24, 24, 40],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_D_SW",
+      "people": ["奎木狼"],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "D_NE": {
+      "name": "东北金阙",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-98400, -85400, 2600],
+      "size_m": [24, 24, 40],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_D_NE",
+      "people": ["壁水貐"],
+      "kind": "tower",
+      "star_marker": false
+    },
+    "D_POST": {
+      "name": "天厩驿",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-68800, -85200, 2600],
+      "size_m": [72, 58, 12],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_POST",
+      "people": ["天厩驿丞"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "D_HOST": {
+      "name": "传舍",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-56000, -85100, 2600],
+      "size_m": [124, 57, 13],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_HOST",
+      "people": ["传舍主事"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "D_STONE": {
+      "name": "驿道石桥",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-83600, -79900, 2600],
+      "size_m": [38, 10, 9],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_D_STONE",
+      "people": [],
+      "kind": "bridge",
+      "star_marker": false
+    },
+    "D_FIELD": {
+      "name": "共用草场",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-78600, -71000, 1800],
+      "size_m": [142, 130, 1],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_FIELD",
+      "people": ["造父星君", "天厩驿丞"],
+      "kind": "terrain",
+      "star_marker": false
+    },
+    "D_TEST": {
+      "name": "试马场",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-73800, -65900, 1800],
+      "size_m": [49, 36, 1],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_TEST",
+      "people": ["造父星君"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "D_NG": {
+      "name": "御马监北门",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-56000, -79600, 2600],
+      "size_m": [16, 7, 11],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_NG",
+      "people": ["造父星君"],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "D_SG": {
+      "name": "御马监南门",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-56000, -64100, 2000],
+      "size_m": [16, 7, 11],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_SG",
+      "people": ["造父星君"],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "D_OFF": {
+      "name": "御马监署",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-50600, -77000, 2500],
+      "size_m": [52, 32, 12],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_OFF",
+      "people": ["造父星君"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "D_MED": {
+      "name": "马医馆",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-62900, -71200, 2200],
+      "size_m": [32, 19, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_MED",
+      "people": ["马医"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "D_BARN": {
+      "name": "三排长厩",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-61000, -75400, 2400],
+      "size_m": [73, 51, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_BARN",
+      "people": ["养马力士"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "D_WASH": {
+      "name": "洗马场",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-66100, -68500, 1900],
+      "size_m": [29, 24, 3],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_WASH",
+      "people": ["养马力士"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "D_GUEST": {
+      "name": "客马厩",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-61200, -67500, 2100],
+      "size_m": [52, 25, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_GUEST",
+      "people": ["造父星君"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "D_COACH": {
+      "name": "套车场",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-50500, -68200, 2100],
+      "size_m": [71, 58, 11],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_COACH",
+      "people": ["造父星君"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "D_WEN": {
+      "name": "文昌殿",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-39900, -42300, 1100],
+      "size_m": [58, 25, 12],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_WEN",
+      "people": ["文昌帝君"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "D_RECEIVE": {
+      "name": "收文厅",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-43800, -38000, 1000],
+      "size_m": [26, 28, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_RECEIVE",
+      "people": ["文昌宫书吏"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "D_MERIT": {
+      "name": "功名司",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-38800, -38700, 1000],
+      "size_m": [38, 18, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_MERIT",
+      "people": ["功名司主事"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "D_BOOK": {
+      "name": "仙籍司",
+      "zone": "TG-D",
+      "sublevel": "L_TG_XiBei",
+      "world_cm": [-38800, -36100, 900],
+      "size_m": [38, 18, 10],
+      "arch_style": "CIV",
+      "fade_group": "FG_TG_D_BOOK",
+      "people": ["仙籍司主事"],
+      "kind": "building",
+      "clear_m": 4.8,
+      "star_marker": false
+    },
+    "E_FERRY": {
+      "name": "西渡",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-96200, -19300, 12.0],
+      "size_m": [4, 24, 4],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_FERRY",
+      "people": [],
+      "kind": "ferry",
+      "star_marker": false
+    },
+    "E_RIDGE": {
+      "name": "弇山古槐刻石",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-93600, -30000, 2700],
+      "size_m": [30, 20, 16],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_RIDGE",
+      "people": [],
+      "kind": "terrain",
+      "star_marker": false
+    },
+    "E_BR": {
+      "name": "南堤石桥",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-85800, -22600, 860.0],
+      "size_m": [18, 5, 1],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_BR",
+      "people": [],
+      "kind": "bridge",
+      "star_marker": false
+    },
+    "E_PEAR": {
+      "name": "蟠桃园",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-81200, -48800, 1000],
+      "size_m": [150, 194, 28],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_PEAR",
+      "people": ["蟠桃园土地", "管园仙官"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "E_FLOWER": {
+      "name": "花亭",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-79100, -40900, 1100],
+      "size_m": [17, 13, 9],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_FLOWER",
+      "people": ["蟠桃园土地"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_EARTH": {
+      "name": "土地院",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-76200, -41600, 1200],
+      "size_m": [28, 24, 9],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_EARTH",
+      "people": ["蟠桃园土地"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_ADMIN": {
+      "name": "管园馆",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-76500, -46700, 1600],
+      "size_m": [35, 24, 11],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_ADMIN",
+      "people": ["管园仙官"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_WATCH": {
+      "name": "赏花楼",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-85900, -50200, 1800],
+      "size_m": [26, 20, 16],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_WATCH",
+      "people": ["管园仙官"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_POWER": {
+      "name": "力士院",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-70600, -48000, 1600],
+      "size_m": [50, 74, 10],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_POWER",
+      "people": ["奉桃力士"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "E_SERVICE": {
+      "name": "杂役院",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-63600, -48000, 1600],
+      "size_m": [70, 80, 10],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_SERVICE",
+      "people": ["造酒仙官", "掌膳"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "E_PAL": {
+      "name": "瑶池宫",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-67500, -31900, 900],
+      "size_m": [144, 132, 23],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_PAL",
+      "people": ["西王母"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "E_WINE": {
+      "name": "酿酒坊",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-66000, -38200, 1100],
+      "size_m": [31, 25, 10],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_WINE",
+      "people": ["造酒仙官"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_COOK": {
+      "name": "小庖厨",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-60900, -38200, 1100],
+      "size_m": [40, 25, 10],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_COOK",
+      "people": ["小庖厨掌膳"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_HALL": {
+      "name": "宝阁",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-69800, -32000, 900],
+      "size_m": [30, 28, 18],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_HALL",
+      "people": ["西王母"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_TERRACE": {
+      "name": "瑶台",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-73200, -32000, 900],
+      "size_m": [34, 16, 2],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_TERRACE",
+      "people": ["西王母"],
+      "kind": "work",
+      "star_marker": false
+    },
+    "E_NFEAST": {
+      "name": "北宴阁",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-72000, -34800, 900],
+      "size_m": [26, 18, 12],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_NFEAST",
+      "people": ["西王母"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_SFEAST": {
+      "name": "南宴阁",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-73000, -29300, 900],
+      "size_m": [26, 18, 12],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_SFEAST",
+      "people": ["西王母"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_DORM": {
+      "name": "侍女院",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-61600, -34500, 1000],
+      "size_m": [35, 24, 10],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_DORM",
+      "people": ["侍女"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_LIGHT": {
+      "name": "光碧堂",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-66300, -28200, 900],
+      "size_m": [30, 18, 12],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_LIGHT",
+      "people": ["西王母"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_SEVEN": {
+      "name": "七仙女院",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-61900, -28300, 900],
+      "size_m": [40, 28, 11],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_SEVEN",
+      "people": ["七衣仙女"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_SLEEP": {
+      "name": "南湾寝阁洲",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-70000, -26700, 900],
+      "size_m": [31, 25, 14],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_SLEEP",
+      "people": ["西王母"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_PAV": {
+      "name": "洲西南小亭",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-72200, -25000, 900],
+      "size_m": [10, 10, 8],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_PAV",
+      "people": ["西王母"],
+      "kind": "building",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "E_GATE": {
+      "name": "瑶池宫东门",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-59800, -32000, 900],
+      "size_m": [8, 14, 12],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_GATE",
+      "people": [],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "E_YARD": {
+      "name": "东门外回车场",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-56000, -32100, 900],
+      "size_m": [44, 46, 1],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_YARD",
+      "people": ["造父星君"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "E_CLOUD": {
+      "name": "西磴云门",
+      "zone": "TG-E",
+      "sublevel": "L_TG_YaoChi",
+      "world_cm": [-103400, -49600, 4500],
+      "size_m": [7, 5, 8],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_CLOUD",
+      "people": ["金角童子", "银角童子"],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "E_DOU": {
+      "name": "离恨天兜率宫",
+      "zone": "TG-E",
+      "sublevel": "L_TG_DouShuai",
+      "world_cm": [-175600, -134000, 16000],
+      "size_m": [128, 100, 28],
+      "arch_style": "GAR",
+      "fade_group": "FG_TG_E_DOU",
+      "people": ["太上老君", "金角童子", "银角童子"],
+      "kind": "site",
+      "clear_m": 5.0,
+      "star_marker": false
+    },
+    "F_BI": {
+      "name": "壁宿书库",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-84300, -86450.0, 2814.8],
+      "size_m": [30, 11, 10],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_BI",
+      "people": ["壁水貐"],
+      "kind": "building",
+      "clear_m": 4.9,
+      "star_marker": false
+    },
+    "F_SHI": {
+      "name": "室宿工场",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-78900, -86300, 2814.8],
+      "size_m": [18, 10, 11],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_SHI",
+      "people": ["室火猪"],
+      "kind": "building",
+      "clear_m": 4.9,
+      "star_marker": false
+    },
+    "F_WEI": {
+      "name": "危宿望楼",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-42000, -104800, 7800],
+      "size_m": [42, 31, 24],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_WEI",
+      "people": ["危月燕"],
+      "kind": "building",
+      "clear_m": 4.9,
+      "star_marker": false
+    },
+    "F_XU": {
+      "name": "虚宿祭场",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [0, -103600, 8600],
+      "size_m": [100, 70, 9],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_XU",
+      "people": ["虚日鼠"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_NV": {
+      "name": "女宿织院",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [23500, -102000, 7200],
+      "size_m": [82, 64, 14],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_NV",
+      "people": ["女土蝠"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_NIU": {
+      "name": "牛宿牧坡",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [46200, -102600, 7500],
+      "size_m": [208, 90, 14],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_NIU",
+      "people": ["牛金牛"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_DOU": {
+      "name": "斗宿水库",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [74800, -107200, 8600],
+      "size_m": [128, 128, 8],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_DOU",
+      "people": ["斗木獬"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_JI": {
+      "name": "箕宿扬谷场",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [110800, -81200, 5600],
+      "size_m": [96, 70, 11],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_JI",
+      "people": ["箕水豹"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_WEI2": {
+      "name": "尾宿长岭",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [113200, -71400, 4900],
+      "size_m": [90, 54, 12],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_WEI2",
+      "people": ["尾火虎"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_XIN": {
+      "name": "心宿烽台",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [112800, -63300, 4600],
+      "size_m": [50, 40, 19],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_XIN",
+      "people": ["心月狐"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_FANG": {
+      "name": "房宿马场",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [111000, -49700, 1800],
+      "size_m": [156, 172, 16],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_FANG",
+      "people": ["房日兔"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_DI": {
+      "name": "氐宿台基",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [112000, -25500, 2600],
+      "size_m": [86, 66, 12],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_DI",
+      "people": ["氐土貉"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_KANG": {
+      "name": "亢宿风口",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [115000, 12900, 4900],
+      "size_m": [68, 42, 14],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_KANG",
+      "people": ["亢金龙"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_JIAO": {
+      "name": "角宿木栈",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [106000, 64200, 3900],
+      "size_m": [50, 126, 12],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_JIAO",
+      "people": ["角木蛟"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_JING": {
+      "name": "井宿泉谷",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-91200, 86400, 4900],
+      "size_m": [72, 46, 12],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_JING",
+      "people": ["井木犴"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_GUI": {
+      "name": "鬼宿祠",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-69300, 95800, 3900],
+      "size_m": [50, 40, 14],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_GUI",
+      "people": ["鬼金羊"],
+      "kind": "building",
+      "clear_m": 4.9,
+      "star_marker": false
+    },
+    "F_LIU": {
+      "name": "柳宿苗圃",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-44000, 85300, 2800],
+      "size_m": [110, 76, 9],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_LIU",
+      "people": ["柳土獐"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_XING": {
+      "name": "星宿候关坪",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [12200, 81700, 900],
+      "size_m": [110, 50, 10],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_XING",
+      "people": ["星日马"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_ZHANG": {
+      "name": "张宿客厨",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [47600, 91500, 1000],
+      "size_m": [76, 40, 11],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_ZHANG",
+      "people": ["张月鹿"],
+      "kind": "building",
+      "clear_m": 4.9,
+      "star_marker": false
+    },
+    "F_YI": {
+      "name": "翼宿乐坊",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [66400, 91100, 1500],
+      "size_m": [82, 40, 13],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_YI",
+      "people": ["翼火蛇"],
+      "kind": "building",
+      "clear_m": 4.9,
+      "star_marker": false
+    },
+    "F_ZHEN": {
+      "name": "轸宿车场",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [86600, 89400, 2300],
+      "size_m": [120, 72, 14],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_ZHEN",
+      "people": ["轸水蚓"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_KUI": {
+      "name": "奎宿石刻崖",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-113700, -79800, 4200],
+      "size_m": [48, 48, 16],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_KUI",
+      "people": ["奎木狼"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_LOU": {
+      "name": "娄宿牧场",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-114200, -56500, 5100],
+      "size_m": [120, 108, 12],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_LOU",
+      "people": ["娄金狗"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_WEI3": {
+      "name": "胃宿粮仓",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-116000, -7400, 2800],
+      "size_m": [116, 80, 15],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_WEI3",
+      "people": ["胃土雉"],
+      "kind": "building",
+      "clear_m": 4.9,
+      "star_marker": false
+    },
+    "F_MAO": {
+      "name": "昴宿关亭",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-113600, 12100, 4200],
+      "size_m": [52, 34, 12],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_MAO",
+      "people": ["昴日星官"],
+      "kind": "building",
+      "clear_m": 4.9,
+      "star_marker": false
+    },
+    "F_BI2": {
+      "name": "毕宿猎场",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-119300, 32200, 4100],
+      "size_m": [90, 120, 9],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_BI2",
+      "people": ["毕月乌"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_ZI": {
+      "name": "觜宿石隙",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-111700, 52200, 4500],
+      "size_m": [58, 61, 11],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_ZI",
+      "people": ["觜火猴"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_SHEN": {
+      "name": "参宿军营",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-111900, 72200, 5400],
+      "size_m": [100, 86, 14],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_SHEN",
+      "people": ["参水猿"],
+      "kind": "precinct",
+      "star_marker": false
+    },
+    "F_BAY": {
+      "name": "书库避车坪",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-84300, -85150.0, 2814.8],
+      "size_m": [52, 11, 1],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_BAY",
+      "people": ["壁水貐"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "F_YARD": {
+      "name": "工场南坪",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [-76000, -85000, 2814.8],
+      "size_m": [38, 30, 1],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_YARD",
+      "people": ["室火猪"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "F_HAND": {
+      "name": "房宿交马坪",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [98000, -55000, 1200],
+      "size_m": [64, 54, 2],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_HAND",
+      "people": ["房日兔", "造父星君"],
+      "kind": "court",
+      "star_marker": false
+    },
+    "F_GATE": {
+      "name": "山腹南天门",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [34000, 98900, -500],
+      "size_m": [34, 16, 19],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_GATE",
+      "people": ["王灵官", "千里眼", "顺风耳"],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "F_ROOT": {
+      "name": "建木枝梢",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [83800, 18800, 1200],
+      "size_m": [76, 90, 56],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_ROOT",
+      "people": [],
+      "kind": "terrain",
+      "star_marker": false
+    },
+    "F_SE": {
+      "name": "东南麓洞口",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [63700, 110000, -1600],
+      "size_m": [18, 22, 12],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_SE",
+      "people": ["王灵官"],
+      "kind": "gate",
+      "star_marker": false
+    },
+    "F_N": {
+      "name": "北洞口",
+      "zone": "TG-F",
+      "sublevel": "L_TG_SiShan",
+      "world_cm": [34000, 91700, 0],
+      "size_m": [18, 16, 12],
+      "arch_style": "ROC",
+      "fade_group": "FG_TG_F_N",
+      "people": ["千里眼", "顺风耳"],
+      "kind": "gate",
+      "star_marker": false
+    }
+  },
+  "routes": {
+    "KING": {
+      "name": "天津入御道",
+      "points": ["I15", "I54", "TJ_S", [0, 27, 0], "B_TJ", [0, -27, 0], "TJ_N", "TJ_HIGH", "I41", "I01", "A_GATE", "A_FLAT"],
+      "width_m": 9,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "kind": "royal"
+    },
+    "COURT": {
+      "name": "朝天桥至端门",
+      "points": [
+        "I16",
+        [600, 80, 0],
+        [600, 36, 1.76],
+        [600, 12, 2.96],
+        "B_CT",
+        [600, -12, 2.96],
+        [600, -36, 1.76],
+        [600, -80, 0],
+        "BR_W",
+        "BEND_T",
+        "I48"
+      ],
+      "width_m": 10,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "kind": "royal"
+    },
+    "COACH": {
+      "name": "御马监至回车场",
+      "points": ["D_SG", "I53", "I07", "SLOPE_BR", "CARR_LOW", "I47"],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 5,
+      "kind": "royal"
+    },
+    "IMPERIAL": {
+      "name": "宫门至帝居",
+      "points": ["A_GATE", "A_FLAT", [0, -452, 5], "A_BR", [0, -568, 5], [0, -631, 16], [0, -707, 28], "A_FIVE", "A_HOME"],
+      "width_m": 8,
+      "clear_m": 6,
+      "grade_max_pct": 38,
+      "kind": "steps"
+    },
+    "WEST_A": {
+      "name": "湖桥西路",
+      "points": [[0, -568, 5], [-80, -577, 9], [-146, -600, 15]],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 22,
+      "kind": "foot"
+    },
+    "EAST_A": {
+      "name": "湖桥东路",
+      "points": [[0, -568, 5], [82, -580, 10], [110, -594, 15]],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 22,
+      "kind": "foot"
+    },
+    "KITCHEN": {
+      "name": "天厨东垣外膳道",
+      "points": [[225, -744, 35], [225, -580, 20], [225, -510, 15], "I04", [225, -300, 1]],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 12,
+      "kind": "foot"
+    },
+    "GALLERY": {
+      "name": "紫微至瑶池阁道",
+      "points": ["A_GAL", "I05", [-330, -452, 25], "GAL_W", "I06", "GAL_TOP", [-578, -390, 20], [-578, -366, 13], [-610, -364, 11]],
+      "width_m": 4,
+      "clear_m": 4.8,
+      "grade_max_pct": 30,
+      "kind": "gallery"
+    },
+    "POST": {
+      "name": "金阶至文昌驿道",
+      "points": [
+        "I39",
+        "I20",
+        "I57",
+        [-861, -799, 26],
+        "D_STONE",
+        [-773, -799, 26],
+        [-707, -799, 26],
+        [-670, -804, 26],
+        [-640, -810, 26],
+        "POST_E",
+        [-455, -810, 26],
+        [-455, -650, 21],
+        [-470, -610, 19],
+        "GAL_R",
+        "I38",
+        "I02",
+        "WEN_FORK"
+      ],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "kind": "road"
+    },
+    "STABLE": {"name": "驿道接监北门", "points": ["POST_E", "D_NG"], "width_m": 8, "clear_m": 7, "grade_max_pct": 2, "kind": "road"},
+    "GUEST": {
+      "name": "宫东客道",
+      "points": ["WEN_FORK", "I03", "GUEST_R", [-536, -313, 9], [-538, -313, 9]],
+      "width_m": 7,
+      "clear_m": 6.5,
+      "grade_max_pct": 6,
+      "kind": "road"
+    },
+    "DAM": {
+      "name": "南堤闭园绕行",
+      "points": ["GUEST_R", [-524, -221, 8], [-680, -221, 8], [-825, -216, 8.6], "E_BR", [-947, -226, 8.6]],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 9,
+      "kind": "foot"
+    },
+    "TIERS": {
+      "name": "文昌至三台道",
+      "points": [
+        "WEN_FORK",
+        "B_INBR",
+        "B_TOP",
+        [-145, -300, 8],
+        [-45, -300, 4],
+        "I41",
+        [45, -300, 4],
+        [95, -300, 2],
+        "B_LOW",
+        [205, -300, 2],
+        [225, -300, 1],
+        [250, -300, 0],
+        "B_OUTBR",
+        "I51",
+        [332, -300, 0],
+        [386, -426, 0],
+        "B_HUBEN",
+        [476, -648, 0],
+        "I42"
+      ],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 5,
+      "kind": "road"
+    },
+    "CAMP": {"name": "北门独支", "points": ["I42", "I43", "B_DRILL"], "width_m": 6, "clear_m": 7, "grade_max_pct": 8, "kind": "road"},
+    "BARK": {"name": "太微北门", "points": ["I42", "B_NG"], "width_m": 8, "clear_m": 7, "grade_max_pct": 4, "kind": "road"},
+    "HORSE": {
+      "name": "房宿轮牧巡道",
+      "points": ["I42", [780, -648, 0], [850, -648, 4], "I17", "I44", [1032, -533, 16]],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 8,
+      "kind": "road"
+    },
+    "PATROL": {
+      "name": "东太阴门外巡路",
+      "points": [
+        [780, -648, 0],
+        "I45",
+        [780, -325, 0],
+        "TURN_SE",
+        [668, -118, 0],
+        "BEND_T",
+        "TURN_LAW",
+        "YEMEN",
+        "TURN_M",
+        [340, -118, 0],
+        [340, -146, 2],
+        [327, -146, 2]
+      ],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 8,
+      "kind": "road"
+    },
+    "THUNDER": {"name": "雷府西门至东太阴门", "points": ["LEI_IN", "I45", "B_EYIN"], "width_m": 6, "clear_m": 6.5, "grade_max_pct": 4, "kind": "road"},
+    "LAW": {"name": "右执法楼南阶", "points": ["TURN_LAW", [578, -135.5, 0]], "width_m": 4, "clear_m": 4, "grade_max_pct": 4, "kind": "foot"},
+    "YE_E": {"name": "左掖门外支", "points": [[668, -118, 0], "B_EYE"], "width_m": 5, "clear_m": 4, "grade_max_pct": 4, "kind": "foot"},
+    "YE": {"name": "右掖门外支", "points": ["YEMEN", "B_WYE"], "width_m": 5, "clear_m": 4, "grade_max_pct": 4, "kind": "foot"},
+    "MING": {
+      "name": "明堂至桥北",
+      "points": [[382, -124, 1], "TURN_M", [382, -84, 0], "BR_W"],
+      "width_m": 6,
+      "clear_m": 5,
+      "grade_max_pct": 20,
+      "kind": "steps"
+    },
+    "HUA": {
+      "name": "中华门横街",
+      "points": [[780, -325, 0], "B_EHUA", [600, -325, 0], "B_WHUA"],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 3,
+      "kind": "road"
+    },
+    "ALLEY": {"name": "常陈南巡线", "points": ["B_EYIN", "B_WYIN"], "width_m": 5, "clear_m": 4, "grade_max_pct": 4, "kind": "foot"},
+    "GOLD": {"name": "露天金阶", "points": ["I18", [-1002, -828, 26], "I39"], "width_m": 8, "clear_m": 8, "grade_max_pct": 38, "kind": "steps"},
+    "CREEK": {
+      "name": "牧门桥下下场",
+      "points": [[-724, -823, 24], [-731, -817, 22.5], [-731, -807, 21], [-829, -807, 19], "I37", [-829, -775, 18]],
+      "width_m": 4,
+      "clear_m": 5.5,
+      "grade_max_pct": 18,
+      "kind": "foot"
+    },
+    "WEST": {
+      "name": "金阶下西磴",
+      "points": ["I39", "I40", "I08", "I22", "I49", [-970, -300, 9], [-947, -226, 8.6], [-962, -221, 0.6]],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 52,
+      "kind": "steps"
+    },
+    "RIDGE": {
+      "name": "弇山尽头",
+      "points": [[-970, -300, 9], [-951, -335, 21], [-936, -323, 27], "E_RIDGE"],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "kind": "steps"
+    },
+    "FERRY": {
+      "name": "西渡分时摆渡",
+      "points": [[-962, -221, 0.6], [-962, -205, 0.12], [-962, -181, 0.12], [-962, -165, 0.6], "I09"],
+      "width_m": 3,
+      "clear_m": 7,
+      "grade_max_pct": 8,
+      "kind": "ferry"
+    },
+    "RING": {
+      "name": "北岸环池路",
+      "points": [
+        "I49",
+        [-916, -380, 10],
+        [-840, -379, 9.5],
+        [-790, -379, 9.5],
+        [-748, -379, 9.5],
+        [-708, -399, 10],
+        [-685, -389, 10.4],
+        [-678, -365, 10.4]
+      ],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 8,
+      "kind": "foot"
+    },
+    "FRUIT": {
+      "name": "送果廊",
+      "points": [[-790, -391, 10], [-790, -379, 9.5], [-748, -379, 9.5], [-724, -380, 9.5], [-708, -363, 10]],
+      "width_m": 3.5,
+      "clear_m": 4,
+      "grade_max_pct": 8,
+      "kind": "foot"
+    },
+    "SERVE": {
+      "name": "杂役院至北廊",
+      "points": [[-636, -440, 14], [-636, -409, 11], [-636, -361, 10]],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 12,
+      "kind": "foot"
+    },
+    "CLOUD": {
+      "name": "西磴折返石阶",
+      "points": [
+        "I22",
+        [-1002, -500, 18],
+        [-1002, -532, 30],
+        [-1018, -532, 30],
+        [-1018, -492, 45],
+        [-1018, -480, 45],
+        [-1034, -480, 45],
+        "I23"
+      ],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 38,
+      "kind": "steps"
+    },
+    "HIGH": {
+      "name": "云门内阶",
+      "points": ["OTHER", [-1740, -1236, 145], [-1756, -1236, 145], [-1756, -1276, 160], [-1756, -1290, 160]],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 38,
+      "kind": "steps"
+    },
+    "NORTH_C": {
+      "name": "西渡沿河路",
+      "points": ["I09", [-962, -122, 1], "RIVER_C", "I10", "I11", [-441, 48, 0], "ROUTE_W", [-307, 48, 0], [-90, 48, 0], "I13", "I54"],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 7,
+      "kind": "road"
+    },
+    "PRISON": {
+      "name": "贯索北户至天纪西门",
+      "points": [
+        [-531, 35.5, 2],
+        [-531, 29, 2],
+        [-470, 29, 1],
+        [-441, 29, 0],
+        [-441, 48, 0],
+        "ROUTE_W",
+        [-307, 48, 0],
+        [-307, 94, 1],
+        [-281, 94, 1]
+      ],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 7,
+      "kind": "foot"
+    },
+    "OFFICE": {
+      "name": "北门外至天纪南署门",
+      "points": [[-360, 141, 0], [-205, 141, 0], [-205, 135, 1]],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 18,
+      "kind": "steps"
+    },
+    "MARKET": {
+      "name": "西渡接天市西门",
+      "points": ["RIVER_C", [-684, 130, 0], "I50", "C_WG", "WEST_AISLE"],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 6,
+      "kind": "road"
+    },
+    "BERTH": {"name": "北埠登船栈桥", "points": [[-360, 4, 0], "I12"], "width_m": 8, "clear_m": 6.5, "grade_max_pct": 6, "kind": "road"},
+    "CITY_AXIS": {
+      "name": "北埠南北大街",
+      "points": [
+        "I12",
+        "ROUTE_W",
+        [-360, 141, 0],
+        "C_NG",
+        [-360, 160, 0],
+        [-360, 250, 0],
+        [-360, 340, 0],
+        [-360, 430, 0],
+        [-360, 520, 0],
+        "I46"
+      ],
+      "width_m": 8,
+      "clear_m": 6.5,
+      "grade_max_pct": 6,
+      "kind": "road"
+    },
+    "N_HORIZ": {
+      "name": "北横街",
+      "points": ["WEST_AISLE", [-540, 340, 0], [-450, 340, 0], [-360, 340, 0], [-270, 340, 0], [-180, 340, 0], [-90, 340, 0]],
+      "width_m": 8,
+      "clear_m": 6.5,
+      "grade_max_pct": 2,
+      "kind": "road"
+    },
+    "S_HORIZ": {
+      "name": "南横街",
+      "points": [[-639, 430, 0], [-540, 430, 0], [-450, 430, 0], [-360, 430, 0], [-270, 430, 0], [-180, 430, 0], [-90, 430, 0]],
+      "width_m": 8,
+      "clear_m": 6.5,
+      "grade_max_pct": 2,
+      "kind": "road"
+    },
+    "INNER": {
+      "name": "南门内街",
+      "points": [[-636, 620, 0], [-540, 620, 0], [-450, 620, 0], "I46", "CAI_ST", [-180, 620, 0], [-90, 620, 0]],
+      "width_m": 8,
+      "clear_m": 6.5,
+      "grade_max_pct": 2,
+      "kind": "road"
+    },
+    "MONEY": {"name": "玄坛正署北门", "points": ["CAI_IN", "CAI_ST"], "width_m": 6, "clear_m": 5, "grade_max_pct": 2, "kind": "foot"},
+    "CITY_GATE": {"name": "南门中轴", "points": [[-450, 620, 0], "C_SG", "I14"], "width_m": 8, "clear_m": 7, "grade_max_pct": 4, "kind": "road"},
+    "CITY_PASS": {"name": "市道", "points": ["I14", "S_CORNER", "I52", "I34"], "width_m": 8, "clear_m": 7, "grade_max_pct": 6, "kind": "road"},
+    "FLOAT_S": {"name": "津路", "points": ["I34", [0, 280, 0], "I15"], "width_m": 9, "clear_m": 8, "grade_max_pct": 6, "kind": "road"},
+    "ARCH_S": {
+      "name": "朝天道",
+      "points": ["I34", [600, 242, 0], [600, 146, 0], "I16"],
+      "width_m": 10,
+      "clear_m": 9,
+      "grade_max_pct": 6,
+      "kind": "road"
+    },
+    "TREE": {
+      "name": "天河南岸建木接枝",
+      "points": [[600, 146, 0], "I35", [838, 152, 8]],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 12,
+      "kind": "foot"
+    },
+    "SOUTH": {
+      "name": "东南麓穿山门",
+      "points": ["I30", [505, 1054, -11], [365, 1031, -7], [340, 1012, -6], "I31", "I32"],
+      "width_m": 8,
+      "clear_m": 8,
+      "grade_max_pct": 7,
+      "kind": "tunnel"
+    },
+    "CROSS": {"name": "北口先十字后三岔", "points": ["I32", "I33", "I34"], "width_m": 8, "clear_m": 7, "grade_max_pct": 6, "kind": "road"},
+    "RIDGE_S": {
+      "name": "平邪岭内山道",
+      "points": [
+        "I27",
+        [-912, 821, 51],
+        [-845, 825, 50],
+        [-773, 895, 45],
+        [-693, 931, 39],
+        [-440, 907, 27],
+        [122, 864, 7],
+        "I33",
+        [476, 864, 9],
+        [664, 865, 14],
+        [866, 838, 22],
+        "I28",
+        "I29"
+      ],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 18,
+      "kind": "foot"
+    },
+    "RIDGE_E": {
+      "name": "束木山西巡道",
+      "points": [
+        "I29",
+        [1048, 500, 32],
+        [1048, 144, 37],
+        [1048, 0, 35],
+        [1048, -255, 25],
+        [1023, -392, 20],
+        [984, -534, 12],
+        "I44",
+        [986, -563, 12],
+        [1016, -633, 27],
+        [1040, -714, 39],
+        [1040, -812, 52],
+        [1060, -812, 56]
+      ],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 22,
+      "kind": "foot"
+    },
+    "STAGE": {
+      "name": "氐宿支路",
+      "points": [[1048, -255, 25], [1077, -255, 26]],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 20,
+      "kind": "foot"
+    },
+    "PASS_E": {"name": "亢宿支路", "points": [[1048, 144, 37], [1116, 129, 49]], "width_m": 3, "clear_m": 4, "grade_max_pct": 20, "kind": "foot"},
+    "SHOULDER": {
+      "name": "西磴上岔入腰道",
+      "points": ["I40", "I19", [-1084, -735, 34]],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 22,
+      "kind": "foot"
+    },
+    "RIDGE_W": {
+      "name": "劲草腰道",
+      "points": [
+        "I24",
+        [-1084, -735, 34],
+        [-1080, -565, 47],
+        [-1190, -282, 55],
+        [-1210, -193, 49],
+        [-1228, -149, 43],
+        [-1088, -126, 34],
+        [-1088, -74, 28],
+        [-1088, 121, 42],
+        [-1088, 322, 42],
+        [-1074, 522, 47],
+        [-1064, 722, 54],
+        [-1064, 768, 52],
+        "I27"
+      ],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 22,
+      "kind": "foot"
+    },
+    "GRAIN": {
+      "name": "胃宿仓道",
+      "points": [[-1102, -74, 28], [-1088, -74, 28], "I21", [-962, -122, 1]],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 18,
+      "kind": "road"
+    },
+    "WEST_F": {
+      "name": "金阶外段",
+      "points": [[-1116, -952, 0], [-1076, -914, 9], "I18"],
+      "width_m": 8,
+      "clear_m": 8,
+      "grade_max_pct": 38,
+      "kind": "steps"
+    },
+    "ROCK": {"name": "书库起坡共线段", "points": ["I20", "I57"], "width_m": 6, "clear_m": 6.5, "grade_max_pct": 4, "kind": "road"},
+    "PACK": {
+      "name": "换驮至斗宿坝脚",
+      "points": [
+        "I36",
+        [-736, -856, 29.5],
+        [-736, -903, 38],
+        [-618, -960, 53],
+        [-516, -975, 64],
+        [-420, -977, 70],
+        "I25",
+        [0, -957, 82],
+        [235, -960, 70.5],
+        [460, -961, 70],
+        "I26"
+      ],
+      "width_m": 2.4,
+      "clear_m": 3.5,
+      "grade_max_pct": 20,
+      "kind": "pack"
+    },
+    "TOWER": {
+      "name": "危宿望楼石阶",
+      "points": [[-420, -977, 70], [-420, -1032.5, 78]],
+      "width_m": 2.4,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "kind": "steps"
+    },
+    "CLIFF": {
+      "name": "斗坝巡堤止步",
+      "points": ["I26", [748, -968, 69], [748, -1008, 84]],
+      "width_m": 2.4,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "kind": "steps"
+    },
+    "A_STOP": {
+      "name": "虚宿南脊抵北墙",
+      "points": [[0, -957, 82], "I56", [0, -879, 62]],
+      "width_m": 2.4,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "kind": "steps"
+    },
+    "DROP": {"name": "下车步行入东门", "points": ["I55", "E_GATE"], "width_m": 4, "clear_m": 4, "grade_max_pct": 0, "kind": "foot"},
+    "CHEF": {
+      "name": "天厨援宴走地面",
+      "points": ["GUEST_R", [-524, -385, 10], [-560, -385, 10.1], [-584, -385, 11], [-589, -385, 11]],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 8,
+      "kind": "foot"
+    },
+    "LOWLAND": {
+      "name": "草谷下送",
+      "points": [[1040, -812, 52], [1042, -775, 53], [1108, -777, 56]],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 18,
+      "kind": "foot"
+    },
+    "HEART": {
+      "name": "心宿登台",
+      "points": [[1016, -633, 27], [1103, -633, 46]],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 24,
+      "kind": "foot"
+    },
+    "TAIL": {
+      "name": "尾宿登脊",
+      "points": [[1040, -714, 39], [1087, -714, 49]],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 24,
+      "kind": "foot"
+    },
+    "SHRINE": {
+      "name": "鬼宿祠阶",
+      "points": [[-693, 931, 39], [-693, 938, 40]],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 22,
+      "kind": "steps"
+    },
+    "STAR": {"name": "候关坪南口", "points": [[122, 864, 7], [122, 842, 9]], "width_m": 4, "clear_m": 4, "grade_max_pct": 12, "kind": "foot"},
+    "ZHEN": {
+      "name": "轸宿车场北口",
+      "points": [[866, 838, 22], [866, 858, 23]],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 8,
+      "kind": "road"
+    },
+    "WEAVE": {
+      "name": "织院南门",
+      "points": [[235, -960, 70.5], [235, -988, 72]],
+      "width_m": 2.4,
+      "clear_m": 4,
+      "grade_max_pct": 8,
+      "kind": "pack"
+    },
+    "OX": {
+      "name": "牛宿南门",
+      "points": [[460, -961, 70], [460, -981, 72]],
+      "width_m": 2.4,
+      "clear_m": 4,
+      "grade_max_pct": 12,
+      "kind": "pack"
+    }
+  },
+  "cross_zone_interfaces": {
+    "H01": {
+      "name": "石罅东界",
+      "kind": "water",
+      "world_m": [-1060, -193, -0.28],
+      "width_m": 20,
+      "clear_m": 4.43,
+      "grade_max_pct": 0.25,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1400000, -1033000, -280],
+          "section_local_mm": [[-1400000, -1043000, -3400], [-1400000, -1023000, -3400], [-1400000, -1023000, 1030], [-1400000, -1043000, 1030]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-360000, 127000, -9280],
+          "section_local_mm": [[-360000, 117000, -12400], [-360000, 137000, -12400], [-360000, 137000, -7970], [-360000, 117000, -7970]]
+        }
+      ],
+      "direction_refs": ["SOURCE", "H01"]
+    },
+    "H02": {
+      "name": "干流折东南",
+      "kind": "water",
+      "world_m": [-500, -183, -0.94],
+      "width_m": 36,
+      "clear_m": 4.35,
+      "grade_max_pct": 0.3,
+      "ends": [
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [200000, 137000, -9940],
+          "section_local_mm": [[204818, 119657, -13100], [195182, 154343, -13100], [195182, 154343, -8750], [204818, 119657, -8750]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-1100000, 17000, -940],
+          "section_local_mm": [[-1095182, -343, -4100], [-1104818, 34343, -4100], [-1104818, 34343, 250], [-1095182, -343, 250]]
+        }
+      ],
+      "direction_refs": ["SPLIT", "H02"]
+    },
+    "H03": {
+      "name": "束木西麓界",
+      "kind": "water",
+      "world_m": [920, 0, -4.35],
+      "width_m": 40,
+      "clear_m": 5.9,
+      "grade_max_pct": 1,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [320000, 200000, -4350],
+          "section_local_mm": [[320000, 180000, -8300], [320000, 220000, -8300], [320000, 220000, -2400], [320000, 180000, -2400]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [580000, -840000, -4350],
+          "section_local_mm": [[580000, -860000, -8300], [580000, -820000, -8300], [580000, -820000, -2400], [580000, -860000, -2400]]
+        }
+      ],
+      "direction_refs": ["CT", "H03"]
+    },
+    "H04": {
+      "name": "文昌南引水界",
+      "kind": "water",
+      "world_m": [-500, -224, -0.91],
+      "width_m": 9,
+      "clear_m": 4.13,
+      "grade_max_pct": 0.2,
+      "ends": [
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [200000, 96000, -9910],
+          "section_local_mm": [[197064, 92590, -12900], [202936, 99410, -12900], [202936, 99410, -8770], [197064, 92590, -8770]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-1100000, -24000, -910],
+          "section_local_mm": [[-1102936, -27410, -3900], [-1097064, -20590, -3900], [-1097064, -20590, 230], [-1102936, -27410, 230]]
+        }
+      ],
+      "direction_refs": ["SPLIT", "H04"]
+    },
+    "H05": {
+      "name": "引渠过三台北界",
+      "kind": "water",
+      "world_m": [-360, -340, -1.02],
+      "width_m": 9,
+      "clear_m": 3.9,
+      "grade_max_pct": 0.1,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-960000, -140000, -1020],
+          "section_local_mm": [[-963514, -142811, -3800], [-956486, -137189, -3800], [-956486, -137189, 100], [-963514, -142811, 100]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [200000, 470000, -27020],
+          "section_local_mm": [[196486, 467189, -29800], [203514, 472811, -29800], [203514, 472811, -25900], [196486, 467189, -25900]]
+        }
+      ],
+      "direction_refs": ["IN_BR", "H05"]
+    },
+    "H06": {
+      "name": "引渠过宫区西界",
+      "kind": "water",
+      "world_m": [-280, -510, -1.13],
+      "width_m": 9,
+      "clear_m": 3.6,
+      "grade_max_pct": 0.1,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [280000, 300000, -27130],
+          "section_local_mm": [[276592, 297062, -29650], [283408, 302938, -29650], [283408, 302938, -26050], [276592, 297062, -26050]]
+        },
+        {
+          "sublevel": "L_TG_ZiWei",
+          "local_mm": [-280000, 0, -1130],
+          "section_local_mm": [[-283408, -2938, -3650], [-276592, 2938, -3650], [-276592, 2938, -50], [-283408, -2938, -50]]
+        }
+      ],
+      "direction_refs": ["GAL_IN", "H06"]
+    },
+    "H07": {
+      "name": "东出宫区",
+      "kind": "water",
+      "world_m": [240, -510, -1.56],
+      "width_m": 10,
+      "clear_m": 3.68,
+      "grade_max_pct": 0.25,
+      "ends": [
+        {
+          "sublevel": "L_TG_ZiWei",
+          "local_mm": [240000, 0, -1560],
+          "section_local_mm": [[240000, -5000, -4200], [240000, 5000, -4200], [240000, 5000, -520], [240000, -5000, -520]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-360000, -310000, -1560],
+          "section_local_mm": [[-360000, -315000, -4200], [-360000, -305000, -4200], [-360000, -305000, -520], [-360000, -315000, -520]]
+        }
+      ],
+      "direction_refs": ["OUTLET", "H07"]
+    },
+    "H08": {
+      "name": "驿溪入关",
+      "kind": "water",
+      "world_m": [-842, -810, 21],
+      "width_m": 4,
+      "clear_m": 2.4,
+      "grade_max_pct": 40,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1182000, -1650000, 21000],
+          "section_local_mm": [[-1180000, -1650000, 20000], [-1184000, -1650000, 20000], [-1184000, -1650000, 22400], [-1180000, -1650000, 22400]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-282000, 0, -5000],
+          "section_local_mm": [[-280000, 0, -6000], [-284000, 0, -6000], [-284000, 0, -3600], [-280000, 0, -3600]]
+        }
+      ],
+      "direction_refs": ["DIV", "H08"]
+    },
+    "H09": {
+      "name": "饮马塘南涧",
+      "kind": "water",
+      "world_m": [-916, -610, 12],
+      "width_m": 4,
+      "clear_m": 3.1,
+      "grade_max_pct": 2.5,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-356000, 200000, -14000],
+          "section_local_mm": [[-354017, 200259, -15500], [-357983, 199741, -15500], [-357983, 199741, -12400], [-354017, 200259, -12400]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-216000, -290000, 3000],
+          "section_local_mm": [[-214017, -289741, 1500], [-217983, -290259, 1500], [-217983, -290259, 4600], [-214017, -289741, 4600]]
+        }
+      ],
+      "direction_refs": ["DRINK", "H09"]
+    },
+    "H11": {
+      "name": "西段崖下清渠",
+      "kind": "water",
+      "world_m": [-732, -826, 25.9],
+      "width_m": 2,
+      "clear_m": 2.2,
+      "grade_max_pct": 3,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1072000, -1666000, 25900],
+          "section_local_mm": [[-1072000, -1667000, 24900], [-1072000, -1665000, 24900], [-1072000, -1665000, 27100], [-1072000, -1667000, 27100]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-172000, -16000, -100],
+          "section_local_mm": [[-172000, -17000, -1100], [-172000, -15000, -1100], [-172000, -15000, 1100], [-172000, -17000, 1100]]
+        }
+      ],
+      "direction_refs": ["DIV", "H11"]
+    },
+    "H10": {
+      "name": "翠水南下",
+      "kind": "water",
+      "world_m": [-514, -610, 19],
+      "width_m": 3,
+      "clear_m": 2.2,
+      "grade_max_pct": 8,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [46000, 200000, -7000],
+          "section_local_mm": [[47500, 200000, -8000], [44500, 200000, -8000], [44500, 200000, -5800], [47500, 200000, -5800]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [186000, -290000, 10000],
+          "section_local_mm": [[187500, -290000, 9000], [184500, -290000, 9000], [184500, -290000, 11200], [187500, -290000, 11200]]
+        }
+      ],
+      "direction_refs": ["GREEN_SRC", "H10"]
+    },
+    "I01": {
+      "name": "御道北接阊阖",
+      "kind": "road",
+      "world_m": [0, -340, 4],
+      "width_m": 9,
+      "clear_m": 7,
+      "grade_max_pct": 0,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-600000, -140000, 4000],
+          "section_local_mm": [[-604500, -140000, 4000], [-595500, -140000, 4000], [-595500, -140000, 11000], [-604500, -140000, 11000]]
+        },
+        {
+          "sublevel": "L_TG_ZiWei",
+          "local_mm": [0, 170000, 4000],
+          "section_local_mm": [[-4500, 170000, 4000], [4500, 170000, 4000], [4500, 170000, 11000], [-4500, 170000, 11000]]
+        }
+      ],
+      "direction_refs": ["I41", "I01"]
+    },
+    "I02": {
+      "name": "驿道下接三台",
+      "kind": "road",
+      "world_m": [-470, -340, 9.2],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [90000, 470000, -16800],
+          "section_local_mm": [[94000, 470000, -16800], [86000, 470000, -16800], [86000, 470000, -9800], [94000, 470000, -9800]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-1070000, -140000, 9200],
+          "section_local_mm": [[-1066000, -140000, 9200], [-1074000, -140000, 9200], [-1074000, -140000, 16200], [-1066000, -140000, 16200]]
+        }
+      ],
+      "direction_refs": ["I38", "I02"]
+    },
+    "I03": {
+      "name": "客道与南堤岔",
+      "kind": "road",
+      "world_m": [-500, -300, 8],
+      "width_m": 7,
+      "clear_m": 6.5,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-1100000, -100000, 8000],
+          "section_local_mm": [[-1100000, -96500, 8000], [-1100000, -103500, 8000], [-1100000, -103500, 14500], [-1100000, -96500, 14500]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [200000, 20000, -1000],
+          "section_local_mm": [[200000, 23500, -1000], [200000, 16500, -1000], [200000, 16500, 5500], [200000, 23500, 5500]]
+        }
+      ],
+      "direction_refs": ["WEN_FORK", "I03"]
+    },
+    "I04": {
+      "name": "天厨膳道",
+      "kind": "foot",
+      "world_m": [225, -340, 1],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 12,
+      "ends": [
+        {
+          "sublevel": "L_TG_ZiWei",
+          "local_mm": [225000, 170000, 1000],
+          "section_local_mm": [[227000, 170000, 1000], [223000, 170000, 1000], [223000, 170000, 5000], [227000, 170000, 5000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-375000, -140000, 1000],
+          "section_local_mm": [[-373000, -140000, 1000], [-377000, -140000, 1000], [-377000, -140000, 5000], [-373000, -140000, 5000]]
+        }
+      ],
+      "direction_refs": [[225, -510, 15], "I04"]
+    },
+    "I05": {
+      "name": "阁道东跨引渠",
+      "kind": "gallery",
+      "world_m": [-280, -458, 25],
+      "width_m": 4,
+      "clear_m": 4.8,
+      "grade_max_pct": 5,
+      "ends": [
+        {
+          "sublevel": "L_TG_ZiWei",
+          "local_mm": [-280000, 52000, 25000],
+          "section_local_mm": [[-279317, 53880, 25000], [-280683, 50120, 25000], [-280683, 50120, 29800], [-279317, 53880, 29800]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [280000, 352000, -1000],
+          "section_local_mm": [[280683, 353880, -1000], [279317, 350120, -1000], [279317, 350120, 3800], [280683, 353880, 3800]]
+        }
+      ],
+      "direction_refs": ["A_GAL", "I05"]
+    },
+    "I06": {
+      "name": "阁道西跨驿路",
+      "kind": "gallery",
+      "world_m": [-500, -452, 25],
+      "width_m": 4,
+      "clear_m": 4.8,
+      "grade_max_pct": 5,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [60000, 358000, -1000],
+          "section_local_mm": [[60000, 360000, -1000], [60000, 356000, -1000], [60000, 356000, 3800], [60000, 360000, 3800]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [200000, -132000, 16000],
+          "section_local_mm": [[200000, -130000, 16000], [200000, -134000, 16000], [200000, -134000, 20800], [200000, -130000, 20800]]
+        }
+      ],
+      "direction_refs": ["GAL_W", "I06"]
+    },
+    "I07": {
+      "name": "御马监单车坡",
+      "kind": "road",
+      "world_m": [-560, -610, 20],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 5,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [0, 200000, -6000],
+          "section_local_mm": [[3000, 200000, -6000], [-3000, 200000, -6000], [-3000, 200000, 500], [3000, 200000, 500]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [140000, -290000, 11000],
+          "section_local_mm": [[143000, -290000, 11000], [137000, -290000, 11000], [137000, -290000, 17500], [143000, -290000, 17500]]
+        }
+      ],
+      "direction_refs": ["I53", "I07"]
+    },
+    "I08": {
+      "name": "西磴下段",
+      "kind": "steps",
+      "world_m": [-970, -610, 21],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-410000, 200000, -5000],
+          "section_local_mm": [[-408000, 200000, -5000], [-412000, 200000, -5000], [-412000, 200000, -1000], [-408000, 200000, -1000]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-270000, -290000, 12000],
+          "section_local_mm": [[-268000, -290000, 12000], [-272000, -290000, 12000], [-272000, -290000, 16000], [-268000, -290000, 16000]]
+        }
+      ],
+      "direction_refs": ["I40", "I08"]
+    },
+    "I09": {
+      "name": "西渡南岸",
+      "kind": "foot",
+      "world_m": [-962, -160, 1],
+      "width_m": 3,
+      "clear_m": 4,
+      "grade_max_pct": 12,
+      "ends": [
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-262000, 160000, -8000],
+          "section_local_mm": [[-260500, 160000, -8000], [-263500, 160000, -8000], [-263500, 160000, -4000], [-260500, 160000, -4000]]
+        },
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [-602000, -500000, 1000],
+          "section_local_mm": [[-600500, -500000, 1000], [-603500, -500000, 1000], [-603500, -500000, 5000], [-600500, -500000, 5000]]
+        }
+      ],
+      "direction_refs": [[-962, -165, 0.6], "I09"]
+    },
+    "I10": {
+      "name": "北埠沿河西折",
+      "kind": "road",
+      "world_m": [-500, -54, 1.5],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 7,
+      "ends": [
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [-140000, -394000, 1500],
+          "section_local_mm": [[-139364, -396932, 1500], [-140636, -391068, 1500], [-140636, -391068, 8000], [-139364, -396932, 8000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-1100000, 146000, 1500],
+          "section_local_mm": [[-1099364, 143068, 1500], [-1100636, 148932, 1500], [-1100636, 148932, 8000], [-1099364, 143068, 8000]]
+        }
+      ],
+      "direction_refs": ["RIVER_C", "I10"]
+    },
+    "I11": {
+      "name": "沿河路进北埠",
+      "kind": "road",
+      "world_m": [-441, 24, 0],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 7,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-1041000, 224000, 0],
+          "section_local_mm": [[-1038607, 222190, 0], [-1043393, 225810, 0], [-1043393, 225810, 6500], [-1038607, 222190, 6500]]
+        },
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [-81000, -316000, 0],
+          "section_local_mm": [[-78607, -317810, 0], [-83393, -314190, 0], [-83393, -314190, 6500], [-78607, -317810, 6500]]
+        }
+      ],
+      "direction_refs": ["I10", "I11"]
+    },
+    "I12": {
+      "name": "北埠驳岸",
+      "kind": "road",
+      "world_m": [-360, 24, 0],
+      "width_m": 8,
+      "clear_m": 6.5,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-960000, 224000, 0],
+          "section_local_mm": [[-956000, 224000, 0], [-964000, 224000, 0], [-964000, 224000, 6500], [-956000, 224000, 6500]]
+        },
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [0, -316000, 0],
+          "section_local_mm": [[4000, -316000, 0], [-4000, -316000, 0], [-4000, -316000, 6500], [4000, -316000, 6500]]
+        }
+      ],
+      "direction_refs": [[-360, 4, 0], "I12"]
+    },
+    "I13": {
+      "name": "沿河路抵天津",
+      "kind": "road",
+      "world_m": [-60, 48, 0],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 3,
+      "ends": [
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [300000, -292000, 0],
+          "section_local_mm": [[300000, -295000, 0], [300000, -289000, 0], [300000, -289000, 6500], [300000, -295000, 6500]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-660000, 248000, 0],
+          "section_local_mm": [[-660000, 245000, 0], [-660000, 251000, 0], [-660000, 251000, 6500], [-660000, 245000, 6500]]
+        }
+      ],
+      "direction_refs": [[-90, 48, 0], "I13"]
+    },
+    "I14": {
+      "name": "天市南门市道",
+      "kind": "road",
+      "world_m": [-450, 742, 0],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [-90000, 402000, 0],
+          "section_local_mm": [[-86000, 402000, 0], [-94000, 402000, 0], [-94000, 402000, 7000], [-86000, 402000, 7000]]
+        },
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [-90000, 402000, 0],
+          "section_local_mm": [[-86000, 402000, 0], [-94000, 402000, 0], [-94000, 402000, 7000], [-86000, 402000, 7000]]
+        }
+      ],
+      "direction_refs": ["C_SG", "I14"]
+    },
+    "I15": {
+      "name": "津路南引",
+      "kind": "road",
+      "world_m": [0, 84, 0],
+      "width_m": 9,
+      "clear_m": 8,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-340000, -756000, 0],
+          "section_local_mm": [[-344500, -756000, 0], [-335500, -756000, 0], [-335500, -756000, 8000], [-344500, -756000, 8000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-600000, 284000, 0],
+          "section_local_mm": [[-604500, 284000, 0], [-595500, 284000, 0], [-595500, 284000, 8000], [-604500, 284000, 8000]]
+        }
+      ],
+      "direction_refs": ["I15", "I54"]
+    },
+    "I16": {
+      "name": "朝天桥南引",
+      "kind": "road",
+      "world_m": [600, 84, 0],
+      "width_m": 10,
+      "clear_m": 9,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [260000, -756000, 0],
+          "section_local_mm": [[255000, -756000, 0], [265000, -756000, 0], [265000, -756000, 9000], [255000, -756000, 9000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [0, 284000, 0],
+          "section_local_mm": [[-5000, 284000, 0], [5000, 284000, 0], [5000, 284000, 9000], [-5000, 284000, 9000]]
+        }
+      ],
+      "direction_refs": ["I16", [600, 80, 0]]
+    },
+    "I17": {
+      "name": "房宿轮牧东路",
+      "kind": "road",
+      "world_m": [920, -580, 8],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 8,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [320000, -380000, 8000],
+          "section_local_mm": [[322787, -382869, 8000], [317213, -377131, 8000], [317213, -377131, 15000], [322787, -382869, 15000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [580000, -1420000, 8000],
+          "section_local_mm": [[582787, -1422869, 8000], [577213, -1417131, 8000], [577213, -1417131, 15000], [582787, -1422869, 15000]]
+        }
+      ],
+      "direction_refs": [[850, -648, 4], "I17"]
+    },
+    "I18": {
+      "name": "金阶入双阙",
+      "kind": "steps",
+      "world_m": [-1060, -886, 14],
+      "width_m": 8,
+      "clear_m": 8,
+      "grade_max_pct": 38,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1400000, -1726000, 14000],
+          "section_local_mm": [[-1397172, -1728828, 14000], [-1402828, -1723172, 14000], [-1402828, -1723172, 22000], [-1397172, -1728828, 22000]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-500000, -76000, -12000],
+          "section_local_mm": [[-497172, -78828, -12000], [-502828, -73172, -12000], [-502828, -73172, -4000], [-497172, -78828, -4000]]
+        }
+      ],
+      "direction_refs": ["I18", [-1002, -828, 26]]
+    },
+    "I19": {
+      "name": "奎壁山口接西磴",
+      "kind": "foot",
+      "world_m": [-1060, -735, 30],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 22,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-500000, 75000, 4000],
+          "section_local_mm": [[-500000, 77000, 4000], [-500000, 73000, 4000], [-500000, 73000, 8000], [-500000, 77000, 8000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1400000, -1575000, 30000],
+          "section_local_mm": [[-1400000, -1573000, 30000], [-1400000, -1577000, 30000], [-1400000, -1577000, 34000], [-1400000, -1573000, 34000]]
+        }
+      ],
+      "direction_refs": ["I40", "I19"]
+    },
+    "I20": {
+      "name": "石桥西分车道",
+      "kind": "road",
+      "world_m": [-923, -810, 24.8],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 4,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-363000, 0, -1200],
+          "section_local_mm": [[-363000, -3000, -1200], [-363000, 3000, -1200], [-363000, 3000, 5300], [-363000, -3000, 5300]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1263000, -1650000, 24800],
+          "section_local_mm": [[-1263000, -1653000, 24800], [-1263000, -1647000, 24800], [-1263000, -1647000, 31300], [-1263000, -1653000, 31300]]
+        }
+      ],
+      "direction_refs": ["I20", "I57"]
+    },
+    "I21": {
+      "name": "胃仓下西渡",
+      "kind": "road",
+      "world_m": [-1060, -52, 22],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 18,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1400000, -892000, 22000],
+          "section_local_mm": [[-1398147, -894359, 22000], [-1401853, -889641, 22000], [-1401853, -889641, 28500], [-1398147, -894359, 28500]]
+        },
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [-700000, -392000, 22000],
+          "section_local_mm": [[-698147, -394359, 22000], [-701853, -389641, 22000], [-701853, -389641, 28500], [-698147, -394359, 28500]]
+        }
+      ],
+      "direction_refs": [[-1088, -74, 28], "I21"]
+    },
+    "I22": {
+      "name": "西磴中段折返",
+      "kind": "steps",
+      "world_m": [-970, -500, 18],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "ends": [
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-270000, -180000, 9000],
+          "section_local_mm": [[-268000, -180000, 9000], [-272000, -180000, 9000], [-272000, -180000, 13000], [-268000, -180000, 13000]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-270000, -180000, 9000],
+          "section_local_mm": [[-268000, -180000, 9000], [-272000, -180000, 9000], [-272000, -180000, 13000], [-268000, -180000, 13000]]
+        }
+      ],
+      "direction_refs": ["I08", "I22"]
+    },
+    "I23": {
+      "name": "云门内移交",
+      "kind": "portal",
+      "world_m": [-1034, -496, 45],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 0,
+      "ends": [
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-334000, -176000, 36000],
+          "section_local_mm": [[-336000, -176000, 36000], [-332000, -176000, 36000], [-332000, -176000, 41000], [-336000, -176000, 41000]]
+        },
+        {
+          "sublevel": "L_TG_DouShuai",
+          "local_mm": [16000, 120000, -15000],
+          "section_local_mm": [[14000, 120000, -15000], [18000, 120000, -15000], [18000, 120000, -10000], [14000, 120000, -10000]]
+        }
+      ],
+      "target_m": [-1740, -1220, 145],
+      "translation_m": [-706, -724, 100],
+      "note": "直段内切换，双向保朝向",
+      "direction_refs": [[-1034, -480, 45], "I23"]
+    },
+    "I24": {
+      "name": "奎壁上口",
+      "kind": "foot",
+      "world_m": [-1105, -833, 40],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 22,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1445000, -1673000, 40000],
+          "section_local_mm": [[-1443044, -1673419, 40000], [-1446956, -1672581, 40000], [-1446956, -1672581, 44000], [-1443044, -1673419, 44000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1445000, -1673000, 40000],
+          "section_local_mm": [[-1443044, -1673419, 40000], [-1446956, -1672581, 40000], [-1446956, -1672581, 44000], [-1443044, -1673419, 44000]]
+        }
+      ],
+      "direction_refs": ["I24", [-1084, -735, 34]]
+    },
+    "I25": {
+      "name": "虚宿低鞍",
+      "kind": "pack",
+      "world_m": [-80, -960, 82],
+      "width_m": 2.4,
+      "clear_m": 3.5,
+      "grade_max_pct": 20,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-420000, -1800000, 82000],
+          "section_local_mm": [[-419940, -1801199, 82000], [-420060, -1798801, 82000], [-420060, -1798801, 85500], [-419940, -1801199, 85500]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-420000, -1800000, 82000],
+          "section_local_mm": [[-419940, -1801199, 82000], [-420060, -1798801, 82000], [-420060, -1798801, 85500], [-419940, -1801199, 85500]]
+        }
+      ],
+      "direction_refs": [[-420, -977, 70], "I25"]
+    },
+    "I26": {
+      "name": "斗宿坝脚终点",
+      "kind": "pack",
+      "world_m": [748, -963, 69],
+      "width_m": 2.4,
+      "clear_m": 3.5,
+      "grade_max_pct": 20,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [408000, -1803000, 69000],
+          "section_local_mm": [[407992, -1804200, 69000], [408008, -1801800, 69000], [408008, -1801800, 72500], [407992, -1804200, 72500]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [408000, -1803000, 69000],
+          "section_local_mm": [[407992, -1804200, 69000], [408008, -1801800, 69000], [408008, -1801800, 72500], [407992, -1804200, 72500]]
+        }
+      ],
+      "note": "断止，不跨斗箕岩峡",
+      "direction_refs": [[460, -961, 70], "I26"]
+    },
+    "I27": {
+      "name": "参井西南鞍",
+      "kind": "foot",
+      "world_m": [-988, 830, 50],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 18,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1328000, -10000, 50000],
+          "section_local_mm": [[-1328235, -11986, 50000], [-1327765, -8014, 50000], [-1327765, -8014, 54000], [-1328235, -11986, 54000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1328000, -10000, 50000],
+          "section_local_mm": [[-1328235, -11986, 50000], [-1327765, -8014, 50000], [-1327765, -8014, 54000], [-1328235, -11986, 54000]]
+        }
+      ],
+      "direction_refs": ["I27", [-912, 821, 51]]
+    },
+    "I28": {
+      "name": "轸角东肩",
+      "kind": "foot",
+      "world_m": [958, 818, 28],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 18,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [618000, -22000, 28000],
+          "section_local_mm": [[617575, -23954, 28000], [618425, -20046, 28000], [618425, -20046, 32000], [617575, -23954, 32000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [618000, -22000, 28000],
+          "section_local_mm": [[617575, -23954, 28000], [618425, -20046, 28000], [618425, -20046, 32000], [617575, -23954, 32000]]
+        }
+      ],
+      "direction_refs": [[866, 838, 22], "I28"]
+    },
+    "I29": {
+      "name": "角宿栈南口",
+      "kind": "foot",
+      "world_m": [1060, 705, 34],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 22,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [720000, -135000, 34000],
+          "section_local_mm": [[718515, -136340, 34000], [721485, -133660, 34000], [721485, -133660, 38000], [718515, -136340, 38000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [720000, -135000, 34000],
+          "section_local_mm": [[718515, -136340, 34000], [721485, -133660, 34000], [721485, -133660, 38000], [718515, -136340, 38000]]
+        }
+      ],
+      "direction_refs": ["I28", "I29"]
+    },
+    "I30": {
+      "name": "东南麓入洞",
+      "kind": "tunnel",
+      "world_m": [637.0, 1100.0, -16.0],
+      "width_m": 8,
+      "clear_m": 8,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [297000, 260000, -16000],
+          "section_local_mm": [[295684, 263777, -16000], [298316, 256223, -16000], [298316, 256223, -8000], [295684, 263777, -8000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [297000, 260000, -16000],
+          "section_local_mm": [[295684, 263777, -16000], [298316, 256223, -16000], [298316, 256223, -8000], [295684, 263777, -8000]]
+        }
+      ],
+      "direction_refs": ["I30", [505, 1054, -11]]
+    },
+    "I31": {
+      "name": "山腹关门",
+      "kind": "tunnel",
+      "world_m": [340.0, 989.0, -5.0],
+      "width_m": 8,
+      "clear_m": 8,
+      "grade_max_pct": 7,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [0, 149000, -5000],
+          "section_local_mm": [[-4000, 149000, -5000], [4000, 149000, -5000], [4000, 149000, 3000], [-4000, 149000, 3000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [0, 149000, -5000],
+          "section_local_mm": [[-4000, 149000, -5000], [4000, 149000, -5000], [4000, 149000, 3000], [-4000, 149000, 3000]]
+        }
+      ],
+      "direction_refs": [[340, 1012, -6], "I31"]
+    },
+    "I32": {
+      "name": "北洞口",
+      "kind": "tunnel",
+      "world_m": [340.0, 917.0, 0.0],
+      "width_m": 8,
+      "clear_m": 8,
+      "grade_max_pct": 7,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [0, 77000, 0],
+          "section_local_mm": [[-4000, 77000, 0], [4000, 77000, 0], [4000, 77000, 8000], [-4000, 77000, 8000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [0, 77000, 0],
+          "section_local_mm": [[-4000, 77000, 0], [4000, 77000, 0], [4000, 77000, 8000], [-4000, 77000, 8000]]
+        }
+      ],
+      "direction_refs": ["I31", "I32"]
+    },
+    "I33": {
+      "name": "岭内山道十字",
+      "kind": "road",
+      "world_m": [340, 864, 3],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [0, 24000, 3000],
+          "section_local_mm": [[-4000, 24000, 3000], [4000, 24000, 3000], [4000, 24000, 10000], [-4000, 24000, 10000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [0, 24000, 3000],
+          "section_local_mm": [[-4000, 24000, 3000], [4000, 24000, 3000], [4000, 24000, 10000], [-4000, 24000, 10000]]
+        }
+      ],
+      "direction_refs": ["I32", "I33"]
+    },
+    "I34": {
+      "name": "盆地三岔",
+      "kind": "road",
+      "world_m": [340, 738, 0],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [0, -102000, 0],
+          "section_local_mm": [[-4000, -102000, 0], [4000, -102000, 0], [4000, -102000, 7000], [-4000, -102000, 7000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [0, -102000, 0],
+          "section_local_mm": [[-4000, -102000, 0], [4000, -102000, 0], [4000, -102000, 7000], [-4000, -102000, 7000]]
+        }
+      ],
+      "direction_refs": ["I33", "I34"]
+    },
+    "I35": {
+      "name": "建木南岸枝路",
+      "kind": "foot",
+      "world_m": [810, 146, 5],
+      "width_m": 4,
+      "clear_m": 5,
+      "grade_max_pct": 12,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [470000, -694000, 5000],
+          "section_local_mm": [[470000, -696000, 5000], [470000, -692000, 5000], [470000, -692000, 10000], [470000, -696000, 10000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [470000, -694000, 5000],
+          "section_local_mm": [[470000, -696000, 5000], [470000, -692000, 5000], [470000, -692000, 10000], [470000, -696000, 10000]]
+        }
+      ],
+      "note": "仅接枝干，根与跨海段由外域承接",
+      "direction_refs": [[600, 146, 0], "I35"]
+    },
+    "I36": {
+      "name": "工场东换驮",
+      "kind": "pack",
+      "world_m": [-741, -850, 28.148],
+      "width_m": 2.4,
+      "clear_m": 3.5,
+      "grade_max_pct": 20,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1081000, -1690000, 28148],
+          "section_local_mm": [[-1081922, -1690768, 28148], [-1080078, -1689232, 28148], [-1080078, -1689232, 31648], [-1081922, -1690768, 31648]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1081000, -1690000, 28148],
+          "section_local_mm": [[-1081922, -1690768, 28148], [-1080078, -1689232, 28148], [-1080078, -1689232, 31648], [-1081922, -1690768, 31648]]
+        }
+      ],
+      "direction_refs": ["I36", [-736, -856, 29.5]]
+    },
+    "I37": {
+      "name": "驿桥下牧道",
+      "kind": "foot",
+      "world_m": [-829, -799, 19],
+      "width_m": 4,
+      "clear_m": 5.5,
+      "grade_max_pct": 13,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-269000, 11000, -7000],
+          "section_local_mm": [[-267000, 11000, -7000], [-271000, 11000, -7000], [-271000, 11000, -1500], [-267000, 11000, -1500]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-269000, 11000, -7000],
+          "section_local_mm": [[-267000, 11000, -7000], [-271000, 11000, -7000], [-271000, 11000, -1500], [-267000, 11000, -1500]]
+        }
+      ],
+      "direction_refs": [[-829, -807, 19], "I37"]
+    },
+    "I38": {
+      "name": "文昌西门外",
+      "kind": "road",
+      "world_m": [-470, -380, 10.5],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [90000, 430000, -15500],
+          "section_local_mm": [[94000, 430000, -15500], [86000, 430000, -15500], [86000, 430000, -8500], [94000, 430000, -8500]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [90000, 430000, -15500],
+          "section_local_mm": [[94000, 430000, -15500], [86000, 430000, -15500], [86000, 430000, -8500], [94000, 430000, -8500]]
+        }
+      ],
+      "direction_refs": ["GAL_R", "I38"]
+    },
+    "I39": {
+      "name": "金阶尽头",
+      "kind": "road",
+      "world_m": [-970, -810, 26],
+      "width_m": 8,
+      "clear_m": 8,
+      "grade_max_pct": 8,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-410000, 0, 0],
+          "section_local_mm": [[-410000, -4000, 0], [-410000, 4000, 0], [-410000, 4000, 8000], [-410000, -4000, 8000]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-410000, 0, 0],
+          "section_local_mm": [[-410000, -4000, 0], [-410000, 4000, 0], [-410000, 4000, 8000], [-410000, -4000, 8000]]
+        }
+      ],
+      "direction_refs": ["I39", "I20"]
+    },
+    "I40": {
+      "name": "西磴上岔",
+      "kind": "steps",
+      "world_m": [-970, -735, 24],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-410000, 75000, -2000],
+          "section_local_mm": [[-408000, 75000, -2000], [-412000, 75000, -2000], [-412000, 75000, 2000], [-408000, 75000, 2000]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-410000, 75000, -2000],
+          "section_local_mm": [[-408000, 75000, -2000], [-412000, 75000, -2000], [-412000, 75000, 2000], [-408000, 75000, 2000]]
+        }
+      ],
+      "direction_refs": ["I39", "I40"]
+    },
+    "I41": {
+      "name": "三台与御道十字",
+      "kind": "road",
+      "world_m": [0, -300, 4],
+      "width_m": 9,
+      "clear_m": 7,
+      "grade_max_pct": 0,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-600000, -100000, 4000],
+          "section_local_mm": [[-604500, -100000, 4000], [-595500, -100000, 4000], [-595500, -100000, 11000], [-604500, -100000, 11000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-600000, -100000, 4000],
+          "section_local_mm": [[-604500, -100000, 4000], [-595500, -100000, 4000], [-595500, -100000, 11000], [-604500, -100000, 11000]]
+        }
+      ],
+      "direction_refs": ["TJ_HIGH", "I41"]
+    },
+    "I42": {
+      "name": "北门外巡道",
+      "kind": "road",
+      "world_m": [600, -648, 0],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 8,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [0, -448000, 0],
+          "section_local_mm": [[0, -452000, 0], [0, -444000, 0], [0, -444000, 7000], [0, -452000, 7000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [0, -448000, 0],
+          "section_local_mm": [[0, -452000, 0], [0, -444000, 0], [0, -444000, 7000], [0, -452000, 7000]]
+        }
+      ],
+      "direction_refs": ["I42", [780, -648, 0]]
+    },
+    "I43": {
+      "name": "北斗独立支口",
+      "kind": "road",
+      "world_m": [600, -720, 5],
+      "width_m": 6,
+      "clear_m": 7,
+      "grade_max_pct": 8,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [0, -520000, 5000],
+          "section_local_mm": [[-3000, -520000, 5000], [3000, -520000, 5000], [3000, -520000, 12000], [-3000, -520000, 12000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [0, -520000, 5000],
+          "section_local_mm": [[-3000, -520000, 5000], [3000, -520000, 5000], [3000, -520000, 12000], [-3000, -520000, 12000]]
+        }
+      ],
+      "direction_refs": ["I42", "I43"]
+    },
+    "I44": {
+      "name": "房宿交马坪",
+      "kind": "road",
+      "world_m": [980.0, -550.0, 12.0],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 8,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [640000, -1390000, 12000],
+          "section_local_mm": [[641789, -1393578, 12000], [638211, -1386422, 12000], [638211, -1386422, 19000], [641789, -1393578, 19000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [640000, -1390000, 12000],
+          "section_local_mm": [[641789, -1393578, 12000], [638211, -1386422, 12000], [638211, -1386422, 19000], [641789, -1393578, 19000]]
+        }
+      ],
+      "direction_refs": ["I17", "I44"]
+    },
+    "I45": {
+      "name": "太微东巡道",
+      "kind": "road",
+      "world_m": [780, -516, 0],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 5,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [180000, -316000, 0],
+          "section_local_mm": [[183000, -316000, 0], [177000, -316000, 0], [177000, -316000, 6500], [183000, -316000, 6500]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [180000, -316000, 0],
+          "section_local_mm": [[183000, -316000, 0], [177000, -316000, 0], [177000, -316000, 6500], [183000, -316000, 6500]]
+        }
+      ],
+      "direction_refs": [[780, -648, 0], "I45"]
+    },
+    "I46": {
+      "name": "南门内街东口",
+      "kind": "road",
+      "world_m": [-360, 620, 0],
+      "width_m": 8,
+      "clear_m": 6,
+      "grade_max_pct": 0,
+      "ends": [
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [0, 280000, 0],
+          "section_local_mm": [[0, 276000, 0], [0, 284000, 0], [0, 284000, 6000], [0, 276000, 6000]]
+        },
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [0, 280000, 0],
+          "section_local_mm": [[0, 276000, 0], [0, 284000, 0], [0, 284000, 6000], [0, 276000, 6000]]
+        }
+      ],
+      "direction_refs": [[-450, 620, 0], "I46"]
+    },
+    "I47": {
+      "name": "回车场单行放车线",
+      "kind": "road",
+      "world_m": [-560, -337, 9],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 0,
+      "ends": [
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [140000, -17000, 0],
+          "section_local_mm": [[143000, -17000, 0], [137000, -17000, 0], [137000, -17000, 6500], [143000, -17000, 6500]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [140000, -17000, 0],
+          "section_local_mm": [[143000, -17000, 0], [137000, -17000, 0], [137000, -17000, 6500], [143000, -17000, 6500]]
+        }
+      ],
+      "direction_refs": ["CARR_LOW", "I47"]
+    },
+    "I48": {
+      "name": "端门外绕屏接入",
+      "kind": "road",
+      "world_m": [600, -134, 0],
+      "width_m": 7.5,
+      "clear_m": 6.6,
+      "grade_max_pct": 0,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [0, 66000, 0],
+          "section_local_mm": [[-3750, 66000, 0], [3750, 66000, 0], [3750, 66000, 6600], [-3750, 66000, 6600]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [0, 66000, 0],
+          "section_local_mm": [[-3750, 66000, 0], [3750, 66000, 0], [3750, 66000, 6600], [-3750, 66000, 6600]]
+        }
+      ],
+      "direction_refs": ["BEND_T", "I48"]
+    },
+    "I49": {
+      "name": "瑶池西岸分路",
+      "kind": "steps",
+      "world_m": [-970, -378, 10],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "ends": [
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-270000, -58000, 1000],
+          "section_local_mm": [[-268000, -58000, 1000], [-272000, -58000, 1000], [-272000, -58000, 5000], [-268000, -58000, 5000]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [-270000, -58000, 1000],
+          "section_local_mm": [[-268000, -58000, 1000], [-272000, -58000, 1000], [-272000, -58000, 5000], [-268000, -58000, 5000]]
+        }
+      ],
+      "direction_refs": ["I22", "I49"]
+    },
+    "I50": {
+      "name": "天市西墙外",
+      "kind": "road",
+      "world_m": [-684, 340, 0],
+      "width_m": 6,
+      "clear_m": 6,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [-324000, 0, 0],
+          "section_local_mm": [[-321000, 0, 0], [-327000, 0, 0], [-327000, 0, 6000], [-321000, 0, 6000]]
+        },
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [-324000, 0, 0],
+          "section_local_mm": [[-321000, 0, 0], [-327000, 0, 0], [-327000, 0, 6000], [-321000, 0, 6000]]
+        }
+      ],
+      "direction_refs": [[-684, 130, 0], "I50"]
+    },
+    "I51": {
+      "name": "三台东桥头",
+      "kind": "road",
+      "world_m": [300, -300, 0],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 4,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-300000, -100000, 0],
+          "section_local_mm": [[-300000, -104000, 0], [-300000, -96000, 0], [-300000, -96000, 7000], [-300000, -104000, 7000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-300000, -100000, 0],
+          "section_local_mm": [[-300000, -104000, 0], [-300000, -96000, 0], [-300000, -96000, 7000], [-300000, -104000, 7000]]
+        }
+      ],
+      "direction_refs": ["B_OUTBR", "I51"]
+    },
+    "I52": {
+      "name": "西南山麓市道",
+      "kind": "road",
+      "world_m": [-60, 741, 0],
+      "width_m": 8,
+      "clear_m": 7,
+      "grade_max_pct": 6,
+      "ends": [
+        {
+          "sublevel": "L_TG_TianShi",
+          "local_mm": [300000, 401000, 0],
+          "section_local_mm": [[299953, 397000, 0], [300047, 405000, 0], [300047, 405000, 7000], [299953, 397000, 7000]]
+        },
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-400000, -99000, 0],
+          "section_local_mm": [[-400047, -103000, 0], [-399953, -95000, 0], [-399953, -95000, 7000], [-400047, -103000, 7000]]
+        }
+      ],
+      "direction_refs": ["S_CORNER", "I52"]
+    },
+    "I53": {
+      "name": "监南放车线",
+      "kind": "road",
+      "world_m": [-560, -625, 20],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 0,
+      "ends": [
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [0, 185000, -6000],
+          "section_local_mm": [[3000, 185000, -6000], [-3000, 185000, -6000], [-3000, 185000, 500], [3000, 185000, 500]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [0, 185000, -6000],
+          "section_local_mm": [[3000, 185000, -6000], [-3000, 185000, -6000], [-3000, 185000, 500], [3000, 185000, 500]]
+        }
+      ],
+      "direction_refs": ["D_SG", "I53"]
+    },
+    "I54": {
+      "name": "天市沿河桥头",
+      "kind": "road",
+      "world_m": [0, 48, 0],
+      "width_m": 9,
+      "clear_m": 8,
+      "grade_max_pct": 3,
+      "ends": [
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-600000, 248000, 0],
+          "section_local_mm": [[-604500, 248000, 0], [-595500, 248000, 0], [-595500, 248000, 8000], [-604500, 248000, 8000]]
+        },
+        {
+          "sublevel": "L_TG_TaiWei",
+          "local_mm": [-600000, 248000, 0],
+          "section_local_mm": [[-604500, 248000, 0], [-595500, 248000, 0], [-595500, 248000, 8000], [-604500, 248000, 8000]]
+        }
+      ],
+      "direction_refs": ["I15", "I54"]
+    },
+    "I55": {
+      "name": "宫东门落客线",
+      "kind": "foot",
+      "world_m": [-582, -320, 9],
+      "width_m": 4,
+      "clear_m": 4,
+      "grade_max_pct": 0,
+      "ends": [
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [118000, 0, 0],
+          "section_local_mm": [[118000, 2000, 0], [118000, -2000, 0], [118000, -2000, 4000], [118000, 2000, 4000]]
+        },
+        {
+          "sublevel": "L_TG_YaoChi",
+          "local_mm": [118000, 0, 0],
+          "section_local_mm": [[118000, 2000, 0], [118000, -2000, 0], [118000, -2000, 4000], [118000, 2000, 4000]]
+        }
+      ],
+      "direction_refs": ["I55", "E_GATE"]
+    },
+    "I56": {
+      "name": "紫微北墙前止步",
+      "kind": "steps",
+      "world_m": [0, -900, 65],
+      "width_m": 2.4,
+      "clear_m": 4,
+      "grade_max_pct": 38,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-340000, -1740000, 65000],
+          "section_local_mm": [[-338800, -1740000, 65000], [-341200, -1740000, 65000], [-341200, -1740000, 69000], [-338800, -1740000, 69000]]
+        },
+        {
+          "sublevel": "L_TG_ZiWei",
+          "local_mm": [0, -390000, 65000],
+          "section_local_mm": [[1200, -390000, 65000], [-1200, -390000, 65000], [-1200, -390000, 69000], [1200, -390000, 69000]]
+        }
+      ],
+      "note": "仅抵墙下，北垣无门",
+      "direction_refs": [[0, -957, 82], "I56"]
+    },
+    "I57": {
+      "name": "共线末端转书库",
+      "kind": "road",
+      "world_m": [-893, -810, 26],
+      "width_m": 6,
+      "clear_m": 6.5,
+      "grade_max_pct": 4,
+      "ends": [
+        {
+          "sublevel": "L_TG_SiShan",
+          "local_mm": [-1233000, -1650000, 26000],
+          "section_local_mm": [[-1233000, -1653000, 26000], [-1233000, -1647000, 26000], [-1233000, -1647000, 32500], [-1233000, -1653000, 32500]]
+        },
+        {
+          "sublevel": "L_TG_XiBei",
+          "local_mm": [-333000, 0, 0],
+          "section_local_mm": [[-333000, -3000, 0], [-333000, 3000, 0], [-333000, 3000, 6500], [-333000, -3000, 6500]]
+        }
+      ],
+      "note": "F 收弯，D 续驿道",
+      "direction_refs": ["I20", "I57"]
+    }
+  },
+  "water_systems": {
+    "W1": {
+      "name": "天河干流、束木伏流与海泉",
+      "nodes": {
+        "SOURCE": {"name": "西北石罅", "bed_m": -3.2, "flood_m": 0.34, "width_m": 18, "world_m": [-1150, -193, -0.14]},
+        "H01": {"name": "石罅东界", "bed_m": -3.4, "flood_m": 0.23, "width_m": 20},
+        "FERRY": {"name": "西渡槽心", "bed_m": -3.6, "flood_m": 0.04, "width_m": 24, "world_m": [-962, -193, -0.48]},
+        "PLUNGE": {"name": "坎瀑落潭", "bed_m": -3.8, "flood_m": -0.12, "width_m": 28, "world_m": [-858, -193, -0.6]},
+        "SPLIT": {"name": "文昌南分水", "bed_m": -4, "flood_m": -0.46, "width_m": 32, "world_m": [-536, -193, -0.84]},
+        "H02": {"name": "干流折东南", "bed_m": -4.1, "flood_m": -0.55, "width_m": 36},
+        "TURN": {"name": "北埠折东", "bed_m": -5, "flood_m": -1.13, "width_m": 40, "world_m": [-362, -12, -1.53]},
+        "PIER": {"name": "北埠航口", "bed_m": -5.2, "flood_m": -1.22, "width_m": 44, "world_m": [-320, 0, -1.62]},
+        "TJ": {"name": "天津槽心", "bed_m": -5.5, "flood_m": -1.4, "width_m": 54, "world_m": [0, 0, -1.8]},
+        "JOIN": {"name": "内湖汇河", "bed_m": -6.4, "flood_m": -2.15, "width_m": 62, "world_m": [280, 0, -2.65]},
+        "CT": {"name": "朝天桥槽心", "bed_m": -7.4, "flood_m": -2.4, "width_m": 72, "world_m": [600, 0, -3.4]},
+        "H03": {"name": "束木西麓界", "bed_m": -8.3, "flood_m": -3.2, "width_m": 40},
+        "SINK": {"name": "氐亢伏口", "bed_m": -9, "flood_m": -4, "width_m": 18, "world_m": [1000, 0, -5.1]},
+        "CAVE": {"name": "地下跌潭", "bed_m": -36, "flood_m": -30, "width_m": 10, "kind": "cave", "world_m": [1090, 28, -32]},
+        "HEAD": {"name": "分隙压头", "bed_m": -72, "flood_m": -57, "width_m": 8, "kind": "head", "world_m": [1190, 20, -58]},
+        "JET_N": {"name": "岩棚北泉", "bed_m": -74, "flood_m": -65, "width_m": 3, "kind": "jet", "world_m": [1260, 4, -66]},
+        "JET_S": {"name": "岩棚南泉", "bed_m": -74.4, "flood_m": -65.2, "width_m": 3, "kind": "jet", "world_m": [1270, 48, -66.2]}
+      },
+      "reaches": {
+        "RIVER": {
+          "name": "石罅至伏口",
+          "path": ["SOURCE", "H01", "FERRY", "PLUNGE", "SPLIT", "H02", "TURN", "PIER", "TJ", "JOIN", "CT", "H03", "SINK"],
+          "mode": "gravity"
+        },
+        "FALL": {"name": "跌坎与地下潭", "path": ["SINK", "CAVE", "HEAD"], "mode": "subsurface"},
+        "SEA_N": {"name": "北岩隙", "path": ["HEAD", "JET_N"], "mode": "pressure"},
+        "SEA_S": {"name": "南岩隙", "path": ["HEAD", "JET_S"], "mode": "pressure"}
+      },
+      "sea": {"surface_m": -68, "high_m": -67, "rock_crown_m": -70, "min_pressure_margin_m": 0.5, "cliff_x_m": 1220}
+    },
+    "W2": {
+      "name": "紫微西引、内湖与东出",
+      "nodes": {
+        "H04": {"name": "文昌南引水界", "bed_m": -3.9, "flood_m": -0.57, "width_m": 9},
+        "IN_BR": {"name": "文昌南桥", "bed_m": -3.83, "flood_m": -0.65, "width_m": 9, "world_m": [-392, -300, -0.98]},
+        "H05": {"name": "引渠过三台北界", "bed_m": -3.8, "flood_m": -0.7, "width_m": 9},
+        "GAL_IN": {"name": "阁道下引渠", "bed_m": -3.7, "flood_m": -0.8, "width_m": 9, "world_m": [-330, -452, -1.09]},
+        "H06": {"name": "引渠过宫区西界", "bed_m": -3.65, "flood_m": -0.85, "width_m": 9},
+        "INTAKE": {"name": "少辅上辅间引口", "bed_m": -3.6, "flood_m": -0.89, "width_m": 9, "world_m": [-236, -510, -1.16]},
+        "ZI_LAKE": {"name": "紫微内湖", "bed_m": -4, "flood_m": -1, "width_m": 10, "kind": "lake", "world_m": [0, -510, -1.25]},
+        "OUTLET": {"name": "上弼少宰间出口", "bed_m": -4.1, "flood_m": -1.25, "width_m": 10, "world_m": [206, -510, -1.5]},
+        "H07": {"name": "东出宫区", "bed_m": -4.2, "flood_m": -1.32, "width_m": 10},
+        "OUT_BEND": {"name": "城外南折", "bed_m": -4.25, "flood_m": -1.43, "width_m": 10, "world_m": [280, -468, -1.68]},
+        "OUT_BR": {"name": "下台东桥", "bed_m": -4.35, "flood_m": -1.64, "width_m": 10, "world_m": [280, -300, -1.88]},
+        "LEDGE": {"name": "灵台西岩", "bed_m": -4.5, "flood_m": -1.88, "width_m": 10, "world_m": [280, -146, -2.14]}
+      },
+      "reaches": {
+        "IN": {"name": "文昌南桥至宫苑", "path": ["SPLIT", "H04", "IN_BR", "H05", "GAL_IN", "H06", "INTAKE", "ZI_LAKE"], "mode": "gravity"},
+        "OUT": {"name": "东崖至两桥之间", "path": ["ZI_LAKE", "OUTLET", "H07", "OUT_BEND", "OUT_BR", "LEDGE", "JOIN"], "mode": "gravity"}
+      },
+      "pool_xy_m": [[-162, -546], [-90, -564], [100, -564], [158, -538], [158, -486], [110, -462], [-125, -462], [-162, -485]]
+    },
+    "W3": {
+      "name": "驿溪与监内清供、饮马塘、瑶池调蓄及坎瀑",
+      "nodes": {
+        "POST_SRC": {"name": "蛟龙南麓溪源", "bed_m": 26.6, "flood_m": 28, "width_m": 4, "world_m": [-842, -831, 27.6]},
+        "H08": {"name": "驿溪入关", "bed_m": 20, "flood_m": 21.6, "width_m": 4},
+        "DIV": {"name": "驿溪分引", "bed_m": 25.8, "flood_m": 27.2, "width_m": 4, "world_m": [-842, -826, 26.8]},
+        "POST_BR": {"name": "驿桥西孔", "bed_m": 17, "flood_m": 19.6, "width_m": 5, "world_m": [-842, -799, 19]},
+        "FIELD": {"name": "草场西岸", "bed_m": 14, "flood_m": 16.6, "width_m": 4, "world_m": [-902, -724, 16]},
+        "DRINK": {"name": "饮马塘", "bed_m": 10, "flood_m": 13.8, "width_m": 34, "kind": "pond", "world_m": [-910, -656, 13]},
+        "H09": {"name": "饮马塘南涧", "bed_m": 10.5, "flood_m": 12.8, "width_m": 4},
+        "PEACH_W": {"name": "桃园西独涵", "bed_m": 6, "flood_m": 8, "width_m": 4, "world_m": [-916, -380, 7.4]},
+        "NW_IN": {"name": "池西北入水", "bed_m": 5.5, "flood_m": 7.4, "width_m": 4, "world_m": [-906, -355, 6.9]},
+        "H11": {"name": "西段崖下清渠", "bed_m": 24.9, "flood_m": 26.3, "width_m": 2},
+        "ELBOW": {"name": "绕驿西墙", "bed_m": 24.8, "flood_m": 26.2, "width_m": 2, "world_m": [-728, -826, 25.8]},
+        "NORTH_D": {"name": "绕驿北墙", "bed_m": 24.4, "flood_m": 25.8, "width_m": 2, "world_m": [-728, -890, 25.4]},
+        "POST_DITCH": {"name": "驿北渠转南", "bed_m": 24, "flood_m": 25.5, "width_m": 2, "world_m": [-640, -890, 25]},
+        "POST_CUL": {"name": "驿传间石涵", "bed_m": 22, "flood_m": 23.6, "width_m": 2, "world_m": [-640, -810, 23]},
+        "STORE": {"name": "监西北蓄水", "bed_m": 20, "flood_m": 22.5, "width_m": 10, "kind": "pond", "world_m": [-661, -784, 22]},
+        "BARN_W": {"name": "分槽渠", "bed_m": 20.8, "flood_m": 22, "width_m": 1, "world_m": [-661, -746, 21.6]},
+        "TROUGH": {"name": "三厩饮槽", "bed_m": 20.2, "flood_m": 21.2, "width_m": 1, "world_m": [-609, -746, 20.9]},
+        "VET": {"name": "马医取用", "bed_m": 19.7, "flood_m": 20.9, "width_m": 1, "world_m": [-648, -711, 20.5]},
+        "WASH_TAP": {"name": "洗马净管末端", "bed_m": 19.6, "flood_m": 20.6, "width_m": 1, "world_m": [-655, -690, 20.2]},
+        "YAO": {"name": "瑶池", "bed_m": 1.5, "flood_m": 6.6, "width_m": 8, "kind": "lake", "world_m": [-800, -280, 6]},
+        "SILL": {"name": "西南石坎顶", "bed_m": 6, "flood_m": 6.48, "width_m": 8, "kind": "sill", "world_m": [-858, -226, 6]}
+      },
+      "reaches": {
+        "BROOK": {
+          "name": "西溪与饮马塘",
+          "path": ["POST_SRC", "DIV", "H08", "POST_BR", "FIELD", "DRINK", "H09", "PEACH_W", "NW_IN", "YAO"],
+          "mode": "gravity"
+        },
+        "CLEAN": {
+          "name": "北渠清供",
+          "path": ["DIV", "H11", "ELBOW", "NORTH_D", "POST_DITCH", "POST_CUL", "STORE", "BARN_W", "TROUGH"],
+          "mode": "gravity"
+        },
+        "MED": {"name": "马医支供", "path": ["BARN_W", "VET"], "mode": "gravity"},
+        "WASH": {"name": "洗马支供", "path": ["BARN_W", "WASH_TAP"], "mode": "gravity"},
+        "SPILL": {"name": "南堤石桥下溢洪", "path": ["YAO", "SILL", "PLUNGE"], "mode": "overflow"}
+      },
+      "pool_xy_m": [
+        [-928, -346],
+        [-906, -355],
+        [-840, -360],
+        [-764, -360],
+        [-756, -341],
+        [-722, -333],
+        [-717, -315],
+        [-712, -301],
+        [-683, -296],
+        [-683, -270],
+        [-657, -268],
+        [-657, -253],
+        [-710, -243],
+        [-820, -226],
+        [-858, -226],
+        [-897, -234],
+        [-920, -266],
+        [-893, -302],
+        [-927, -312]
+      ],
+      "weir": {"crest_m": 6, "road_m": 8.6, "soffit_m": 7.6, "span_m": 12, "bank_top_m": 8, "min_drop_to_flood_m": 4, "min_freeboard_m": 0.6}
+    },
+    "W4": {
+      "name": "洗马污排、沉沙与独立净水塘",
+      "nodes": {
+        "DRAIN": {"name": "洗马排沟起点", "bed_m": 17.6, "flood_m": 18.7, "width_m": 1.4, "world_m": [-655, -680, 18.3]},
+        "SAND": {"name": "沉沙池", "bed_m": 15, "flood_m": 17.3, "width_m": 8, "kind": "pond", "world_m": [-680, -652, 16.7]},
+        "TREAT": {"name": "墙外净水塘", "bed_m": 11, "flood_m": 14.8, "width_m": 18, "kind": "pond", "world_m": [-704, -629, 14]}
+      },
+      "reaches": {"DIRTY": {"name": "独沟至封闭塘", "path": ["DRAIN", "SAND", "TREAT"], "mode": "gravity"}},
+      "containment": {"rim_m": 16, "air_gap_min_m": 0.6, "intake": "WASH_TAP", "outlets": [], "overflow": "满池停洗，封边清运，禁止溢流接管"}
+    },
+    "W5": {
+      "name": "翠水",
+      "nodes": {
+        "GREEN_SRC": {"name": "监东南独泉", "bed_m": 20.8, "flood_m": 22.5, "width_m": 3, "world_m": [-514, -650, 22]},
+        "H10": {"name": "翠水南下", "bed_m": 18, "flood_m": 19.4, "width_m": 3},
+        "GREEN_BR": {"name": "车道石涵", "bed_m": 9.8, "flood_m": 11.5, "width_m": 3, "world_m": [-560, -445, 11]},
+        "KITCHEN": {"name": "厨院取水", "bed_m": 8.7, "flood_m": 10.2, "width_m": 3, "world_m": [-600, -409, 9.8]},
+        "SERVANT": {"name": "杂役院小桥", "bed_m": 8, "flood_m": 9.5, "width_m": 3, "world_m": [-636, -409, 9.1]},
+        "WINE": {"name": "酒坊取水", "bed_m": 7.6, "flood_m": 9, "width_m": 3, "world_m": [-653, -409, 8.6]},
+        "RINSE": {"name": "洗瓮台", "bed_m": 7, "flood_m": 8.5, "width_m": 3, "world_m": [-681, -409, 8]},
+        "OLD_BR": {"name": "旧桥", "bed_m": 6.6, "flood_m": 8.1, "width_m": 3, "world_m": [-708, -399, 7.6]},
+        "FRUIT_BR": {"name": "送果廊跨溪", "bed_m": 6.2, "flood_m": 7.8, "width_m": 3, "world_m": [-724, -380, 7.2]},
+        "NE_IN": {"name": "池东北入水", "bed_m": 5.8, "flood_m": 7.3, "width_m": 3, "world_m": [-756, -341, 6.8]}
+      },
+      "reaches": {
+        "GREEN": {
+          "name": "两取一洗、旧桥及送果廊",
+          "path": ["GREEN_SRC", "H10", "GREEN_BR", "KITCHEN", "SERVANT", "WINE", "RINSE", "OLD_BR", "FRUIT_BR", "NE_IN", "YAO"],
+          "mode": "gravity"
+        }
+      }
+    },
+    "W6": {
+      "name": "蟠桃园独泉三潭",
+      "nodes": {
+        "PEACH_SRC": {"name": "后园西北独泉", "bed_m": 23, "flood_m": 25.5, "width_m": 2, "world_m": [-882, -578, 25]},
+        "UPPER": {"name": "上潭", "bed_m": 18, "flood_m": 21.6, "width_m": 18, "kind": "pond", "world_m": [-843, -550, 21]},
+        "MIDDLE": {"name": "中潭", "bed_m": 12, "flood_m": 15.6, "width_m": 24, "kind": "pond", "world_m": [-807, -495, 15]},
+        "LOWER": {"name": "下潭", "bed_m": 7, "flood_m": 10.6, "width_m": 20, "kind": "pond", "world_m": [-842, -429, 10]},
+        "CUL6": {"name": "园南门西独涵", "bed_m": 6.4, "flood_m": 7.9, "width_m": 3, "world_m": [-840, -379, 7.4]},
+        "P_IN": {"name": "池北入水", "bed_m": 5.7, "flood_m": 7.2, "width_m": 3, "world_m": [-840, -360, 6.8]}
+      },
+      "reaches": {"SPRING": {"name": "三潭接南墙独涵", "path": ["PEACH_SRC", "UPPER", "MIDDLE", "LOWER", "CUL6", "P_IN", "YAO"], "mode": "gravity"}}
+    },
+    "W7": {
+      "name": "斗宿水库、西渠与斗箕白瀑",
+      "nodes": {
+        "NORTH_SRC": {"name": "蛟龙汇水谷", "bed_m": 101, "flood_m": 105, "width_m": 8, "world_m": [748, -1180, 104]},
+        "DOU": {"name": "斗宿水库", "bed_m": 71, "flood_m": 87, "width_m": 128, "kind": "pond", "world_m": [748, -1072, 86]},
+        "SLUICE": {"name": "西闸", "bed_m": 81, "flood_m": 83.8, "width_m": 4, "world_m": [674, -1062, 83]},
+        "OX": {"name": "牛宿分槽", "bed_m": 75.5, "flood_m": 77.8, "width_m": 3, "world_m": [445, -1048, 77]},
+        "OX_USE": {"name": "牛宿饮槽", "bed_m": 75, "flood_m": 76.5, "width_m": 2, "world_m": [445, -1019, 76]},
+        "GIRL": {"name": "女宿沉沙池", "bed_m": 71, "flood_m": 73.6, "width_m": 8, "kind": "pond", "world_m": [290, -1038, 73]},
+        "WEAVE": {"name": "水院汲处", "bed_m": 70, "flood_m": 72.5, "width_m": 3, "world_m": [270, -1018, 72]},
+        "SPILL7": {"name": "东肩溢口", "bed_m": 85.4, "flood_m": 86.6, "width_m": 10, "world_m": [820, -1068, 85.8]},
+        "GORGE": {"name": "斗箕岩峡", "bed_m": 64, "flood_m": 68, "width_m": 12, "world_m": [942, -924, 67]},
+        "LIP": {"name": "箕北断崖", "bed_m": 51, "flood_m": 55, "width_m": 12, "world_m": [1200, -934, 54]},
+        "WHITE": {"name": "白瀑入北海", "bed_m": -76, "flood_m": -67, "width_m": 16, "kind": "sea", "world_m": [1245, -934, -68]}
+      },
+      "reaches": {
+        "RES": {"name": "北汇水谷", "path": ["NORTH_SRC", "DOU"], "mode": "gravity"},
+        "WEST": {"name": "西行高渠", "path": ["DOU", "SLUICE", "OX", "GIRL", "WEAVE"], "mode": "gravity"},
+        "CATTLE": {"name": "牛饮", "path": ["OX", "OX_USE"], "mode": "gravity"},
+        "RAVINE": {"name": "东溢折东下海", "path": ["DOU", "SPILL7", "GORGE", "LIP", "WHITE"], "mode": "gravity"}
+      },
+      "wash": "只核给水到水院，洗水院内另收，不回流西渠。",
+      "overflow_crest_m": 85.4
+    },
+    "W8": {
+      "name": "井宿泉谷分流",
+      "nodes": {
+        "WELL": {"name": "井宿泉", "bed_m": 46, "flood_m": 49.8, "width_m": 8, "world_m": [-912, 864, 49]},
+        "FORK8": {"name": "分泉", "bed_m": 44, "flood_m": 46.7, "width_m": 4, "world_m": [-846, 850, 46]},
+        "PLANT": {"name": "柳宿苗圃灌口", "bed_m": 26, "flood_m": 28.6, "width_m": 3, "world_m": [-444, 815, 28]},
+        "STONE": {"name": "南坡石潭", "bed_m": 8, "flood_m": 12.8, "width_m": 22, "kind": "pond", "world_m": [-866, 1035, 12]}
+      },
+      "reaches": {
+        "NURSERY": {"name": "泉谷东引", "path": ["WELL", "FORK8", "PLANT"], "mode": "gravity"},
+        "STONE_POOL": {"name": "余泉南下", "path": ["FORK8", "STONE"], "mode": "gravity"}
+      }
+    }
+  },
+  "isolation": {
+    "allowed_junctions": {"W1/W2": ["SPLIT", "JOIN"], "W1/W3": ["PLUNGE"], "W3/W5": ["YAO"], "W3/W6": ["YAO"], "W5/W6": ["YAO"]},
+    "minimum_bank_gap_m": {
+      "W1/W4": 100,
+      "W2/W4": 70,
+      "W3/W4": 6,
+      "W4/W5": 80,
+      "W4/W6": 120,
+      "W7/W1": 600,
+      "W7/W3": 460,
+      "W7/W5": 550,
+      "W7/W6": 550,
+      "W7/W8": 1250,
+      "W8/W1": 570,
+      "W5/W6": 40
+    },
+    "pond_pairs_m": [
+      ["TREAT", "DRINK", 150],
+      ["TREAT", "PEACH_SRC", 140],
+      ["TREAT", "GREEN_SRC", 140],
+      ["TREAT", "STORE", 120],
+      ["DRINK", "UPPER", 62],
+      ["WHITE", "JET_N", 870],
+      ["WHITE", "JET_S", 870]
+    ],
+    "separate_inlets_m": 25,
+    "default_unconnected_m": 3,
+    "seal_min_m": 0.75,
+    "flood_min_drop_m": 0.1
+  },
+  "city": {
+    "wards": {
+      "河中": {"rect_m": [-625, 157, -545, 245], "gates": {"W": [-625, 205], "E": [-545, 205]}, "hall": "河中会馆"},
+      "河间": {"rect_m": [-535, 161, -455, 245], "gates": {"W": [-535, 205], "E": [-455, 205]}, "hall": "河间会馆"},
+      "晋": {
+        "rect_m": [-445, 165, -365, 245],
+        "gates": {"W": [-445, 205], "E": [-365, 205], "N": [-405, 165], "S": [-405, 245]},
+        "hall": "晋会馆"
+      },
+      "魏": {
+        "rect_m": [-175, 165, -100, 245],
+        "gates": {"W": [-175, 205], "E": [-100, 205], "N": [-135, 165], "S": [-135, 245]},
+        "hall": "魏会馆"
+      },
+      "郑": {"rect_m": [-625, 255, -545, 335], "gates": {"W": [-625, 295], "E": [-545, 295]}, "hall": "郑会馆"},
+      "周": {"rect_m": [-535, 255, -455, 335], "gates": {"N": [-495, 255], "E": [-455, 295], "S": [-495, 335]}, "hall": "周会馆"},
+      "秦": {
+        "rect_m": [-445, 255, -365, 335],
+        "gates": {"W": [-445, 295], "E": [-365, 295], "N": [-405, 255], "S": [-405, 335]},
+        "hall": "秦会馆"
+      },
+      "赵": {
+        "rect_m": [-175, 255, -95, 335],
+        "gates": {"W": [-175, 295], "E": [-95, 295], "N": [-135, 255], "S": [-135, 335]},
+        "hall": "赵会馆"
+      },
+      "蜀": {"rect_m": [-625, 345, -545, 425], "gates": {"N": [-585, 345], "E": [-545, 385], "S": [-585, 425]}, "hall": "蜀会馆"},
+      "巴": {"rect_m": [-535, 345, -455, 425], "gates": {"W": [-535, 385], "E": [-455, 385]}, "hall": "巴会馆"},
+      "梁": {
+        "rect_m": [-445, 345, -365, 425],
+        "gates": {"W": [-445, 385], "E": [-365, 385], "N": [-405, 345], "S": [-405, 425]},
+        "hall": "C_LIANG"
+      },
+      "齐": {
+        "rect_m": [-355, 345, -275, 425],
+        "gates": {"W": [-355, 385], "E": [-275, 385], "N": [-315, 345], "S": [-315, 425]},
+        "hall": "齐会馆"
+      },
+      "中山": {"rect_m": [-265, 345, -185, 425], "gates": {"W": [-265, 385], "E": [-185, 385]}, "hall": "中山会馆"},
+      "九河": {"rect_m": [-175, 345, -95, 425], "gates": {"N": [-135, 345], "W": [-175, 385], "S": [-135, 425]}, "hall": "九河会馆"},
+      "楚": {
+        "rect_m": [-625, 435, -545, 515],
+        "gates": {"W": [-625, 475], "E": [-545, 475], "N": [-585, 435], "S": [-585, 515]},
+        "hall": "楚会馆"
+      },
+      "东海": {
+        "rect_m": [-355, 435, -275, 515],
+        "gates": {"W": [-355, 475], "E": [-275, 475], "N": [-315, 435], "S": [-315, 515]},
+        "hall": "东海会馆"
+      },
+      "徐": {"rect_m": [-265, 435, -185, 515], "gates": {"W": [-265, 475], "E": [-185, 475]}, "hall": "徐会馆"},
+      "吴越": {"rect_m": [-175, 435, -95, 515], "gates": {"N": [-135, 435], "W": [-175, 475], "S": [-135, 515]}, "hall": "吴越会馆"},
+      "韩": {
+        "rect_m": [-617, 525, -545, 605],
+        "gates": {"W": [-617, 565], "E": [-545, 565], "N": [-585, 525], "S": [-585, 605]},
+        "hall": "韩会馆"
+      },
+      "宋": {
+        "rect_m": [-355, 525, -275, 605],
+        "gates": {"W": [-355, 565], "E": [-275, 565], "N": [-315, 525], "S": [-315, 605]},
+        "hall": "宋会馆"
+      },
+      "南海": {"rect_m": [-265, 525, -185, 605], "gates": {"W": [-265, 565], "E": [-185, 565]}, "hall": "南海会馆"},
+      "燕": {"rect_m": [-175, 525, -103, 605], "gates": {"W": [-175, 565], "E": [-103, 565]}, "hall": "燕会馆"}
+    },
+    "tower_order": {
+      "西": ["韩", "楚", "梁", "巴", "蜀", "秦", "周", "郑", "晋", "河间", "河中"],
+      "东": ["宋", "南海", "燕", "东海", "徐", "吴越", "齐", "中山", "九河", "赵", "魏"]
+    },
+    "markets": {
+      "C_SOUTH": {
+        "axes_x_m": [-478.0, -422.0],
+        "axes_y_m": [492.0, 548.0],
+        "street_width_m": 6,
+        "shop_access": ["C_LIE", "C_CAR", "C_DOU", "C_HU", "C_BUREAU"]
+      },
+      "C_NORTH": {"axes_x_m": [-298.0, -242.0], "axes_y_m": [222.0, 278.0], "street_width_m": 6, "shop_access": ["C_SILK", "C_BUTCHER"]}
+    },
+    "public_aisles": [
+      [[-636, 158], [-636, 620]],
+      [[-540, 155], [-540, 620]],
+      [[-450, 155], [-450, 430]],
+      [[-360, 149], [-360, 620]],
+      [[-270, 340], [-270, 620]],
+      [[-180, 160], [-180, 620]],
+      [[-90, 160], [-90, 620]],
+      [[-450, 158], [-360, 158]],
+      [[-360, 160], [-90, 160]],
+      [[-636, 250], [-360, 250]],
+      [[-180, 250], [-90, 250]],
+      [[-639, 340], [-90, 340]],
+      [[-639, 430], [-90, 430]],
+      [[-636, 520], [-540, 520]],
+      [[-360, 520], [-90, 520]],
+      [[-636, 620], [-90, 620]]
+    ],
+    "aisle_min_m": 6
+  },
+  "constellations": {
+    "蛟龙山": ["F_BI", "F_SHI", "F_WEI", "F_XU", "F_NV", "F_NIU", "F_DOU"],
+    "束木山": ["F_JI", "F_WEI2", "F_XIN", "F_FANG", "F_DI", "F_KANG", "F_JIAO"],
+    "平邪山": ["F_JING", "F_GUI", "F_LIU", "F_XING", "F_ZHANG", "F_YI", "F_ZHEN"],
+    "劲草山": ["F_KUI", "F_LOU", "F_WEI3", "F_MAO", "F_BI2", "F_ZI", "F_SHEN"]
+  },
+  "new_sites": {
+    "B_LEI": {"name_source": "西游记及玉枢宝经", "reception_m": [797, -516, 0], "keepout_m": 10},
+    "C_CAI": {"name_source": "本作定名，取玄坛尊号", "reception_m": [-306, 633, 0], "keepout_m": 8},
+    "E_DOU": {"name_source": "西游记", "reception_m": [-1756, -1290, 160], "keepout_m": 20}
+  },
+  "no_star": ["E_PEAR", "E_PAL", "B_TONG", "E_DOU", "B_LEI", "C_CAI", "D_SW", "D_NE", "E_FERRY"],
+  "vehicle": {
+    "rear_m": 3.5,
+    "front_m": 5.5,
+    "width_m": 3.2,
+    "height_m": 4.8,
+    "turn_radius_m": 12,
+    "margin_m": 0.5,
+    "step_m": 0.05,
+    "max_grade_pct": 8,
+    "headroom_m": 0.5,
+    "pitch_allowance_m": 0.45
+  },
+  "bridges": {
+    "WEST": {
+      "name": "西渡",
+      "channel": "FERRY",
+      "boat_m": [7.5, 2.6, 2.7],
+      "draft_m": 0.6,
+      "deck_above_water_m": 0.6,
+      "corridor_m": 12,
+      "ramp_width_m": 3,
+      "landing_run_m": 16,
+      "bank_m": 0.6,
+      "grade_max_pct": 8,
+      "sky_m": 7,
+      "berth_m": [10, 4],
+      "mode": "渡船，靠岸时渡船与过船分时，禁车"
+    },
+    "TJ": {
+      "name": "天津",
+      "channel": "TJ",
+      "landmark": "B_TJ",
+      "pontoons": 9,
+      "module_length_m": 6,
+      "removed": [4, 5, 6],
+      "width_m": 9,
+      "edge_m": 0.5,
+      "deck_m": 0,
+      "gangway_m": 16,
+      "service_grade_pct": 6,
+      "steps_x_m": -10,
+      "steps_width_m": 4,
+      "freeboard_m": 1.8,
+      "pontoon_draft_m": 1.2,
+      "sky_m": 8,
+      "mode": "合桥通车、拆中三段通船，锚索随开口收起"
+    },
+    "CT": {
+      "name": "朝天桥",
+      "channel": "CT",
+      "landmark": "B_CT",
+      "width_m": 10,
+      "edge_m": 0.6,
+      "grade_max_pct": 6,
+      "profile_yz_m": [[-80, 0], [-36, 1.76], [-12, 2.96], [0, 3.2], [12, 2.96], [36, 1.76], [80, 0]],
+      "clear_span_m": 48,
+      "intrados_crown_m": 2,
+      "intrados_rise_m": 4,
+      "min_stone_m": 0.6,
+      "sky_m": 9,
+      "mode": "高拱石桥，拱下双工况验航带"
+    }
+  },
+  "navigation": {"ship_lwh_m": [10, 3.4, 3.2], "draft_m": 1.2, "lane_m": 8, "top_margin_m": 0.5, "bottom_margin_m": 0.6, "bank_margin_m": 1},
+  "legacy": {
+    "hall": {
+      "file": "技术参考/通明殿通行.py",
+      "pivot": "B_TONG",
+      "screen": "B_SCREEN",
+      "gate": "B_DUAN",
+      "opening_m": 7.5,
+      "wall_gap_m": 21.5,
+      "gate_clear_m": 6.6,
+      "hall_clear_m": 6,
+      "raw_m": 6.4,
+      "leaf_m": 0.25,
+      "net_m": 5.9,
+      "entry_m": [0, 66],
+      "exit_m": [0, -20],
+      "first_m": 8.8,
+      "shift_m": 10.4,
+      "between_m": 3.6,
+      "obstacles_m": {
+        "通明殿北中门西垛与开扇": [-4.2, -9.0, -2.95, -5.0],
+        "通明殿北中门东垛与开扇": [2.95, -9.0, 4.2, -5.0],
+        "通明殿南中门西垛与开扇": [-4.2, 5.0, -2.95, 9.0],
+        "通明殿南中门东垛与开扇": [2.95, 5.0, 4.2, 9.0],
+        "中厅西次间台坎": [-9.0, -9.0, -4.2, 9.0],
+        "中厅东次间台坎": [4.2, -9.0, 9.0, 9.0],
+        "西翼殿厢及台基": [-28.0, -11.1, -9.0, 11.1],
+        "东翼殿厢及台基": [9.0, -11.1, 28.0, 11.1],
+        "内屏四星": [-16.0, 34.5, 4.0, 36.5],
+        "端门西主门垛与开扇": [-12.0, 56.0, -3.75, 61.0],
+        "端门东主门垛与开扇": [3.75, 56.0, 12.0, 61.0],
+        "前坪西侧界石": [-29.0, 11.1, -28.0, 58.0],
+        "前坪东侧界石": [28.0, 11.1, 29.0, 58.0]
+      }
+    },
+    "north": {
+      "file": "技术参考/蛟龙山车驾.py",
+      "origin_m": [-923, -880, 24.8],
+      "start_m": [0, 70],
+      "run_m": [30, 16, 96],
+      "turns_m": [-12, 12],
+      "bay_m": [54, 23, 106, 34],
+      "yard_m": [144, 15, 182, 45],
+      "road_m": 6,
+      "trail_m": 2.4,
+      "grade_pct": 4,
+      "return_R_m": 10,
+      "loaded_m": [5, 5, 1.1],
+      "empty_m": [2, 5, 1.1],
+      "dock_m": [133, 30],
+      "park_m": [80, 26.4],
+      "walls_m": [[65, 10, 95, 21], [125, 12, 143, 22], [116, 19, 118, 27], [116, 33, 118, 42], [127, 24, 139, 27]]
+    }
+  },
+  "portal": {
+    "seam": "I23",
+    "approach": "CLOUD",
+    "departure": "HIGH",
+    "flight_m": [0.15, 0.4],
+    "elbow_m": [16, 16],
+    "opaque_wall_m": 1.2,
+    "visible_sets": [["A", "B", "C", "D", "E", "F"], ["EX"]],
+    "camera_inset_m": 22,
+    "camera_radius_m": 18,
+    "camera_bounds_xy_m": [-1894, -1414, -1626, -1186],
+    "gen_black": true,
+    "crossfade_visible": false
+  },
+  "hydraulic_crossings": {
+    "KING/TJ": [0, 0, "浮桥"],
+    "COURT/CT": [1.2, 3.7, "航孔"],
+    "FERRY/FERRY": [0, 0, "渡船"],
+    "COACH/GREEN_BR": [0.6, 0.5, "车道石涵"],
+    "IMPERIAL/ZI_LAKE": [2, 1, "内湖桥"],
+    "KITCHEN/OUTLET": [1, 1, "天厨跨东渠"],
+    "GALLERY/GAL_IN": [1.2, 1, "阁道架空"],
+    "POST/POST_BR": [1.2, 1, "驿桥西孔"],
+    "POST/POST_CUL": [1, 0.6, "清渠石涵"],
+    "DAM/SILL": [1, 0.6, "坎上石桥"],
+    "TIERS/IN_BR": [2, 1, "文昌南桥"],
+    "TIERS/OUT_BR": [1, 0.5, "下台东桥"],
+    "RING/PEACH_W": [0.8, 0.6, "西涧独涵"],
+    "RING/CUL6": [0.8, 0.6, "园泉独涵"],
+    "RING/OLD_BR": [0.8, 0.6, "环池旧桥"],
+    "FRUIT/FRUIT_BR": [0.8, 0.6, "送果廊"],
+    "SERVE/SERVANT": [0.7, 0.6, "杂役小桥"],
+    "RIDGE_S/FORK8": [1, 1, "泉谷岩桥"],
+    "RIDGE_E/SINK": [4, 10, "束木岩盖"]
+  },
+  "grade_separations": [
+    {"route": "GALLERY", "over": "CHEF", "xy_m": [-578, -385], "thickness_m": 1.2, "min_clear_m": 4},
+    {"route": "GALLERY", "over": "POST", "xy_m": [-470, -452], "thickness_m": 1.2, "min_clear_m": 7},
+    {"route": "GALLERY", "over": "COACH", "xy_m": [-560, -412], "thickness_m": 1.2, "min_clear_m": 6.5},
+    {"route": "POST", "over": "CREEK", "xy_m": [-829, -799], "thickness_m": 1.2, "min_clear_m": 5.5}
+  ],
+  "chariot_controls": {
+    "KING": {"route": "KING", "required": ["I15", "B_TJ", "I41", "I01", "A_GATE"], "gates": [["A_GATE", 8, 7]], "open_side_m": 9},
+    "COURT": {
+      "route": "COURT",
+      "required": ["I16", "B_CT", "I48"],
+      "gates": [["B_DUAN", 7.5, 6.6], ["B_TONG", 5.9, 6]],
+      "open_side_m": 10,
+      "continuation": "hall"
+    },
+    "COACH": {
+      "route": "COACH",
+      "required": ["D_SG", "I53", "I07", "I47"],
+      "gates": [["D_SG", 6, 6.5]],
+      "open_side_m": 6,
+      "continuation": "loop",
+      "staging_m": [["D_COACH", 12, 6], ["E_YARD", 12, 6]],
+      "yard": "E_YARD",
+      "mode": "一牌单放，坡内不交会。到场回转后原路北返。"
+    }
+  },
+  "access_exceptions": {
+    "IMPERIAL": ["A_HOME", "A_FIVE"],
+    "KITCHEN": ["A_CHEF"],
+    "THUNDER": ["B_LEI"],
+    "LAW": ["B_WLAW"],
+    "MING": ["B_MING"],
+    "HIGH": ["E_DOU"],
+    "MONEY": ["C_CAI"],
+    "GRAIN": ["F_WEI3"],
+    "TOWER": ["F_WEI"],
+    "CHEF": ["E_COOK"],
+    "SHRINE": ["F_GUI"]
+  },
+  "drawing": {
+    "plan_scale": 2500,
+    "grid_m": 100,
+    "profiles": [
+      {
+        "id": "NS",
+        "name": "北 → 南 · 帝居 / 内湖 / 阊阖门 / 天津 / 津路 / 山腹",
+        "stops": [
+          ["A_HOME", "帝居"],
+          ["A_FIVE", "内座"],
+          ["A_BR", "湖桥"],
+          ["A_GATE", "阊阖"],
+          ["I41", "中台"],
+          ["TJ_HIGH", "坡顶"],
+          ["B_TJ", "天津"],
+          ["I15", "津路"],
+          ["I34", "三岔"],
+          ["I33", "十字"],
+          ["I32", "北口"],
+          ["I31", "南天门"],
+          ["I30", "东南麓"]
+        ]
+      },
+      {
+        "id": "WE",
+        "name": "西 → 东 · 金阶 / 驿道 / 文昌 / 三台 / 太微 / 房宿",
+        "stops": [
+          ["I39", "金阶"],
+          ["D_STONE", "驿桥"],
+          ["POST_E", "传舍"],
+          ["I38", "文昌"],
+          ["WEN_FORK", "岔口"],
+          ["B_TOP", "上台"],
+          ["I41", "中台"],
+          ["B_LOW", "下台"],
+          ["B_OUTBR", "东桥"],
+          ["B_HUBEN", "虎贲"],
+          ["I42", "北门外"],
+          ["I17", "东麓"],
+          ["I44", "交马坪"]
+        ]
+      }
+    ]
+  }
+}

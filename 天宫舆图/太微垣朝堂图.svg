@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1540" height="1550" viewBox="0 0 1540 1550" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">太微垣朝堂图 · 通明殿、明堂与灵台</title>
-<desc id="desc">北门经常陈宿卫营至后殿。凌霄殿揭顶俯视，五帝座居殿北，九卿在三公北，内五诸侯在九卿西。殿门以南经月台、台阶至露天朝庭，群臣分列御道两侧。朝庭以南、内屏与端门之间设穿堂前殿通明殿（不另标星点），西翼设天师西值房与直符收表厅，东翼设天师东值房与外客候宣轩，南接演礼听宣前坪。西北有文书库，东北有郎署。两庑外设官署，西南有仪仗场，东南有议事厅。两掖门外分设候朝院、来使馆。沿天河北岸西行，过明堂到灵台。</desc>
+<desc id="desc">北门经常陈宿卫营至后殿。凌霄殿揭顶俯视，五帝座居殿北，九卿在三公北，内五诸侯在九卿西。殿门以南经月台、台阶至露天朝庭，群臣分列御道两侧。朝庭以南、内屏与端门之间设穿堂前殿通明殿（不另标星点），西翼设天师西值房与直符收表厅，东翼设天师东值房与外客候宣轩，南接演礼听宣前坪。西北有文书库，东北有郎署。两庑外设官署，西南有仪仗场，东南有议事厅。两掖门外分设候朝院、来使馆。沿天河北岸西行，过明堂到灵台。东垣外北段设九天应元府，府西门经巡道接东太阴门，不另标星点。两太阳门仍封墙。</desc>
 <style>
 text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#293f42}
 .heading{font-size:27px;font-weight:bold;text-anchor:start}.major{font-size:26px;font-weight:bold;letter-spacing:3px}
@@ -153,6 +153,15 @@ text{font:20px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;tex
  <text x="226" y="551" class="minor blue">内湖出水道</text>
  <text x="761" y="1443" class="name blue">天　河</text>
  <text x="1001" y="1451" class="name blue">朝天桥</text>
+</g>
+<g id="tg-lei"><title>九天应元府，西门接东太阴门外巡道</title>
+ <path class="paths" d="M1410 320H1476"/>
+ <path class="foot" d="M1404 320H1476"/>
+ <path class="yard" d="M1476 314V294H1525V346H1476V326"/>
+ <path class="passage" d="M1473 314H1479M1473 326H1479"/>
+ <rect class="roof" x="1487" y="301" width="30" height="38"/>
+ <path class="roofline" d="M1487 301L1502 311L1517 301M1502 311V329M1487 339L1502 329L1517 339"/>
+ <text x="1466" y="264" class="name">九天应元府</text>
 </g>
 <g id="walls"><title>十座垣楼。北门与端门为大门，中华两门设门楼，两掖为中型宫门，太阴两门为宿卫便门，太阳门所在墙段封闭</title>
  <use xlink:href="#borders" class="wall"/><use xlink:href="#borders" class="crest"/>
