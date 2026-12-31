@@ -1,139 +1,258 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="682" viewBox="0 0 720 682" role="img" aria-labelledby="title desc" lang="zh-CN">
-  <title id="title">罗酆山剖面图</title>
-  <desc id="desc">罗酆山山上有外六宫，山下洞天中设同名内六宫，两组六宫从西往东一一相对。</desc>
-  <style>
-    text { font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#293f42; font-size:19px; text-anchor:middle; }
-    .heading { text-anchor:start; font-size:25px; font-weight:bold }
-    .legend { text-anchor:end; font-size:16px; fill:#516b6a }
-    .name { font-size:21px; font-weight:bold }
-    .minor { font-size:16px; fill:#476260 }
-    .blue { fill:#196178 }
-    .red { fill:#984637 }
-    .white { fill:#fffdf2 }
-    .stamp { font-size:18px; fill:#fffdf2; font-family:"SimSun",serif; font-weight:bold }
-    .paper { fill:#faf9f4 }
-    .earth { fill:#e7ede5 }
-    .rock { fill:#c4d2c8 }
-    .shade { fill:#9badab }
-    .deep { fill:#344e51 }
-    .seal { fill:#9b483b }
-    .sea { fill:#e0eff0 }
-    .water { fill:#b9dbe0 }
-    .tide { fill:#87bdc8 }
-    .line,.thin,.wave,.branch,.accent { fill:none; stroke-linejoin:round; stroke-linecap:round }
-    .line { stroke:#547371; stroke-width:1.8 }
-    .thin { stroke:#829995; stroke-width:1.1 }
-    .wave { stroke:#34778a; stroke-width:1.7 }
-    .branch { stroke:#547371; stroke-width:1.7; stroke-dasharray:5 6 }
-    .accent { stroke:#9b483b; stroke-width:2 }
-    @media (prefers-color-scheme:dark) {
-      text { fill:#e1e9e7 }
-      path.deep { fill:#aac4bf }
-      .paper { fill:#22282b } .earth { fill:#303e3e } .rock { fill:#425654 }
-      .shade { fill:#58706d } .deep { fill:#162125 }
-      .minor,.legend { fill:#bdceca } .blue { fill:#a7dcec } .red { fill:#f8ad96 }
-      .sea { fill:#263d45 } .water { fill:#2c505c } .tide { fill:#356a78 }
-      .line,.branch { stroke:#aac4bf } .thin { stroke:#809a97 } .wave { stroke:#8dc4d1 } .accent { stroke:#f4a18b }
-    }
-  </style>
-  <rect class="paper" width="720" height="682" rx="9"/>
-  <g id="heading">
-    <rect x="26" y="20" width="32" height="32" class="seal" rx="3"/>
-    <text x="42" y="42" class="stamp">贰</text>
-    <text x="72" y="45" class="heading">罗酆山剖面图</text>
-    <text x="692" y="43" class="legend">西侧在左，东侧在右</text>
-    <path class="thin" d="M26 70H694"/>
-  </g>
-  <g id="peaks">
-    <path class="earth" d="M27 323L68 228L100 199L143 135L169 156L211 94L253 152L284 141L298 166H421L459 119L500 149L541 102L595 171L622 166L666 259L693 323Z"/>
-    <path class="thin" d="M27 323L68 228L100 199L143 135L169 156L211 94L253 152L284 141L298 166 M421 166L459 119L500 149L541 102L595 171L622 166L666 259L693 323"/>
-    <path class="thin" d="M143 135L131 177L118 195 M169 156L158 180 M211 94L203 145L220 160L208 199 M253 152L264 173 M541 102L532 154L514 170L508 198 M459 119L470 170 M595 171L604 202"/>
-    <text x="360" y="119" class="name">罗酆山</text>
-    <text x="360" y="147" class="minor">山高二千六百里</text>
-    <text x="360" y="192" class="name">山上六宫 · 外宫</text>
-    <g transform="translate(123 246) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="123" y="270" class="minor">一</text>
-    <g transform="translate(218 246) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="218" y="270" class="minor">二</text>
-    <g transform="translate(313 246) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="313" y="270" class="minor">三</text>
-    <g transform="translate(408 246) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="408" y="270" class="minor">四</text>
-    <g transform="translate(503 246) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="503" y="270" class="minor">五</text>
-    <g transform="translate(598 246) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="598" y="270" class="minor">六</text>
-  </g>
-  <g id="cavern">
-    <path class="rock" d="M26 325L60 277H660L694 325V478H26Z"/>
-    <path class="line" d="M26 325L60 277H660L694 325"/>
-    <path class="paper" d="M64 461V370Q73 326 117 322L199 315L257 325Q360 279 463 325L528 310L603 322Q651 331 656 370V461Z"/>
-    <path class="line" d="M64 461V370Q73 326 117 322L199 315L257 325Q360 279 463 325L528 310L603 322Q651 331 656 370V461Z"/>
-    <text x="360" y="345" class="name">山下洞天</text>
-    <text x="360" y="371" class="minor">周回一万五千里</text>
-    <g transform="translate(123 418) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="123" y="442" class="minor">一</text>
-    <g transform="translate(218 418) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="218" y="442" class="minor">二</text>
-    <g transform="translate(313 418) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="313" y="442" class="minor">三</text>
-    <g transform="translate(408 418) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="408" y="442" class="minor">四</text>
-    <g transform="translate(503 418) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="503" y="442" class="minor">五</text>
-    <g transform="translate(598 418) scale(1)">
-      <path class="deep" d="M-28 -22Q-18 -21 -13 -26L-10 -29H10L13 -26Q18 -21 28 -22L24 -17H-24Z"/>
-      <path class="line" d="M-24 -18H24 M-18 -17V-3H18V-17 M-9 -16V-3 M9 -16V-3 M-23 0H23"/>
-    </g>
-    <text x="598" y="442" class="minor">六</text>
-    <text x="360" y="509" class="name">洞中六宫 · 内宫</text>
-  </g>
-  <g id="six-palaces">
-    <path class="thin" d="M27 531H693 M360 546V656"/>
-    <text x="62" y="566" class="red">一</text>
-    <text x="195" y="566">纣绝阴天宫</text>
-    <text x="62" y="606" class="red">二</text>
-    <text x="195" y="606">泰煞谅事宗天宫</text>
-    <text x="62" y="646" class="red">三</text>
-    <text x="195" y="646">明晨耐犯武城天宫</text>
-    <text x="397" y="566" class="red">四</text>
-    <text x="530" y="566">恬昭罪气天宫</text>
-    <text x="397" y="606" class="red">五</text>
-    <text x="530" y="606">宗灵七非天宫</text>
-    <text x="397" y="646" class="red">六</text>
-    <text x="530" y="646">敢司连宛屡天宫</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1590" width="1920" height="1590" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">罗酆山  /  山腹六宫与折阶纵剖</title><desc id="desc">各宫向北投影   ·   西左东右    /   m</desc>
+<defs>
+<pattern id="basalt" width="17" height="17" patternUnits="userSpaceOnUse"><rect width="17" height="17" fill="#65716c"/><path d="M-1 1L1 -1M0 17L17 0M16 18L18 16" stroke="#819088" stroke-width="1.1"/></pattern>
+<pattern id="cliff" width="23" height="19" patternUnits="userSpaceOnUse"><rect width="23" height="19" fill="#34434a"/><path d="M0 6L8 4 14 10 23 7M8 4L11 0M14 10L12 19" stroke="#526069" stroke-width="1.3" fill="none"/></pattern>
+<pattern id="mud" width="53" height="38" patternUnits="userSpaceOnUse"><rect width="53" height="38" fill="#39283d"/><path d="M0 8L14 5 29 17 46 13 53 8M14 5L16 0M29 17L16 38M46 13L50 22 42 35" stroke="#765167" stroke-width="1.4" fill="none"/></pattern>
+<pattern id="iron" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#3c3639"/><path d="M2 0V10M7 0V10" stroke="#645252"/></pattern>
+<pattern id="net" width="24" height="18" patternUnits="userSpaceOnUse"><path d="M0 0L24 18M0 18L24 0" stroke="#171d22" fill="none" stroke-width="1.45"/></pattern>
+<linearGradient id="red" x2="0" y2="1"><stop stop-color="#72252e"/><stop offset=".55" stop-color="#bb443b"/><stop offset="1" stop-color="#732534"/></linearGradient>
+<radialGradient id="well"><stop stop-color="#0c1720"/><stop offset=".7" stop-color="#202f3d"/><stop offset="1" stop-color="#424f57"/></radialGradient>
+<radialGradient id="ember"><stop stop-color="#ffcb6e"/><stop offset=".6" stop-color="#c24b2d"/><stop offset="1" stop-color="#63282b"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="1920" height="1590" rx="0" fill="#f7f4ea" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1920" height="9" rx="0" fill="#19635f" stroke="none" stroke-width="1"/>
+<rect x="34" y="27" width="124" height="48" rx="3" fill="#19635f" stroke="none" stroke-width="1"/>
+<text x="96" y="51" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="18" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" >YM-L03</text>
+<text x="178" y="51" font-family="'SimSun','Songti SC','Noto Serif CJK SC','Microsoft YaHei',serif" font-size="32" fill="#203b3e" font-weight="700" text-anchor="start" dominant-baseline="central" >罗酆山  /  山腹六宫与折阶纵剖</text>
+<text x="1886" y="52" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >各宫向北投影   ·   西左东右    /   m</text>
+<polyline points="34,90 1886,90" fill="none" stroke="#a7ada0" stroke-width="1.3" stroke-dasharray="none" opacity="1"/>
+<polyline points="34,1542 1886,1542" fill="none" stroke="#a7ada0" stroke-width="1.2" stroke-dasharray="none" opacity="1"/>
+<text x="35" y="1565" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#49615e" font-weight="400" text-anchor="start" dominant-baseline="central" >K8   /   幽冥舆图     ·     2026.12.30</text>
+<text x="1885" y="1565" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >地理修订  V2     /     10   —   16</text>
+<rect x="32" y="108" width="1856" height="768" rx="5" fill="#fffdf5" stroke="#a7ada0" stroke-width="1.1"/>
+<rect x="33" y="109" width="1854" height="43" rx="4" fill="#e4eae3" stroke="none" stroke-width="1"/>
+<rect x="33" y="109" width="5" height="43" rx="0" fill="#19635f" stroke="none" stroke-width="1"/>
+<text x="50" y="130" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="19" fill="#19635f" font-weight="700" text-anchor="start" dominant-baseline="central" >一   外宫与对应内宫合投影</text>
+<text x="1872" y="131" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >X 每米 6.4 px，Z 每米 8.0 px   ·   错开 Y 见 L01</text>
+<polygon points="84.6,572 116.6,316 1799.8,316 1838.2,476 1838.2,796 84.6,796" fill="url(#cliff)" stroke="#203b3e" stroke-width="2"/>
+<text x="65.4" y="764" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >-20</text>
+<polyline points="84.6,764 1838.2,764" fill="none" stroke="#87968a" stroke-width="0.8" stroke-dasharray="4 5" opacity="1"/>
+<text x="65.4" y="684" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >-10</text>
+<polyline points="84.6,684 1838.2,684" fill="none" stroke="#87968a" stroke-width="0.8" stroke-dasharray="4 5" opacity="1"/>
+<text x="65.4" y="604" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >+0</text>
+<polyline points="84.6,604 1838.2,604" fill="none" stroke="#87968a" stroke-width="0.8" stroke-dasharray="4 5" opacity="1"/>
+<text x="65.4" y="524" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >+10</text>
+<polyline points="84.6,524 1838.2,524" fill="none" stroke="#87968a" stroke-width="0.8" stroke-dasharray="4 5" opacity="1"/>
+<text x="65.4" y="444" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >+20</text>
+<polyline points="84.6,444 1838.2,444" fill="none" stroke="#87968a" stroke-width="0.8" stroke-dasharray="4 5" opacity="1"/>
+<text x="65.4" y="364" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >+30</text>
+<polyline points="84.6,364 1838.2,364" fill="none" stroke="#87968a" stroke-width="0.8" stroke-dasharray="4 5" opacity="1"/>
+<text x="65.4" y="316" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >+36</text>
+<polyline points="84.6,316 1838.2,316" fill="none" stroke="#87968a" stroke-width="0.8" stroke-dasharray="4 5" opacity="1"/>
+<text x="65.4" y="236" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >+46</text>
+<polyline points="84.6,236 1838.2,236" fill="none" stroke="#87968a" stroke-width="0.8" stroke-dasharray="4 5" opacity="1"/>
+<polygon points="142.2,316 347,316 347,308 142.2,308" fill="#a66d31" stroke="#aa7953" stroke-width="1"/>
+<polygon points="174.2,308 174.2,260 315,260 315,308" fill="#f1e3c9" stroke="#485454" stroke-width="1.5"/>
+<polygon points="155,260 187,252 244.6,236 302.2,252 334.2,260" fill="#19635f" stroke="#203b3e" stroke-width="1.6"/>
+<polyline points="180.6,308 180.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="212.6,308 212.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="276.6,308 276.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="308.6,308 308.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<text x="244.6" y="198.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >外1    纣绝阴天宫</text>
+<polyline points="244.6,316 244.6,366" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="244.6,394 244.6,406" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="244.6,434 244.6,501.2" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="244.6,529.2 244.6,540" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<text x="244.6" y="380" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="400" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">X -406</text>
+<text x="244.6" y="420" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">岩厚 ≥ 28.0</text>
+<polygon points="142.2,700 142.2,629.6 177.016,584.8 211.832,575.2 224.12,540 248.696,551.2 277.368,594.4 314.232,589.6 347,632.8 347,700" fill="#efdcbb" stroke="#fffdf5" stroke-width="1.3"/>
+<text x="244.6" y="515.2" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">拱顶 +8</text>
+<text x="244.6" y="664" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >内1   -12</text>
+<text x="244.6" y="826.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#49615e" font-weight="400" text-anchor="middle" dominant-baseline="central" >洞心 Y -89</text>
+<polygon points="430.2,316 635,316 635,308 430.2,308" fill="#a66d31" stroke="#aa7953" stroke-width="1"/>
+<polygon points="462.2,308 462.2,260 603,260 603,308" fill="#f1e3c9" stroke="#485454" stroke-width="1.5"/>
+<polygon points="443,260 475,252 532.6,236 590.2,252 622.2,260" fill="#19635f" stroke="#203b3e" stroke-width="1.6"/>
+<polyline points="468.6,308 468.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="500.6,308 500.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="564.6,308 564.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="596.6,308 596.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<text x="532.6" y="198.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >外2    泰煞谅事宗天宫</text>
+<polyline points="532.6,316 532.6,366" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="532.6,394 532.6,406" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="532.6,434 532.6,486.8" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="532.6,514.8 532.6,525.6" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<text x="532.6" y="380" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="400" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">X -361</text>
+<text x="532.6" y="420" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">岩厚 ≥ 26.2</text>
+<polygon points="436.6,661.6 436.6,596.32 451.96,577.28 488.44,525.6 565.24,550.08 594.04,577.28 628.6,611.28 628.6,661.6" fill="#bbc9bb" stroke="#fffdf5" stroke-width="1.3"/>
+<text x="532.6" y="500.8" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">拱顶 +9.8</text>
+<text x="532.6" y="625.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >内2   -7.2</text>
+<text x="532.6" y="826.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#49615e" font-weight="400" text-anchor="middle" dominant-baseline="central" >洞心 Y -61</text>
+<polygon points="718.2,316 923,316 923,308 718.2,308" fill="#a66d31" stroke="#aa7953" stroke-width="1"/>
+<polygon points="750.2,308 750.2,260 891,260 891,308" fill="#f1e3c9" stroke="#485454" stroke-width="1.5"/>
+<polygon points="731,260 763,252 820.6,236 878.2,252 910.2,260" fill="#19635f" stroke="#203b3e" stroke-width="1.6"/>
+<polyline points="756.6,308 756.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="788.6,308 788.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="852.6,308 852.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="884.6,308 884.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<text x="820.6" y="198.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >外3    明晨耐犯武城天宫</text>
+<polyline points="820.6,316 820.6,366" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="820.6,394 820.6,406" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="820.6,434 820.6,517.2" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="820.6,545.2 820.6,556" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<text x="820.6" y="380" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="400" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">X -316</text>
+<text x="820.6" y="420" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">岩厚 ≥ 30.0</text>
+<polygon points="711.8,725.6 711.8,662.848 766.2,610.272 792.312,618.752 818.424,556 844.536,559.392 866.296,623.84 901.112,603.488 929.4,637.408 929.4,725.6" fill="#cbdde1" stroke="#fffdf5" stroke-width="1.3"/>
+<text x="820.6" y="531.2" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">拱顶 +6</text>
+<text x="820.6" y="689.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >内3   -15.2</text>
+<text x="820.6" y="826.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#49615e" font-weight="400" text-anchor="middle" dominant-baseline="central" >洞心 Y -102</text>
+<polygon points="1006.2,316 1211,316 1211,308 1006.2,308" fill="#a66d31" stroke="#aa7953" stroke-width="1"/>
+<polygon points="1038.2,308 1038.2,260 1179,260 1179,308" fill="#f1e3c9" stroke="#485454" stroke-width="1.5"/>
+<polygon points="1019,260 1051,252 1108.6,236 1166.2,252 1198.2,260" fill="#19635f" stroke="#203b3e" stroke-width="1.6"/>
+<polyline points="1044.6,308 1044.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1076.6,308 1076.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1140.6,308 1140.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1172.6,308 1172.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<text x="1108.6" y="198.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >外4    恬昭罪气天宫</text>
+<polyline points="1108.6,316 1108.6,366" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1108.6,394 1108.6,406" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1108.6,434 1108.6,462" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1108.6,490 1108.6,498" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1108.6,526 1108.6,536.8" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<text x="1108.6" y="380" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="400" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">X -271</text>
+<text x="1108.6" y="420" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">岩厚 ≥ 27.6</text>
+<polygon points="1019,680.8 1019,626.08 1042.296,564.16 1074.552,545.44 1108.6,585.76 1151.608,536.8 1176.696,561.28 1198.2,617.44 1198.2,680.8" fill="#e9c8a9" stroke="#fffdf5" stroke-width="1.3"/>
+<text x="1108.6" y="512" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">拱顶 +8.4</text>
+<text x="1108.6" y="644.8" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >内4   -9.6</text>
+<text x="1108.6" y="826.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#49615e" font-weight="400" text-anchor="middle" dominant-baseline="central" >洞心 Y -70</text>
+<polygon points="1294.2,316 1499,316 1499,308 1294.2,308" fill="#a66d31" stroke="#aa7953" stroke-width="1"/>
+<polygon points="1326.2,308 1326.2,260 1467,260 1467,308" fill="#f1e3c9" stroke="#485454" stroke-width="1.5"/>
+<polygon points="1307,260 1339,252 1396.6,236 1454.2,252 1486.2,260" fill="#19635f" stroke="#203b3e" stroke-width="1.6"/>
+<polyline points="1332.6,308 1332.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1364.6,308 1364.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1428.6,308 1428.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1460.6,308 1460.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<text x="1396.6" y="198.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >外5    宗灵七非天宫</text>
+<polyline points="1396.6,316 1396.6,366" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1396.6,394 1396.6,406" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1396.6,434 1396.6,520.4" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1396.6,548.4 1396.6,559.2" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<text x="1396.6" y="380" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="400" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">X -226</text>
+<text x="1396.6" y="420" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">岩厚 ≥ 30.4</text>
+<polygon points="1281.4,751.2 1281.4,682.08 1309.048,616.8 1336.696,611.04 1336.696,572.64 1362.04,566.88 1403.512,559.2 1421.944,580.32 1421.944,616.8 1461.112,609.12 1511.8,674.4 1511.8,751.2" fill="#c4bdad" stroke="#fffdf5" stroke-width="1.3"/>
+<text x="1396.6" y="534.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">拱顶 +5.6</text>
+<text x="1396.6" y="715.2" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >内5   -18.4</text>
+<text x="1396.6" y="826.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#49615e" font-weight="400" text-anchor="middle" dominant-baseline="central" >洞心 Y -105</text>
+<polygon points="1582.2,316 1787,316 1787,308 1582.2,308" fill="#a66d31" stroke="#aa7953" stroke-width="1"/>
+<polygon points="1614.2,308 1614.2,260 1755,260 1755,308" fill="#f1e3c9" stroke="#485454" stroke-width="1.5"/>
+<polygon points="1595,260 1627,252 1684.6,236 1742.2,252 1774.2,260" fill="#19635f" stroke="#203b3e" stroke-width="1.6"/>
+<polyline points="1620.6,308 1620.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1652.6,308 1652.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1716.6,308 1716.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<polyline points="1748.6,308 1748.6,260" fill="none" stroke="#983e30" stroke-width="2.5" stroke-dasharray="none" opacity="1"/>
+<text x="1684.6" y="198.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >外6    敢司连宛屡天宫</text>
+<polyline points="1684.6,316 1684.6,366" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1684.6,394 1684.6,406" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1684.6,434 1684.6,528.4" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<polyline points="1684.6,556.4 1684.6,567.2" fill="none" stroke="#fffdf5" stroke-width="1.3" stroke-dasharray="6 6" opacity="1"/>
+<text x="1684.6" y="380" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="400" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">X -181</text>
+<text x="1684.6" y="420" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">岩厚 ≥ 31.4</text>
+<polygon points="1588.6,719.2 1588.6,640.16 1605.88,605.2 1638.52,628 1667.32,580.88 1715.32,567.2 1734.52,620.4 1757.56,602.16 1780.6,655.36 1780.6,719.2" fill="#d0b598" stroke="#fffdf5" stroke-width="1.3"/>
+<text x="1684.6" y="542.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#34434a" stroke-width="4.2">拱顶 +4.6</text>
+<text x="1684.6" y="683.2" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#203b3e" font-weight="700" text-anchor="middle" dominant-baseline="central" >内6   -14.4</text>
+<text x="1684.6" y="826.4" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="15" fill="#49615e" font-weight="400" text-anchor="middle" dominant-baseline="central" >洞心 Y -76</text>
+<text x="1063.8" y="476" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="middle" dominant-baseline="central" paint-order="stroke" stroke="#244550" stroke-width="4.2">高脊控制面 +36    /    洞顶留整岩，仅从山脚两洞入内</text>
+<rect x="32" y="896" width="1856" height="613" rx="5" fill="#fffdf5" stroke="#a7ada0" stroke-width="1.1"/>
+<rect x="33" y="897" width="1854" height="43" rx="4" fill="#e4eae3" stroke="none" stroke-width="1"/>
+<rect x="33" y="897" width="5" height="43" rx="0" fill="#19635f" stroke="none" stroke-width="1"/>
+<text x="50" y="918" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="19" fill="#19635f" font-weight="700" text-anchor="start" dominant-baseline="central" >二   沿洞心折线展开  /  歇坪与出入口</text>
+<text x="1872" y="919" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="14" fill="#49615e" font-weight="400" text-anchor="end" dominant-baseline="central" >水平每米 5.9 px，竖向每米 11 px。轴线内一至内六。</text>
+<text x="283.35" y="1240.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="700" text-anchor="middle" dominant-baseline="central" >30 级   +4.8 m</text>
+<text x="619.287" y="1240.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="700" text-anchor="middle" dominant-baseline="central" >50 级   -8 m</text>
+<text x="961.766" y="1240.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="700" text-anchor="middle" dominant-baseline="central" >35 级   +5.6 m</text>
+<text x="1292.834" y="1240.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="700" text-anchor="middle" dominant-baseline="central" >55 级   -8.8 m</text>
+<text x="1618.939" y="1240.6" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="700" text-anchor="middle" dominant-baseline="central" >25 级   +4 m</text>
+<polygon points="127,1212 127,1113 250.31,1113 250.31,1111.24 252.198,1111.24 252.198,1109.48 254.086,1109.48 254.086,1107.72 255.974,1107.72 255.974,1105.96 257.862,1105.96 257.862,1104.2 259.75,1104.2 259.75,1102.44 261.638,1102.44 261.638,1100.68 263.526,1100.68 263.526,1098.92 265.414,1098.92 265.414,1097.16 267.302,1097.16 267.302,1095.4 269.19,1095.4 269.19,1093.64 271.078,1093.64 271.078,1091.88 272.966,1091.88 272.966,1090.12 274.854,1090.12 274.854,1088.36 276.742,1088.36 276.742,1086.6 278.63,1086.6 288.07,1086.6 288.07,1084.84 289.958,1084.84 289.958,1083.08 291.846,1083.08 291.846,1081.32 293.734,1081.32 293.734,1079.56 295.622,1079.56 295.622,1077.8 297.51,1077.8 297.51,1076.04 299.398,1076.04 299.398,1074.28 301.286,1074.28 301.286,1072.52 303.174,1072.52 303.174,1070.76 305.062,1070.76 305.062,1069 306.95,1069 306.95,1067.24 308.838,1067.24 308.838,1065.48 310.726,1065.48 310.726,1063.72 312.614,1063.72 312.614,1061.96 314.502,1061.96 314.502,1060.2 316.39,1060.2 439.7,1060.2 557.927,1060.2 557.927,1061.96 559.815,1061.96 559.815,1063.72 561.703,1063.72 561.703,1065.48 563.591,1065.48 563.591,1067.24 565.479,1067.24 565.479,1069 567.367,1069 567.367,1070.76 569.255,1070.76 569.255,1072.52 571.143,1072.52 571.143,1074.28 573.031,1074.28 573.031,1076.04 574.919,1076.04 574.919,1077.8 576.807,1077.8 576.807,1079.56 578.695,1079.56 578.695,1081.32 580.583,1081.32 580.583,1083.08 582.471,1083.08 591.911,1083.08 591.911,1084.84 593.799,1084.84 593.799,1086.6 595.687,1086.6 595.687,1088.36 597.575,1088.36 597.575,1090.12 599.463,1090.12 599.463,1091.88 601.351,1091.88 601.351,1093.64 603.239,1093.64 603.239,1095.4 605.127,1095.4 605.127,1097.16 607.015,1097.16 607.015,1098.92 608.903,1098.92 608.903,1100.68 610.791,1100.68 610.791,1102.44 612.679,1102.44 612.679,1104.2 614.567,1104.2 614.567,1105.96 616.455,1105.96 625.895,1105.96 625.895,1107.72 627.783,1107.72 627.783,1109.48 629.671,1109.48 629.671,1111.24 631.559,1111.24 631.559,1113 633.447,1113 633.447,1114.76 635.335,1114.76 635.335,1116.52 637.223,1116.52 637.223,1118.28 639.111,1118.28 639.111,1120.04 640.999,1120.04 640.999,1121.8 642.887,1121.8 642.887,1123.56 644.775,1123.56 644.775,1125.32 646.663,1125.32 646.663,1127.08 648.551,1127.08 657.991,1127.08 657.991,1128.84 659.879,1128.84 659.879,1130.6 661.767,1130.6 661.767,1132.36 663.655,1132.36 663.655,1134.12 665.543,1134.12 665.543,1135.88 667.431,1135.88 667.431,1137.64 669.319,1137.64 669.319,1139.4 671.207,1139.4 671.207,1141.16 673.095,1141.16 673.095,1142.92 674.983,1142.92 674.983,1144.68 676.871,1144.68 676.871,1146.44 678.759,1146.44 678.759,1148.2 680.647,1148.2 798.874,1148.2 919.286,1148.2 919.286,1146.44 921.174,1146.44 921.174,1144.68 923.062,1144.68 923.062,1142.92 924.95,1142.92 924.95,1141.16 926.838,1141.16 926.838,1139.4 928.726,1139.4 928.726,1137.64 930.614,1137.64 930.614,1135.88 932.502,1135.88 932.502,1134.12 934.39,1134.12 934.39,1132.36 936.278,1132.36 936.278,1130.6 938.166,1130.6 938.166,1128.84 940.054,1128.84 940.054,1127.08 941.942,1127.08 951.382,1127.08 951.382,1125.32 953.27,1125.32 953.27,1123.56 955.158,1123.56 955.158,1121.8 957.046,1121.8 957.046,1120.04 958.934,1120.04 958.934,1118.28 960.822,1118.28 960.822,1116.52 962.71,1116.52 962.71,1114.76 964.598,1114.76 964.598,1113 966.486,1113 966.486,1111.24 968.374,1111.24 968.374,1109.48 970.262,1109.48 970.262,1107.72 972.15,1107.72 972.15,1105.96 974.038,1105.96 983.478,1105.96 983.478,1104.2 985.366,1104.2 985.366,1102.44 987.254,1102.44 987.254,1100.68 989.142,1100.68 989.142,1098.92 991.03,1098.92 991.03,1097.16 992.918,1097.16 992.918,1095.4 994.806,1095.4 994.806,1093.64 996.694,1093.64 996.694,1091.88 998.582,1091.88 998.582,1090.12 1000.47,1090.12 1000.47,1088.36 1002.358,1088.36 1002.358,1086.6 1004.246,1086.6 1124.659,1086.6 1226.754,1086.6 1226.754,1088.36 1228.642,1088.36 1228.642,1090.12 1230.53,1090.12 1230.53,1091.88 1232.418,1091.88 1232.418,1093.64 1234.306,1093.64 1234.306,1095.4 1236.194,1095.4 1236.194,1097.16 1238.082,1097.16 1238.082,1098.92 1239.97,1098.92 1239.97,1100.68 1241.858,1100.68 1241.858,1102.44 1243.746,1102.44 1243.746,1104.2 1245.634,1104.2 1245.634,1105.96 1247.522,1105.96 1247.522,1107.72 1249.41,1107.72 1249.41,1109.48 1251.298,1109.48 1251.298,1111.24 1253.186,1111.24 1262.626,1111.24 1262.626,1113 1264.514,1113 1264.514,1114.76 1266.402,1114.76 1266.402,1116.52 1268.29,1116.52 1268.29,1118.28 1270.178,1118.28 1270.178,1120.04 1272.066,1120.04 1272.066,1121.8 1273.954,1121.8 1273.954,1123.56 1275.842,1123.56 1275.842,1125.32 1277.73,1125.32 1277.73,1127.08 1279.618,1127.08 1279.618,1128.84 1281.506,1128.84 1281.506,1130.6 1283.394,1130.6 1283.394,1132.36 1285.282,1132.36 1285.282,1134.12 1287.17,1134.12 1287.17,1135.88 1289.058,1135.88 1298.498,1135.88 1298.498,1137.64 1300.386,1137.64 1300.386,1139.4 1302.274,1139.4 1302.274,1141.16 1304.162,1141.16 1304.162,1142.92 1306.05,1142.92 1306.05,1144.68 1307.938,1144.68 1307.938,1146.44 1309.826,1146.44 1309.826,1148.2 1311.714,1148.2 1311.714,1149.96 1313.602,1149.96 1313.602,1151.72 1315.49,1151.72 1315.49,1153.48 1317.378,1153.48 1317.378,1155.24 1319.266,1155.24 1319.266,1157 1321.154,1157 1321.154,1158.76 1323.042,1158.76 1323.042,1160.52 1324.93,1160.52 1334.37,1160.52 1334.37,1162.28 1336.258,1162.28 1336.258,1164.04 1338.146,1164.04 1338.146,1165.8 1340.034,1165.8 1340.034,1167.56 1341.922,1167.56 1341.922,1169.32 1343.81,1169.32 1343.81,1171.08 1345.698,1171.08 1345.698,1172.84 1347.586,1172.84 1347.586,1174.6 1349.474,1174.6 1349.474,1176.36 1351.362,1176.36 1351.362,1178.12 1353.25,1178.12 1353.25,1179.88 1355.138,1179.88 1355.138,1181.64 1357.026,1181.64 1357.026,1183.4 1358.914,1183.4 1461.01,1183.4 1590.619,1183.4 1590.619,1181.64 1592.507,1181.64 1592.507,1179.88 1594.395,1179.88 1594.395,1178.12 1596.283,1178.12 1596.283,1176.36 1598.171,1176.36 1598.171,1174.6 1600.059,1174.6 1600.059,1172.84 1601.947,1172.84 1601.947,1171.08 1603.835,1171.08 1603.835,1169.32 1605.723,1169.32 1605.723,1167.56 1607.611,1167.56 1607.611,1165.8 1609.499,1165.8 1609.499,1164.04 1611.387,1164.04 1611.387,1162.28 1613.275,1162.28 1613.275,1160.52 1615.163,1160.52 1624.603,1160.52 1624.603,1158.76 1626.491,1158.76 1626.491,1157 1628.379,1157 1628.379,1155.24 1630.267,1155.24 1630.267,1153.48 1632.155,1153.48 1632.155,1151.72 1634.043,1151.72 1634.043,1149.96 1635.931,1149.96 1635.931,1148.2 1637.819,1148.2 1637.819,1146.44 1639.707,1146.44 1639.707,1144.68 1641.595,1144.68 1641.595,1142.92 1643.483,1142.92 1643.483,1141.16 1645.371,1141.16 1645.371,1139.4 1647.259,1139.4 1776.867,1139.4 1776.867,1212" fill="url(#basalt)" stroke="#485454" stroke-width="1"/>
+<polyline points="127,1113 250.31,1113 250.31,1111.24 252.198,1111.24 252.198,1109.48 254.086,1109.48 254.086,1107.72 255.974,1107.72 255.974,1105.96 257.862,1105.96 257.862,1104.2 259.75,1104.2 259.75,1102.44 261.638,1102.44 261.638,1100.68 263.526,1100.68 263.526,1098.92 265.414,1098.92 265.414,1097.16 267.302,1097.16 267.302,1095.4 269.19,1095.4 269.19,1093.64 271.078,1093.64 271.078,1091.88 272.966,1091.88 272.966,1090.12 274.854,1090.12 274.854,1088.36 276.742,1088.36 276.742,1086.6 278.63,1086.6 288.07,1086.6 288.07,1084.84 289.958,1084.84 289.958,1083.08 291.846,1083.08 291.846,1081.32 293.734,1081.32 293.734,1079.56 295.622,1079.56 295.622,1077.8 297.51,1077.8 297.51,1076.04 299.398,1076.04 299.398,1074.28 301.286,1074.28 301.286,1072.52 303.174,1072.52 303.174,1070.76 305.062,1070.76 305.062,1069 306.95,1069 306.95,1067.24 308.838,1067.24 308.838,1065.48 310.726,1065.48 310.726,1063.72 312.614,1063.72 312.614,1061.96 314.502,1061.96 314.502,1060.2 316.39,1060.2 439.7,1060.2 557.927,1060.2 557.927,1061.96 559.815,1061.96 559.815,1063.72 561.703,1063.72 561.703,1065.48 563.591,1065.48 563.591,1067.24 565.479,1067.24 565.479,1069 567.367,1069 567.367,1070.76 569.255,1070.76 569.255,1072.52 571.143,1072.52 571.143,1074.28 573.031,1074.28 573.031,1076.04 574.919,1076.04 574.919,1077.8 576.807,1077.8 576.807,1079.56 578.695,1079.56 578.695,1081.32 580.583,1081.32 580.583,1083.08 582.471,1083.08 591.911,1083.08 591.911,1084.84 593.799,1084.84 593.799,1086.6 595.687,1086.6 595.687,1088.36 597.575,1088.36 597.575,1090.12 599.463,1090.12 599.463,1091.88 601.351,1091.88 601.351,1093.64 603.239,1093.64 603.239,1095.4 605.127,1095.4 605.127,1097.16 607.015,1097.16 607.015,1098.92 608.903,1098.92 608.903,1100.68 610.791,1100.68 610.791,1102.44 612.679,1102.44 612.679,1104.2 614.567,1104.2 614.567,1105.96 616.455,1105.96 625.895,1105.96 625.895,1107.72 627.783,1107.72 627.783,1109.48 629.671,1109.48 629.671,1111.24 631.559,1111.24 631.559,1113 633.447,1113 633.447,1114.76 635.335,1114.76 635.335,1116.52 637.223,1116.52 637.223,1118.28 639.111,1118.28 639.111,1120.04 640.999,1120.04 640.999,1121.8 642.887,1121.8 642.887,1123.56 644.775,1123.56 644.775,1125.32 646.663,1125.32 646.663,1127.08 648.551,1127.08 657.991,1127.08 657.991,1128.84 659.879,1128.84 659.879,1130.6 661.767,1130.6 661.767,1132.36 663.655,1132.36 663.655,1134.12 665.543,1134.12 665.543,1135.88 667.431,1135.88 667.431,1137.64 669.319,1137.64 669.319,1139.4 671.207,1139.4 671.207,1141.16 673.095,1141.16 673.095,1142.92 674.983,1142.92 674.983,1144.68 676.871,1144.68 676.871,1146.44 678.759,1146.44 678.759,1148.2 680.647,1148.2 798.874,1148.2 919.286,1148.2 919.286,1146.44 921.174,1146.44 921.174,1144.68 923.062,1144.68 923.062,1142.92 924.95,1142.92 924.95,1141.16 926.838,1141.16 926.838,1139.4 928.726,1139.4 928.726,1137.64 930.614,1137.64 930.614,1135.88 932.502,1135.88 932.502,1134.12 934.39,1134.12 934.39,1132.36 936.278,1132.36 936.278,1130.6 938.166,1130.6 938.166,1128.84 940.054,1128.84 940.054,1127.08 941.942,1127.08 951.382,1127.08 951.382,1125.32 953.27,1125.32 953.27,1123.56 955.158,1123.56 955.158,1121.8 957.046,1121.8 957.046,1120.04 958.934,1120.04 958.934,1118.28 960.822,1118.28 960.822,1116.52 962.71,1116.52 962.71,1114.76 964.598,1114.76 964.598,1113 966.486,1113 966.486,1111.24 968.374,1111.24 968.374,1109.48 970.262,1109.48 970.262,1107.72 972.15,1107.72 972.15,1105.96 974.038,1105.96 983.478,1105.96 983.478,1104.2 985.366,1104.2 985.366,1102.44 987.254,1102.44 987.254,1100.68 989.142,1100.68 989.142,1098.92 991.03,1098.92 991.03,1097.16 992.918,1097.16 992.918,1095.4 994.806,1095.4 994.806,1093.64 996.694,1093.64 996.694,1091.88 998.582,1091.88 998.582,1090.12 1000.47,1090.12 1000.47,1088.36 1002.358,1088.36 1002.358,1086.6 1004.246,1086.6 1124.659,1086.6 1226.754,1086.6 1226.754,1088.36 1228.642,1088.36 1228.642,1090.12 1230.53,1090.12 1230.53,1091.88 1232.418,1091.88 1232.418,1093.64 1234.306,1093.64 1234.306,1095.4 1236.194,1095.4 1236.194,1097.16 1238.082,1097.16 1238.082,1098.92 1239.97,1098.92 1239.97,1100.68 1241.858,1100.68 1241.858,1102.44 1243.746,1102.44 1243.746,1104.2 1245.634,1104.2 1245.634,1105.96 1247.522,1105.96 1247.522,1107.72 1249.41,1107.72 1249.41,1109.48 1251.298,1109.48 1251.298,1111.24 1253.186,1111.24 1262.626,1111.24 1262.626,1113 1264.514,1113 1264.514,1114.76 1266.402,1114.76 1266.402,1116.52 1268.29,1116.52 1268.29,1118.28 1270.178,1118.28 1270.178,1120.04 1272.066,1120.04 1272.066,1121.8 1273.954,1121.8 1273.954,1123.56 1275.842,1123.56 1275.842,1125.32 1277.73,1125.32 1277.73,1127.08 1279.618,1127.08 1279.618,1128.84 1281.506,1128.84 1281.506,1130.6 1283.394,1130.6 1283.394,1132.36 1285.282,1132.36 1285.282,1134.12 1287.17,1134.12 1287.17,1135.88 1289.058,1135.88 1298.498,1135.88 1298.498,1137.64 1300.386,1137.64 1300.386,1139.4 1302.274,1139.4 1302.274,1141.16 1304.162,1141.16 1304.162,1142.92 1306.05,1142.92 1306.05,1144.68 1307.938,1144.68 1307.938,1146.44 1309.826,1146.44 1309.826,1148.2 1311.714,1148.2 1311.714,1149.96 1313.602,1149.96 1313.602,1151.72 1315.49,1151.72 1315.49,1153.48 1317.378,1153.48 1317.378,1155.24 1319.266,1155.24 1319.266,1157 1321.154,1157 1321.154,1158.76 1323.042,1158.76 1323.042,1160.52 1324.93,1160.52 1334.37,1160.52 1334.37,1162.28 1336.258,1162.28 1336.258,1164.04 1338.146,1164.04 1338.146,1165.8 1340.034,1165.8 1340.034,1167.56 1341.922,1167.56 1341.922,1169.32 1343.81,1169.32 1343.81,1171.08 1345.698,1171.08 1345.698,1172.84 1347.586,1172.84 1347.586,1174.6 1349.474,1174.6 1349.474,1176.36 1351.362,1176.36 1351.362,1178.12 1353.25,1178.12 1353.25,1179.88 1355.138,1179.88 1355.138,1181.64 1357.026,1181.64 1357.026,1183.4 1358.914,1183.4 1461.01,1183.4 1590.619,1183.4 1590.619,1181.64 1592.507,1181.64 1592.507,1179.88 1594.395,1179.88 1594.395,1178.12 1596.283,1178.12 1596.283,1176.36 1598.171,1176.36 1598.171,1174.6 1600.059,1174.6 1600.059,1172.84 1601.947,1172.84 1601.947,1171.08 1603.835,1171.08 1603.835,1169.32 1605.723,1169.32 1605.723,1167.56 1607.611,1167.56 1607.611,1165.8 1609.499,1165.8 1609.499,1164.04 1611.387,1164.04 1611.387,1162.28 1613.275,1162.28 1613.275,1160.52 1615.163,1160.52 1624.603,1160.52 1624.603,1158.76 1626.491,1158.76 1626.491,1157 1628.379,1157 1628.379,1155.24 1630.267,1155.24 1630.267,1153.48 1632.155,1153.48 1632.155,1151.72 1634.043,1151.72 1634.043,1149.96 1635.931,1149.96 1635.931,1148.2 1637.819,1148.2 1637.819,1146.44 1639.707,1146.44 1639.707,1144.68 1641.595,1144.68 1641.595,1142.92 1643.483,1142.92 1643.483,1141.16 1645.371,1141.16 1645.371,1139.4 1647.259,1139.4 1776.867,1139.4" fill="none" stroke="#19635f" stroke-width="2.8" stroke-dasharray="none" opacity="1"/>
+<polyline points="127,1009.6 127,1113" fill="none" stroke="#87968a" stroke-width="1.1" stroke-dasharray="4 5" opacity="1"/>
+<text x="127" y="981" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#19635f" font-weight="700" text-anchor="middle" dominant-baseline="central" >内1   -12</text>
+<circle cx="127" cy="1113" r="4" fill="#dda95e" stroke="#a66d31" stroke-width="1"/>
+<polyline points="439.7,1009.6 439.7,1060.2" fill="none" stroke="#87968a" stroke-width="1.1" stroke-dasharray="4 5" opacity="1"/>
+<text x="439.7" y="981" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#19635f" font-weight="700" text-anchor="middle" dominant-baseline="central" >内2   -7.2</text>
+<circle cx="439.7" cy="1060.2" r="4" fill="#dda95e" stroke="#a66d31" stroke-width="1"/>
+<polyline points="798.874,1009.6 798.874,1148.2" fill="none" stroke="#87968a" stroke-width="1.1" stroke-dasharray="4 5" opacity="1"/>
+<text x="798.874" y="981" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#19635f" font-weight="700" text-anchor="middle" dominant-baseline="central" >内3   -15.2</text>
+<circle cx="798.874" cy="1148.2" r="4" fill="#dda95e" stroke="#a66d31" stroke-width="1"/>
+<polyline points="1124.659,1009.6 1124.659,1086.6" fill="none" stroke="#87968a" stroke-width="1.1" stroke-dasharray="4 5" opacity="1"/>
+<text x="1124.659" y="981" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#19635f" font-weight="700" text-anchor="middle" dominant-baseline="central" >内4   -9.6</text>
+<circle cx="1124.659" cy="1086.6" r="4" fill="#dda95e" stroke="#a66d31" stroke-width="1"/>
+<polyline points="1461.01,1009.6 1461.01,1183.4" fill="none" stroke="#87968a" stroke-width="1.1" stroke-dasharray="4 5" opacity="1"/>
+<text x="1461.01" y="981" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#19635f" font-weight="700" text-anchor="middle" dominant-baseline="central" >内5   -18.4</text>
+<circle cx="1461.01" cy="1183.4" r="4" fill="#dda95e" stroke="#a66d31" stroke-width="1"/>
+<polyline points="1776.867,1009.6 1776.867,1139.4" fill="none" stroke="#87968a" stroke-width="1.1" stroke-dasharray="4 5" opacity="1"/>
+<text x="1776.867" y="981" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="17" fill="#19635f" font-weight="700" text-anchor="middle" dominant-baseline="central" >内6   -14.4</text>
+<circle cx="1776.867" cy="1139.4" r="4" fill="#dda95e" stroke="#a66d31" stroke-width="1"/>
+<rect x="64" y="1283" width="1774" height="34" rx="0" fill="#19635f" stroke="none" stroke-width="1"/>
+<text x="73" y="1300" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="start" dominant-baseline="central" >山路</text>
+<text x="321" y="1300" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="start" dominant-baseline="central" >起讫标高</text>
+<polyline points="312,1283 312,1317" fill="none" stroke="#fffdf5" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="586" y="1300" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="start" dominant-baseline="central" >踏高 × 深  mm</text>
+<polyline points="577,1283 577,1317" fill="none" stroke="#fffdf5" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="850" y="1300" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="start" dominant-baseline="central" >级数 / 组数</text>
+<polyline points="841,1283 841,1317" fill="none" stroke="#fffdf5" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1099" y="1300" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="start" dominant-baseline="central" >水平阶长</text>
+<polyline points="1090,1283 1090,1317" fill="none" stroke="#fffdf5" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1347" y="1300" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#fffdf5" font-weight="700" text-anchor="start" dominant-baseline="central" >折向与净宽</text>
+<polyline points="1338,1283 1338,1317" fill="none" stroke="#fffdf5" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<rect x="64" y="1317" width="1774" height="34" rx="0" fill="#eeeee4" stroke="none" stroke-width="1"/>
+<text x="73" y="1334" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#19635f" font-weight="700" text-anchor="start" dominant-baseline="central" >南麓登南天门</text>
+<text x="321" y="1334" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >+1.50 至 +16</text>
+<polyline points="312,1317 312,1351" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="586" y="1334" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >145 × 340</text>
+<polyline points="577,1317 577,1351" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="850" y="1334" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >100 / 7</text>
+<polyline points="841,1317 841,1351" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1099" y="1334" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >43.60</text>
+<polyline points="1090,1317 1090,1351" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1347" y="1334" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >西上北折，宽 4.6。门下净 4.5 × 5.2</text>
+<polyline points="1338,1317 1338,1351" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<rect x="64" y="1351" width="1774" height="34" rx="0" fill="#fffdf5" stroke="none" stroke-width="1"/>
+<text x="73" y="1368" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#19635f" font-weight="700" text-anchor="start" dominant-baseline="central" >山腰至脊</text>
+<text x="321" y="1368" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >+16 至 +36</text>
+<polyline points="312,1351 312,1385" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="586" y="1368" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >160 × 340</text>
+<polyline points="577,1351 577,1385" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="850" y="1368" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >30 ＋ 30 ＋ 65</text>
+<polyline points="841,1351 841,1385" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1099" y="1368" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >11.8 ＋ 11.8 ＋ 28.5</text>
+<polyline points="1090,1351 1090,1385" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1347" y="1368" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >西上东返，接北上高脊。C1 单列净宽 4.6</text>
+<polyline points="1338,1351 1338,1385" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<rect x="64" y="1385" width="1774" height="34" rx="0" fill="#eeeee4" stroke="none" stroke-width="1"/>
+<text x="73" y="1402" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#19635f" font-weight="700" text-anchor="start" dominant-baseline="central" >外四、五之间</text>
+<text x="321" y="1402" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >+36 至 +44</text>
+<polyline points="312,1385 312,1419" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="586" y="1402" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >160 × 340</text>
+<polyline points="577,1385 577,1419" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="850" y="1402" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >50 / 4</text>
+<polyline points="841,1385 841,1419" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1099" y="1402" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >21.80</text>
+<polyline points="1090,1385 1090,1419" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1347" y="1402" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#203b3e" font-weight="400" text-anchor="start" dominant-baseline="central" >北上西折，入北天门，止于崖顶</text>
+<polyline points="1338,1385 1338,1419" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<rect x="64" y="1419" width="1774" height="34" rx="0" fill="#f5ddc6" stroke="none" stroke-width="1"/>
+<text x="73" y="1436" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="700" text-anchor="start" dominant-baseline="central" >P2 南麓洞门</text>
+<text x="321" y="1436" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >+1.50 至 −12</text>
+<polyline points="312,1419 312,1453" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="586" y="1436" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >150 × 320</text>
+<polyline points="577,1419 577,1453" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="850" y="1436" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >90 / 6</text>
+<polyline points="841,1419 841,1453" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1099" y="1436" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >36.80</text>
+<polyline points="1090,1419 1090,1453" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1347" y="1436" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >向北下阶，宽 5.6，接内一</text>
+<polyline points="1338,1419 1338,1453" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<rect x="64" y="1453" width="1774" height="34" rx="0" fill="#f5ddc6" stroke="none" stroke-width="1"/>
+<text x="73" y="1470" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="700" text-anchor="start" dominant-baseline="central" >P3 东崖侧洞</text>
+<text x="321" y="1470" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >+0.80 至 −14.40</text>
+<polyline points="312,1453 312,1487" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="586" y="1470" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >160 × 320</text>
+<polyline points="577,1453 577,1487" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="850" y="1470" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >95 / 6</text>
+<polyline points="841,1453 841,1487" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1099" y="1470" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >38.40</text>
+<polyline points="1090,1453 1090,1487" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<text x="1347" y="1470" font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif" font-size="16" fill="#983e30" font-weight="400" text-anchor="start" dominant-baseline="central" >向北下阶，宽 5.6，折西接内六</text>
+<polyline points="1338,1453 1338,1487" fill="none" stroke="#d8d9cc" stroke-width="1" stroke-dasharray="none" opacity="1"/>
+<polyline points="64,1487 1838,1487" fill="none" stroke="#a7ada0" stroke-width="1" stroke-dasharray="none" opacity="1"/>
 </svg>

@@ -1,1002 +1,4076 @@
 {
-  "schema": "K8_UE5_Blockout_V2_Architectural",
+  "schema": "K8_YM_UE59_Geography_V2_20261230",
   "coordinate_system": {
     "unit": "1 m = 100 uu",
-    "axes": "+X East, +Y South, +Z Up (North=-Y)",
-    "origin": "森罗殿基准中轴 (0,0,0)"
+    "axes": "+X East, +Y South, +Z Up",
+    "origin": "森罗总殿中轴街面 (0,0,0)",
+    "rotation": "yaw_deg 从 +X 顺时针。未给偏航的外廓均为世界轴长宽。",
+    "center": "center_uu 的 XY 取平面中心，Z 取基准面。禁止再加半高。水、路、台面与顶界见 notes。"
   },
   "blueprints": [
+    "幽冥舆图/幽冥世界简图.svg",
     "幽冥舆图/幽冥UE5总控与坐标分区图.svg",
+    "幽冥舆图/地府与奈河区域地形图.svg",
     "幽冥舆图/鬼门关与地府城郭建筑详图.svg",
     "幽冥舆图/望乡台翠云宫与奈河轮回建筑详图.svg",
+    "幽冥舆图/翠云宫总平与台地纵剖施工图.svg",
+    "幽冥舆图/翠云宫大愿殿建筑施工详图.svg",
+    "幽冥舆图/罗酆山区域地形图.svg",
     "幽冥舆图/罗酆山UE5施工详图.svg",
-    "幽冥舆图/背阴山与业海UE5施工详图.svg"
+    "幽冥舆图/罗酆山剖面图.svg",
+    "幽冥舆图/背阴山与业海铁围山区域地形图.svg",
+    "幽冥舆图/业海与铁围山俯视图.svg",
+    "幽冥舆图/背阴山与业海UE5施工详图.svg",
+    "幽冥舆图/十八层地狱总控垂井与分层施工图.svg",
+    "幽冥舆图/十八层地狱核心狱层与阿鼻封阵施工图.svg",
+    "幽冥舆图/十八层地狱纵向剖面图.svg"
+  ],
+  "sublevel_limits_xyz_m": {
+    "L_YM_Core": [
+      [-240, 400],
+      [-232, 326],
+      [-22, 42]
+    ],
+    "L_YM_LuoFeng_Outer": [
+      [-440, -120],
+      [-188, 36],
+      [-2, 58]
+    ],
+    "L_YM_LuoFeng_Inner": [
+      [-430, -144],
+      [-140, 12],
+      [-24, 12]
+    ],
+    "L_YM_YeHai_TieWei": [
+      [364, 1018],
+      [-348, 300],
+      [-40, 76]
+    ],
+    "L_YM_Hell_18_Upper": [
+      [660, 848],
+      [-88, 40],
+      [-132, -24]
+    ],
+    "L_YM_Hell_18_Mid": [
+      [660, 848],
+      [-88, 40],
+      [-276, -132]
+    ],
+    "L_YM_Hell_18_Deep": [
+      [660, 848],
+      [-88, 40],
+      [-438, -276]
+    ]
+  },
+  "zones": [
+    {
+      "zone": 1,
+      "name": "鬼门关与驿亭",
+      "wave": 1
+    },
+    {
+      "zone": 2,
+      "name": "城郭与十殿",
+      "wave": 1
+    },
+    {
+      "zone": 3,
+      "name": "罗酆内外六宫",
+      "wave": 2
+    },
+    {
+      "zone": 4,
+      "name": "翠云宫",
+      "wave": 2
+    },
+    {
+      "zone": 5,
+      "name": "蒿里",
+      "wave": 2
+    },
+    {
+      "zone": 6,
+      "name": "枉死城",
+      "wave": 1
+    },
+    {
+      "zone": 7,
+      "name": "奈何河与血污池",
+      "wave": 1
+    },
+    {
+      "zone": 8,
+      "name": "转劫所",
+      "wave": 1
+    },
+    {
+      "zone": 9,
+      "name": "遗忘台",
+      "wave": 1
+    },
+    {
+      "zone": 10,
+      "name": "六道轮回",
+      "wave": 1
+    },
+    {
+      "zone": 11,
+      "name": "黑石渡与背阴山",
+      "wave": 2
+    },
+    {
+      "zone": 12,
+      "name": "三重业海",
+      "wave": 3
+    },
+    {
+      "zone": 13,
+      "name": "铁围关与十八层地狱",
+      "wave": 3
+    }
+  ],
+  "portals": [
+    {
+      "id": "P1",
+      "name": "酆都东城岩坎",
+      "contacts_m": [
+        [0, -228, 18]
+      ],
+      "contacts_uu": [
+        [0, -22800, 1800]
+      ],
+      "source": "人间接北崖",
+      "destination": "L_YM_Core"
+    },
+    {
+      "id": "P2",
+      "name": "南麓洞门",
+      "contacts_m": [
+        [-388, 6, 1.5],
+        [-400, -10, 1.5]
+      ],
+      "contacts_uu": [
+        [-38800, 600, 150.0],
+        [-40000, -1000, 150.0]
+      ],
+      "source": "L_YM_LuoFeng_Outer",
+      "destination": "L_YM_LuoFeng_Inner"
+    },
+    {
+      "id": "P3",
+      "name": "东崖侧洞",
+      "contacts_m": [
+        [-152, -24, 0.8],
+        [-168, -36, 0.8]
+      ],
+      "contacts_uu": [
+        [-15200, -2400, 80.0],
+        [-16800, -3600, 80.0]
+      ],
+      "source": "L_YM_LuoFeng_Outer",
+      "destination": "L_YM_LuoFeng_Inner"
+    },
+    {
+      "id": "P4",
+      "name": "黑石渡堤边",
+      "contacts_m": [
+        [387, -36, -4.5],
+        [387, -12, -4.5]
+      ],
+      "contacts_uu": [
+        [38700, -3600, -450.0],
+        [38700, -1200, -450.0]
+      ],
+      "source": "L_YM_Core",
+      "destination": "L_YM_YeHai_TieWei"
+    },
+    {
+      "id": "P5",
+      "name": "井口同高换径",
+      "contacts_m": [
+        [708.544478, -9.910264, -24.0],
+        [704.055441, -14.258948, -24.0]
+      ],
+      "contacts_uu": [
+        [70854.4478, -991.0264, -2400.0],
+        [70405.5441, -1425.8948, -2400.0]
+      ],
+      "source": "L_YM_YeHai_TieWei",
+      "destination": "L_YM_Hell_18_Upper"
+    },
+    {
+      "id": "H06",
+      "name": "六层东落坪",
+      "contacts_m": [
+        [708, -24, -132]
+      ],
+      "contacts_uu": [
+        [70800, -2400, -13200]
+      ],
+      "source": "L_YM_Hell_18_Upper",
+      "destination": "L_YM_Hell_18_Mid"
+    },
+    {
+      "id": "H12",
+      "name": "十二层东落坪",
+      "contacts_m": [
+        [708, -24, -276]
+      ],
+      "contacts_uu": [
+        [70800, -2400, -27600]
+      ],
+      "source": "L_YM_Hell_18_Mid",
+      "destination": "L_YM_Hell_18_Deep"
+    }
   ],
   "verification_summary": {
     "A1_cart_north_to_east_safe_gap_m": 1.3161,
     "A2_cart_west_gate_safe_gap_m": 1.3161,
+    "A3_cart_shed_safe_gap_m": 0.8985,
     "B_dike_margin_naihe_flood_m": 3.3,
     "B_dike_margin_xuewu_surge_m": 3.8,
     "B_naihe_bridge_width_m": 2.8,
-    "B_naihe_bridge_slope_pct": 16.0,
+    "B_naihe_bridge_slope_pct": 16,
     "C1_luofeng_stair_safe_gap_m": 0.8838,
-    "C_luofeng_rock_isolation_m": 26.0,
+    "C_luofeng_rock_isolation_m": 26.2,
     "C_vestibule_leaked_rays": 0,
     "D1_zhenyu_gate_safe_gap_m": 1.3661,
-    "D1_heishi_slope_pct": 8.38,
-    "D2_boat_yehai_safe_gap_m": 2.2333,
-    "D2_boat_ukc_m": 2.0,
+    "D1_heishi_slope_pct": 8.3824,
+    "D2_boat_yehai_safe_gap_m": 1.7333,
+    "D3_boat_yehai_safe_gap_m": 1.7333,
+    "D2_D3_gate_only_safe_gap_m": 2.2333,
+    "D2_boat_ukc_m": 2,
     "D2_tiewei_headroom_m": 2.6
   },
   "recommended_art_benchmark_slice": {
-    "name": "望乡台东南坡—翠云宫前院—奈河三桥北岸—血污池隔埂接口",
-    "beauty_corner_55x55_m": {
-      "x": [
-        -34,
-        21
-      ],
-      "y": [
-        118,
-        173
-      ]
-    }
+    "name": "三径、北岸湿衣、衣领树和池南岩脊",
+    "x": [-150, 62],
+    "y": [104, 184]
   },
   "landmarks": [
     {
-      "id": "YM_GuiMenGuan",
+      "id": "YM_NorthCliff",
+      "name": "北崖石阶",
+      "zone": 1,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        0.0,
-        -194.0,
-        10.0
+      "center_m": [0, -218, 12],
+      "center_uu": [0, -21800, 1200],
+      "size_m": [6, 16, 6],
+      "size_uu": [600, 1600, 600],
+      "fade_groups": [
+        "FG_NorthCliff_Roof",
+        "FG_NorthCliff_1F"
       ],
-      "center_uu": [
-        0,
-        -19400,
-        1000
-      ],
-      "size_m": [
-        48,
-        24,
-        9.0
-      ],
-      "size_uu": [
-        4800,
-        2400,
-        900
-      ],
+      "camera_collision": "SeeThrough",
+      "notes": "两段各二十级，P1 在上坪"
+    },
+    {
+      "id": "YM_GuiMenGuan",
+      "name": "验引关楼与收魂坪",
+      "zone": 1,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [0, -194, 10],
+      "center_uu": [0, -19400, 1000],
+      "size_m": [48, 24, 12],
+      "size_uu": [4800, 2400, 1200],
       "fade_groups": [
         "FG_GMG_Roof",
         "FG_GMG_GateHouse"
       ],
-      "camera_collision": "CollidesWithCamera(Cliff)",
-      "notes": "北崖验引关楼与收魂坪，北接 P1 垂阶口"
+      "camera_collision": "SeeThrough",
+      "notes": "关楼地面 +12，坪面 +10"
+    },
+    {
+      "id": "YM_Cage",
+      "name": "逃魂羁押笼",
+      "zone": 1,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-15, -186, 10],
+      "center_uu": [-1500, -18600, 1000],
+      "size_m": [5.4, 4, 3.3],
+      "size_uu": [540.0, 400, 330.0],
+      "fade_groups": [
+        "FG_Cage_Roof",
+        "FG_Cage_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "木框铁栅，东开插销门"
     },
     {
       "id": "YM_JiaoGeYiTing",
+      "name": "交割驿亭",
+      "zone": 1,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        0.0,
-        -132.0,
-        5.4
-      ],
-      "center_uu": [
-        0,
-        -13200,
-        540
-      ],
-      "size_m": [
-        32,
-        20,
-        6.2
-      ],
-      "size_uu": [
-        3200,
-        2000,
-        620
-      ],
+      "center_m": [-11, -139, 5.4],
+      "center_uu": [-1100, -13900, 540.0],
+      "size_m": [10, 7, 6.2],
+      "size_uu": [1000, 700, 620.0],
       "fade_groups": [
-        "FG_YiTing_Roof"
+        "FG_JiaoGeYiTing_Roof",
+        "FG_JiaoGeYiTing_1F"
       ],
-      "camera_collision": "SeeThrough(Pavilion)",
-      "notes": "黄泉路中段八角交割驿亭"
+      "camera_collision": "SeeThrough",
+      "notes": "西北角值亭，三岔心 (0,-132)"
     },
     {
       "id": "YM_DiFu_Wall",
+      "name": "五门城垣",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        0.0,
-        -9.0,
-        0.0
-      ],
-      "center_uu": [
-        0,
-        -900,
-        0
-      ],
-      "size_m": [
-        152,
-        130,
-        8.5
-      ],
-      "size_uu": [
-        15200,
-        13000,
-        850
-      ],
+      "center_m": [0, -9, 0],
+      "center_uu": [0, -900, 0],
+      "size_m": [152, 130, 8.5],
+      "size_uu": [15200, 13000, 850.0],
       "fade_groups": [
-        "FG_CityGate_Roofs"
+        "FG_DiFu_WallTop"
       ],
-      "camera_collision": "SeeThrough(Wall)+GateCollision",
-      "notes": "地府城郭 152×130 m，五门开扇"
-    },
-    {
-      "id": "YM_Hall01_QinGuang",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        -46.0,
-        -47.0,
-        0.6
-      ],
-      "center_uu": [
-        -4600,
-        -4700,
-        60
-      ],
-      "size_m": [
-        36,
-        30,
-        8.0
-      ],
-      "size_uu": [
-        3600,
-        3000,
-        800
-      ],
-      "fade_groups": [
-        "FG_Hall01_Roof",
-        "FG_Hall01_1F"
-      ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "一殿秦广王殿、孽镜台、补经所"
+      "camera_collision": "SeeThrough",
+      "notes": "墙厚 4，门表另列"
     },
     {
       "id": "YM_GuardHouse_NE",
+      "name": "阴差公廨",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        46.0,
-        -47.0,
-        0.0
-      ],
-      "center_uu": [
-        4600,
-        -4700,
-        0
-      ],
-      "size_m": [
-        36,
-        30,
-        6.8
-      ],
-      "size_uu": [
-        3600,
-        3000,
-        680
-      ],
+      "center_m": [46, -47, 0],
+      "center_uu": [4600, -4700, 0],
+      "size_m": [36, 30, 6.8],
+      "size_uu": [3600, 3000, 680.0],
       "fade_groups": [
-        "FG_GuardN_Roof"
+        "FG_GuardHouse_NE_Roof",
+        "FG_GuardHouse_NE_1F"
       ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "北东阴差公廨（点卯厅、刑具库、囚车棚）"
+      "camera_collision": "SeeThrough",
+      "notes": "点卯、车棚与枷库"
     },
     {
       "id": "YM_SenLuoDian",
+      "name": "森罗总殿",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        0.0,
-        -1.0,
-        1.8
-      ],
-      "center_uu": [
-        0,
-        -100,
-        180
-      ],
-      "size_m": [
-        40,
-        26,
-        14.0
-      ],
-      "size_uu": [
-        4000,
-        2600,
-        1400
-      ],
+      "center_m": [0, -1, 1.8],
+      "center_uu": [0, -100, 180.0],
+      "size_m": [40, 26, 14],
+      "size_uu": [4000, 2600, 1400],
       "fade_groups": [
         "FG_Senluo_Roof",
         "FG_Senluo_UpperEave",
         "FG_Senluo_1F"
       ],
-      "camera_collision": "SeeThrough(Pillars)",
-      "notes": "森罗总殿 34×20 m，重檐穿堂挑空"
+      "camera_collision": "SeeThrough",
+      "notes": "台基，34×20 堂身，前后通门"
     },
     {
       "id": "YM_PanGuanSi",
+      "name": "判官司",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        46.0,
-        -1.0,
-        0.6
-      ],
-      "center_uu": [
-        4600,
-        -100,
-        60
-      ],
-      "size_m": [
-        36,
-        30,
-        8.2
-      ],
-      "size_uu": [
-        3600,
-        3000,
-        820
-      ],
+      "center_m": [46, -1, 0.6],
+      "center_uu": [4600, -100, 60.0],
+      "size_m": [36, 30, 8.2],
+      "size_uu": [3600, 3000, 820.0],
       "fade_groups": [
         "FG_Panguan_Roof",
         "FG_Panguan_1F"
       ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "东厢判官司（北生死簿司房、南阴司寄库）"
+      "camera_collision": "SeeThrough",
+      "notes": "北司房，南寄库"
+    },
+    {
+      "id": "YM_Hall01_QinGuang",
+      "name": "01 秦广王殿",
+      "zone": 2,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-46, -47, 0.6],
+      "center_uu": [-4600, -4700, 60.0],
+      "size_m": [36, 30, 8],
+      "size_uu": [3600, 3000, 800],
+      "fade_groups": [
+        "FG_Hall01_Roof",
+        "FG_Hall01_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "东入，两摊名册与勾笔，3200 K",
+      "hall_center_m": [-42, -50],
+      "hall_plan_m": [20, 14],
+      "door": "东",
+      "light_K": 3200
     },
     {
       "id": "YM_Hall02_ChuJiang",
+      "name": "02 楚江王殿",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        -46.0,
-        -9.0,
-        0.6
-      ],
-      "center_uu": [
-        -4600,
-        -900,
-        60
-      ],
-      "size_m": [
-        36,
-        14,
-        7.6
-      ],
-      "size_uu": [
-        3600,
-        1400,
-        760
-      ],
+      "center_m": [-46, -9, 0.6],
+      "center_uu": [-4600, -900, 60.0],
+      "size_m": [36, 14, 7.6],
+      "size_uu": [3600, 1400, 760.0],
       "fade_groups": [
-        "FG_Hall02_Roof"
+        "FG_Hall02_Roof",
+        "FG_Hall02_1F"
       ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "二殿楚江王独立院落"
-    },
-    {
-      "id": "YM_Hall04_WuGuan",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        -46.0,
-        7.0,
-        0.6
-      ],
-      "center_uu": [
-        -4600,
-        700,
-        60
-      ],
-      "size_m": [
-        36,
-        14,
-        7.6
-      ],
-      "size_uu": [
-        3600,
-        1400,
-        760
-      ],
-      "fade_groups": [
-        "FG_Hall04_Roof"
-      ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "四殿五官王独立院落"
-    },
-    {
-      "id": "YM_Hall08_DuShi",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        -46.0,
-        24.25,
-        0.6
-      ],
-      "center_uu": [
-        -4600,
-        2425,
-        60
-      ],
-      "size_m": [
-        36,
-        12.5,
-        7.6
-      ],
-      "size_uu": [
-        3600,
-        1250,
-        760
-      ],
-      "fade_groups": [
-        "FG_Hall08_Roof"
-      ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "八殿都市王独立院落"
-    },
-    {
-      "id": "YM_Hall06_BianCheng",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        -46.0,
-        40.75,
-        0.6
-      ],
-      "center_uu": [
-        -4600,
-        4075,
-        60
-      ],
-      "size_m": [
-        36,
-        14.5,
-        7.6
-      ],
-      "size_uu": [
-        3600,
-        1450,
-        760
-      ],
-      "fade_groups": [
-        "FG_Hall06_Roof"
-      ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "六殿卞城王独立院落（核枉死城）"
-    },
-    {
-      "id": "YM_Hall05_YanLuo",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        36.25,
-        24.25,
-        0.6
-      ],
-      "center_uu": [
-        3625,
-        2425,
-        60
-      ],
-      "size_m": [
-        16.5,
-        12.5,
-        7.6
-      ],
-      "size_uu": [
-        1650,
-        1250,
-        760
-      ],
-      "fade_groups": [
-        "FG_Hall05_Roof"
-      ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "五殿阎罗王署（兼辖望乡台）"
-    },
-    {
-      "id": "YM_Hall09_PingDeng",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        55.75,
-        24.25,
-        0.6
-      ],
-      "center_uu": [
-        5575,
-        2425,
-        60
-      ],
-      "size_m": [
-        16.5,
-        12.5,
-        7.6
-      ],
-      "size_uu": [
-        1650,
-        1250,
-        760
-      ],
-      "fade_groups": [
-        "FG_Hall09_Roof"
-      ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "九殿平等王署（核血污池与阿鼻重案）"
+      "camera_collision": "SeeThrough",
+      "notes": "东入，药斗与伤案架，4100 K",
+      "hall_center_m": [-46, -9],
+      "hall_plan_m": [26, 11],
+      "door": "东",
+      "light_K": 4100
     },
     {
       "id": "YM_Hall03_SongDi",
+      "name": "03 宋帝王殿",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        36.25,
-        40.75,
-        0.6
-      ],
-      "center_uu": [
-        3625,
-        4075,
-        60
-      ],
-      "size_m": [
-        16.5,
-        14.5,
-        7.6
-      ],
-      "size_uu": [
-        1650,
-        1450,
-        760
-      ],
+      "center_m": [36.25, 40.75, 0.6],
+      "center_uu": [3625.0, 4075.0, 60.0],
+      "size_m": [16.5, 14.5, 7.6],
+      "size_uu": [1650.0, 1450.0, 760.0],
       "fade_groups": [
-        "FG_Hall03_Roof"
+        "FG_Hall03_Roof",
+        "FG_Hall03_1F"
       ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "三殿宋帝王独立院落"
+      "camera_collision": "SeeThrough",
+      "notes": "北入，对契木夹与拓纸，3500 K",
+      "hall_center_m": [36.25, 40.75],
+      "hall_plan_m": [14, 11],
+      "door": "北",
+      "light_K": 3500
+    },
+    {
+      "id": "YM_Hall04_WuGuan",
+      "name": "04 五官王殿",
+      "zone": 2,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-46, 7, 0.6],
+      "center_uu": [-4600, 700, 60.0],
+      "size_m": [36, 14, 7.6],
+      "size_uu": [3600, 1400, 760.0],
+      "fade_groups": [
+        "FG_Hall04_Roof",
+        "FG_Hall04_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "东入，斗斛与悬衡，3600 K",
+      "hall_center_m": [-46, 7],
+      "hall_plan_m": [26, 11],
+      "door": "东",
+      "light_K": 3600
+    },
+    {
+      "id": "YM_Hall05_YanLuo",
+      "name": "05 阎罗王殿",
+      "zone": 2,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [36.25, 24.25, 0.6],
+      "center_uu": [3625.0, 2425.0, 60.0],
+      "size_m": [16.5, 12.5, 7.6],
+      "size_uu": [1650.0, 1250.0, 760.0],
+      "fade_groups": [
+        "FG_Hall05_Roof",
+        "FG_Hall05_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "南入，低坐榻与还阳旧案，2900 K",
+      "hall_center_m": [36.25, 24.25],
+      "hall_plan_m": [14, 9],
+      "door": "南",
+      "light_K": 2900
+    },
+    {
+      "id": "YM_Hall06_BianCheng",
+      "name": "06 卞城王殿",
+      "zone": 2,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-46, 40.75, 0.6],
+      "center_uu": [-4600, 4075.0, 60.0],
+      "size_m": [36, 14.5, 7.6],
+      "size_uu": [3600, 1450.0, 760.0],
+      "fade_groups": [
+        "FG_Hall06_Roof",
+        "FG_Hall06_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "东入，残牒压板与申冤匣，3000 K",
+      "hall_center_m": [-46, 40.75],
+      "hall_plan_m": [26, 11],
+      "door": "东",
+      "light_K": 3000
     },
     {
       "id": "YM_Hall07_TaiShan",
+      "name": "07 泰山王殿",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        55.75,
-        40.75,
-        0.6
-      ],
-      "center_uu": [
-        5575,
-        4075,
-        60
-      ],
-      "size_m": [
-        16.5,
-        14.5,
-        7.6
-      ],
-      "size_uu": [
-        1650,
-        1450,
-        760
-      ],
+      "center_m": [55.75, 40.75, 0.6],
+      "center_uu": [5575.0, 4075.0, 60.0],
+      "size_m": [16.5, 14.5, 7.6],
+      "size_uu": [1650.0, 1450.0, 760.0],
       "fade_groups": [
-        "FG_Hall07_Roof"
+        "FG_Hall07_Roof",
+        "FG_Hall07_1F"
       ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "七殿泰山王独立院落"
+      "camera_collision": "SeeThrough",
+      "notes": "北入，封样陶匣与赈簿，3800 K",
+      "hall_center_m": [55.75, 40.75],
+      "hall_plan_m": [14, 11],
+      "door": "北",
+      "light_K": 3800
     },
     {
-      "id": "YM_WangSiCheng",
+      "id": "YM_Hall08_DuShi",
+      "name": "08 都市王殿",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        -112.0,
-        79.0,
-        -1.5
-      ],
-      "center_uu": [
-        -11200,
-        7900,
-        -150
-      ],
-      "size_m": [
-        60,
-        50,
-        6.5
-      ],
-      "size_uu": [
-        6000,
-        5000,
-        650
-      ],
+      "center_m": [-46, 24.25, 0.6],
+      "center_uu": [-4600, 2425.0, 60.0],
+      "size_m": [36, 12.5, 7.6],
+      "size_uu": [3600, 1250.0, 760.0],
       "fade_groups": [
-        "FG_Wangsi_BlockA_Roof",
-        "FG_Wangsi_BlockB_Roof"
+        "FG_Hall08_Roof",
+        "FG_Hall08_1F"
       ],
-      "camera_collision": "SeeThrough(GrilleWalls)",
-      "notes": "枉死城街巷鬼市、滞魂居舍与旧鬼王破殿"
+      "camera_collision": "SeeThrough",
+      "notes": "东入，焦梁架与宅图案，3400 K",
+      "hall_center_m": [-46, 24.25],
+      "hall_plan_m": [26, 10],
+      "door": "东",
+      "light_K": 3400
     },
     {
-      "id": "YM_XueWuChi",
+      "id": "YM_Hall09_PingDeng",
+      "name": "09 平等王殿",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        -102.0,
-        118.0,
-        -6.0
+      "center_m": [55.75, 24.25, 0.6],
+      "center_uu": [5575.0, 2425.0, 60.0],
+      "size_m": [16.5, 12.5, 7.6],
+      "size_uu": [1650.0, 1250.0, 760.0],
+      "fade_groups": [
+        "FG_Hall09_Roof",
+        "FG_Hall09_1F"
       ],
-      "center_uu": [
-        -10200,
-        11800,
-        -600
+      "camera_collision": "SeeThrough",
+      "notes": "南入，双层卷架与黑陶样盂，4000 K",
+      "hall_center_m": [55.75, 24.25],
+      "hall_plan_m": [14, 9],
+      "door": "南",
+      "light_K": 4000
+    },
+    {
+      "id": "YM_Hall10_ZhuanLun",
+      "name": "10 转轮王殿",
+      "zone": 2,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [0, 195, 0],
+      "center_uu": [0, 19500, 0],
+      "size_m": [44, 30, 9],
+      "size_uu": [4400, 3000, 900],
+      "fade_groups": [
+        "FG_Hall10_Roof",
+        "FG_Hall10_1F"
       ],
-      "size_m": [
-        76,
-        24,
-        4.8
-      ],
-      "size_uu": [
-        7600,
-        2400,
-        480
-      ],
-      "fade_groups": [],
-      "camera_collision": "NoCamCollision",
-      "notes": "血污池水面 -6.0 m，南侧 10 m 玄岩隔埂阻水"
+      "camera_collision": "SeeThrough",
+      "notes": "北入，分签盘与岁终总册，3300 K",
+      "hall_center_m": [0, 195],
+      "hall_plan_m": [32, 18],
+      "door": "北",
+      "light_K": 3300
     },
     {
       "id": "YM_WangXiangTai",
+      "name": "望乡台",
+      "zone": 2,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        0.0,
-        85.0,
-        6.0
-      ],
-      "center_uu": [
-        0,
-        8500,
-        600
-      ],
-      "size_m": [
-        28,
-        26,
-        4.5
-      ],
-      "size_uu": [
-        2800,
-        2600,
-        450
-      ],
+      "center_m": [0, 85, 6],
+      "center_uu": [0, 8500, 600],
+      "size_m": [28, 26, 5.5],
+      "size_uu": [2800, 2600, 550.0],
       "fade_groups": [
         "FG_WXT_PavilionRoof"
       ],
       "camera_collision": "CollidesWithCamera(Base)",
-      "notes": "望乡台 +6.0 m 与南北对称石阶"
+      "notes": "台顶与八柱亭"
+    },
+    {
+      "id": "YM_Foot",
+      "name": "南麓外坪",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-220, 8, 1.5],
+      "center_uu": [-22000, 800, 150.0],
+      "size_m": [80, 28, 0.1],
+      "size_uu": [8000, 2800, 10.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "西交割道口"
+    },
+    {
+      "id": "YM_LuoFeng_NanTianMen",
+      "name": "南天门",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-305, -13, 16],
+      "center_uu": [-30500, -1300, 1600],
+      "size_m": [26, 22, 9],
+      "size_uu": [2600, 2200, 900],
+      "fade_groups": [
+        "FG_LuoFeng_NanTianMen_Roof",
+        "FG_LuoFeng_NanTianMen_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "过门净 4.5×5.2"
+    },
+    {
+      "id": "YM_NorthGate",
+      "name": "北天门",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-271, -166, 44],
+      "center_uu": [-27100, -16600, 4400],
+      "size_m": [24, 12, 10],
+      "size_uu": [2400, 1200, 1000],
+      "fade_groups": [
+        "FG_NorthGate_Roof",
+        "FG_NorthGate_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "临寒崖"
+    },
+    {
+      "id": "YM_LF_Out01",
+      "name": "外1 纣绝阴天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-406, -134, 36],
+      "center_uu": [-40600, -13400, 3600],
+      "size_m": [32, 28, 10],
+      "size_uu": [3200, 2800, 1000],
+      "fade_groups": [
+        "FG_LF_Out01_Roof",
+        "FG_LF_Out01_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "炎庆甲，曹局"
+    },
+    {
+      "id": "YM_LF_In01",
+      "name": "内1 纣绝阴天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Inner",
+      "center_m": [-406, -89, -12],
+      "center_uu": [-40600, -8900, -1200],
+      "size_m": [32, 34, 20],
+      "size_uu": [3200, 3400, 2000],
+      "fade_groups": [
+        "FG_LF_In01_Vault"
+      ],
+      "camera_collision": "CollidesWithCamera(Rock)",
+      "notes": "炎庆甲，岩缝深处的层叠旧籍石架",
+      "vault_top_m": 8,
+      "wall_polygon_xy_m": [
+        [-422.0, -94.1],
+        [-416.24, -103.28],
+        [-409.84, -106.0],
+        [-402.8, -98.18],
+        [-396.08, -106.0],
+        [-390.0, -95.8],
+        [-391.92, -84.24],
+        [-396.72, -75.4],
+        [-404.72, -72.0],
+        [-414.96, -74.38],
+        [-420.72, -80.5]
+      ],
+      "vault_xz_m": [
+        [-422.0, -3.2],
+        [-416.56, 2.4],
+        [-411.12, 3.6],
+        [-409.2, 8.0],
+        [-405.36, 6.6],
+        [-400.88, 1.2],
+        [-395.12, 1.8],
+        [-390.0, -3.6]
+      ]
+    },
+    {
+      "id": "YM_LF_Out02",
+      "name": "外2 泰煞谅事宗天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-361, -134, 36],
+      "center_uu": [-36100, -13400, 3600],
+      "size_m": [32, 28, 10],
+      "size_uu": [3200, 2800, 1000],
+      "fade_groups": [
+        "FG_LF_Out02_Roof",
+        "FG_LF_Out02_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "姬昌，曹局"
+    },
+    {
+      "id": "YM_LF_In02",
+      "name": "内2 泰煞谅事宗天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Inner",
+      "center_m": [-361, -61, -7.2],
+      "center_uu": [-36100, -6100, -720.0],
+      "size_m": [30, 24, 17.0],
+      "size_uu": [3000, 2400, 1700.0],
+      "fade_groups": [
+        "FG_LF_In02_Vault"
+      ],
+      "camera_collision": "CollidesWithCamera(Rock)",
+      "notes": "姬昌，斜顶风穴，嵌壁收煞铜匣",
+      "vault_top_m": 9.8,
+      "wall_polygon_xy_m": [
+        [-376.0, -64.6],
+        [-373.9, -73.0],
+        [-364.6, -73.0],
+        [-354.4, -70.6],
+        [-351.7, -73.0],
+        [-346.0, -65.8],
+        [-347.8, -57.64],
+        [-352.3, -51.4],
+        [-359.8, -49.0],
+        [-369.4, -50.68],
+        [-371.8, -56.92]
+      ],
+      "vault_xz_m": [
+        [-376.0, 0.96],
+        [-373.6, 3.34],
+        [-367.9, 9.8],
+        [-355.9, 6.74],
+        [-351.4, 3.34],
+        [-346.0, -0.91]
+      ]
+    },
+    {
+      "id": "YM_LF_Out03",
+      "name": "外3 明晨耐犯武城天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-316, -134, 36],
+      "center_uu": [-31600, -13400, 3600],
+      "size_m": [32, 28, 10],
+      "size_uu": [3200, 2800, 1000],
+      "fade_groups": [
+        "FG_LF_Out03_Roof",
+        "FG_LF_Out03_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "夏启，曹局"
+    },
+    {
+      "id": "YM_LF_In03",
+      "name": "内3 明晨耐犯武城天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Inner",
+      "center_m": [-316, -102, -15.2],
+      "center_uu": [-31600, -10200, -1520.0],
+      "size_m": [34, 38, 21.2],
+      "size_uu": [3400, 3800, 2120.0],
+      "fade_groups": [
+        "FG_LF_In03_Vault"
+      ],
+      "camera_collision": "CollidesWithCamera(Rock)",
+      "notes": "夏启，深井侧悬石席，玉简映冷光",
+      "vault_top_m": 6,
+      "wall_polygon_xy_m": [
+        [-333.0, -107.7],
+        [-326.88, -117.96],
+        [-320.08, -121.0],
+        [-308.52, -117.2],
+        [-305.46, -121.0],
+        [-299.0, -109.6],
+        [-305.8, -100.1],
+        [-300.7, -88.7],
+        [-314.64, -83.0],
+        [-325.52, -85.66],
+        [-331.64, -92.5]
+      ],
+      "vault_xz_m": [
+        [-333.0, -7.356],
+        [-324.5, -0.784],
+        [-320.42, -1.844],
+        [-316.34, 6.0],
+        [-312.26, 5.576],
+        [-308.86, -2.48],
+        [-303.42, 0.064],
+        [-299.0, -4.176]
+      ]
+    },
+    {
+      "id": "YM_LF_Out04",
+      "name": "外4 恬昭罪气天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-271, -134, 36],
+      "center_uu": [-27100, -13400, 3600],
+      "size_m": [32, 28, 10],
+      "size_uu": [3200, 2800, 1000],
+      "fade_groups": [
+        "FG_LF_Out04_Roof",
+        "FG_LF_Out04_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "姬发，曹局"
+    },
+    {
+      "id": "YM_LF_In04",
+      "name": "内4 恬昭罪气天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Inner",
+      "center_m": [-271, -70, -9.6],
+      "center_uu": [-27100, -7000, -960.0],
+      "size_m": [28, 30, 18.0],
+      "size_uu": [2800, 3000, 1800.0],
+      "fade_groups": [
+        "FG_LF_In04_Vault"
+      ],
+      "camera_collision": "CollidesWithCamera(Rock)",
+      "notes": "姬发，双弧岩龛间排斗形续命灯",
+      "vault_top_m": 8.4,
+      "wall_polygon_xy_m": [
+        [-279.96, -72.1],
+        [-279.96, -82.6],
+        [-274.36, -85.0],
+        [-267.64, -76.6],
+        [-262.32, -85.0],
+        [-257.0, -76.0],
+        [-258.68, -65.8],
+        [-262.88, -58.0],
+        [-269.88, -55.0],
+        [-278.84, -57.1],
+        [-283.88, -62.5]
+      ],
+      "vault_xz_m": [
+        [-285.0, -2.76],
+        [-281.36, 4.98],
+        [-276.32, 7.32],
+        [-271.0, 2.28],
+        [-264.28, 8.4],
+        [-260.36, 5.34],
+        [-257.0, -1.68]
+      ]
+    },
+    {
+      "id": "YM_LF_Out05",
+      "name": "外5 宗灵七非天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-226, -134, 36],
+      "center_uu": [-22600, -13400, 3600],
+      "size_m": [32, 28, 10],
+      "size_uu": [3200, 2800, 1000],
+      "fade_groups": [
+        "FG_LF_Out05_Roof",
+        "FG_LF_Out05_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "邵公奭，曹局"
+    },
+    {
+      "id": "YM_LF_In05",
+      "name": "内5 宗灵七非天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Inner",
+      "center_m": [-226, -105, -18.4],
+      "center_uu": [-22600, -10500, -1840.0],
+      "size_m": [36, 42, 24.0],
+      "size_uu": [3600, 4200, 2400.0],
+      "fade_groups": [
+        "FG_LF_In05_Vault"
+      ],
+      "camera_collision": "CollidesWithCamera(Rock)",
+      "notes": "邵公奭，柱状岩壁下七方纠劾石牍",
+      "vault_top_m": 5.6,
+      "wall_polygon_xy_m": [
+        [-244.0, -111.3],
+        [-237.52, -122.64],
+        [-230.32, -126.0],
+        [-218.08, -121.8],
+        [-211.6, -122.64],
+        [-208.0, -113.4],
+        [-210.16, -99.12],
+        [-215.56, -88.2],
+        [-224.56, -84.0],
+        [-232.12, -94.92],
+        [-242.56, -94.5]
+      ],
+      "vault_xz_m": [
+        [-244.0, -9.76],
+        [-239.68, -1.6],
+        [-235.36, -0.88],
+        [-235.36, 3.92],
+        [-231.4, 4.64],
+        [-224.92, 5.6],
+        [-222.04, 2.96],
+        [-222.04, -1.6],
+        [-215.92, -0.64],
+        [-208.0, -8.8]
+      ]
+    },
+    {
+      "id": "YM_LF_Out06",
+      "name": "外6 敢司连宛屡天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Outer",
+      "center_m": [-181, -134, 36],
+      "center_uu": [-18100, -13400, 3600],
+      "size_m": [32, 28, 10],
+      "size_uu": [3200, 2800, 1000],
+      "fade_groups": [
+        "FG_LF_Out06_Roof",
+        "FG_LF_Out06_1F"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "吴季札，曹局"
+    },
+    {
+      "id": "YM_LF_In06",
+      "name": "内6 敢司连宛屡天宫",
+      "zone": 3,
+      "wave": 2,
+      "sublevel": "L_YM_LuoFeng_Inner",
+      "center_m": [-181, -76, -14.4],
+      "center_uu": [-18100, -7600, -1440.0],
+      "size_m": [30, 32, 19.0],
+      "size_uu": [3000, 3200, 1900.0],
+      "fade_groups": [
+        "FG_LF_In06_Vault"
+      ],
+      "camera_collision": "CollidesWithCamera(Rock)",
+      "notes": "吴季札，断崖钳口，双台分移卷与交押",
+      "vault_top_m": 4.6,
+      "wall_polygon_xy_m": [
+        [-196.0, -80.8],
+        [-190.6, -89.44],
+        [-187.3, -92.0],
+        [-174.4, -88.8],
+        [-171.7, -92.0],
+        [-166.0, -82.4],
+        [-171.7, -70.24],
+        [-172.3, -63.2],
+        [-179.8, -60.0],
+        [-189.4, -62.24],
+        [-187.6, -72.8]
+      ],
+      "vault_xz_m": [
+        [-196.0, -4.52],
+        [-193.3, -0.15],
+        [-188.2, -3.0],
+        [-183.7, 2.89],
+        [-176.2, 4.6],
+        [-173.2, -2.05],
+        [-169.6, 0.23],
+        [-166.0, -6.42]
+      ]
     },
     {
       "id": "YM_CuiYunGong",
+      "name": "翠云宫",
+      "zone": 4,
+      "wave": 2,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        57.0,
-        92.0,
-        2.4
-      ],
-      "center_uu": [
-        5700,
-        9200,
-        240
-      ],
-      "size_m": [
-        54,
-        48,
-        9.5
-      ],
-      "size_uu": [
-        5400,
-        4800,
-        950
-      ],
+      "center_m": [72, 96, 2.4],
+      "center_uu": [7200, 9600, 240.0],
+      "size_m": [80, 64, 24],
+      "size_uu": [8000, 6400, 2400],
       "fade_groups": [
-        "FG_Cuiyun_Roof",
-        "FG_Cuiyun_Hall"
+        "FG_Cuiyun_Rock",
+        "FG_Cuiyun_Ledge"
       ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "翠云宫两进院落（大愿殿/谛听位/度厄门）"
+      "camera_collision": "SeeThrough",
+      "notes": "西临谷，东入岩"
     },
     {
-      "id": "YM_NaiHe_ThreeBridges",
+      "id": "YM_DaYuan",
+      "name": "大愿殿",
+      "zone": 4,
+      "wave": 2,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        0.0,
-        153.0,
-        -5.5
-      ],
-      "center_uu": [
-        0,
-        15300,
-        -550
-      ],
-      "size_m": [
-        64,
-        34,
-        6.5
-      ],
-      "size_uu": [
-        6400,
-        3400,
-        650
-      ],
-      "fade_groups": [],
-      "camera_collision": "NoCamCollision",
-      "notes": "金桥/奈何桥/银桥"
-    },
-    {
-      "id": "YM_Hall10_ZhuanLun",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        0.0,
-        195.0,
-        0.0
-      ],
-      "center_uu": [
-        0,
-        19500,
-        0
-      ],
-      "size_m": [
-        44,
-        30,
-        9.0
-      ],
-      "size_uu": [
-        4400,
-        3000,
-        900
-      ],
+      "center_m": [80, 96, 4.8],
+      "center_uu": [8000, 9600, 480.0],
+      "size_m": [40, 36, 18],
+      "size_uu": [4000, 3600, 1800],
       "fade_groups": [
-        "FG_Hall10_Roof"
+        "FG_Cuiyun_Hall_Roof",
+        "FG_Cuiyun_Hall_1F"
       ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "奈河南岸第十殿转轮殿"
-    },
-    {
-      "id": "YM_ZhuanJieSuo",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        -58.0,
-        212.0,
-        -1.2
-      ],
-      "center_uu": [
-        -5800,
-        21200,
-        -120
-      ],
-      "size_m": [
-        60,
-        56,
-        5.5
-      ],
-      "size_uu": [
-        6000,
-        5600,
-        550
-      ],
-      "fade_groups": [
-        "FG_ZJS_GalleryRoofs"
-      ],
-      "camera_collision": "SeeThrough(Grille)",
-      "notes": "转劫所 9×9 = 81 案亭铁栅院"
-    },
-    {
-      "id": "YM_QuWangTai",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        55.0,
-        208.0,
-        -1.2
-      ],
-      "center_uu": [
-        5500,
-        20800,
-        -120
-      ],
-      "size_m": [
-        54,
-        48,
-        6.8
-      ],
-      "size_uu": [
-        5400,
-        4800,
-        680
-      ],
-      "fade_groups": [
-        "FG_QWT_PavilionRoof",
-        "FG_QWT_Corridor"
-      ],
-      "camera_collision": "SeeThrough(Walls)",
-      "notes": "孟婆醧忘台、S 型长廊与南 6 m 狭道"
-    },
-    {
-      "id": "YM_LiuDaoLunHui",
-      "sublevel": "L_YM_Core",
-      "center_m": [
-        0.0,
-        260.0,
-        -3.0
-      ],
-      "center_uu": [
-        0,
-        26000,
-        -300
-      ],
-      "size_m": [
-        48,
-        48,
-        12.0
-      ],
-      "size_uu": [
-        4800,
-        4800,
-        1200
-      ],
-      "fade_groups": [],
-      "camera_collision": "NoCamCollision",
-      "notes": "六道轮回下沉六瓣环坛（Ø48 m）"
+      "camera_collision": "SeeThrough",
+      "notes": "岩顶 +22.8"
     },
     {
       "id": "YM_HaoLi",
+      "name": "蒿里",
+      "zone": 5,
+      "wave": 2,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        150.0,
-        -73.0,
-        1.5
+      "center_m": [150, -73, 1.5],
+      "center_uu": [15000, -7300, 150.0],
+      "size_m": [104, 74, 6.5],
+      "size_uu": [10400, 7400, 650.0],
+      "fade_groups": [
+        "FG_Haoli_Fog"
       ],
-      "center_uu": [
-        15000,
-        -7300,
-        150
+      "camera_collision": "SeeThrough",
+      "notes": "谷径基面，坡上石墓与断碑"
+    },
+    {
+      "id": "YM_WangSiCheng",
+      "name": "枉死城",
+      "zone": 6,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-112, 79, -1.5],
+      "center_uu": [-11200, 7900, -150.0],
+      "size_m": [60, 50, 6.5],
+      "size_uu": [6000, 5000, 650.0],
+      "fade_groups": [
+        "FG_Wangsi_BlockA_Roof",
+        "FG_Wangsi_BlockB_Roof"
       ],
-      "size_m": [
-        104,
-        74,
-        6.5
-      ],
-      "size_uu": [
-        10400,
-        7400,
-        650
-      ],
+      "camera_collision": "SeeThrough",
+      "notes": "东入街，南下池"
+    },
+    {
+      "id": "YM_XueWuChi",
+      "name": "血污池",
+      "zone": 7,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-102, 118, -6],
+      "center_uu": [-10200, 11800, -600],
+      "size_m": [76, 24, 1],
+      "size_uu": [7600, 2400, 100],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "泥面为基面，+1 为涨限"
+    },
+    {
+      "id": "YM_BasaltRidge",
+      "name": "崩落玄武岩脊",
+      "zone": 7,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-102, 135, -6],
+      "center_uu": [-10200, 13500, -600],
+      "size_m": [92, 10, 4.8],
+      "size_uu": [9200, 1000, 480.0],
+      "fade_groups": [],
+      "camera_collision": "CollidesWithCamera(Rock)",
+      "notes": "最低脊顶 -1.2，两端嵌岩"
+    },
+    {
+      "id": "YM_NaiHe",
+      "name": "奈何河行水范围",
+      "zone": 7,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-18.25, 161.75, -13.5],
+      "center_uu": [-1825.0, 16175.0, -1350.0],
+      "size_m": [439.5, 43.5, 9],
+      "size_uu": [43950.0, 4350.0, 900],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "含两端圆帽的包络，按中心线扩宽 26，最大至汛位"
+    },
+    {
+      "id": "YM_Ford",
+      "name": "浅滩",
+      "zone": 7,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-28, 153, -6],
+      "center_uu": [-2800, 15300, -600],
+      "size_m": [6, 26, 0.5],
+      "size_uu": [600, 2600, 50.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "河床至常水"
+    },
+    {
+      "id": "YM_NaiHeBridge",
+      "name": "奈何桥",
+      "zone": 7,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [0, 153, -1.2],
+      "center_uu": [0, 15300, -120.0],
+      "size_m": [3.6, 26, 2.08],
+      "size_uu": [360.0, 2600, 208.0],
       "fade_groups": [],
       "camera_collision": "NoCamCollision",
-      "notes": "蒿里旧墟荒丘"
+      "notes": "两端桥面，中央 +0.88，净 2.8"
+    },
+    {
+      "id": "YM_BloodAbyss",
+      "name": "深渊",
+      "zone": 7,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [28, 153, -13.5],
+      "center_uu": [2800, 15300, -1350.0],
+      "size_m": [10, 26, 8],
+      "size_uu": [1000, 2600, 800],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "槽底至常水"
+    },
+    {
+      "id": "YM_YilingTree",
+      "name": "衣领树",
+      "zone": 7,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-6, 176, -1.2],
+      "center_uu": [-600, 17600, -120.0],
+      "size_m": [14, 10, 13],
+      "size_uu": [1400, 1000, 1300],
+      "fade_groups": [
+        "FG_Yiling_Crown"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "主干基点，枝伸向东"
     },
     {
       "id": "YM_AnYuanChenCao",
+      "name": "暗渊沉槽",
+      "zone": 7,
+      "wave": 1,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        188.5,
-        170.5,
-        -14.0
-      ],
-      "center_uu": [
-        18850,
-        17050,
-        -1400
-      ],
-      "size_m": [
-        47,
-        51,
-        12.0
-      ],
-      "size_uu": [
-        4700,
-        5100,
-        1200
-      ],
+      "center_m": [188.5, 170.5, -14],
+      "center_uu": [18850.0, 17050.0, -1400],
+      "size_m": [47, 51, 8.5],
+      "size_uu": [4700, 5100, 850.0],
       "fade_groups": [],
-      "camera_collision": "CollidesWithCamera(Cliff)",
-      "notes": "奈河终点暗渊沉槽"
+      "camera_collision": "SeeThrough",
+      "notes": "止于山前"
+    },
+    {
+      "id": "YM_ZhuanJieSuo",
+      "name": "转劫所",
+      "zone": 8,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [-58, 212, -1.2],
+      "center_uu": [-5800, 21200, -120.0],
+      "size_m": [60, 56, 7.2],
+      "size_uu": [6000, 5600, 720.0],
+      "fade_groups": [
+        "FG_ZJS_GalleryRoofs"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "东收南出，九柜各九格"
+    },
+    {
+      "id": "YM_QuWangTai",
+      "name": "遗忘台",
+      "zone": 9,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [55, 208, -1.2],
+      "center_uu": [5500, 20800, -120.0],
+      "size_m": [54, 48, 8.6],
+      "size_uu": [5400, 4800, 860.0],
+      "fade_groups": [
+        "FG_QWT_PavilionRoof"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "古称醧忘台，亭北望河"
+    },
+    {
+      "id": "YM_LiuDaoLunHui",
+      "name": "玄岩轮回渊坛",
+      "zone": 10,
+      "wave": 1,
+      "sublevel": "L_YM_Core",
+      "center_m": [0, 280, -3],
+      "center_uu": [0, 28000, -300],
+      "size_m": [72, 72, 19],
+      "size_uu": [7200, 7200, 1900],
+      "fade_groups": [
+        "FG_LD_Mist"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "外缘基面，轮顶 +16"
     },
     {
       "id": "YM_ZhenYuGuan",
+      "name": "镇狱关",
+      "zone": 11,
+      "wave": 2,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        255.0,
-        -25.25,
-        1.2
-      ],
-      "center_uu": [
-        25500,
-        -2525,
-        120
-      ],
-      "size_m": [
-        46,
-        22.5,
-        11.0
-      ],
-      "size_uu": [
-        4600,
-        2250,
-        1100
-      ],
+      "center_m": [255, -25.25, 1.2],
+      "center_uu": [25500, -2525.0, 120.0],
+      "size_m": [46, 22.5, 11],
+      "size_uu": [4600, 2250.0, 1100],
       "fade_groups": [
         "FG_ZYG_Roof",
         "FG_ZYG_CheckRoom"
       ],
-      "camera_collision": "CollidesWithCamera(Gorge)",
-      "notes": "镇狱关双闸门与佛道双印合符验卡房"
+      "camera_collision": "SeeThrough",
+      "notes": "峡道 Y=-24，北交签"
     },
     {
       "id": "YM_HeiShiDu",
+      "name": "黑石渡岸坪",
+      "zone": 11,
+      "wave": 2,
       "sublevel": "L_YM_Core",
-      "center_m": [
-        362.0,
-        -24.0,
-        -4.5
-      ],
-      "center_uu": [
-        36200,
-        -2400,
-        -450
-      ],
-      "size_m": [
-        36,
-        48,
-        6.0
-      ],
-      "size_uu": [
-        3600,
-        4800,
-        600
-      ],
+      "center_m": [358, -24, -4.5],
+      "center_uu": [35800, -2400, -450.0],
+      "size_m": [24, 48, 6],
+      "size_uu": [2400, 4800, 600],
       "fade_groups": [
-        "FG_HSD_ShedRoof"
+        "FG_HeiShiDu_Roof",
+        "FG_HeiShiDu_1F"
       ],
-      "camera_collision": "NoCamCollision",
-      "notes": "黑石渡双泊位突堤码头与候船刑棚"
+      "camera_collision": "SeeThrough",
+      "notes": "两突堤另列，岸线 X=370"
     },
     {
-      "id": "YM_LuoFeng_NanTianMen",
-      "sublevel": "L_YM_LuoFeng_Outer",
-      "center_m": [
-        -305.0,
-        -13.0,
-        16.0
-      ],
-      "center_uu": [
-        -30500,
-        -1300,
-        1600
-      ],
-      "size_m": [
-        26,
-        22,
-        9.0
-      ],
-      "size_uu": [
-        2600,
-        2200,
-        900
-      ],
-      "fade_groups": [
-        "FG_LF_NTM_Roof"
-      ],
-      "camera_collision": "CollidesWithCamera(Cliff)",
-      "notes": "罗酆山腰南天门关楼与威南营"
+      "id": "YM_Pier1",
+      "name": "石突堤 1",
+      "zone": 11,
+      "wave": 2,
+      "sublevel": "L_YM_Core",
+      "center_m": [383.0, -38.0, -4.5],
+      "center_uu": [38300.0, -3800.0, -450.0],
+      "size_m": [26, 4, 0.35],
+      "size_uu": [2600, 400, 35.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "顶面，桥板独立收回"
     },
     {
-      "id": "YM_LuoFeng_Outer6",
-      "sublevel": "L_YM_LuoFeng_Outer",
-      "center_m": [
-        -293.5,
-        -134.0,
-        36.0
-      ],
-      "center_uu": [
-        -29350,
-        -13400,
-        3600
-      ],
-      "size_m": [
-        257,
-        28,
-        11.0
-      ],
-      "size_uu": [
-        25700,
-        2800,
-        1100
-      ],
-      "fade_groups": [
-        "FG_LF_Out01..06_Roof"
-      ],
-      "camera_collision": "SeeThrough(Corridor)",
-      "notes": "外六宫 6 座 32×28 m 院落模组与 4.8 m 高廊"
+      "id": "YM_Boat1",
+      "name": "押解舟 1",
+      "zone": 11,
+      "wave": 2,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [387, -32, -7.4],
+      "center_uu": [38700, -3200, -740.0],
+      "size_m": [14, 4.4, 6],
+      "size_uu": [1400, 440.0, 600],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "龙骨底，艏向东"
     },
     {
-      "id": "YM_LuoFeng_Inner6",
-      "sublevel": "L_YM_LuoFeng_Inner",
-      "center_m": [
-        -293.5,
-        -74.0,
-        -12.0
-      ],
-      "center_uu": [
-        -29350,
-        -7400,
-        -1200
-      ],
-      "size_m": [
-        257,
-        52,
-        22.0
-      ],
-      "size_uu": [
-        25700,
-        5200,
-        2200
-      ],
-      "fade_groups": [
-        "FG_LF_In01..06_Roof"
-      ],
-      "camera_collision": "SubLevel(GenBlack)",
-      "notes": "洞天内六宫独立子空间，P2/P3 双 L 型洞口进入"
+      "id": "YM_Pier2",
+      "name": "石突堤 2",
+      "zone": 11,
+      "wave": 2,
+      "sublevel": "L_YM_Core",
+      "center_m": [383.0, -10.0, -4.5],
+      "center_uu": [38300.0, -1000.0, -450.0],
+      "size_m": [26, 4, 0.35],
+      "size_uu": [2600, 400, 35.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "顶面，桥板独立收回"
+    },
+    {
+      "id": "YM_Boat2",
+      "name": "押解舟 2",
+      "zone": 11,
+      "wave": 2,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [387, -16, -7.4],
+      "center_uu": [38700, -1600, -740.0],
+      "size_m": [14, 4.4, 6],
+      "size_uu": [1400, 440.0, 600],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "龙骨底，艏向东"
+    },
+    {
+      "id": "YM_Sea1",
+      "name": "雾滩外海",
+      "zone": 12,
+      "wave": 3,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [694, -24, -9.4],
+      "center_uu": [69400, -2400, -940.0],
+      "size_m": [628, 628, 3.4],
+      "size_uu": [62800, 62800, 340.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "环带 R224–314，白雾平铺，碎滩露脊",
+      "radii_m": [224, 314]
+    },
+    {
+      "id": "YM_Sea2",
+      "name": "赤墨旋礁峡",
+      "zone": 12,
+      "wave": 3,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [694, -24, -9.4],
+      "center_uu": [69400, -2400, -940.0],
+      "size_m": [448, 448, 3.4],
+      "size_uu": [44800, 44800, 340.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "环带 R154–224，赤墨对流，黑礁夹槽",
+      "radii_m": [154, 224]
+    },
+    {
+      "id": "YM_Sea3",
+      "name": "铁围深涡环",
+      "zone": 12,
+      "wave": 3,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [694, -24, -9.4],
+      "center_uu": [69400, -2400, -940.0],
+      "size_m": [308, 308, 3.4],
+      "size_uu": [30800, 30800, 340.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "环带 R94–154，涡壁下坠，露出环山铁脚",
+      "radii_m": [94, 154]
+    },
+    {
+      "id": "YM_TieWeiGuan",
+      "name": "铁围关水门",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [606, -24, -6],
+      "center_uu": [60600, -2400, -600],
+      "size_m": [12, 9, 7.2],
+      "size_uu": [1200, 900, 720.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "通航净空"
+    },
+    {
+      "id": "YM_Landing",
+      "name": "港内北岸平台",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [633, -34, -4.5],
+      "center_uu": [63300, -3400, -450.0],
+      "size_m": [22, 12, 0.3],
+      "size_uu": [2200, 1200, 30.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "港中登岸，坐标取顶面，板厚朝下"
+    },
+    {
+      "id": "YM_Harbor",
+      "name": "关内港池",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [628, -24, -9.4],
+      "center_uu": [62800, -2400, -940.0],
+      "size_m": [32, 32, 3.4],
+      "size_uu": [3200, 3200, 340.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "东岸平台 X644"
     },
     {
       "id": "YM_TieWeiGuan_Basin",
+      "name": "铁围盆地",
+      "zone": 13,
+      "wave": 3,
       "sublevel": "L_YM_YeHai_TieWei",
-      "center_m": [
-        688.0,
-        -24.0,
-        -6.0
-      ],
-      "center_uu": [
-        68800,
-        -2400,
-        -600
-      ],
-      "size_m": [
-        164,
-        152,
-        50.0
-      ],
-      "size_uu": [
-        16400,
-        15200,
-        5000
-      ],
-      "fade_groups": [
-        "FG_TWG_GateHouse"
-      ],
-      "camera_collision": "CollidesWithCamera(RingWall)",
-      "notes": "铁围关水门港池、环山盆地与 Ø36 m 地狱口螺旋阶"
+      "center_m": [694, -24, -4.5],
+      "center_uu": [69400, -2400, -450.0],
+      "size_m": [100, 100, 69.5],
+      "size_uu": [10000, 10000, 6950.0],
+      "fade_groups": [],
+      "camera_collision": "CollidesWithCamera(Cliff)",
+      "notes": "井缘引道，环壁顶 +65"
     },
     {
       "id": "YM_Hell18_Portals",
-      "sublevel": "L_YM_Hell_18_Upper/Mid/Deep",
-      "center_m": [
-        694.0,
-        -24.0,
-        -24.0
-      ],
-      "center_uu": [
-        69400,
-        -2400,
-        -2400
-      ],
-      "size_m": [
-        36,
-        36,
-        18.0
-      ],
-      "size_uu": [
-        3600,
-        3600,
-        1800
-      ],
+      "name": "地狱口垂井",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_YeHai_TieWei",
+      "center_m": [694, -24, -24],
+      "center_uu": [69400, -2400, -2400],
+      "size_m": [36, 36, 19.5],
+      "size_uu": [3600, 3600, 1950.0],
+      "fade_groups": [],
+      "camera_collision": "SeeThrough",
+      "notes": "井轴，P5 平接内阶"
+    },
+    {
+      "id": "YM_Hell01",
+      "name": "拔舌耕犁狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "center_m": [784, -24, -40],
+      "center_uu": [78400, -2400, -4000],
+      "size_m": [56, 40, 12],
+      "size_uu": [5600, 4000, 1200],
       "fade_groups": [
-        "SubLevel_Isolated"
+        "FG_H01_Ceiling"
       ],
-      "camera_collision": "SubLevel(GenBlack)",
-      "notes": "十八层地狱三段独立子空间（1-6/7-12/13-18 阿鼻）"
+      "camera_collision": "SeeThrough",
+      "notes": "拔舌钳台/铁牛耕犁渠"
+    },
+    {
+      "id": "YM_Hell02",
+      "name": "吊筋铁桁狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "center_m": [784, -24, -58],
+      "center_uu": [78400, -2400, -5800],
+      "size_m": [48, 36, 12],
+      "size_uu": [4800, 3600, 1200],
+      "fade_groups": [
+        "FG_H02_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "悬梁吊钩列/绞盘墩"
+    },
+    {
+      "id": "YM_Hell03",
+      "name": "黑绳铁剪狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "center_m": [784, -24, -76],
+      "center_uu": [78400, -2400, -7600],
+      "size_m": [48, 36, 11],
+      "size_uu": [4800, 3600, 1100],
+      "fade_groups": [
+        "FG_H03_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "墨绳双柱阵/悬铁剪"
+    },
+    {
+      "id": "YM_Hell04",
+      "name": "铁树铜钉狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "center_m": [784, -24, -94],
+      "center_uu": [78400, -2400, -9400],
+      "size_m": [52, 38, 12],
+      "size_uu": [5200, 3800, 1200],
+      "fade_groups": [
+        "FG_H04_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "铸铁刺树/长钉铁床"
+    },
+    {
+      "id": "YM_Hell05",
+      "name": "蒸笼铜釜狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "center_m": [784, -24, -112],
+      "center_uu": [78400, -2400, -11200],
+      "size_m": [50, 36, 11],
+      "size_uu": [5000, 3600, 1100],
+      "fade_groups": [
+        "FG_H05_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "叠层铜蒸笼/双铜釜"
+    },
+    {
+      "id": "YM_Hell06",
+      "name": "炮烙铜柱狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Upper",
+      "center_m": [784, -24, -132],
+      "center_uu": [78400, -2400, -13200],
+      "size_m": [62, 56, 14],
+      "size_uu": [6200, 5600, 1400],
+      "fade_groups": [
+        "FG_H06_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "12根赤烧铜柱/鼓风炉"
+    },
+    {
+      "id": "YM_Hell07",
+      "name": "刀山剑树狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "center_m": [784, -24, -164],
+      "center_uu": [78400, -2400, -16400],
+      "size_m": [68, 48, 16],
+      "size_uu": [6800, 4800, 1600],
+      "fade_groups": [
+        "FG_H07_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "阶梯刀坡/16株剑树/天网"
+    },
+    {
+      "id": "YM_Hell08",
+      "name": "寒冰裂谷狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "center_m": [784, -24, -186],
+      "center_uu": [78400, -2400, -18600],
+      "size_m": [72, 44, 16],
+      "size_uu": [7200, 4400, 1600],
+      "fade_groups": [
+        "FG_H08_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "吊索巡桥×2/冰井悬笼×6"
+    },
+    {
+      "id": "YM_Hell09",
+      "name": "灰河沸油狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "center_m": [784, -24, -208],
+      "center_uu": [78400, -2400, -20800],
+      "size_m": [72, 48, 15],
+      "size_uu": [7200, 4800, 1500],
+      "fade_groups": [
+        "FG_H09_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "沸油铜镬×6/压魂天桥"
+    },
+    {
+      "id": "YM_Hell10",
+      "name": "碓捣石磨狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "center_m": [784, -24, -228],
+      "center_uu": [78400, -2400, -22800],
+      "size_m": [54, 40, 14],
+      "size_uu": [5400, 4000, 1400],
+      "fade_groups": [
+        "FG_H10_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "黑石碾磨盘/悬梁铁碓"
+    },
+    {
+      "id": "YM_Hell11",
+      "name": "堆压石崖狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "center_m": [784, -24, -248],
+      "center_uu": [78400, -2400, -24800],
+      "size_m": [56, 38, 14],
+      "size_uu": [5600, 3800, 1400],
+      "fade_groups": [
+        "FG_H11_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "青石压碑/玄铁千斤楔"
+    },
+    {
+      "id": "YM_Hell12",
+      "name": "车崩秤杆狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Mid",
+      "center_m": [784, -24, -276],
+      "center_uu": [78400, -2400, -27600],
+      "size_m": [64, 46, 16],
+      "size_uu": [6400, 4600, 1600],
+      "fade_groups": [
+        "FG_H12_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "铁轨裂车架/铸铁悬秤"
+    },
+    {
+      "id": "YM_Hell13",
+      "name": "黑暗铁丸狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "center_m": [784, -24, -308],
+      "center_uu": [78400, -2400, -30800],
+      "size_m": [54, 44, 12],
+      "size_uu": [5400, 4400, 1200],
+      "fade_groups": [
+        "FG_H13_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "黑曜阻光墙/灼铁丸槽"
+    },
+    {
+      "id": "YM_Hell14",
+      "name": "火山熔岩狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "center_m": [784, -24, -332],
+      "center_uu": [78400, -2400, -33200],
+      "size_m": [70, 54, 18],
+      "size_uu": [7000, 5400, 1800],
+      "fade_groups": [
+        "FG_H14_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "玄岩火桥/铁链吊笼"
+    },
+    {
+      "id": "YM_Hell15",
+      "name": "剥皮抽肠狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "center_m": [784, -24, -352],
+      "center_uu": [78400, -2400, -35200],
+      "size_m": [50, 36, 12],
+      "size_uu": [5000, 3600, 1200],
+      "fade_groups": [
+        "FG_H15_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "玄铁刑台列/悬钩铁架"
+    },
+    {
+      "id": "YM_Hell16",
+      "name": "铁蛇铁狗铁床狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "center_m": [784, -24, -376],
+      "center_uu": [78400, -2400, -37600],
+      "size_m": [64, 48, 15],
+      "size_uu": [6400, 4800, 1500],
+      "fade_groups": [
+        "FG_H16_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "炽铁刑床阵/蛇狗兽槛"
+    },
+    {
+      "id": "YM_Hell17",
+      "name": "刀锯锉斩狱",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "center_m": [784, -24, -398],
+      "center_uu": [78400, -2400, -39800],
+      "size_m": [56, 42, 14],
+      "size_uu": [5600, 4200, 1400],
+      "fade_groups": [
+        "FG_H17_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "双框巨锯/铡砧"
+    },
+    {
+      "id": "YM_Hell18",
+      "name": "阿鼻大铁城",
+      "zone": 13,
+      "wave": 3,
+      "sublevel": "L_YM_Hell_18_Deep",
+      "center_m": [784, -24, -430],
+      "center_uu": [78400, -2400, -43000],
+      "size_m": [110, 110, 26],
+      "size_uu": [11000, 11000, 2600],
+      "fade_groups": [
+        "FG_H18_Ceiling"
+      ],
+      "camera_collision": "SeeThrough",
+      "notes": "铁床/铜蛇铁狗/三重铁罗网/业火绝壁"
     }
-  ]
+  ],
+  "city_gates": [
+    {
+      "name": "北正门",
+      "center_m": [0, -72, 0],
+      "opening_m": 6.4,
+      "clear_m": [5.9, 5.6],
+      "leaf_m": 0.25
+    },
+    {
+      "name": "南正门",
+      "center_m": [0, 54, 0],
+      "opening_m": 6.4,
+      "clear_m": [5.9, 5.6],
+      "leaf_m": 0.25
+    },
+    {
+      "name": "西交割门",
+      "center_m": [-74, -24, 0],
+      "opening_m": 5.6,
+      "clear_m": [5.1, 5.2],
+      "leaf_m": 0.25
+    },
+    {
+      "name": "东发配门",
+      "center_m": [74, -24, 0],
+      "opening_m": 5.6,
+      "clear_m": [5.1, 5.2],
+      "leaf_m": 0.25
+    },
+    {
+      "name": "西南押解侧门",
+      "center_m": [-74, 38, 0],
+      "opening_m": 4.4,
+      "clear_m": [3.9, 4.6],
+      "leaf_m": 0.25
+    }
+  ],
+  "chambers": [
+    {
+      "name": "无常班值房",
+      "box_xyxy_m": [-23, -205, -5, -195],
+      "base_z_m": 12,
+      "height_m": 6.5,
+      "entry": "东",
+      "clear_width_m": 3.2,
+      "wall_m": 0.65
+    },
+    {
+      "name": "关兵验引房",
+      "box_xyxy_m": [5, -205, 23, -195],
+      "base_z_m": 12,
+      "height_m": 6.5,
+      "entry": "西",
+      "clear_width_m": 3.2,
+      "wall_m": 0.65
+    },
+    {
+      "name": "验引楼",
+      "box_xyxy_m": [-5, -205, 5, -195],
+      "base_z_m": 12,
+      "height_m": 10,
+      "entry": "北南",
+      "clear_width_m": 6,
+      "wall_m": 0.8
+    },
+    {
+      "name": "交割驿亭",
+      "box_xyxy_m": [-16, -142.5, -6, -135.5],
+      "base_z_m": 5.4,
+      "height_m": 6.2,
+      "entry": "东南",
+      "clear_width_m": 3,
+      "wall_m": 0.4
+    },
+    {
+      "name": "森罗总殿",
+      "box_xyxy_m": [-17, -11, 17, 9],
+      "base_z_m": 1.8,
+      "height_m": 14,
+      "entry": "北南",
+      "clear_width_m": 6,
+      "wall_m": 0.6
+    },
+    {
+      "name": "公廨点卯厅",
+      "box_xyxy_m": [34, -61, 59, -49],
+      "base_z_m": 0,
+      "height_m": 6.8,
+      "entry": "南",
+      "clear_width_m": 4,
+      "wall_m": 0.55
+    },
+    {
+      "name": "枷库",
+      "box_xyxy_m": [31, -45, 44, -34],
+      "base_z_m": 0,
+      "height_m": 5.4,
+      "entry": "东",
+      "clear_width_m": 3.5,
+      "wall_m": 0.55
+    },
+    {
+      "name": "车棚",
+      "box_xyxy_m": [51, -45, 63, -34],
+      "base_z_m": 0,
+      "height_m": 5.8,
+      "entry": "南",
+      "clear_width_m": 4.6,
+      "wall_m": 0.55
+    },
+    {
+      "name": "生死簿司房",
+      "box_xyxy_m": [31, -15, 62, -2],
+      "base_z_m": 0.6,
+      "height_m": 8.2,
+      "entry": "西",
+      "clear_width_m": 3.2,
+      "wall_m": 0.5
+    },
+    {
+      "name": "勘合厅",
+      "box_xyxy_m": [31, 0, 62, 13],
+      "base_z_m": 0.6,
+      "height_m": 8.2,
+      "entry": "西",
+      "clear_width_m": 3.2,
+      "wall_m": 0.5
+    },
+    {
+      "name": "寄库",
+      "box_xyxy_m": [50, 0.5, 61.5, 12.5],
+      "base_z_m": 0.6,
+      "height_m": 6.4,
+      "entry": "西",
+      "clear_width_m": 2,
+      "wall_m": 0.55
+    },
+    {
+      "name": "九柜籍房",
+      "box_xyxy_m": [-84, 187, -32, 198],
+      "base_z_m": -1.2,
+      "height_m": 7.2,
+      "entry": "南",
+      "clear_width_m": 4,
+      "wall_m": 0.55
+    },
+    {
+      "name": "合籍厅",
+      "box_xyxy_m": [-84, 202, -66, 225],
+      "base_z_m": -1.2,
+      "height_m": 6.2,
+      "entry": "东",
+      "clear_width_m": 4,
+      "wall_m": 0.55
+    },
+    {
+      "name": "收牒房",
+      "box_xyxy_m": [-47, 201, -32, 214],
+      "base_z_m": -1.2,
+      "height_m": 6,
+      "entry": "南",
+      "clear_width_m": 4,
+      "wall_m": 0.55
+    },
+    {
+      "name": "移交房",
+      "box_xyxy_m": [-80, 226, -62, 237],
+      "base_z_m": -1.2,
+      "height_m": 6,
+      "entry": "东",
+      "clear_width_m": 3.6,
+      "wall_m": 0.55
+    },
+    {
+      "name": "汤亭药房",
+      "box_xyxy_m": [68, 204, 79, 217],
+      "base_z_m": -1.2,
+      "height_m": 5.6,
+      "entry": "西",
+      "clear_width_m": 3,
+      "wall_m": 0.55
+    },
+    {
+      "name": "镇狱关交签房",
+      "box_xyxy_m": [244, -36.5, 266, -28],
+      "base_z_m": 1.2,
+      "height_m": 6,
+      "entry": "南",
+      "clear_width_m": 3.2,
+      "wall_m": 0.5
+    },
+    {
+      "name": "黑石渡候船棚",
+      "box_xyxy_m": [348, -44, 362, -34],
+      "base_z_m": -4.5,
+      "height_m": 6,
+      "entry": "南北",
+      "clear_width_m": 3.2,
+      "wall_m": 0.5
+    }
+  ],
+  "halls": [
+    {
+      "hall": 1,
+      "king": "秦广王",
+      "hall_box_xyxy_m": [-52.0, -57.0, -32.0, -43.0],
+      "entrance": "东",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 3200,
+      "interior": "谨严，城隍来册与起解簿摊开对读"
+    },
+    {
+      "hall": 2,
+      "king": "楚江王",
+      "hall_box_xyxy_m": [-59.0, -14.5, -33.0, -3.5],
+      "entrance": "东",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 4100,
+      "interior": "细察，伤图迎冷窗，药斗沿背墙"
+    },
+    {
+      "hall": 3,
+      "king": "宋帝王",
+      "hall_box_xyxy_m": [29.25, 35.25, 43.25, 46.25],
+      "entrance": "北",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 3500,
+      "interior": "慎辨伪契，侧光照出两半骑缝"
+    },
+    {
+      "hall": 4,
+      "king": "五官王",
+      "hall_box_xyxy_m": [-59.0, 1.5, -33.0, 12.5],
+      "entrance": "东",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 3600,
+      "interior": "较真，官斗与市斗并置，梁下试衡"
+    },
+    {
+      "hall": 5,
+      "king": "阎罗王",
+      "hall_box_xyxy_m": [29.25, 19.75, 43.25, 28.75],
+      "entrance": "南",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 2900,
+      "interior": "怜横死，案侧留低榻，手边收还阳旧牍"
+    },
+    {
+      "hall": 6,
+      "king": "卞城王",
+      "hall_box_xyxy_m": [-59.0, 35.25, -33.0, 46.25],
+      "entrance": "东西",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 3000,
+      "interior": "耐听陈诉，西侧收破牒，留门接枉死城"
+    },
+    {
+      "hall": 7,
+      "king": "泰山王",
+      "hall_box_xyxy_m": [48.75, 35.25, 62.75, 46.25],
+      "entrance": "北",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 3800,
+      "interior": "追根究底，分存骸证与荒年粮簿"
+    },
+    {
+      "hall": 8,
+      "king": "都市王",
+      "hall_box_xyxy_m": [-59.0, 19.25, -33.0, 29.25],
+      "entrance": "东",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 3400,
+      "interior": "看重现场，烧痕与宅图隔案相对"
+    },
+    {
+      "hall": 9,
+      "king": "平等王",
+      "hall_box_xyxy_m": [48.75, 19.75, 62.75, 28.75],
+      "entrance": "南",
+      "clear_width_m": 3.2,
+      "wall_m": 0.45,
+      "light_K": 4000,
+      "interior": "持重，池案样盂与阿鼻判牍分架"
+    },
+    {
+      "hall": 10,
+      "king": "转轮王",
+      "hall_box_xyxy_m": [-16.0, 186.0, 16.0, 204.0],
+      "entrance": "北南",
+      "clear_width_m": 4,
+      "wall_m": 0.45,
+      "light_K": 3300,
+      "interior": "缜密，北收前批，西交登簿，东对去处"
+    }
+  ],
+  "routes": [
+    {
+      "name": "黄泉路",
+      "main_width_m": 10,
+      "exceptions": "",
+      "nodes_m": [
+        [0.0, -182.0, 10.0],
+        [0.0, -135.0, 5.4],
+        [0.0, -129.0, 5.4],
+        [0.0, -74.0, 0.0]
+      ],
+      "nodes_uu": [
+        [0, -18200, 1000],
+        [0, -13500, 540.0],
+        [0, -12900, 540.0],
+        [0, -7400, 0]
+      ]
+    },
+    {
+      "name": "驿亭西岔",
+      "main_width_m": 5.4,
+      "exceptions": "",
+      "nodes_m": [
+        [0.0, -132.0, 5.4],
+        [-107.0, -132.0, 12.0],
+        [-120.0, -98.0, 20.0],
+        [-156.0, -92.0, 30.0],
+        [-181.0, -116.0, 36.0]
+      ],
+      "nodes_uu": [
+        [0, -13200, 540.0],
+        [-10700, -13200, 1200],
+        [-12000, -9800, 2000],
+        [-15600, -9200, 3000],
+        [-18100, -11600, 3600]
+      ]
+    },
+    {
+      "name": "驿亭东岔",
+      "main_width_m": 3.6,
+      "exceptions": "三岔至 (101,-103) 为5.4，入岗减至3.6",
+      "nodes_m": [
+        [0.0, -132.0, 5.4],
+        [80.0, -132.0, 3.0],
+        [101.0, -103.0, 1.5],
+        [113.0, -100.0, 1.5],
+        [128.0, -78.0, 1.5],
+        [159.0, -78.0, 1.5],
+        [177.0, -58.0, 1.5],
+        [202.0, -58.0, 1.5]
+      ],
+      "nodes_uu": [
+        [0, -13200, 540.0],
+        [8000, -13200, 300],
+        [10100, -10300, 150.0],
+        [11300, -10000, 150.0],
+        [12800, -7800, 150.0],
+        [15900, -7800, 150.0],
+        [17700, -5800, 150.0],
+        [20200, -5800, 150.0]
+      ]
+    },
+    {
+      "name": "西交割道",
+      "main_width_m": 8,
+      "exceptions": "交割门内净5.1",
+      "nodes_m": [
+        [-76.0, -24.0, 0.0],
+        [-152.0, -24.0, 0.8],
+        [-180.0, 8.0, 1.5],
+        [-220.0, 8.0, 1.5]
+      ],
+      "nodes_uu": [
+        [-7600, -2400, 0],
+        [-15200, -2400, 80.0],
+        [-18000, 800, 150.0],
+        [-22000, 800, 150.0]
+      ]
+    },
+    {
+      "name": "东发配道",
+      "main_width_m": 7.6,
+      "exceptions": "至X218宽8，过峡7.6，两闸5.2",
+      "nodes_m": [
+        [76.0, -24.0, 0.0],
+        [218.0, -24.0, 1.2],
+        [278.0, -24.0, 1.2],
+        [346.0, -24.0, -4.5],
+        [358.0, -24.0, -4.5]
+      ],
+      "nodes_uu": [
+        [7600, -2400, 0],
+        [21800, -2400, 120.0],
+        [27800, -2400, 120.0],
+        [34600, -2400, -450.0],
+        [35800, -2400, -450.0]
+      ]
+    },
+    {
+      "name": "西南押解",
+      "main_width_m": 3.2,
+      "exceptions": "",
+      "nodes_m": [
+        [-74.0, 38.0, 0.0],
+        [-79.0, 38.0, 0.0],
+        [-79.0, 79.0, -1.5],
+        [-82.0, 79.0, -1.5],
+        [-112.0, 79.0, -1.5]
+      ],
+      "nodes_uu": [
+        [-7400, 3800, 0],
+        [-7900, 3800, 0],
+        [-7900, 7900, -150.0],
+        [-8200, 7900, -150.0],
+        [-11200, 7900, -150.0]
+      ]
+    },
+    {
+      "name": "临池下阶",
+      "main_width_m": 4,
+      "exceptions": "",
+      "nodes_m": [
+        [-112.0, 79.0, -1.5],
+        [-112.0, 96.0, -1.5],
+        [-112.0, 102.4, -4.5],
+        [-112.0, 105.0, -4.5]
+      ],
+      "nodes_uu": [
+        [-11200, 7900, -150.0],
+        [-11200, 9600, -150.0],
+        [-11200, 10240.0, -450.0],
+        [-11200, 10500, -450.0]
+      ]
+    },
+    {
+      "name": "入宫",
+      "main_width_m": 5,
+      "exceptions": "接东绕望乡宽4，西坡梯5，宽阶12",
+      "nodes_m": [
+        [25.0, 96.0, 0.0],
+        [26.88, 96.0, 0.0],
+        [32.0, 96.0, 2.4],
+        [54.88, 96.0, 2.4],
+        [60.0, 96.0, 4.8],
+        [76.0, 96.0, 4.8]
+      ],
+      "nodes_uu": [
+        [2500, 9600, 0],
+        [2688.0, 9600, 0],
+        [3200, 9600, 240.0],
+        [5488.0, 9600, 240.0],
+        [6000, 9600, 480.0],
+        [7600, 9600, 480.0]
+      ]
+    },
+    {
+      "name": "转轮登簿",
+      "main_width_m": 3.6,
+      "exceptions": "直过殿轴4，南阶后东西横廊3.6",
+      "nodes_m": [
+        [0.0, 176.0, -1.2],
+        [0.0, 180.0, -1.2],
+        [0.0, 182.56, 0.0],
+        [0.0, 210.0, 0.0],
+        [0.0, 212.56, -1.2],
+        [0.0, 216.0, -1.2],
+        [-28.0, 216.0, -1.2],
+        [-58.0, 216.0, -1.2]
+      ],
+      "nodes_uu": [
+        [0, 17600, -120.0],
+        [0, 18000, -120.0],
+        [0, 18256.0, 0],
+        [0, 21000, 0],
+        [0, 21256.0, -120.0],
+        [0, 21600, -120.0],
+        [-2800, 21600, -120.0],
+        [-5800, 21600, -120.0]
+      ]
+    },
+    {
+      "name": "移牒送汤",
+      "main_width_m": 3,
+      "exceptions": "",
+      "nodes_m": [
+        [-58.0, 216.0, -1.2],
+        [-58.0, 240.0, -1.2],
+        [0.0, 240.0, -1.2],
+        [44.0, 232.0, -1.2],
+        [44.0, 205.0, -1.2],
+        [52.0, 205.0, -1.2]
+      ],
+      "nodes_uu": [
+        [-5800, 21600, -120.0],
+        [-5800, 24000, -120.0],
+        [0, 24000, -120.0],
+        [4400, 23200, -120.0],
+        [4400, 20500, -120.0],
+        [5200, 20500, -120.0]
+      ]
+    },
+    {
+      "name": "遗忘台南下",
+      "main_width_m": 3,
+      "exceptions": "",
+      "nodes_m": [
+        [52.0, 205.0, -1.2],
+        [52.0, 232.0, -1.2],
+        [20.0, 239.8, -1.2],
+        [0.0, 240.0, -1.2],
+        [0.0, 243.84, -3.0],
+        [0.0, 244.0, -3.0]
+      ],
+      "nodes_uu": [
+        [5200, 20500, -120.0],
+        [5200, 23200, -120.0],
+        [2000, 23980.0, -120.0],
+        [0, 24000, -120.0],
+        [0, 24384.0, -300],
+        [0, 24400, -300]
+      ]
+    },
+    {
+      "name": "东廊交册",
+      "main_width_m": 3.6,
+      "exceptions": "",
+      "nodes_m": [
+        [0.0, 216.0, -1.2],
+        [28.0, 216.0, -1.2],
+        [52.0, 216.0, -1.2]
+      ],
+      "nodes_uu": [
+        [0, 21600, -120.0],
+        [2800, 21600, -120.0],
+        [5200, 21600, -120.0]
+      ]
+    },
+    {
+      "name": "罗酆内廊",
+      "main_width_m": 4.8,
+      "exceptions": "两洞间按独立阶表留出首尾平段",
+      "nodes_m": [
+        [-406.0, -89.0, -12.0],
+        [-361.0, -61.0, -7.2],
+        [-316.0, -102.0, -15.2],
+        [-271.0, -70.0, -9.6],
+        [-226.0, -105.0, -18.4],
+        [-181.0, -76.0, -14.4]
+      ],
+      "nodes_uu": [
+        [-40600, -8900, -1200],
+        [-36100, -6100, -720.0],
+        [-31600, -10200, -1520.0],
+        [-27100, -7000, -960.0],
+        [-22600, -10500, -1840.0],
+        [-18100, -7600, -1440.0]
+      ]
+    },
+    {
+      "name": "南麓洞门",
+      "main_width_m": 5.6,
+      "exceptions": "",
+      "nodes_m": [
+        [-388.0, 6.0, 1.5],
+        [-388.0, -10.0, 1.5],
+        [-400.0, -10.0, 1.5],
+        [-400.0, -46.8, -12.0],
+        [-400.0, -72.0, -12.0],
+        [-406.0, -89.0, -12.0]
+      ],
+      "nodes_uu": [
+        [-38800, 600, 150.0],
+        [-38800, -1000, 150.0],
+        [-40000, -1000, 150.0],
+        [-40000, -4680.0, -1200],
+        [-40000, -7200, -1200],
+        [-40600, -8900, -1200]
+      ]
+    },
+    {
+      "name": "东崖侧洞",
+      "main_width_m": 5.6,
+      "exceptions": "",
+      "nodes_m": [
+        [-152.0, -24.0, 0.8],
+        [-168.0, -24.0, 0.8],
+        [-168.0, -36.0, 0.8],
+        [-168.0, -74.4, -14.4],
+        [-168.0, -76.0, -14.4],
+        [-181.0, -76.0, -14.4]
+      ],
+      "nodes_uu": [
+        [-15200, -2400, 80.0],
+        [-16800, -2400, 80.0],
+        [-16800, -3600, 80.0],
+        [-16800, -7440.0, -1440.0],
+        [-16800, -7600, -1440.0],
+        [-18100, -7600, -1440.0]
+      ]
+    },
+    {
+      "name": "港池入井",
+      "main_width_m": 4.5,
+      "exceptions": "跳板1.6，靠岸后4.5",
+      "nodes_m": [
+        [634.0, -24.0, -4.5],
+        [634.0, -31.0, -4.5],
+        [649.0, -31.0, -4.5],
+        [649.0, -24.0, -4.5],
+        [673.75, -24.0, -4.5]
+      ],
+      "nodes_uu": [
+        [63400, -2400, -450.0],
+        [63400, -3100, -450.0],
+        [64900, -3100, -450.0],
+        [64900, -2400, -450.0],
+        [67375.0, -2400, -450.0]
+      ]
+    },
+    {
+      "name": "井内换径",
+      "main_width_m": 4.5,
+      "exceptions": "",
+      "nodes_m": [
+        [708.544478, -9.910264, -24.0],
+        [704.055441, -14.258948, -24.0]
+      ],
+      "nodes_uu": [
+        [70854.4478, -991.0264, -2400.0],
+        [70405.5441, -1425.8948, -2400.0]
+      ]
+    },
+    {
+      "name": "西绕望乡",
+      "main_width_m": 4,
+      "exceptions": "",
+      "nodes_m": [
+        [0.0, 56.0, 0.0],
+        [0.0, 64.0, 0.0],
+        [-25.0, 69.0, 0.0],
+        [-25.0, 108.0, 0.0],
+        [0.0, 116.0, 0.0],
+        [0.0, 124.0, -1.2]
+      ],
+      "nodes_uu": [
+        [0, 5600, 0],
+        [0, 6400, 0],
+        [-2500, 6900, 0],
+        [-2500, 10800, 0],
+        [0, 11600, 0],
+        [0, 12400, -120.0]
+      ]
+    },
+    {
+      "name": "西登台",
+      "main_width_m": 3.2,
+      "exceptions": "",
+      "nodes_m": [
+        [-25.0, 75.0, 0.0],
+        [-20.0, 75.0, 0.0],
+        [-20.0, 95.0, 3.0],
+        [-16.0, 95.0, 3.0],
+        [-16.0, 75.0, 6.0],
+        [-14.0, 75.0, 6.0]
+      ],
+      "nodes_uu": [
+        [-2500, 7500, 0],
+        [-2000, 7500, 0],
+        [-2000, 9500, 300],
+        [-1600, 9500, 300],
+        [-1600, 7500, 600],
+        [-1400, 7500, 600]
+      ]
+    },
+    {
+      "name": "东绕望乡",
+      "main_width_m": 4,
+      "exceptions": "",
+      "nodes_m": [
+        [0.0, 56.0, 0.0],
+        [0.0, 64.0, 0.0],
+        [25.0, 69.0, 0.0],
+        [25.0, 108.0, 0.0],
+        [0.0, 116.0, 0.0],
+        [0.0, 124.0, -1.2]
+      ],
+      "nodes_uu": [
+        [0, 5600, 0],
+        [0, 6400, 0],
+        [2500, 6900, 0],
+        [2500, 10800, 0],
+        [0, 11600, 0],
+        [0, 12400, -120.0]
+      ]
+    },
+    {
+      "name": "东登台",
+      "main_width_m": 3.2,
+      "exceptions": "",
+      "nodes_m": [
+        [25.0, 75.0, 0.0],
+        [20.0, 75.0, 0.0],
+        [20.0, 95.0, 3.0],
+        [16.0, 95.0, 3.0],
+        [16.0, 75.0, 6.0],
+        [14.0, 75.0, 6.0]
+      ],
+      "nodes_uu": [
+        [2500, 7500, 0],
+        [2000, 7500, 0],
+        [2000, 9500, 300],
+        [1600, 9500, 300],
+        [1600, 7500, 600],
+        [1400, 7500, 600]
+      ]
+    },
+    {
+      "name": "桥渡",
+      "main_width_m": 2.8,
+      "exceptions": "",
+      "nodes_m": [
+        [0.0, 124.0, -1.2],
+        [0.0, 140.0, -1.2],
+        [0.0, 153.0, 0.88],
+        [0.0, 166.0, -1.2],
+        [0.0, 176.0, -1.2]
+      ],
+      "nodes_uu": [
+        [0, 12400, -120.0],
+        [0, 14000, -120.0],
+        [0, 15300, 88.0],
+        [0, 16600, -120.0],
+        [0, 17600, -120.0]
+      ]
+    },
+    {
+      "name": "浅滩涉渡",
+      "main_width_m": 6,
+      "exceptions": "北支路3.2，南岸横路3",
+      "nodes_m": [
+        [0.0, 124.0, -1.2],
+        [-28.0, 124.0, -1.2],
+        [-28.0, 130.4, -1.2],
+        [-28.0, 140.0, -6.0],
+        [-28.0, 166.0, -6.0],
+        [-28.0, 175.6, -1.2],
+        [-28.0, 178.5, -1.2],
+        [0.0, 178.5, -1.2]
+      ],
+      "nodes_uu": [
+        [0, 12400, -120.0],
+        [-2800, 12400, -120.0],
+        [-2800, 13040.0, -120.0],
+        [-2800, 14000, -600],
+        [-2800, 16600, -600],
+        [-2800, 17560.0, -120.0],
+        [-2800, 17850.0, -120.0],
+        [0, 17850.0, -120.0]
+      ]
+    },
+    {
+      "name": "深渊险渡",
+      "main_width_m": 10,
+      "exceptions": "北支路3.2，入水阶6，水域宽10，南岸横路3",
+      "nodes_m": [
+        [0.0, 124.0, -1.2],
+        [28.0, 124.0, -1.2],
+        [28.0, 131.04, -1.2],
+        [28.0, 140.0, -5.4],
+        [28.0, 153.0, -5.5],
+        [28.0, 166.0, -5.4],
+        [28.0, 174.96, -1.2],
+        [28.0, 178.5, -1.2],
+        [0.0, 178.5, -1.2]
+      ],
+      "nodes_uu": [
+        [0, 12400, -120.0],
+        [2800, 12400, -120.0],
+        [2800, 13104.0, -120.0],
+        [2800, 14000, -540.0],
+        [2800, 15300, -550.0],
+        [2800, 16600, -540.0],
+        [2800, 17496.0, -120.0],
+        [2800, 17850.0, -120.0],
+        [0, 17850.0, -120.0]
+      ]
+    },
+    {
+      "name": "南麓访山",
+      "main_width_m": 4.6,
+      "exceptions": "南门净4.5",
+      "nodes_m": [
+        [-220.0, 8.0, 1.5],
+        [-260.0, 8.0, 1.5],
+        [-260.7, 8.0, 1.5],
+        [-304.3, 8.0, 16.0],
+        [-305.0, 8.0, 16.0],
+        [-305.0, -2.0, 16.0],
+        [-305.0, -24.0, 16.0]
+      ],
+      "nodes_uu": [
+        [-22000, 800, 150.0],
+        [-26000, 800, 150.0],
+        [-26070.0, 800, 150.0],
+        [-30430.0, 800, 1600],
+        [-30500, 800, 1600],
+        [-30500, -200, 1600],
+        [-30500, -2400, 1600]
+      ]
+    },
+    {
+      "name": "盘山石阶",
+      "main_width_m": 4.6,
+      "exceptions": "折返按圆弧，转心(-348,-36.8)，R2.8",
+      "nodes_m": [
+        [-305.0, -24.0, 16.0],
+        [-305.0, -34.0, 16.0],
+        [-324.0, -34.0, 16.0],
+        [-328.0, -34.0, 16.0],
+        [-339.8, -34.0, 20.8],
+        [-348.0, -34.0, 20.8],
+        [-348.219685, -34.008631, 20.8],
+        [-348.438017, -34.034473, 20.8],
+        [-348.653647, -34.077364, 20.8],
+        [-348.865248, -34.137042, 20.8],
+        [-349.071514, -34.213137, 20.8],
+        [-349.271173, -34.305182, 20.8],
+        [-349.462996, -34.412608, 20.8],
+        [-349.645799, -34.534752, 20.8],
+        [-349.818455, -34.670863, 20.8],
+        [-349.979899, -34.820101, 20.8],
+        [-350.129137, -34.981545, 20.8],
+        [-350.265248, -35.154201, 20.8],
+        [-350.387392, -35.337004, 20.8],
+        [-350.494818, -35.528827, 20.8],
+        [-350.586863, -35.728486, 20.8],
+        [-350.662958, -35.934752, 20.8],
+        [-350.722636, -36.146353, 20.8],
+        [-350.765527, -36.361983, 20.8],
+        [-350.791369, -36.580315, 20.8],
+        [-350.8, -36.8, 20.8],
+        [-350.791369, -37.019685, 20.8],
+        [-350.765527, -37.238017, 20.8],
+        [-350.722636, -37.453647, 20.8],
+        [-350.662958, -37.665248, 20.8],
+        [-350.586863, -37.871514, 20.8],
+        [-350.494818, -38.071173, 20.8],
+        [-350.387392, -38.262996, 20.8],
+        [-350.265248, -38.445799, 20.8],
+        [-350.129137, -38.618455, 20.8],
+        [-349.979899, -38.779899, 20.8],
+        [-349.818455, -38.929137, 20.8],
+        [-349.645799, -39.065248, 20.8],
+        [-349.462996, -39.187392, 20.8],
+        [-349.271173, -39.294818, 20.8],
+        [-349.071514, -39.386863, 20.8],
+        [-348.865248, -39.462958, 20.8],
+        [-348.653647, -39.522636, 20.8],
+        [-348.438017, -39.565527, 20.8],
+        [-348.219685, -39.591369, 20.8],
+        [-348.0, -39.6, 20.8],
+        [-339.8, -39.6, 20.8],
+        [-328.0, -39.6, 25.6],
+        [-324.0, -39.6, 25.6],
+        [-314.0, -39.6, 25.6],
+        [-285.5, -39.6, 36.0],
+        [-280.0, -39.6, 36.0],
+        [-280.0, -104.0, 36.0],
+        [-406.0, -104.0, 36.0],
+        [-406.0, -116.0, 36.0]
+      ],
+      "nodes_uu": [
+        [-30500, -2400, 1600],
+        [-30500, -3400, 1600],
+        [-32400, -3400, 1600],
+        [-32800, -3400, 1600],
+        [-33980.0, -3400, 2080.0],
+        [-34800.0, -3400.0, 2080.0],
+        [-34821.9685, -3400.8631, 2080.0],
+        [-34843.8017, -3403.4473, 2080.0],
+        [-34865.3647, -3407.7364, 2080.0],
+        [-34886.5248, -3413.7042, 2080.0],
+        [-34907.1514, -3421.3137, 2080.0],
+        [-34927.1173, -3430.5182, 2080.0],
+        [-34946.2996, -3441.2608, 2080.0],
+        [-34964.5799, -3453.4752, 2080.0],
+        [-34981.8455, -3467.0863, 2080.0],
+        [-34997.9899, -3482.0101, 2080.0],
+        [-35012.9137, -3498.1545, 2080.0],
+        [-35026.5248, -3515.4201, 2080.0],
+        [-35038.7392, -3533.7004, 2080.0],
+        [-35049.4818, -3552.8827, 2080.0],
+        [-35058.6863, -3572.8486, 2080.0],
+        [-35066.2958, -3593.4752, 2080.0],
+        [-35072.2636, -3614.6353, 2080.0],
+        [-35076.5527, -3636.1983, 2080.0],
+        [-35079.1369, -3658.0315, 2080.0],
+        [-35080.0, -3680.0, 2080.0],
+        [-35079.1369, -3701.9685, 2080.0],
+        [-35076.5527, -3723.8017, 2080.0],
+        [-35072.2636, -3745.3647, 2080.0],
+        [-35066.2958, -3766.5248, 2080.0],
+        [-35058.6863, -3787.1514, 2080.0],
+        [-35049.4818, -3807.1173, 2080.0],
+        [-35038.7392, -3826.2996, 2080.0],
+        [-35026.5248, -3844.5799, 2080.0],
+        [-35012.9137, -3861.8455, 2080.0],
+        [-34997.9899, -3877.9899, 2080.0],
+        [-34981.8455, -3892.9137, 2080.0],
+        [-34964.5799, -3906.5248, 2080.0],
+        [-34946.2996, -3918.7392, 2080.0],
+        [-34927.1173, -3929.4818, 2080.0],
+        [-34907.1514, -3938.6863, 2080.0],
+        [-34886.5248, -3946.2958, 2080.0],
+        [-34865.3647, -3952.2636, 2080.0],
+        [-34843.8017, -3956.5527, 2080.0],
+        [-34821.9685, -3959.1369, 2080.0],
+        [-34800.0, -3960.0, 2080.0],
+        [-33980.0, -3960.0, 2080.0],
+        [-32800, -3960.0, 2560.0],
+        [-32400, -3960.0, 2560.0],
+        [-31400, -3960.0, 2560.0],
+        [-28550.0, -3960.0, 3600],
+        [-28000, -3960.0, 3600],
+        [-28000, -10400, 3600],
+        [-40600, -10400, 3600],
+        [-40600, -11600, 3600]
+      ]
+    },
+    {
+      "name": "高脊廊",
+      "main_width_m": 4.8,
+      "exceptions": "",
+      "nodes_m": [
+        [-406.0, -116.0, 36.0],
+        [-361.0, -116.0, 36.0],
+        [-316.0, -116.0, 36.0],
+        [-271.0, -116.0, 36.0],
+        [-226.0, -116.0, 36.0],
+        [-181.0, -116.0, 36.0]
+      ],
+      "nodes_uu": [
+        [-40600, -11600, 3600],
+        [-36100, -11600, 3600],
+        [-31600, -11600, 3600],
+        [-27100, -11600, 3600],
+        [-22600, -11600, 3600],
+        [-18100, -11600, 3600]
+      ]
+    },
+    {
+      "name": "北天门",
+      "main_width_m": 4.6,
+      "exceptions": "北门净4.5",
+      "nodes_m": [
+        [-248.5, -116.0, 36.0],
+        [-248.5, -123.0, 36.0],
+        [-248.5, -144.8, 44.0],
+        [-248.5, -153.0, 44.0],
+        [-271.0, -153.0, 44.0],
+        [-271.0, -166.0, 44.0]
+      ],
+      "nodes_uu": [
+        [-24850.0, -11600, 3600],
+        [-24850.0, -12300, 3600],
+        [-24850.0, -14480.0, 4400],
+        [-24850.0, -15300, 4400],
+        [-27100, -15300, 4400],
+        [-27100, -16600, 4400]
+      ]
+    },
+    {
+      "name": "南麓隐径",
+      "main_width_m": 2.8,
+      "exceptions": "",
+      "nodes_m": [
+        [-220.0, 8.0, 1.5],
+        [-220.0, 24.0, 1.5],
+        [-388.0, 24.0, 1.5],
+        [-388.0, 6.0, 1.5]
+      ],
+      "nodes_uu": [
+        [-22000, 800, 150.0],
+        [-22000, 2400, 150.0],
+        [-38800, 2400, 150.0],
+        [-38800, 600, 150.0]
+      ]
+    },
+    {
+      "name": "北坡人行阶",
+      "main_width_m": 2.6,
+      "exceptions": "",
+      "nodes_m": [
+        [280.0, -24.0, 1.032353],
+        [280.0, -33.0, 1.2],
+        [292.0, -33.0, 1.2],
+        [298.08, -33.0, -1.65],
+        [323.0, -33.0, -1.65],
+        [329.08, -33.0, -4.5],
+        [345.0, -33.0, -4.5],
+        [345.0, -46.0, -4.5],
+        [355.0, -46.0, -4.5],
+        [355.0, -39.0, -4.5]
+      ],
+      "nodes_uu": [
+        [28000, -2400, 103.2353],
+        [28000, -3300, 120.0],
+        [29200, -3300, 120.0],
+        [29808.0, -3300, -165.0],
+        [32300, -3300, -165.0],
+        [32908.0, -3300, -450.0],
+        [34500, -3300, -450.0],
+        [34500, -4600, -450.0],
+        [35500, -4600, -450.0],
+        [35500, -3900, -450.0]
+      ]
+    },
+    {
+      "name": "北崖石阶",
+      "main_width_m": 6,
+      "exceptions": "",
+      "nodes_m": [
+        [0.0, -228.0, 18.0],
+        [0.0, -226.0, 18.0],
+        [0.0, -219.6, 15.0],
+        [0.0, -216.4, 15.0],
+        [0.0, -210.0, 12.0],
+        [0.0, -205.0, 12.0],
+        [0.0, -193.6, 12.0],
+        [0.0, -189.52, 10.0],
+        [0.0, -182.0, 10.0]
+      ],
+      "nodes_uu": [
+        [0, -22800, 1800],
+        [0, -22600, 1800],
+        [0, -21960.0, 1500],
+        [0, -21640.0, 1500],
+        [0, -21000, 1200],
+        [0, -20500, 1200],
+        [0, -19360.0, 1200],
+        [0, -18952.0, 1000],
+        [0, -18200, 1000]
+      ]
+    },
+    {
+      "name": "东西横街",
+      "main_width_m": 8,
+      "exceptions": "",
+      "nodes_m": [
+        [-76.0, -24.0, 0.0],
+        [76.0, -24.0, 0.0]
+      ],
+      "nodes_uu": [
+        [-7600, -2400, 0],
+        [7600, -2400, 0]
+      ]
+    },
+    {
+      "name": "森罗通堂",
+      "main_width_m": 6,
+      "exceptions": "两端石阶8，南门5.9",
+      "nodes_m": [
+        [0.0, -24.0, 0.0],
+        [0.0, -17.84, 0.0],
+        [0.0, -14.0, 1.8],
+        [0.0, 12.0, 1.8],
+        [0.0, 15.84, 0.0],
+        [0.0, 56.0, 0.0]
+      ],
+      "nodes_uu": [
+        [0, -2400, 0],
+        [0, -1784.0, 0],
+        [0, -1400, 180.0],
+        [0, 1200, 180.0],
+        [0, 1584.0, 0],
+        [0, 5600, 0]
+      ]
+    },
+    {
+      "name": "西署街",
+      "main_width_m": 4.8,
+      "exceptions": "",
+      "nodes_m": [
+        [-24.0, -65.0, 0.0],
+        [-24.0, 50.0, 0.0]
+      ],
+      "nodes_uu": [
+        [-2400, -6500, 0],
+        [-2400, 5000, 0]
+      ]
+    },
+    {
+      "name": "东署街",
+      "main_width_m": 4.8,
+      "exceptions": "",
+      "nodes_m": [
+        [24.0, -65.0, 0.0],
+        [24.0, 50.0, 0.0]
+      ],
+      "nodes_uu": [
+        [2400, -6500, 0],
+        [2400, 5000, 0]
+      ]
+    },
+    {
+      "name": "南街",
+      "main_width_m": 4,
+      "exceptions": "",
+      "nodes_m": [
+        [-24.0, 50.0, 0.0],
+        [24.0, 50.0, 0.0]
+      ],
+      "nodes_uu": [
+        [-2400, 5000, 0],
+        [2400, 5000, 0]
+      ]
+    },
+    {
+      "name": "西南侧街",
+      "main_width_m": 3.3,
+      "exceptions": "",
+      "nodes_m": [
+        [-74.0, 38.0, 0.0],
+        [-67.0, 38.0, 0.0],
+        [-67.0, 32.0, 0.0],
+        [-24.0, 32.0, 0.0]
+      ],
+      "nodes_uu": [
+        [-7400, 3800, 0],
+        [-6700, 3800, 0],
+        [-6700, 3200, 0],
+        [-2400, 3200, 0]
+      ]
+    },
+    {
+      "name": "东南巷",
+      "main_width_m": 3,
+      "exceptions": "",
+      "nodes_m": [
+        [24.0, 32.0, 0.0],
+        [66.0, 32.0, 0.0]
+      ],
+      "nodes_uu": [
+        [2400, 3200, 0],
+        [6600, 3200, 0]
+      ]
+    },
+    {
+      "name": "六殿便道",
+      "main_width_m": 3.2,
+      "exceptions": "",
+      "nodes_m": [
+        [-67.0, 38.0, 0.0],
+        [-64.0, 40.75, 0.0],
+        [-60.28, 40.75, 0.0],
+        [-59.0, 40.75, 0.6]
+      ],
+      "nodes_uu": [
+        [-6700, 3800, 0],
+        [-6400, 4075.0, 0],
+        [-6028.0, 4075.0, 0],
+        [-5900, 4075.0, 60.0]
+      ]
+    },
+    {
+      "name": "北堤接押",
+      "main_width_m": 3.2,
+      "exceptions": "石堤4，跳板1.6",
+      "nodes_m": [
+        [358.0, -24.0, -4.5],
+        [365.0, -24.0, -4.5],
+        [365.0, -38.0, -4.5],
+        [387.0, -38.0, -4.5],
+        [387.0, -32.0, -4.5]
+      ],
+      "nodes_uu": [
+        [35800, -2400, -450.0],
+        [36500, -2400, -450.0],
+        [36500, -3800, -450.0],
+        [38700, -3800, -450.0],
+        [38700, -3200, -450.0]
+      ]
+    },
+    {
+      "name": "南堤接押",
+      "main_width_m": 3.2,
+      "exceptions": "石堤4，跳板1.6",
+      "nodes_m": [
+        [358.0, -24.0, -4.5],
+        [365.0, -24.0, -4.5],
+        [365.0, -10.0, -4.5],
+        [387.0, -10.0, -4.5],
+        [387.0, -16.0, -4.5]
+      ],
+      "nodes_uu": [
+        [35800, -2400, -450.0],
+        [36500, -2400, -450.0],
+        [36500, -1000, -450.0],
+        [38700, -1000, -450.0],
+        [38700, -1600, -450.0]
+      ]
+    }
+  ],
+  "luofeng_stairs": [
+    {
+      "name": "南天门前阶",
+      "start": [-260.7, 8.0, 1.5],
+      "end": [-304.3, 8.0, 16.0],
+      "length_m": 43.6,
+      "width_m": 4.6,
+      "steps": 100,
+      "signed_rise_mm": 145.0,
+      "tread_mm": 340.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-260.7, 8.0, 1.5],
+          "end": [-265.8, 8.0, 3.675],
+          "steps": 15
+        },
+        {
+          "start": [-267.4, 8.0, 3.675],
+          "end": [-272.5, 8.0, 5.85],
+          "steps": 15
+        },
+        {
+          "start": [-274.1, 8.0, 5.85],
+          "end": [-278.86, 8.0, 7.88],
+          "steps": 14
+        },
+        {
+          "start": [-280.46, 8.0, 7.88],
+          "end": [-285.22, 8.0, 9.91],
+          "steps": 14
+        },
+        {
+          "start": [-286.82, 8.0, 9.91],
+          "end": [-291.58, 8.0, 11.94],
+          "steps": 14
+        },
+        {
+          "start": [-293.18, 8.0, 11.94],
+          "end": [-297.94, 8.0, 13.97],
+          "steps": 14
+        },
+        {
+          "start": [-299.54, 8.0, 13.97],
+          "end": [-304.3, 8.0, 16.0],
+          "steps": 14
+        }
+      ]
+    },
+    {
+      "name": "下列西行",
+      "start": [-328.0, -34.0, 16.0],
+      "end": [-339.8, -34.0, 20.8],
+      "length_m": 11.8,
+      "width_m": 4.6,
+      "steps": 30,
+      "signed_rise_mm": 160.0,
+      "tread_mm": 340.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-328.0, -34.0, 16.0],
+          "end": [-333.1, -34.0, 18.4],
+          "steps": 15
+        },
+        {
+          "start": [-334.7, -34.0, 18.4],
+          "end": [-339.8, -34.0, 20.8],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "name": "上列东行",
+      "start": [-339.8, -39.6, 20.8],
+      "end": [-328.0, -39.6, 25.6],
+      "length_m": 11.8,
+      "width_m": 4.6,
+      "steps": 30,
+      "signed_rise_mm": 160.0,
+      "tread_mm": 340.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-339.8, -39.6, 20.8],
+          "end": [-334.7, -39.6, 23.2],
+          "steps": 15
+        },
+        {
+          "start": [-333.1, -39.6, 23.2],
+          "end": [-328.0, -39.6, 25.6],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "name": "东折登脊",
+      "start": [-314.0, -39.6, 25.6],
+      "end": [-285.5, -39.6, 36.0],
+      "length_m": 28.5,
+      "width_m": 4.6,
+      "steps": 65,
+      "signed_rise_mm": 160.0,
+      "tread_mm": 340.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-314.0, -39.6, 25.6],
+          "end": [-309.58, -39.6, 27.68],
+          "steps": 13
+        },
+        {
+          "start": [-307.98, -39.6, 27.68],
+          "end": [-303.56, -39.6, 29.76],
+          "steps": 13
+        },
+        {
+          "start": [-301.96, -39.6, 29.76],
+          "end": [-297.54, -39.6, 31.84],
+          "steps": 13
+        },
+        {
+          "start": [-295.94, -39.6, 31.84],
+          "end": [-291.52, -39.6, 33.92],
+          "steps": 13
+        },
+        {
+          "start": [-289.92, -39.6, 33.92],
+          "end": [-285.5, -39.6, 36.0],
+          "steps": 13
+        }
+      ]
+    },
+    {
+      "name": "北门侧阶",
+      "start": [-248.5, -123.0, 36.0],
+      "end": [-248.5, -144.8, 44.0],
+      "length_m": 21.8,
+      "width_m": 4.6,
+      "steps": 50,
+      "signed_rise_mm": 160.0,
+      "tread_mm": 340.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-248.5, -123.0, 36.0],
+          "end": [-248.5, -127.42, 38.08],
+          "steps": 13
+        },
+        {
+          "start": [-248.5, -129.02, 38.08],
+          "end": [-248.5, -133.44, 40.16],
+          "steps": 13
+        },
+        {
+          "start": [-248.5, -135.04, 40.16],
+          "end": [-248.5, -139.12, 42.08],
+          "steps": 12
+        },
+        {
+          "start": [-248.5, -140.72, 42.08],
+          "end": [-248.5, -144.8, 44.0],
+          "steps": 12
+        }
+      ]
+    },
+    {
+      "name": "南麓洞梯",
+      "start": [-400.0, -10.0, 1.5],
+      "end": [-400.0, -46.8, -12.0],
+      "length_m": 36.8,
+      "width_m": 5.6,
+      "steps": 90,
+      "signed_rise_mm": -150.0,
+      "tread_mm": 320.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-400.0, -10.0, 1.5],
+          "end": [-400.0, -14.8, -0.75],
+          "steps": 15
+        },
+        {
+          "start": [-400.0, -16.4, -0.75],
+          "end": [-400.0, -21.2, -3.0],
+          "steps": 15
+        },
+        {
+          "start": [-400.0, -22.8, -3.0],
+          "end": [-400.0, -27.6, -5.25],
+          "steps": 15
+        },
+        {
+          "start": [-400.0, -29.2, -5.25],
+          "end": [-400.0, -34.0, -7.5],
+          "steps": 15
+        },
+        {
+          "start": [-400.0, -35.6, -7.5],
+          "end": [-400.0, -40.4, -9.75],
+          "steps": 15
+        },
+        {
+          "start": [-400.0, -42.0, -9.75],
+          "end": [-400.0, -46.8, -12.0],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "name": "东崖洞梯",
+      "start": [-168.0, -36.0, 0.8],
+      "end": [-168.0, -74.4, -14.4],
+      "length_m": 38.4,
+      "width_m": 5.6,
+      "steps": 95,
+      "signed_rise_mm": -160.0,
+      "tread_mm": 320.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-168.0, -36.0, 0.8],
+          "end": [-168.0, -41.12, -1.76],
+          "steps": 16
+        },
+        {
+          "start": [-168.0, -42.72, -1.76],
+          "end": [-168.0, -47.84, -4.32],
+          "steps": 16
+        },
+        {
+          "start": [-168.0, -49.44, -4.32],
+          "end": [-168.0, -54.56, -6.88],
+          "steps": 16
+        },
+        {
+          "start": [-168.0, -56.16, -6.88],
+          "end": [-168.0, -61.28, -9.44],
+          "steps": 16
+        },
+        {
+          "start": [-168.0, -62.88, -9.44],
+          "end": [-168.0, -68.0, -12.0],
+          "steps": 16
+        },
+        {
+          "start": [-168.0, -69.6, -12.0],
+          "end": [-168.0, -74.4, -14.4],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "name": "内1至内2",
+      "start": [-388.254717, -77.958491, -12.0],
+      "end": [-378.745283, -72.041509, -7.2],
+      "length_m": 11.2,
+      "width_m": 4.8,
+      "steps": 30,
+      "signed_rise_mm": 160.0,
+      "tread_mm": 320.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-388.254717, -77.958491, -12.0],
+          "end": [-384.179245, -75.422642, -9.6],
+          "steps": 15
+        },
+        {
+          "start": [-382.820755, -74.577358, -9.6],
+          "end": [-378.745283, -72.041509, -7.2],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "name": "内2至内3",
+      "start": [-346.187642, -74.495704, -7.2],
+      "end": [-330.812358, -88.504296, -15.2],
+      "length_m": 20.8,
+      "width_m": 4.8,
+      "steps": 50,
+      "signed_rise_mm": -160.0,
+      "tread_mm": 320.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-346.187642, -74.495704, -7.2],
+          "end": [-343.112585, -77.297422, -9.28],
+          "steps": 13
+        },
+        {
+          "start": [-341.929871, -78.375006, -9.28],
+          "end": [-338.854814, -81.176725, -11.36],
+          "steps": 13
+        },
+        {
+          "start": [-337.6721, -82.254309, -11.36],
+          "end": [-334.833586, -84.84051, -13.28],
+          "steps": 12
+        },
+        {
+          "start": [-333.650872, -85.918094, -13.28],
+          "end": [-330.812358, -88.504296, -15.2],
+          "steps": 12
+        }
+      ]
+    },
+    {
+      "name": "内3至内4",
+      "start": [-299.367678, -90.172571, -15.2],
+      "end": [-287.632322, -81.827429, -9.6],
+      "length_m": 14.4,
+      "width_m": 4.8,
+      "steps": 35,
+      "signed_rise_mm": 160.0,
+      "tread_mm": 320.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-299.367678, -90.172571, -15.2],
+          "end": [-296.23825, -87.9472, -13.28],
+          "steps": 12
+        },
+        {
+          "start": [-294.934321, -87.019962, -13.28],
+          "end": [-291.804893, -84.794591, -11.36],
+          "steps": 12
+        },
+        {
+          "start": [-290.500964, -83.867352, -11.36],
+          "end": [-287.632322, -81.827429, -9.6],
+          "steps": 11
+        }
+      ]
+    },
+    {
+      "name": "内4至内5",
+      "start": [-257.340745, -80.623865, -9.6],
+      "end": [-239.659255, -94.376135, -18.4],
+      "length_m": 22.4,
+      "width_m": 4.8,
+      "steps": 55,
+      "signed_rise_mm": -160.0,
+      "tread_mm": 320.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-257.340745, -80.623865, -9.6],
+          "end": [-253.804447, -83.374319, -11.84],
+          "steps": 14
+        },
+        {
+          "start": [-252.541483, -84.356624, -11.84],
+          "end": [-249.005185, -87.107078, -14.08],
+          "steps": 14
+        },
+        {
+          "start": [-247.742222, -88.089383, -14.08],
+          "end": [-244.205924, -90.839837, -16.32],
+          "steps": 14
+        },
+        {
+          "start": [-242.94296, -91.822142, -16.32],
+          "end": [-239.659255, -94.376135, -18.4],
+          "steps": 13
+        }
+      ]
+    },
+    {
+      "name": "内5至内6",
+      "start": [-207.534741, -93.100166, -18.4],
+      "end": [-199.465259, -87.899834, -14.4],
+      "length_m": 9.6,
+      "width_m": 4.8,
+      "steps": 25,
+      "signed_rise_mm": 160.0,
+      "tread_mm": 320.0,
+      "landing_m": 1.6,
+      "flights": [
+        {
+          "start": [-207.534741, -93.100166, -18.4],
+          "end": [-204.037965, -90.846689, -16.32],
+          "steps": 13
+        },
+        {
+          "start": [-202.693052, -89.979967, -16.32],
+          "end": [-199.465259, -87.899834, -14.4],
+          "steps": 12
+        }
+      ]
+    }
+  ],
+  "cuiyun_annexes": [
+    {
+      "name": "善缘簿室",
+      "box_xyxy_m": [62, 66, 85, 76],
+      "door": "南",
+      "clear_m": 3.6,
+      "threshold_m": 4.8,
+      "door_xy_m": [73.5, 76]
+    },
+    {
+      "name": "写经石室",
+      "box_xyxy_m": [88, 66, 108, 76],
+      "door": "南",
+      "clear_m": 3.6,
+      "threshold_m": 4.8,
+      "door_xy_m": [95, 76]
+    },
+    {
+      "name": "静思窟",
+      "box_xyxy_m": [100, 82, 110, 97],
+      "door": "西",
+      "clear_m": 3.6,
+      "threshold_m": 4.8,
+      "door_xy_m": [100, 89.5]
+    },
+    {
+      "name": "茶药窟",
+      "box_xyxy_m": [100, 100, 110, 110],
+      "door": "西",
+      "clear_m": 3.6,
+      "threshold_m": 4.8,
+      "door_xy_m": [100, 105.0]
+    },
+    {
+      "name": "侍者歇处",
+      "box_xyxy_m": [69, 116, 88, 126],
+      "door": "北",
+      "clear_m": 3.6,
+      "threshold_m": 4.8,
+      "door_xy_m": [78.5, 116]
+    },
+    {
+      "name": "藏经窟",
+      "box_xyxy_m": [88.8, 116, 105.2, 126],
+      "door": "北",
+      "clear_m": 3.6,
+      "threshold_m": 4.8,
+      "door_xy_m": [95, 116]
+    }
+  ],
+  "cuiyun_crown_at_y96_xz_m": [
+    [58, 16],
+    [65, 18],
+    [76, 22.1],
+    [85, 22.8],
+    [96, 19],
+    [100, 14]
+  ],
+  "river": {
+    "centerline_xy_m": [
+      [-225, 153],
+      [-145, 153],
+      [-64, 153],
+      [0, 153],
+      [140, 153],
+      [188.5, 170.5]
+    ],
+    "width_m": 26,
+    "surface_m": -5.5,
+    "flood_m": -4.5,
+    "pool_xyxy_m": [-140, 106, -64, 130],
+    "pool_z_m": [-9, -6, -5],
+    "ridge_xy_m": [
+      [-148, 130],
+      [-56, 130],
+      [-56, 140],
+      [-148, 140]
+    ],
+    "ridge_crest_min_m": -1.2,
+    "clothes_centers_xy_m": [
+      [-44, 135],
+      [-14, 135],
+      [14, 135],
+      [44, 135]
+    ],
+    "pieces_per_heap": 80
+  },
+  "rebirth": {
+    "outer_radius_m": 36,
+    "inner_radius_m": 16,
+    "radial_profile_rz_m": [
+      [36, -3],
+      [31.4, -3],
+      [28, -4.6],
+      [26.4, -4.6],
+      [23, -6.2],
+      [21.4, -6.2],
+      [18, -7.8],
+      [16, -7.8]
+    ],
+    "spokes_from_north_cw": [
+      "天",
+      "阿修罗",
+      "地狱",
+      "人",
+      "饿鬼",
+      "畜生"
+    ],
+    "spoke_width_m": 5.6,
+    "wheel_center": [0, 280, 4],
+    "wheel_diameter_m": 24
+  },
+  "sea": {
+    "center": [694, -24],
+    "water_m": -6,
+    "bed_m": -9.4,
+    "annuli_r_outer_inner_m": [
+      [
+        "雾滩外海",
+        314,
+        224
+      ],
+      [
+        "赤墨旋礁峡",
+        224,
+        154
+      ],
+      [
+        "铁围深涡环",
+        154,
+        94
+      ]
+    ],
+    "cove_xyxy_m": [370, -48, 389, 0],
+    "piers_xyxy_m": [
+      [370, -40, 396, -36],
+      [370, -12, 396, -8]
+    ],
+    "boat_centers_xy_m": [
+      [387, -32],
+      [387, -16]
+    ],
+    "reef_exclusions_xyxy_m": [
+      [436, -58, 466, -33],
+      [436, -15, 466, 10],
+      [478, -62, 532, -36],
+      [478, -12, 532, 14],
+      [548, -62, 594, -34],
+      [548, -14, 594, 14]
+    ],
+    "water_gate_obstacles_xyxy_m": [
+      [600, -54, 612, -28.5],
+      [600, -19.5, 612, 6]
+    ],
+    "port_xyxy_m": [612, -40, 644, -8],
+    "quay_xyxy_m": [622, -40, 644, -28]
+  },
+  "movement_inputs_back_front_halfwidth_radius_step_m": {
+    "cart": [2.2, 2.6, 1.2, 8, 0.05],
+    "squad": [1.2, 1.2, 1.2, 2.8, 0.05],
+    "boat": [7, 7, 2.2, 22, 0.1]
+  },
+  "verification": {
+    "A1": {
+      "name": "A1",
+      "poses": 4773,
+      "min_d": 1.3499999999931376,
+      "disc_err": 0.03394863816454772,
+      "safe_gap": 1.3160513618285898,
+      "worst_obs": "东门南垛",
+      "worst_pt": [72.0, -22.799999999993137],
+      "worst_pose": [73.899999999998, -23.999999999993147, -5.100087019371813e-15],
+      "start_xy_rad": [0, -182, 1.5707963267948966],
+      "legs_m": [
+        [150, 0],
+        [12.566370614359172, -8],
+        [76, 0]
+      ],
+      "end_xy_rad": [84.0, -24.0, 0.0],
+      "shape": "cart",
+      "obstacles": [
+        [
+          "北门西垛",
+          [-76, -74, -2.95, -70]
+        ],
+        [
+          "北门东垛",
+          [2.95, -74, 76, -70]
+        ],
+        [
+          "西门北垛",
+          [-76, -70, -72, -26.55]
+        ],
+        [
+          "西门南垛",
+          [-76, -21.45, -72, 36.05]
+        ],
+        [
+          "东门北垛",
+          [72, -70, 76, -26.55]
+        ],
+        [
+          "东门南垛",
+          [72, -21.45, 76, 56]
+        ],
+        [
+          "一殿台基",
+          [-64, -62, -28, -32]
+        ],
+        [
+          "公廨台基",
+          [28, -62, 64, -32]
+        ],
+        [
+          "总殿北阶",
+          [-4, -17.84, 4, -14]
+        ],
+        [
+          "总殿台基",
+          [-20, -14, 20, 12]
+        ],
+        [
+          "判官司",
+          [28, -16, 64, 14]
+        ],
+        [
+          "二殿",
+          [-64, -16, -28, -2]
+        ],
+        [
+          "羁押笼",
+          [-17.7, -188, -12.3, -184]
+        ],
+        [
+          "交割驿亭",
+          [-16, -142.5, -6, -135.5]
+        ]
+      ],
+      "angular_peak_deg": 90.0,
+      "origin_xy_m": [0, 0]
+    },
+    "A2": {
+      "name": "A2",
+      "poses": 1761,
+      "min_d": 1.3500000000000014,
+      "disc_err": 0.03394863816454772,
+      "safe_gap": 1.3160513618354537,
+      "worst_obs": "西门北垛",
+      "worst_pt": [-75.99999999999828, -25.2],
+      "worst_pose": [-78.59999999999827, -24.0, 0],
+      "start_xy_rad": [-148, -24, 0],
+      "legs_m": [
+        [88, 0]
+      ],
+      "end_xy_rad": [-60.0, -24.0, 0.0],
+      "shape": "cart",
+      "obstacles": [
+        [
+          "北门西垛",
+          [-76, -74, -2.95, -70]
+        ],
+        [
+          "北门东垛",
+          [2.95, -74, 76, -70]
+        ],
+        [
+          "西门北垛",
+          [-76, -70, -72, -26.55]
+        ],
+        [
+          "西门南垛",
+          [-76, -21.45, -72, 36.05]
+        ],
+        [
+          "东门北垛",
+          [72, -70, 76, -26.55]
+        ],
+        [
+          "东门南垛",
+          [72, -21.45, 76, 56]
+        ],
+        [
+          "一殿台基",
+          [-64, -62, -28, -32]
+        ],
+        [
+          "公廨台基",
+          [28, -62, 64, -32]
+        ],
+        [
+          "总殿北阶",
+          [-4, -17.84, 4, -14]
+        ],
+        [
+          "总殿台基",
+          [-20, -14, 20, 12]
+        ],
+        [
+          "判官司",
+          [28, -16, 64, 14]
+        ],
+        [
+          "二殿",
+          [-64, -16, -28, -2]
+        ],
+        [
+          "羁押笼",
+          [-17.7, -188, -12.3, -184]
+        ],
+        [
+          "交割驿亭",
+          [-16, -142.5, -6, -135.5]
+        ]
+      ],
+      "angular_peak_deg": 0.0,
+      "origin_xy_m": [0, 0]
+    },
+    "A3": {
+      "name": "A3",
+      "poses": 783,
+      "min_d": 0.9324085122039137,
+      "disc_err": 0.03394863816454772,
+      "safe_gap": 0.898459874039366,
+      "worst_obs": "车棚东柱",
+      "worst_pt": [58.38026689657601, -33.84677907422157],
+      "worst_pose": [56.973748887656306, -31.35244407455041, -1.4897631829523075],
+      "start_xy_rad": [30, -24, 0],
+      "legs_m": [
+        [19, 0],
+        [12.566370614359172, -8],
+        [7.5, 0]
+      ],
+      "end_xy_rad": [57.0, -39.5, -1.570796],
+      "shape": "cart",
+      "obstacles": [
+        [
+          "车棚西柱",
+          [51, -34.55, 54.7, -34]
+        ],
+        [
+          "车棚东柱",
+          [59.3, -34.55, 63, -34]
+        ],
+        [
+          "车棚北壁",
+          [51, -45, 63, -44.45]
+        ],
+        [
+          "车棚西壁",
+          [51, -45, 51.55, -34]
+        ],
+        [
+          "车棚东壁",
+          [62.45, -45, 63, -34]
+        ],
+        [
+          "北坪西侧",
+          [28, -62, 50.5, -32]
+        ],
+        [
+          "北坪东沿",
+          [63, -62, 64, -32]
+        ],
+        [
+          "判官司",
+          [28, -16, 64, 14]
+        ]
+      ],
+      "angular_peak_deg": 90.0,
+      "origin_xy_m": [0, 0]
+    },
+    "C1": {
+      "name": "C1",
+      "poses": 1137,
+      "min_d": 0.9239490373322918,
+      "disc_err": 0.040152288168283166,
+      "safe_gap": 0.8837967491640086,
+      "worst_obs": "南护壁",
+      "worst_pt": [-23.975538659028533, 1.376050962667708],
+      "worst_pose": [-24.788851159156213, -0.11341967387940566, 3.4271919857343214],
+      "start_xy_rad": [0, 0, 3.141592653589793],
+      "legs_m": [
+        [24, 0],
+        [8.79645943005142, 2.8],
+        [24, 0]
+      ],
+      "end_xy_rad": [0.0, -5.6, 6.283185],
+      "shape": "squad",
+      "obstacles": [
+        [
+          "南护壁",
+          [-31.2, 2.3, 4, 4.2]
+        ],
+        [
+          "中隔岩墩",
+          [-23.2, -3.3, 4, -2.3]
+        ],
+        [
+          "北岩壁",
+          [-31.2, -9.9, 4, -7.9]
+        ],
+        [
+          "折返崖墙",
+          [-33.2, -9.9, -31.2, 4.2]
+        ]
+      ],
+      "angular_peak_deg": 360.0,
+      "origin_xy_m": [-324, -34]
+    },
+    "D1": {
+      "name": "D1",
+      "poses": 5481,
+      "min_d": 1.4000000000000021,
+      "disc_err": 0.03394863816454772,
+      "safe_gap": 1.3660513618354544,
+      "worst_obs": "西闸北墩",
+      "worst_pt": [233.00000000002078, -25.2],
+      "worst_pose": [230.40000000002078, -24.0, 0],
+      "start_xy_rad": [84, -24, 0],
+      "legs_m": [
+        [274, 0]
+      ],
+      "end_xy_rad": [358.0, -24.0, 0.0],
+      "shape": "cart",
+      "obstacles": [
+        [
+          "西闸北墩",
+          [233, -34, 239, -26.6]
+        ],
+        [
+          "西闸南墩",
+          [233, -21.4, 239, -14]
+        ],
+        [
+          "东闸北墩",
+          [271, -34, 277, -26.6]
+        ],
+        [
+          "东闸南墩",
+          [271, -21.4, 277, -14]
+        ],
+        [
+          "北壁交签房",
+          [244, -36.5, 266, -28]
+        ],
+        [
+          "南岩壁",
+          [239, -20.2, 271, -14]
+        ],
+        [
+          "北坡肩",
+          [282, -30, 346, -27.8]
+        ],
+        [
+          "南坡肩",
+          [278, -20.2, 346, -18]
+        ],
+        [
+          "候船棚",
+          [348, -44, 362, -34]
+        ]
+      ],
+      "angular_peak_deg": 0.0,
+      "origin_xy_m": [0, 0]
+    },
+    "D2": {
+      "name": "D2",
+      "poses": 2489,
+      "min_d": 1.7999999999999972,
+      "disc_err": 0.06667630575258558,
+      "safe_gap": 1.7333236942474115,
+      "worst_obs": "北石堤",
+      "worst_pt": [380.0, -34.2],
+      "worst_pose": [387, -32, 0],
+      "start_xy_rad": [387, -32, 0],
+      "legs_m": [
+        [18, 0],
+        [13.476204243465459, 22],
+        [13.476204243465459, -22],
+        [203.70177871865297, 0]
+      ],
+      "end_xy_rad": [634.0, -24.0, 0.0],
+      "shape": "boat",
+      "obstacles": [
+        [
+          "岸坪",
+          [346, -48, 370, 0]
+        ],
+        [
+          "北石堤",
+          [370, -40, 396, -36]
+        ],
+        [
+          "南石堤",
+          [370, -12, 396, -8]
+        ],
+        [
+          "水门北墩",
+          [600, -54, 612, -28.5]
+        ],
+        [
+          "水门南墩",
+          [600, -19.5, 612, 6]
+        ],
+        [
+          "港池东岸",
+          [644, -40, 648, -8]
+        ],
+        [
+          "港内北岸平台",
+          [622, -40, 644, -28]
+        ],
+        [
+          "港北崖",
+          [612, -50, 644, -40]
+        ],
+        [
+          "港南崖",
+          [612, -8, 644, 2]
+        ],
+        [
+          "北滩",
+          [436, -58, 466, -33]
+        ],
+        [
+          "南滩",
+          [436, -15, 466, 10]
+        ],
+        [
+          "北礁",
+          [478, -62, 532, -36]
+        ],
+        [
+          "南礁",
+          [478, -12, 532, 14]
+        ],
+        [
+          "北涡",
+          [548, -62, 594, -34]
+        ],
+        [
+          "南涡",
+          [548, -14, 594, 14]
+        ],
+        [
+          "邻舟",
+          [380.0, -18.2, 394.0, -13.8]
+        ]
+      ],
+      "angular_peak_deg": 35.0968,
+      "gate": {
+        "name": "D2 水门",
+        "poses": 2489,
+        "min_d": 2.2999999999999794,
+        "disc_err": 0.06667630575258558,
+        "safe_gap": 2.2333236942473937,
+        "worst_obs": "水门南墩",
+        "worst_pt": [600.0197599241465, -21.79999999999998],
+        "worst_pose": [593.0197599241465, -23.99999999999998, 1.5612511283791264e-17]
+      },
+      "origin_xy_m": [0, 0]
+    },
+    "D3": {
+      "name": "D3",
+      "poses": 2489,
+      "min_d": 1.7999999999999794,
+      "disc_err": 0.06667630575258558,
+      "safe_gap": 1.7333236942473937,
+      "worst_obs": "港内北岸平台",
+      "worst_pt": [622.0091570380378, -26.20000000000002],
+      "worst_pose": [615.0091570380378, -24.00000000000002, -1.5612511283791264e-17],
+      "start_xy_rad": [387, -16, 0],
+      "legs_m": [
+        [18, 0],
+        [13.476204243465459, -22],
+        [13.476204243465459, 22],
+        [203.70177871865297, 0]
+      ],
+      "end_xy_rad": [634.0, -24.0, 0.0],
+      "shape": "boat",
+      "obstacles": [
+        [
+          "岸坪",
+          [346, -48, 370, 0]
+        ],
+        [
+          "北石堤",
+          [370, -40, 396, -36]
+        ],
+        [
+          "南石堤",
+          [370, -12, 396, -8]
+        ],
+        [
+          "水门北墩",
+          [600, -54, 612, -28.5]
+        ],
+        [
+          "水门南墩",
+          [600, -19.5, 612, 6]
+        ],
+        [
+          "港池东岸",
+          [644, -40, 648, -8]
+        ],
+        [
+          "港内北岸平台",
+          [622, -40, 644, -28]
+        ],
+        [
+          "港北崖",
+          [612, -50, 644, -40]
+        ],
+        [
+          "港南崖",
+          [612, -8, 644, 2]
+        ],
+        [
+          "北滩",
+          [436, -58, 466, -33]
+        ],
+        [
+          "南滩",
+          [436, -15, 466, 10]
+        ],
+        [
+          "北礁",
+          [478, -62, 532, -36]
+        ],
+        [
+          "南礁",
+          [478, -12, 532, 14]
+        ],
+        [
+          "北涡",
+          [548, -62, 594, -34]
+        ],
+        [
+          "南涡",
+          [548, -14, 594, 14]
+        ],
+        [
+          "邻舟",
+          [380.0, -34.2, 394.0, -29.8]
+        ]
+      ],
+      "angular_peak_deg": 35.0968,
+      "gate": {
+        "name": "D3 水门",
+        "poses": 2489,
+        "min_d": 2.2999999999999794,
+        "disc_err": 0.06667630575258558,
+        "safe_gap": 2.2333236942473937,
+        "worst_obs": "水门北墩",
+        "worst_pt": [600.0197599241465, -26.20000000000002],
+        "worst_pose": [593.0197599241465, -24.00000000000002, -1.5612511283791264e-17]
+      },
+      "origin_xy_m": [0, 0]
+    },
+    "engineering": {
+      "rock_cover_m": [28, 26.2, 30, 27.6, 30.4, 31.4],
+      "rays_visible_each": 0,
+      "lf_flights_steps_run_length_m": [
+        [30, 11.2, 53.0],
+        [50, 20.8, 60.8769],
+        [35, 14.4, 55.2178],
+        [55, 22.4, 57.0088],
+        [25, 9.6, 53.535]
+      ],
+      "bridge_slope_pct": 16,
+      "bank_freeboard_m": [3.3, 3.8],
+      "sea_under_keel_m": 2,
+      "sea_overhead_m": 2.6,
+      "cart_ramp_pct": 8.3824,
+      "north_grades_pct": [9.7872, 9.8182],
+      "negative_tests": {
+        "窄东门": true,
+        "车棚窄口": true,
+        "窄折返": true,
+        "窄水门": true,
+        "南堤侵泊": true,
+        "直洞可见": true,
+        "低脊漫水": true,
+        "窄桥并行": true,
+        "浅礁擦底": true,
+        "方城角穿崖": true,
+        "横案截轴": true,
+        "堆衣侵浅滩": true
+      },
+      "haoli_shoulder_m": 1.0649,
+      "walk_sections_m": [
+        [
+          "羁押笼东门",
+          1.3,
+          2.3
+        ],
+        [
+          "三径中石桥",
+          2.8,
+          3.2
+        ],
+        [
+          "衣领树下",
+          3,
+          3.2
+        ],
+        [
+          "登舟跳板",
+          1.6,
+          4.6
+        ],
+        [
+          "渊坛石堤",
+          5.6,
+          null
+        ],
+        [
+          "螺旋阶",
+          4.5,
+          null
+        ],
+        [
+          "大铁城西口",
+          6,
+          6
+        ],
+        [
+          "内宫石廊",
+          4.8,
+          5
+        ],
+        [
+          "外宫南门",
+          3.9,
+          5.2
+        ]
+      ],
+      "cuiyun": {
+        "count": 55,
+        "clearances_m": [3.55, 2.55, 7.85, 5.675],
+        "seat_head_m": 1.4,
+        "screen_cut_z_m": 11.4
+      },
+      "hell": {
+        "count": 153,
+        "corner_margin_m": 4.0883,
+        "well_total_steps": 2695,
+        "min_landing_m": 1.72035341,
+        "outer_arc_deg": 224.09016
+      }
+    }
+  }
 }

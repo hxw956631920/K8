@@ -1,0 +1,494 @@
+{
+  "chromium": "159.0.8154.113",
+  "svg": [
+    {
+      "labels": 118,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        2340,
+        1770
+      ],
+      "sha256": "5c50c90bb585545b1eda0a4251fce1720a945768c94f3beb41fbc49ce260f18d",
+      "svg": "幽冥世界简图.svg",
+      "obsolete": [],
+      "png_sha256": "d0c008760fb8ea7f76e9fe034d1a26f259ef4f5e774b513808ad2f70389ccf94",
+      "local_refs": 24
+    },
+    {
+      "labels": 179,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        2440,
+        1980
+      ],
+      "sha256": "435169bffa86f7254ed4ff28ee95c64c36e3c513dfdfee772d53bd2cc6772c8b",
+      "svg": "幽冥UE5总控与坐标分区图.svg",
+      "obsolete": [],
+      "png_sha256": "883e5a2eec2d320839d6db8ddc366035bc873999eda4a094905d36bbfa14a916",
+      "local_refs": 23
+    },
+    {
+      "labels": 145,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        2050,
+        2130
+      ],
+      "sha256": "ce290f6e1eabb41dd6372de746e70c68af78065abbe5e56f7846caedbf41e5d0",
+      "svg": "地府与奈河区域地形图.svg",
+      "obsolete": [],
+      "png_sha256": "097d9da60a805a9ad0d76564e55554a582dad4a32f32fb61e17a1359b911dd41",
+      "local_refs": 16
+    },
+    {
+      "labels": 190,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        2030,
+        2030
+      ],
+      "sha256": "76d2f2ee582a3b5ab772a3389e25885514a81e683f1ace880952795f59aed393",
+      "svg": "鬼门关与地府城郭建筑详图.svg",
+      "obsolete": [],
+      "png_sha256": "96309259424b5c52cc4d4aa93096576606beeb641443681227f13e21a2696f1d",
+      "local_refs": 11
+    },
+    {
+      "labels": 122,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        2100,
+        2120
+      ],
+      "sha256": "2101fc071ea98ac6840af1479690db322b264041d2e03a1cd7e105d39bfcbaca",
+      "svg": "望乡台翠云宫与奈河轮回建筑详图.svg",
+      "obsolete": [],
+      "png_sha256": "0fd1d5aa7ac3ca4bee59437a17db8dda0bcae771e33e2ec8c2a8b3bdd8849ef5",
+      "local_refs": 11
+    },
+    {
+      "labels": 112,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1760,
+        1390
+      ],
+      "sha256": "8b8107216058c1ff22b9b8002a33aea72ea64547fb5638a06a7317c99ef249a5",
+      "svg": "翠云宫总平与台地纵剖施工图.svg",
+      "obsolete": [],
+      "png_sha256": "1568add2b4c82f18e06a382baf3751a7d803e48a69d2f72c0e1c131d9538d199",
+      "local_refs": 4
+    },
+    {
+      "labels": 51,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1810,
+        1510
+      ],
+      "sha256": "a339a2fb62addbccd73bc76d98a48de8513c499459918c8bc6d92d0da95e51ef",
+      "svg": "翠云宫大愿殿建筑施工详图.svg",
+      "obsolete": [],
+      "png_sha256": "56f0fc6f2a8975d63e7d93edb854f38aa041ccc2794ee46b9488029da1921409",
+      "local_refs": 3
+    },
+    {
+      "labels": 73,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1910,
+        1910
+      ],
+      "sha256": "1efc8276bb76d2a020f2198a9cd8dcd20bfede904b37de3217fc6ef57fb0b62b",
+      "svg": "罗酆山区域地形图.svg",
+      "obsolete": [],
+      "png_sha256": "4f21ca1b9a9edf7cdf503c6134213893d11d3b7ad0fca475d19cfc761abf3c6c",
+      "local_refs": 3
+    },
+    {
+      "labels": 130,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1990,
+        1770
+      ],
+      "sha256": "c9e4a4f69ae805b69d18dc9ba91cee95ef75e591c2e324224828da9ea6d3a9e1",
+      "svg": "罗酆山UE5施工详图.svg",
+      "obsolete": [],
+      "png_sha256": "3e9c691979de4b18ff0a2ea170c1537b01c43103b9baa28f5e78751bc1b60f9a",
+      "local_refs": 6
+    },
+    {
+      "labels": 101,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1920,
+        1590
+      ],
+      "sha256": "b25dadd9df53d6ceb2520bf7234751f20af52b08575dc8f62173ecb0e8582cfa",
+      "svg": "罗酆山剖面图.svg",
+      "obsolete": [],
+      "png_sha256": "b0736d61d1f7bad7b17e6ce7f1aa4f5cd42701777938fd0e43d50b4b6159cf48",
+      "local_refs": 2
+    },
+    {
+      "labels": 92,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1910,
+        1930
+      ],
+      "sha256": "8a0fc129b78b18742d538c54cb5ee1327e53eb03bba616c1f309afc492e6f386",
+      "svg": "背阴山与业海铁围山区域地形图.svg",
+      "obsolete": [],
+      "png_sha256": "0eaae70fff2ca6b1c1ff1269d292e375d5d680479a5ac00ce8270c222d3caf1a",
+      "local_refs": 8
+    },
+    {
+      "labels": 74,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        2060,
+        2230
+      ],
+      "sha256": "82a83ff097070840ec45cc4dc2d56c0df578e6ca54a7c67fee7a16eef4deafdd",
+      "svg": "业海与铁围山俯视图.svg",
+      "obsolete": [],
+      "png_sha256": "25e99ad6850ae88f4c85e48d82de309dff786bcd0436210c598409a8678e99da",
+      "local_refs": 13
+    },
+    {
+      "labels": 66,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        2020,
+        2060
+      ],
+      "sha256": "af1c9b10bd8e6f88d21a55d72274f065becf66e81c1e2014849024b967550015",
+      "svg": "背阴山与业海UE5施工详图.svg",
+      "obsolete": [],
+      "png_sha256": "c46030233d1b021907c14587eb94a37c748a98a1cd865bc860153db148a8feda",
+      "local_refs": 18
+    },
+    {
+      "labels": 252,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1900,
+        1460
+      ],
+      "sha256": "86e6c1cd66af8d3f90fd53b68a146047fe21a7c6597936b673c66c75c33e80db",
+      "svg": "十八层地狱总控垂井与分层施工图.svg",
+      "obsolete": [],
+      "png_sha256": "37b0d300390f976dad3e14cb02ca78c19bdaee388420a8e916a39a1f270d26c0",
+      "local_refs": 2
+    },
+    {
+      "labels": 56,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1890,
+        1610
+      ],
+      "sha256": "d9f918fc67b3ec41fb5b3a8f346f9bfd3aadc2b12c38be576cbdc7df9d45076a",
+      "svg": "十八层地狱核心狱层与阿鼻封阵施工图.svg",
+      "obsolete": [],
+      "png_sha256": "c52e327279f6cf3dc21c0b7107dea88fa3ed09df4782374963a0f4513a052086",
+      "local_refs": 24
+    },
+    {
+      "labels": 108,
+      "overlaps": [],
+      "clips": [],
+      "near": [],
+      "outside": [],
+      "size_px": [
+        1880,
+        1890
+      ],
+      "sha256": "2dc23e6b5cc01f60cdb50d490e8597028547d646e3db326b879aa6f91b034b22",
+      "svg": "十八层地狱纵向剖面图.svg",
+      "obsolete": [],
+      "png_sha256": "c4c355b0414f0248ac1fcd218d95bbe4963a10763e02de654b65a56444129159",
+      "local_refs": 7
+    }
+  ],
+  "markdown": {
+    "十八层地狱建筑施工说明与物件清册.md": {
+      "relative": 11,
+      "anchors": 2,
+      "embedded": [
+        "十八层地狱总控垂井与分层施工图.svg",
+        "十八层地狱纵向剖面图.svg",
+        "十八层地狱核心狱层与阿鼻封阵施工图.svg"
+      ],
+      "errors": [],
+      "obsolete": [],
+      "rendered": [
+        [
+          "十八层地狱总控垂井与分层施工图.svg",
+          1900,
+          1460,
+          "铁围关直通垂井螺旋阶，换径、首层、逐层高度与踏步"
+        ],
+        [
+          "十八层地狱纵向剖面图.svg",
+          1880,
+          1890,
+          "十八层纵向剖面，各层西口与上下对应位置"
+        ],
+        [
+          "十八层地狱核心狱层与阿鼻封阵施工图.svg",
+          1890,
+          1610,
+          "刀山、寒冰、灰河与阿鼻大铁城，城壁、火床和三重铁罗网"
+        ]
+      ],
+      "sha256": "0133a7e0cb2d83d21f05dc69a2eef4c42e1a401e1b10b7150e64064a4135fc55"
+    },
+    "地府与奈河地理构造.md": {
+      "relative": 14,
+      "anchors": 2,
+      "embedded": [
+        "地府与奈河区域地形图.svg",
+        "鬼门关与地府城郭建筑详图.svg",
+        "望乡台翠云宫与奈河轮回建筑详图.svg"
+      ],
+      "errors": [],
+      "obsolete": [],
+      "rendered": [
+        [
+          "地府与奈河区域地形图.svg",
+          2050,
+          2130,
+          "地府与奈何河，北崖、城郭、三径与六道轮回"
+        ],
+        [
+          "鬼门关与地府城郭建筑详图.svg",
+          2030,
+          2030,
+          "鬼门关、地府城郭与十殿的门向和陈设"
+        ],
+        [
+          "望乡台翠云宫与奈河轮回建筑详图.svg",
+          2100,
+          2120,
+          "城南揭顶，枉死城、血污池、望乡台、翠云宫、三径与南岸诸署"
+        ]
+      ],
+      "sha256": "bc91564725ca3214b15696804e97e1f4033552b6a84a9c1ba8a8f0a464a27f83"
+    },
+    "幽冥世界UE5施工规范与放样表.md": {
+      "relative": 29,
+      "anchors": 0,
+      "embedded": [
+        "幽冥UE5总控与坐标分区图.svg"
+      ],
+      "errors": [],
+      "obsolete": [],
+      "rendered": [
+        [
+          "幽冥UE5总控与坐标分区图.svg",
+          2440,
+          1980,
+          "幽冥总控与坐标分区，十三处施工区与七个流送范围"
+        ]
+      ],
+      "sha256": "e782af463406a80deb5c48e9abe33b5903b4f78d292f7c6273cde5822eb0cb7a"
+    },
+    "幽冥地理构造.md": {
+      "relative": 32,
+      "anchors": 1,
+      "embedded": [
+        "幽冥世界简图.svg",
+        "罗酆山区域地形图.svg",
+        "地府与奈河区域地形图.svg",
+        "背阴山与业海铁围山区域地形图.svg",
+        "幽冥UE5总控与坐标分区图.svg"
+      ],
+      "errors": [],
+      "obsolete": [],
+      "rendered": [
+        [
+          "幽冥世界简图.svg",
+          2340,
+          1770,
+          "幽冥世界简图，酆都东关至三径、三重业海与十八层地狱"
+        ],
+        [
+          "罗酆山区域地形图.svg",
+          1910,
+          1910,
+          "罗酆山区域地形图，山上曹局与山腹岩宫"
+        ],
+        [
+          "地府与奈河区域地形图.svg",
+          2050,
+          2130,
+          "地府与奈何河区域地形图，北界高崖至轮回渊坛"
+        ],
+        [
+          "背阴山与业海铁围山区域地形图.svg",
+          1910,
+          1930,
+          "背阴山与业海铁围山区域地形图，山前蒿里与山后三重业海"
+        ],
+        [
+          "幽冥UE5总控与坐标分区图.svg",
+          2440,
+          1980,
+          "幽冥 UE5 总控与坐标分区图，十三处施工范围和七个加载分区"
+        ]
+      ],
+      "sha256": "446f4d7f41770ce9d8f68622162113dc3f37ee0a76c394ea4b7cf45da3712119"
+    },
+    "罗酆山地理构造.md": {
+      "relative": 10,
+      "anchors": 2,
+      "embedded": [
+        "罗酆山区域地形图.svg",
+        "罗酆山UE5施工详图.svg",
+        "罗酆山剖面图.svg"
+      ],
+      "errors": [],
+      "obsolete": [],
+      "rendered": [
+        [
+          "罗酆山区域地形图.svg",
+          1910,
+          1910,
+          "罗酆山区域地形图，高脊六宫与山腹六宫同向同尺"
+        ],
+        [
+          "罗酆山UE5施工详图.svg",
+          1990,
+          1770,
+          "罗酆山施工图，曹局、回转坪、门路和洞内阶组"
+        ],
+        [
+          "罗酆山剖面图.svg",
+          1920,
+          1590,
+          "罗酆山剖面图，上下宫位合投影与洞心连廊实长展开"
+        ]
+      ],
+      "sha256": "75d006b034aac6a1d3901ec9e63407d2864dcc2a24610010aa1d9ad8c69f805d"
+    },
+    "翠云宫建筑施工说明与物件清册.md": {
+      "relative": 9,
+      "anchors": 3,
+      "embedded": [
+        "翠云宫总平与台地纵剖施工图.svg",
+        "翠云宫大愿殿建筑施工详图.svg"
+      ],
+      "errors": [],
+      "obsolete": [],
+      "rendered": [
+        [
+          "翠云宫总平与台地纵剖施工图.svg",
+          1760,
+          1390,
+          "翠云宫总平与纵剖，西阶取道、东壁收口"
+        ],
+        [
+          "翠云宫大愿殿建筑施工详图.svg",
+          1810,
+          1510,
+          "大愿殿揭顶、西面立面、穿主位剖面及审定物件外廓"
+        ]
+      ],
+      "sha256": "523994df487928eb097d31b56f8cb2a1ce76def5c96404fb313190653950af52"
+    },
+    "背阴山与业海地狱地理构造.md": {
+      "relative": 13,
+      "anchors": 1,
+      "embedded": [
+        "背阴山与业海铁围山区域地形图.svg",
+        "背阴山与业海UE5施工详图.svg",
+        "业海与铁围山俯视图.svg",
+        "十八层地狱纵向剖面图.svg"
+      ],
+      "errors": [],
+      "obsolete": [],
+      "rendered": [
+        [
+          "背阴山与业海铁围山区域地形图.svg",
+          1910,
+          1930,
+          "背阴山、三重业海与铁围山，蒿里荒径及山口位置"
+        ],
+        [
+          "背阴山与业海UE5施工详图.svg",
+          2020,
+          2060,
+          "背阴山口车道、黑石渡两处独立泊位及关内北岸"
+        ],
+        [
+          "业海与铁围山俯视图.svg",
+          2060,
+          2230,
+          "业海与铁围山俯视图，三环分界、西航槽与水门净空"
+        ],
+        [
+          "十八层地狱纵向剖面图.svg",
+          1880,
+          1890,
+          "十八层地狱纵向剖面与十八处层场的同向索引"
+        ]
+      ],
+      "sha256": "df0fb44ac6e07bbfe43059eb852f4988e4988190131c933ea619ed9f59f14688"
+    }
+  },
+  "totals": {
+    "svg_labels": 1869,
+    "svg_refs": 175,
+    "relative_links": 118,
+    "anchors": 11,
+    "images": 21
+  }
+}

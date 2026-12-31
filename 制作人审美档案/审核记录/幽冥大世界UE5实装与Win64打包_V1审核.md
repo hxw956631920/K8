@@ -80,8 +80,25 @@ V1 原始归一化件保留于 `d:\K-Game\K8_UE5\Assets\Underworld\CuiyunPalace\
 3. **牌匾读写方向与局部精雕**：`殿愿大`（从右至左）与 `森罗殿`（从左至右）后续可按制作人偏好统一；`CY-10` 摩尼珠芯中心点略亮白、`CY-06` 暗石碑文可读度偏低调、第 8 层寒冰裂谷崖壁偏规整，可在下轮专项美术精修时加装天然岩裙与微调材质。
 4. **引擎无关警告**：Win64 Development 打包运行日志保留 1 条引擎内置性能工具注册警告（`PerfToolset.CsvProfilerToolset`），不涉及本项目蓝图或资产且不影响试玩，后续切换 Shipping 发行包时自动消除。
 
-## 五、完整机器凭证索引
+## 五、B2.1 / B2.2 增量实装复审（`V` 第三人称追背 + `M` 全境舆图 + 右上角小地图与指北）
+
+2026-12-30 上午，应制作人新增试玩需求，由 Codex（`gpt-6.3-astra` / `persistent`）在严格保持纯蓝图工程（无 `Source/`、无 C++ 模块、39 项受保护文件零改动）前提下完成两项体验升级，并重新执行 `uat_06` 正式打包与全套实机验收：
+
+1. **一键第三人称追背视角（快捷键 `V`）**：
+   - 在 45° CRPG 斜俯视与第三人称追背（默认臂长 `360 uu`，滚轮可调 `220–680 uu`，居中肩高 `TargetOffset (0, 0, 76)`，初始俯仰 `-12°`）间一键切换；免按右键直接移动鼠标即可 360° 水平环视与 `[-65°, +55°]` 上下仰俯（实机 `SendInput` 实测左/右 `±23.02°`、上/下 `±18.80°`，方向无反转）。
+   - 同步完成 4 项关键体验修复：`DefaultInput.ini` 启用永久鼠标捕获与锁窗防止滑出窗口；追背时 `SpringArm.ProbeChannel` 切至 `ECC_Visibility`（`ProbeSize = 16 uu`）防止极限抬头穿地；`r.Shadow.Virtual.MaxPhysicalPages = 6144` 消除快速转向 VSM 阴影抖动；进入追背时自动隐藏地面选人光圈 `Waymark` 并暂停 83 处室内切顶感应器（`K8_IndoorSensor`），确保进大愿殿/森罗殿抬头仰望时殿顶完整不穿帮，且按 `1–9 / 0 / - / =` 传送时延续当前视角模式。
+2. **右上角常驻小地图 + 指北针 & `M` 键全屏《幽冥全境舆图》**：
+   - 严格遵循 UE5 世界真北基准（`-Y` 正北、`+X` 正东、`+Y` 正南、`-X` 正西），新制 8 张墨底金线朱印古风舆图纹理（`/Game/Underworld/UI/Maps/T_K8_*`，`NoMipmaps` / `NeverStream`，全部经 `UnrealPak -List` 核验打入 IoStore）。
+   - 右上角小地图实时随玩家步行平滑平移，上缘常驻朱红「北」字指北标与 `东/南/西` 刻度，下方配实时中文八方位与偏角读数及旋转指北针；进入罗酆洞天内六宫、十八层中上层或第十八层阿鼻大铁城时自动切换对应地下图层，不与地表坐标错叠。
+   - 按 `M` 键呼出全屏《幽冥全境舆图》（地表全境主图 + 洞天内六宫 / 第六至九层 / 第十八层阿鼻大铁城分图 + 12 组传送编号朱印 + 罗盘玫瑰与比例尺）；开图期间冻结镜头转向，`Esc` 优先关闭舆图不误退客户端，开图下直接按 `1–9 / 0 / - / =` 瞬移后自动收起舆图。
+3. **合并版 `uat_06` 正式打包与独立双审结果**：
+   - **编译与回归**：`CompileAllBlueprints` 324/324 全部通过（`0` 错误、`0` 警告）；PIE 行走 `44/44`（零离地帧），玩法/镜头/舆图自动化校验 `141/141` 全过；`K8_Hei_Font` 涵盖所有新增汉字（含 `醧 / 廨 / 龛 / 纣 / 煞 / 蒿` 等生僻字），`0` 缺字。
+   - **正式包体**：[K8_UE5.exe](file:///d:/K-Game/K8_UE5/Packaged/Windows/K8_UE5.exe)（`uat_06`，耗时 `66.55 s`，`ExitCode = 0`，`0` 错 `0` 警；整包 `2.65 GiB` / `2,842,384,647` 字节，包清单 SHA-256 `c8a1604c520e4e41cfc2563cfef81a1309e4b9bdf10e7bd3ec7b965fadc56403`；`K8_UE5-Windows.ucas` 时间 `10:28:09` 严格晚于最新蓝图 `BP_K8_UnderworldHUD.uasset` `10:18:06`）；`Packaged/` 下已清净仅留 `Windows/`，主机零残留进程与 GPU 锁。
+   - **三轨实机与独立视觉复审**：`DoubleClick`（`2560×1440`）、`Client_B`（`1920×1080`，`99.8 s`，`108` 项检测）、`Proof_HD`（`2560×1440`）全部通过，`Esc` 正常退出码 `0`。独立 `Model: inherit` 视觉审图子代理逐张核验 [Packaged_TPS_SenLuo.png](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/Packaged_TPS_SenLuo.png)、[Packaged_TPS_CuiYun.png](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/Packaged_TPS_CuiYun.png)、[Packaged_TPS_Abhi.png](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/Packaged_TPS_Abhi.png)、[Packaged_Map_Full_Surface.png](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/Packaged_Map_Full_Surface.png)、[Packaged_Map_Full_Abhi.png](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/Packaged_Map_Full_Abhi.png) 后给出 **PASS（无 P0/P1 缺陷）**：确认追背画面无穿地穿墙、大愿殿殿顶完整保留、指北度数与施工图轴向完全吻合（森罗南庭 `正北 0°`、翠云大愿殿面朝地藏 `正东 108°`）、阿鼻小地图与大地图分图自动切换准确、全屏与底栏中文零豆腐块与零遮挡。
+   - **记入后续微调项（P3 非阻断）**：翠云宫大愿殿传落地后紧邻供桌莲花供具，在默认追背距离下前景供花略微遮挡角色下肢（滚轮略拉近或侧移一步即可避开）；翠云宫小地图左缘「西」字刻标贴近「望乡台」首字，后续可在贴图里把地名略右移数像素。
+
+## 六、完整机器凭证索引
 
 - 汇总报告：[release_summary.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/release_summary.json)
 - 主关卡技术报告：[B1_交付与自审.md](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_Master/B1_交付与自审.md)
-- 双击与客户端实测：[direct_verify.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/direct_verify.json) · [packaged_verify.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/packaged_verify.json) · [gameplay_verify.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/gameplay_verify.json) · [pie_walks.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/evidence/pie_walks.json)
+- 双击与客户端实测：[direct_verify.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/direct_verify.json) · [packaged_verify.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/packaged_verify.json) · [gameplay_verify.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/gameplay_verify.json) · [pie_walks.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/evidence/pie_walks.json) · [atlas/pie.json](file:///d:/K-Game/K8_UE5/QA/UE5_Underworld_B2/evidence/atlas/pie.json)
